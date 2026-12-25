@@ -164,15 +164,20 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
   const metaAciertos = Math.ceil(objetivo * 0.7);
   const curiosidad = curiosidadDelDia(hoyMadrid());
   const opo = datosOposicion(estudio?.oposicion);
+  const esPolicia = estudio?.oposicion === "policia-nacional";
 
   const mensaje = !puedeLeccion
     ? `Ya has hecho tus ${CUOTA_GRATIS} preguntas gratis de hoy. Hazte Premium y sigue sin límite.`
     : faltan === 0
-      ? "¡Objetivo cumplido! Tu racha está a salvo. Si quieres, sigue un poco más."
+      ? esPolicia
+        ? "¡Objetivo cumplido! Otro día de guardia hecho y tu racha a salvo. Si quieres, sigue un poco más."
+        : "¡Objetivo cumplido! Tu racha está a salvo. Si quieres, sigue un poco más."
       : hechasHoy === 0
         ? rachaVisible > 0
           ? `Llevas ${rachaVisible} ${rachaVisible === 1 ? "día" : "días"} de racha. Haz ${objetivo} preguntas para no perderla.`
-          : `Haz ${objetivo} preguntas hoy y empieza tu racha.`
+          : esPolicia
+            ? `Haz ${objetivo} preguntas hoy y empieza tu racha: cada test te acerca a la plaza.`
+            : `Haz ${objetivo} preguntas hoy y empieza tu racha.`
         : `¡Vas bien! Te ${faltan === 1 ? "falta 1 pregunta" : `faltan ${faltan} preguntas`} para el objetivo.`;
 
   return (
