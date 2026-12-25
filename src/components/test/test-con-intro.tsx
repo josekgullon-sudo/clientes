@@ -6,6 +6,7 @@ import { Boton } from "@/components/boton";
 import type { PreguntaTest } from "@/lib/test/tipos";
 import { evento } from "@/components/evento";
 import { TestPublico } from "./test-publico";
+import type { DatosConversion } from "./tarjeta-conversion";
 
 /** Muestra la presentación (renderizada en el servidor, indexable) hasta que se pulsa Empezar. */
 export function TestConIntro({
@@ -13,16 +14,22 @@ export function TestConIntro({
   salirA,
   origen,
   siguiente,
+  conversion,
   children,
 }: {
   preguntas: PreguntaTest[];
   salirA: string;
   origen?: string;
   siguiente?: { href: string; texto: string } | null;
+  conversion?: DatosConversion;
   children: ReactNode;
 }) {
   const [empezado, setEmpezado] = useState(false);
-  if (empezado) return <TestPublico preguntas={preguntas} salirA={salirA} origen={origen} siguiente={siguiente} />;
+  if (empezado) {
+    return (
+      <TestPublico preguntas={preguntas} salirA={salirA} origen={origen} siguiente={siguiente} conversion={conversion} />
+    );
+  }
   return (
     <>
       {children}

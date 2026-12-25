@@ -10,6 +10,7 @@ import { calcularResultado, temasAMejorar, type PreguntaTest } from "@/lib/test/
 import { ListaCorreccion } from "./lista-correccion";
 import { Resumen } from "./resumen";
 import { SesionTest } from "./sesion-test";
+import { TarjetaConversion, type DatosConversion } from "./tarjeta-conversion";
 
 const PENALIZACION = 1 / 3;
 
@@ -19,11 +20,13 @@ export function TestPublico({
   salirA,
   origen = "demo",
   siguiente,
+  conversion,
 }: {
   preguntas: PreguntaTest[];
   salirA: string;
   origen?: string;
   siguiente?: { href: string; texto: string } | null;
+  conversion?: DatosConversion;
 }) {
   const [ronda, setRonda] = useState(0);
   const [respuestas, setRespuestas] = useState<Map<string, number | null> | null>(null);
@@ -72,19 +75,23 @@ export function TestPublico({
         temas={temasAMejorar(preguntas, respuestas)}
         acciones={
           <>
-            <div className="tarjeta p-5">
-              <ClaraDice pose="senala" tamano="size-20">
-                {textoFallos}: crea tu cuenta y te los guardo para mañana.
-              </ClaraDice>
-              <ul className="mt-1 grid grid-cols-3 gap-2 text-center text-xs font-bold text-pizarra">
-                <li className="rounded-xl bg-naranja-suave px-2 py-2 text-naranja-texto">🔥 Tu racha diaria</li>
-                <li className="rounded-xl bg-cielo-suave px-2 py-2 text-cielo-texto">🔁 Repaso de fallos</li>
-                <li className="rounded-xl bg-pino-suave px-2 py-2 text-pino">🎁 Gratis, sin tarjeta</li>
-              </ul>
-              <EnlaceBoton href={`/entrar?registro=1&siguiente=${encodeURIComponent("/app")}`} ancho className="mt-4">
-                Crear cuenta gratis
-              </EnlaceBoton>
-            </div>
+            {conversion ? (
+              <TarjetaConversion fallos={nFallos} datos={conversion} />
+            ) : (
+              <div className="tarjeta p-5">
+                <ClaraDice pose="senala" tamano="size-20">
+                  {textoFallos}: crea tu cuenta y te los guardo para mañana.
+                </ClaraDice>
+                <ul className="mt-1 grid grid-cols-3 gap-2 text-center text-xs font-bold text-pizarra">
+                  <li className="rounded-xl bg-naranja-suave px-2 py-2 text-naranja-texto">🔥 Tu racha diaria</li>
+                  <li className="rounded-xl bg-cielo-suave px-2 py-2 text-cielo-texto">🔁 Repaso de fallos</li>
+                  <li className="rounded-xl bg-pino-suave px-2 py-2 text-pino">🎁 Gratis, sin tarjeta</li>
+                </ul>
+                <EnlaceBoton href={`/entrar?registro=1&siguiente=${encodeURIComponent("/app")}`} ancho className="mt-4">
+                  Crear cuenta gratis
+                </EnlaceBoton>
+              </div>
+            )}
             {siguiente && (
               <EnlaceBoton href={siguiente.href} variante="secundario" ancho>
                 Otro test · {siguiente.texto}

@@ -7,8 +7,11 @@ import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { PaginaLey } from "@/components/seo/pagina-ley";
 import { PaginaMateria } from "@/components/seo/pagina-materia";
+import { BandaOposicion } from "@/components/seo/banda-oposicion";
+import { CtaBanco } from "@/components/seo/cta-banco";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { NavVecinos } from "@/components/seo/nav-vecinos";
+import { encuadreDePagina } from "@/lib/seo/conversion";
 import { paginaPublica, rutasPublicas } from "@/lib/seo/banco";
 import { descripcionDePaginaPublica, metadatosPublicos, tituloDePaginaPublica } from "@/lib/seo/metadatos";
 import { landingDePaginaPublica } from "@/lib/seo/navegacion";
@@ -91,6 +94,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
   ];
 
   const landing = landingDePaginaPublica(pagina);
+  const encuadre = encuadreDePagina(pagina);
   const jsonLd = [
     pagina.preguntas.length > 0
       ? {
@@ -171,6 +175,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
             </Link>
           )}
         </nav>
+        <BandaOposicion encuadre={encuadre} />
         <p className="antetitulo mt-6">{opo ? opo.nombre : "Auxiliar Administrativo del Estado"}</p>
         <h1 className="mt-2 font-display text-[2.25rem] leading-[1.1] font-extrabold md:text-[2.75rem]">{pagina.h1}</h1>
         {entradilla && <p className="mt-4 text-lg text-pizarra">{entradilla}</p>}
@@ -268,6 +273,8 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
           </section>
         )}
 
+        <CtaBanco totalBanco={pagina.totalBanco} muestra={pagina.preguntas.length} oposicion={encuadre.oposicionCta} />
+
         <section aria-labelledby="faq" className="mt-12">
           <h2 id="faq" className="text-lg font-bold">
             Preguntas frecuentes
@@ -291,6 +298,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
       salirA={`/test/${pagina.slug}`}
       origen={pagina.slug}
       siguiente={pagina.siguiente}
+      conversion={{ totalBanco: pagina.totalBanco, muestra: pagina.preguntas.length, oposicion: encuadre.oposicionCta }}
     >
       {intro}
     </TestConIntro>

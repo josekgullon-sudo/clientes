@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, ChevronRight, ListChecks, Scale } from "lucide-react";
-import { EnlaceBoton } from "@/components/boton";
 import { Cabecera } from "@/components/cabecera";
 import { Faq } from "@/components/faq";
 import { Pie } from "@/components/pie";
@@ -10,6 +9,9 @@ import { NavVecinos } from "@/components/seo/nav-vecinos";
 import type { PaginaPublica } from "@/lib/seo/banco";
 import { landingDePaginaPublica } from "@/lib/seo/navegacion";
 import { deNorma, introLey, introLeyOposiciones } from "@/lib/seo/textos";
+import { BandaOposicion } from "@/components/seo/banda-oposicion";
+import { CtaBanco } from "@/components/seo/cta-banco";
+import { encuadreDePagina } from "@/lib/seo/conversion";
 import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
 
 export function PaginaLey({
@@ -63,6 +65,7 @@ export function PaginaLey({
   ];
 
   const landing = landingDePaginaPublica(pagina);
+  const encuadre = encuadreDePagina(pagina);
   const jsonLd = [
     pagina.preguntas.length > 0
       ? {
@@ -134,6 +137,7 @@ export function PaginaLey({
           <span>{ley.nombreCorto}</span>
         </nav>
 
+        <BandaOposicion encuadre={encuadre} />
         <p className="antetitulo mt-8">{otras_opos ? pagina.oposiciones.join(" · ") : "Auxiliar Administrativo del Estado"}</p>
         <h1 className="mt-3 font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
           {pagina.h1}
@@ -188,21 +192,7 @@ export function PaginaLey({
           </section>
         )}
 
-        <section aria-labelledby="seguir" className="mt-12 rounded-[1.75rem] bg-pino-suave px-5 py-6">
-          <h2 id="seguir" className="font-display text-2xl font-extrabold">
-            Sigue con el test completo
-          </h2>
-          <p className="mt-2 text-tinta">
-            Estas preguntas son una muestra. Con una cuenta gratis guardamos tus fallos y abres el resto del banco, diez
-            al día.
-          </p>
-          <div className="mt-5 flex flex-col gap-3">
-            <EnlaceBoton href="/entrar?registro=1">Crear cuenta gratis</EnlaceBoton>
-            <EnlaceBoton href="/test" variante="secundario">
-              Ver más leyes
-            </EnlaceBoton>
-          </div>
-        </section>
+        <CtaBanco totalBanco={pagina.totalBanco} muestra={pagina.preguntas.length} oposicion={encuadre.oposicionCta} />
 
         {otras.length > 0 && (
           <section aria-labelledby="otras" className="mt-12">
@@ -284,7 +274,13 @@ export function PaginaLey({
   if (pagina.preguntas.length === 0) return cuerpo;
 
   return (
-    <TestConIntro preguntas={pagina.preguntas} salirA={`/test/${pagina.slug}`} origen={pagina.slug} siguiente={pagina.siguiente}>
+    <TestConIntro
+      preguntas={pagina.preguntas}
+      salirA={`/test/${pagina.slug}`}
+      origen={pagina.slug}
+      siguiente={pagina.siguiente}
+      conversion={{ totalBanco: pagina.totalBanco, muestra: pagina.preguntas.length, oposicion: encuadre.oposicionCta }}
+    >
       {cuerpo}
     </TestConIntro>
   );

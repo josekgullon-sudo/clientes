@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowLeft, CalendarDays, CircleHelp, Landmark } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Boton } from "@/components/boton";
 import { ClaraDice } from "@/components/mascota/bocadillo";
 import { TrajeClaraProvider } from "@/components/mascota/clara";
@@ -9,6 +9,7 @@ import { trajeDe } from "@/lib/traje";
 import { fechaExamenVigente } from "@/lib/examen";
 import { diasEntre, hoyMadrid } from "@/lib/seo/seleccion";
 import { OPOSICIONES, datosOposicion } from "@/lib/sitio";
+import { CLAVE_OPOSICION_ALTA, oposicionDeQuery } from "@/lib/seo/conversion";
 import { guardarAjustes } from "../ajustes";
 
 const PASOS = 4;
@@ -32,12 +33,26 @@ function Pasos({ paso }: { paso: number }) {
 export function OnboardingForm({
   hayPreguntas,
   inicial,
+  desdeQuery = false,
 }: {
   hayPreguntas: boolean;
   inicial: string;
+  desdeQuery?: boolean;
 }) {
   const [paso, setPaso] = useState(1);
   const [oposicion, setOposicion] = useState(inicial);
+
+  useEffect(() => {
+    if (desdeQuery) return;
+    try {
+      const guardada = oposicionDeQuery(localStorage.getItem(CLAVE_OPOSICION_ALTA));
+      // El query manda; si el panel redirige sin él, recuperamos la oposición del alta.
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- lee localStorage tras el primer pintado
+      if (guardada) setOposicion(guardada);
+    } catch {
+      /* sin almacenamiento: se queda la oposición inicial */
+    }
+  }, [desdeQuery]);
   const [fecha, setFecha] = useState("");
   const [objetivo, setObjetivo] = useState(10);
   const [sinFecha, setSinFecha] = useState(false);

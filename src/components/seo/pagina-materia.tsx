@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Brain, ChevronRight, ListChecks, Monitor, SpellCheck } from "lucide-react";
-import { EnlaceBoton } from "@/components/boton";
 import { Cabecera } from "@/components/cabecera";
 import { Faq } from "@/components/faq";
 import { Pie } from "@/components/pie";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { NavVecinos } from "@/components/seo/nav-vecinos";
 import type { PaginaPublica } from "@/lib/seo/banco";
+import { BandaOposicion } from "@/components/seo/banda-oposicion";
+import { CtaBanco } from "@/components/seo/cta-banco";
+import { encuadreDePagina } from "@/lib/seo/conversion";
 import { materiaPorSlug } from "@/lib/seo/materias";
 import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
 import { LETRAS } from "@/lib/test/tipos";
@@ -21,6 +23,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
   const materia = materiaPorSlug(pagina.slug);
   if (!materia) return null;
   const Icono = ICONO[materia.grupo];
+  const encuadre = encuadreDePagina(pagina);
   const faq = materia.faq.map((f) =>
     f.q === "¿Cuántas preguntas de psicotécnicos hay?"
       ? {
@@ -87,6 +90,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
           <span>{pagina.titulo}</span>
         </nav>
 
+        <BandaOposicion encuadre={encuadre} />
         <p className="antetitulo mt-8">{materia.antetitulo}</p>
         <h1 className="mt-3 font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
           {pagina.h1}
@@ -195,20 +199,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
           </section>
         )}
 
-        <section aria-labelledby="seguir" className="mt-12 rounded-[1.75rem] bg-pino-suave px-5 py-6">
-          <h2 id="seguir" className="font-display text-2xl font-extrabold">
-            Sigue con el test completo
-          </h2>
-          <p className="mt-2 text-tinta">
-            Estas preguntas son una muestra. Con una cuenta gratis guardamos tus fallos y abres el resto del banco.
-          </p>
-          <div className="mt-5 flex flex-col gap-3">
-            <EnlaceBoton href="/entrar?registro=1">Crear cuenta gratis</EnlaceBoton>
-            <EnlaceBoton href="/test" variante="secundario">
-              Ver más test
-            </EnlaceBoton>
-          </div>
-        </section>
+        <CtaBanco totalBanco={pagina.totalBanco} muestra={pagina.preguntas.length} oposicion={encuadre.oposicionCta} />
 
         {pagina.dondeSePregunta.length > 0 && (
           <section aria-labelledby="oposiciones-materia" className="mt-12">
@@ -252,7 +243,13 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
   if (pagina.preguntas.length === 0) return cuerpo;
 
   return (
-    <TestConIntro preguntas={pagina.preguntas} salirA={`/test/${pagina.slug}`} origen={pagina.slug} siguiente={pagina.siguiente}>
+    <TestConIntro
+      preguntas={pagina.preguntas}
+      salirA={`/test/${pagina.slug}`}
+      origen={pagina.slug}
+      siguiente={pagina.siguiente}
+      conversion={{ totalBanco: pagina.totalBanco, muestra: pagina.preguntas.length, oposicion: encuadre.oposicionCta }}
+    >
       {cuerpo}
     </TestConIntro>
   );
