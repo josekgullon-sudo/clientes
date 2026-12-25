@@ -6,7 +6,8 @@ import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
 import { indiceMaterias, paginaPublica, rutasPublicas, slugPublicoTema } from "./banco";
 import { MATERIAS, MINIMO_MATERIA } from "./materias";
-import { GUIAS, INDICE_GUIAS } from "./guias";
+import { INDICE_GUIAS, TODAS_LAS_GUIAS } from "./guias";
+import { MUESTRA_PUBLICA } from "./seleccion";
 import { LANDINGS } from "./landings";
 import {
   MAX_DESCRIPCION,
@@ -35,8 +36,14 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/test/trebep"));
     expect(urls).toContain(urlAbsoluta("/legal/privacidad"));
     expect(urls).toContain(urlAbsoluta("/guias"));
+    expect(urls).toContain(urlAbsoluta("/guias/como-preparar-agente-hacienda"));
+    expect(urls).toContain(urlAbsoluta("/guias/como-preparar-tramitacion-procesal"));
+    expect(urls).toContain(urlAbsoluta("/guias/sueldo-policia-nacional"));
+    expect(urls).toContain(urlAbsoluta("/guias/requisitos-policia-nacional"));
+    expect(urls).toContain(urlAbsoluta("/guias/sueldo-auxiliar-administrativo"));
+    expect(urls).toContain(urlAbsoluta("/guias/requisitos-auxiliar-administrativo"));
     for (const ruta of Object.values(LANDING_OPOSICION)) expect(urls).toContain(urlAbsoluta(ruta));
-    for (const g of GUIAS) expect(urls).toContain(urlAbsoluta(g.ruta));
+    for (const g of TODAS_LAS_GUIAS) expect(urls).toContain(urlAbsoluta(g.ruta));
     const mapa = robots();
     expect(mapa.sitemap).toBe(urlAbsoluta("/sitemap.xml"));
     expect(String(mapa.sitemap)).not.toMatch(DOBLE_BARRA);
@@ -81,7 +88,7 @@ describe("landings y guías SEO", () => {
     const paginas = [
       { titulo: INDICE_GUIAS.titulo, descripcion: INDICE_GUIAS.descripcion, ruta: INDICE_GUIAS.ruta },
       ...LANDINGS.map((l) => ({ titulo: l.titulo, descripcion: l.descripcion, ruta: l.ruta })),
-      ...GUIAS.map((g) => ({ titulo: g.titulo, descripcion: g.descripcion, ruta: g.ruta })),
+      ...TODAS_LAS_GUIAS.map((g) => ({ titulo: g.titulo, descripcion: g.descripcion, ruta: g.ruta })),
       {
         titulo: "Test Policía Nacional 2027",
         descripcion:
@@ -111,13 +118,21 @@ describe("landings y guías SEO", () => {
   });
 
   it("resuelve slugs públicos reales para los test que enlazan las guías", () => {
-    for (const g of GUIAS) {
+    for (const g of TODAS_LAS_GUIAS) {
       for (const t of g.tests) {
         const slug = slugPublicoTema(t.oposicion, t.numero);
         expect(slug, `${g.slug} tema ${t.numero}`).toBeTruthy();
         expect(paginaPublica(slug!)).toBeTruthy();
       }
     }
+  });
+
+  it("publica hasta 30 preguntas en un tema con banco suficiente", () => {
+    const temas = rutasPublicas().filter((r) => r.tipo === "tema" && r.ambito === "aux");
+    const amplio = temas.map((t) => paginaPublica(t.slug)).find((p) => (p?.totalBanco ?? 0) >= 30);
+    expect(amplio).toBeTruthy();
+    expect(amplio!.preguntas.length).toBe(30);
+    expect(new Set(amplio!.preguntas.map((p) => p.id)).size).toBe(30);
   });
 
   it("enlaza tema anterior y siguiente sin dar la vuelta al temario", () => {
@@ -142,7 +157,7 @@ describe("micronichos de psicotécnicos, leyes y ofimática", () => {
       expect(pagina?.tipo).toBe("materia");
       expect(pagina?.totalBanco).toBe(m.total);
       expect(pagina?.preguntas.length).toBeGreaterThan(0);
-      expect(pagina?.preguntas.length).toBeLessThanOrEqual(10);
+      expect(pagina?.preguntas.length).toBeLessThanOrEqual(MUESTRA_PUBLICA);
     }
     for (const materia of MATERIAS) {
       const pagina = paginaPublica(materia.slug);

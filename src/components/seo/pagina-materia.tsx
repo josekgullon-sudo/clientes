@@ -28,7 +28,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
     f.q === "¿Cuántas preguntas de psicotécnicos hay?"
       ? {
           ...f,
-          a: `En el banco hay ${pagina.totalBanco} preguntas validadas. Esta página enseña ${pagina.preguntas.length}, que cambian cada semana. Con una cuenta sigues con el resto.`,
+          a: `En el banco hay ${pagina.totalBanco} preguntas validadas. Esta página enseña hasta ${pagina.preguntas.length}, en tandas de diez, y cambian cada semana. Con una cuenta sigues con el resto.`,
         }
       : f,
   );
@@ -99,7 +99,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
 
         <ul className="mt-6 grid grid-cols-3 gap-2">
           {[
-            { icono: ListChecks, texto: `${pagina.preguntas.length} preguntas` },
+            { icono: ListChecks, texto: `Hasta ${pagina.preguntas.length}` },
             { icono: Icono, texto: `${pagina.totalBanco} en el banco` },
             { icono: BookOpen, texto: "Sin registro" },
           ].map(({ icono: Ico, texto }) => (
@@ -159,11 +159,11 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
         {pagina.preguntas.length > 0 && (
           <section aria-labelledby="muestra" className="mt-12">
             <h2 id="muestra" className="font-display text-2xl font-extrabold">
-              Prueba {pagina.preguntas.length} preguntas
+              Prueba el primer test gratis
             </h2>
             <p className="mt-2 text-pizarra">Abre cada una para ver la respuesta y la explicación.</p>
             <ol className="mt-4 flex flex-col gap-3">
-              {pagina.preguntas.map((p, i) => (
+              {pagina.preguntas.slice(0, 10).map((p, i) => (
                 <li key={p.id}>
                   <details className="group rounded-2xl border-2 border-filete bg-superficie open:bg-papel">
                     <summary className="flex cursor-pointer list-none items-start gap-3 px-4 py-4 [&::-webkit-details-marker]:hidden">

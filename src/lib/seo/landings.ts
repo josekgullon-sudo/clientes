@@ -19,6 +19,7 @@ export type LandingOposicion = {
   cifras: CifraLanding[];
   faq: FaqItem[];
   guia?: string;
+  guias?: { href: string; texto: string }[];
   aviso: string;
   psicotecnicosEnApp: boolean;
 };
@@ -38,7 +39,7 @@ const FAQ_COMUN = (nombre: string): FaqItem[] => [
   },
   {
     q: "¿Qué puedo hacer gratis?",
-    a: `${CUOTA_GRATIS} preguntas al día con su explicación, el repaso de tus fallos y los niveles 1 y 2 de cada tema, sin tarjeta. Los test públicos de cada tema no piden registro.`,
+    a: `${CUOTA_GRATIS} preguntas al día con su explicación, el repaso de tus fallos y los niveles 1 y 2 de cada tema, sin tarjeta. En cada tema público haces hasta tres test de diez preguntas sin registrarte.`,
   },
   {
     q: "¿Qué incluye Premium?",
@@ -96,6 +97,11 @@ export const LANDINGS: LandingOposicion[] = [
       ...FAQ_COMUN("el Auxiliar Administrativo del Estado"),
     ],
     guia: "/guias/como-preparar-auxiliar-administrativo",
+    guias: [
+      { href: "/guias/como-preparar-auxiliar-administrativo", texto: "Cómo preparar Auxiliar AGE" },
+      { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar Administrativo" },
+      { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar Administrativo" },
+    ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
     psicotecnicosEnApp: true,
@@ -201,6 +207,8 @@ export const LANDINGS: LandingOposicion[] = [
       },
       ...FAQ_COMUN("Agente de la Hacienda Pública"),
     ],
+    guia: "/guias/como-preparar-agente-hacienda",
+    guias: [{ href: "/guias/como-preparar-agente-hacienda", texto: "Cómo preparar Agente de Hacienda" }],
     aviso:
       "Web independiente. No pertenece a la Agencia Tributaria ni al Ministerio de Hacienda. La convocatoria oficial se publica en el BOE y en la web de la AEAT.",
     psicotecnicosEnApp: false,
@@ -253,6 +261,8 @@ export const LANDINGS: LandingOposicion[] = [
       },
       ...FAQ_COMUN("Tramitación Procesal y Administrativa"),
     ],
+    guia: "/guias/como-preparar-tramitacion-procesal",
+    guias: [{ href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" }],
     aviso:
       "Web independiente. No pertenece al Ministerio de Justicia. La convocatoria oficial se publica en el BOE y en la web del Ministerio de Justicia.",
     psicotecnicosEnApp: false,

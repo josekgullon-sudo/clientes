@@ -114,7 +114,7 @@ export default function IndiceTest() {
           Test gratis por ley y por tema
         </h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-pizarra">
-          Elige una norma o un tema. Cada página trae hasta diez preguntas, la respuesta explicada y el artículo del BOE.
+          Elige una norma o un tema. Cada página trae hasta tres test de diez preguntas, la respuesta explicada y el artículo del BOE.
           Sin registro. Las leyes de abajo son las del Auxiliar Administrativo del Estado.
         </p>
 

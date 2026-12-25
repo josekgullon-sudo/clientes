@@ -227,7 +227,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
               Test gratis por tema, con {preguntas > 0 ? `${miles(preguntas)} preguntas` : "cientos de preguntas"}
             </h2>
             <p className="mt-3 max-w-2xl text-lg text-pizarra">
-              Elige un tema y haz hasta diez preguntas sin registrarte. Si te gusta, sigues dentro con el banco completo.
+              Elige un tema y haz hasta tres test de diez preguntas sin registrarte. Si te gusta, sigues dentro con el banco completo.
             </p>
             <div className="mt-8 flex flex-col gap-6">
               {bloques.map((b) => {
@@ -307,12 +307,16 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                 </li>
               ))}
             </ol>
-            {config.guia && (
-              <p className="mt-8">
-                <Link href={config.guia} className="enlace">
-                  Cómo preparar {op.corto}, paso a paso
-                </Link>
-              </p>
+            {(config.guias?.length || config.guia) && (
+              <ul className="mt-8 flex flex-col gap-2">
+                {(config.guias ?? (config.guia ? [{ href: config.guia, texto: `Cómo preparar ${op.corto}, paso a paso` }] : [])).map((g) => (
+                  <li key={g.href}>
+                    <Link href={g.href} className="enlace">
+                      {g.texto}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             )}
           </div>
         </section>

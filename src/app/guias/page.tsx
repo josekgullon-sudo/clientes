@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Shield, Stamp } from "lucide-react";
+import { ArrowRight, BookOpen } from "lucide-react";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
-import { GUIAS, INDICE_GUIAS } from "@/lib/seo/guias";
+import { GRUPOS_GUIAS, INDICE_GUIAS, TODAS_LAS_GUIAS } from "@/lib/seo/guias";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
 import { ENLACES_OPOSICIONES, urlAbsoluta } from "@/lib/sitio";
 
@@ -12,8 +12,6 @@ export const metadata: Metadata = metadatosPublicos({
   descripcion: INDICE_GUIAS.descripcion,
   ruta: INDICE_GUIAS.ruta,
 });
-
-const ICONOS = [Shield, Stamp, BookOpen];
 
 export default function IndiceGuias() {
   const jsonLd = {
@@ -29,7 +27,7 @@ export default function IndiceGuias() {
       {
         "@type": "ItemList",
         name: "Guías para opositar",
-        itemListElement: GUIAS.map((g, i) => ({
+        itemListElement: TODAS_LAS_GUIAS.map((g, i) => ({
           "@type": "ListItem",
           position: i + 1,
           name: g.h1,
@@ -49,28 +47,38 @@ export default function IndiceGuias() {
           Guías para opositar
         </h1>
         <p className="mt-4 text-lg text-pizarra">
-          Cómo es el examen, cómo repartir el temario y cómo hacer test cuando cada error resta. Sin rodeos.
+          Cómo es el examen, qué te piden, cómo se arma el sueldo y cómo hacer test cuando cada error resta.
         </p>
 
-        <ul className="mt-8 flex flex-col gap-3">
-          {GUIAS.map((g, i) => {
-            const Icono = ICONOS[i] ?? BookOpen;
+        <div className="mt-10 flex flex-col gap-10">
+          {GRUPOS_GUIAS.map((grupo) => {
+            const guias = TODAS_LAS_GUIAS.filter((g) => g.grupo === grupo);
+            if (guias.length === 0) return null;
             return (
-              <li key={g.slug}>
-                <Link href={g.ruta} className="tarjeta flex min-h-20 items-center gap-4 px-4 py-4 transition hover:border-pino/50">
-                  <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-pino-suave text-pino">
-                    <Icono aria-hidden size={22} />
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block font-display text-lg font-black">{g.h1}</span>
-                    <span className="mt-1 line-clamp-2 block text-sm text-pizarra">{g.entradilla}</span>
-                  </span>
-                  <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
-                </Link>
-              </li>
+              <section key={grupo} aria-labelledby={`grupo-${grupo}`}>
+                <h2 id={`grupo-${grupo}`} className="font-display text-2xl font-extrabold">
+                  {grupo}
+                </h2>
+                <ul className="mt-4 flex flex-col gap-3">
+                  {guias.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={g.ruta} className="tarjeta flex min-h-20 items-center gap-4 px-4 py-4 transition hover:border-pino/50">
+                        <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-pino-suave text-pino">
+                          <BookOpen aria-hidden size={22} />
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          <span className="block font-display text-lg font-black">{g.h1}</span>
+                          <span className="mt-1 line-clamp-2 block text-sm text-pizarra">{g.entradilla}</span>
+                        </span>
+                        <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             );
           })}
-        </ul>
+        </div>
 
         <section aria-labelledby="landings" className="mt-12">
           <h2 id="landings" className="font-display text-2xl font-extrabold">

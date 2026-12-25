@@ -31,6 +31,8 @@ type Props = {
   /** Aviso no bloqueante al llegar a esa pregunta (1-based). */
   avisoEn?: number;
   aviso?: string;
+  /** Texto fijo bajo la barra, p. ej. «Test 1 de 3 gratis». */
+  etiqueta?: string;
 };
 
 export function SesionTest({
@@ -43,6 +45,7 @@ export function SesionTest({
   alTerminarLocal,
   avisoEn,
   aviso,
+  etiqueta,
 }: Props) {
   const router = useRouter();
   const [indice, setIndice] = useState(0);
@@ -222,6 +225,9 @@ export function SesionTest({
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="sticky top-0 z-10 bg-papel/90 backdrop-blur-md">
+        {etiqueta && (
+          <p className="mx-auto max-w-lectura px-4 pt-2 text-center text-sm font-extrabold text-pino">{etiqueta}</p>
+        )}
         <div className="mx-auto flex h-16 max-w-lectura items-center gap-3 px-3">
           <button
             type="button"

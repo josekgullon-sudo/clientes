@@ -8,6 +8,8 @@ import {
   textoBancoBloqueado,
   textoFallosConversion,
   textoPremium,
+  textoPremiumMuro,
+  textoSiguienteTanda,
 } from "./conversion";
 
 describe("oposicionDeQuery", () => {
@@ -38,6 +40,9 @@ describe("enlaces de conversión", () => {
     expect(precioMesEquivalente).toBe(PRECIOS.anual / 12);
     expect(textoPremium()).toContain(eur.format(precioMesEquivalente));
     expect(textoPremium()).toContain("pago anual");
+    expect(textoPremiumMuro()).toContain(eur.format(PRECIOS.mensual));
+    expect(textoPremiumMuro()).toContain(eur.format(PRECIOS.anual));
+    expect(textoSiguienteTanda(2, 3)).toBe("Hacer el test 2 de 3 gratis →");
   });
 });
 

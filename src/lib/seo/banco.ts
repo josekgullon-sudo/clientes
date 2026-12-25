@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { esquemaArchivo, esquemaLey, esquemaOposicion, type Pregunta } from "@/lib/preguntas/esquema";
 import type { PreguntaTest } from "@/lib/test/tipos";
-import { elegirSemana, slugTema, type RutaPublica } from "./seleccion";
+import { elegirMuestraPublica, slugTema, type RutaPublica } from "./seleccion";
 import { descripcionLey, descripcionTema } from "./metadatos";
 import { MATERIAS, MINIMO_MATERIA, materiaPorSlug, type MateriaPublica } from "./materias";
 import { h1Ley } from "./textos";
@@ -418,7 +418,7 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
 
   if (ley) {
     const filas = datos.porLey.get(ley.slug) ?? [];
-    const preguntas = elegirSemana(filas, ley.slug, fecha).map(aPregunta);
+    const preguntas = elegirMuestraPublica(filas, ley.slug, fecha).map(aPregunta);
     const temasRelacionados = datos.temas.filter((t) => filas.some((f) => f.temaInfo?.numero === t.numero));
     const indice = datos.leyes.findIndex((l) => l.slug === ley.slug);
     const nav = vecinos(datos.leyes, indice, (l) => `Test ${l.nombreCorto} gratis`);
@@ -453,7 +453,7 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
 
   if (!tema) return null;
   const filas = datos.porTema.get(tema.numero) ?? [];
-  const preguntas = elegirSemana(filas, tema.slug, fecha).map(aPregunta);
+  const preguntas = elegirMuestraPublica(filas, tema.slug, fecha).map(aPregunta);
   const leyesRelacionadas = datos.leyes.filter((l) => filas.some((f) => f.ley === l.slug));
   const indice = datos.temas.findIndex((t) => t.numero === tema.numero);
   const nav = vecinos(datos.temas, indice, (t) => `Tema ${t.numero}`);
@@ -487,7 +487,7 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
 
 function paginaMateria(datos: Datos, materia: MateriaPublica, fecha: Date): PaginaPublica {
   const filas = datos.materias.get(materia.slug) ?? [];
-  const preguntas = elegirSemana(filas, materia.slug, fecha).map(aPregunta);
+  const preguntas = elegirMuestraPublica(filas, materia.slug, fecha).map(aPregunta);
   const hermanas = datos.catalogoMaterias.filter((m) => m.grupo === materia.grupo);
   const indice = hermanas.findIndex((m) => m.slug === materia.slug);
   const nav = vecinos(hermanas, indice, (m) => m.h1);
@@ -520,7 +520,7 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
   const leyOtra = datos.leyesOtras.find((l) => l.slug === slug);
   if (leyOtra) {
     const filas = datos.porLeyOtras.get(leyOtra.slug) ?? [];
-    const preguntas = elegirSemana(filas, leyOtra.slug, fecha).map((f) => aPregunta(f));
+    const preguntas = elegirMuestraPublica(filas, leyOtra.slug, fecha).map((f) => aPregunta(f));
     const nombres = datos.oposicionesOtras
       .filter((o) => filas.some((f) => f.temas[o.slug] !== undefined))
       .map((o) => o.corto);
@@ -564,7 +564,7 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
     const tema = temas.find((t) => t.slug === slug);
     if (!tema) continue;
     const filas = datos.porTemaOtras.get(tema.slug) ?? [];
-    const preguntas = elegirSemana(filas, tema.slug, fecha).map((f) => aPregunta(f));
+    const preguntas = elegirMuestraPublica(filas, tema.slug, fecha).map((f) => aPregunta(f));
     const indice = temas.findIndex((t) => t.numero === tema.numero);
     const nav = vecinos(temas, indice, (t) => `Tema ${t.numero}`);
     return {

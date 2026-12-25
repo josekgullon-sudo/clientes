@@ -5,6 +5,7 @@ import {
   datosOposicion,
   esOposicion,
   eur,
+  PRECIOS,
   precioMesEquivalente,
   type SlugOposicion,
 } from "@/lib/sitio";
@@ -131,7 +132,15 @@ export function textoBancoBloqueado(muestra: number, totalBanco: number): string
   if (quedan === 0) {
     return `Has probado ${muestra} de ${totalBanco} preguntas de este bloque. Con la cuenta guardas los fallos y sigues con simulacros cronometrados.`;
   }
-  return `Has probado ${muestra} de ${totalBanco} preguntas de este bloque — te quedan ${quedan} preguntas, repetición inteligente de fallos y simulacros cronometrados.`;
+  return `Has probado ${muestra} de ${totalBanco} preguntas de este bloque. Te quedan ${quedan} preguntas, el repaso de fallos y los simulacros cronometrados.`;
+}
+
+export function textoPremiumMuro(): string {
+  return `Desbloquear todo · ${eur.format(PRECIOS.mensual)}/mes o ${eur.format(PRECIOS.anual)}/año`;
+}
+
+export function textoSiguienteTanda(siguiente: number, total: number): string {
+  return `Hacer el test ${siguiente} de ${total} gratis →`;
 }
 
 export function slugsOposicionPublicados(): string[] {

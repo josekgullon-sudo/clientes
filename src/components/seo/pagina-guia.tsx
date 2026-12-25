@@ -9,11 +9,16 @@ import { slugPublicoTema } from "@/lib/seo/banco";
 import type { GuiaSeo } from "@/lib/seo/guias";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
 
+function hrefTest(href: string, oposicion: string) {
+  const sep = href.includes("?") ? "&" : "?";
+  return `${href}${sep}oposicion=${encodeURIComponent(oposicion)}`;
+}
+
 export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
   const tests = guia.tests
     .map((t) => {
       const slug = slugPublicoTema(t.oposicion, t.numero);
-      return slug ? { href: `/test/${slug}`, texto: t.texto } : null;
+      return slug ? { href: hrefTest(`/test/${slug}`, t.oposicion), texto: t.texto } : null;
     })
     .filter((t): t is { href: string; texto: string } => !!t);
 
@@ -77,7 +82,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
           </div>
         </section>
 
-        <section aria-label="El examen en cifras" className="px-4 pb-4">
+        <section aria-label="Datos clave" className="px-4 pb-4">
           <ul className="mx-auto grid max-w-3xl grid-cols-2 gap-3">
             {guia.examen.map((c) => (
               <li key={c.l} className="tarjeta p-4 text-center">
@@ -88,66 +93,128 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
           </ul>
         </section>
 
-        <section aria-labelledby="bloques" className="bloque">
-          <div className="mx-auto max-w-3xl px-4">
-            <p className="antetitulo">Por bloques</p>
-            <h2 id="bloques" className="mt-2 font-display text-3xl font-extrabold">
-              Organiza el estudio así
-            </h2>
-            <ul className="mt-6 grid gap-3">
-              {guia.bloques.map((b) => (
-                <li key={b.titulo} className="tarjeta p-5">
-                  <p className="text-sm font-bold text-pino">{b.temas}</p>
-                  <h3 className="mt-1 font-display text-xl font-black">{b.titulo}</h3>
-                  <p className="mt-2 text-pizarra">{b.texto}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
+        {guia.bloques.length > 0 && (
+          <section aria-labelledby="bloques" className="bloque">
+            <div className="mx-auto max-w-3xl px-4">
+              <p className="antetitulo">Por bloques</p>
+              <h2 id="bloques" className="mt-2 font-display text-3xl font-extrabold">
+                Organiza el estudio así
+              </h2>
+              <ul className="mt-6 grid gap-3">
+                {guia.bloques.map((b) => (
+                  <li key={b.titulo} className="tarjeta p-5">
+                    <p className="text-sm font-bold text-pino">{b.temas}</p>
+                    <h3 className="mt-1 font-display text-xl font-black">{b.titulo}</h3>
+                    <p className="mt-2 text-pizarra">{b.texto}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
 
-        <section aria-labelledby="errores" className="bloque border-y border-filete bg-superficie">
-          <div className="mx-auto max-w-3xl px-4">
-            <p className="antetitulo">Penalización</p>
-            <h2 id="errores" className="mt-2 font-display text-3xl font-extrabold">
-              Errores habituales al hacer test
-            </h2>
-            <ul className="mt-6 grid gap-3">
-              {guia.errores.map((e) => (
-                <li key={e.t} className="flex gap-3 rounded-2xl border-2 border-filete bg-papel p-4">
-                  <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-oro-suave text-oro-texto">
-                    <TriangleAlert aria-hidden size={18} />
-                  </span>
-                  <span>
-                    <span className="block font-bold">{e.t}</span>
-                    <span className="mt-1 block text-pizarra">{e.d}</span>
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
+        {guia.tablas && guia.tablas.length > 0 && (
+          <section aria-labelledby="tablas" className="bloque border-y border-filete bg-superficie">
+            <div className="mx-auto max-w-3xl px-4">
+              <p className="antetitulo">Tablas</p>
+              <h2 id="tablas" className="mt-2 font-display text-3xl font-extrabold">
+                Datos oficiales, sin rodeos
+              </h2>
+              <div className="mt-6 grid gap-6">
+                {guia.tablas.map((tabla) => (
+                  <article key={tabla.titulo} className="tarjeta overflow-hidden">
+                    <h3 className="border-b border-filete px-4 py-3 font-display text-lg font-black">{tabla.titulo}</h3>
+                    <ul className="divide-y divide-filete md:hidden">
+                      {tabla.filas.map((fila) => (
+                        <li key={fila.join("|")} className="px-4 py-3">
+                          <p className="font-bold">{fila[0]}</p>
+                          {fila.slice(1).map((celda, i) => (
+                            <p key={tabla.columnas[i + 1] ?? i} className="mt-1 text-sm text-pizarra">
+                              <span className="font-semibold text-tinta">{tabla.columnas[i + 1]}: </span>
+                              {celda}
+                            </p>
+                          ))}
+                        </li>
+                      ))}
+                    </ul>
+                    <div className="hidden overflow-x-auto md:block">
+                      <table className="w-full text-left text-sm">
+                        <thead className="bg-papel-hundido text-pizarra">
+                          <tr>
+                            {tabla.columnas.map((c) => (
+                              <th key={c} className="px-4 py-3 font-bold">
+                                {c}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {tabla.filas.map((fila) => (
+                            <tr key={fila.join("|")} className="border-t border-filete">
+                              {fila.map((celda, i) => (
+                                <td key={`${fila[0]}-${i}`} className={`px-4 py-3 ${i === 0 ? "font-semibold" : "cifras"}`}>
+                                  {celda}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                    {tabla.nota && <p className="border-t border-filete px-4 py-3 text-sm text-pizarra">{tabla.nota}</p>}
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
 
-        <section aria-labelledby="plan" className="bloque">
-          <div className="mx-auto max-w-3xl px-4">
-            <p className="antetitulo">Orientativo</p>
-            <h2 id="plan" className="mt-2 font-display text-3xl font-extrabold">
-              Un plan de tres meses
-            </h2>
-            <p className="mt-2 text-pizarra">No es un calendario oficial. Ajústalo a tu fecha y a las horas que tengas.</p>
-            <ol className="mt-6 grid gap-3">
-              {guia.plan.map((p, i) => (
-                <li key={p.t} className="tarjeta flex gap-4 p-5">
-                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-pino-boton font-display font-black text-[#facc15]">{i + 1}</span>
-                  <span>
-                    <span className="block font-display text-lg font-black">{p.t}</span>
-                    <span className="mt-1 block text-pizarra">{p.d}</span>
-                  </span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
+        {guia.errores.length > 0 && (
+          <section aria-labelledby="errores" className="bloque border-y border-filete bg-superficie">
+            <div className="mx-auto max-w-3xl px-4">
+              <p className="antetitulo">Penalización</p>
+              <h2 id="errores" className="mt-2 font-display text-3xl font-extrabold">
+                Errores habituales al hacer test
+              </h2>
+              <ul className="mt-6 grid gap-3">
+                {guia.errores.map((e) => (
+                  <li key={e.t} className="flex gap-3 rounded-2xl border-2 border-filete bg-papel p-4">
+                    <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-oro-suave text-oro-texto">
+                      <TriangleAlert aria-hidden size={18} />
+                    </span>
+                    <span>
+                      <span className="block font-bold">{e.t}</span>
+                      <span className="mt-1 block text-pizarra">{e.d}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
+        {guia.plan.length > 0 && (
+          <section aria-labelledby="plan" className="bloque">
+            <div className="mx-auto max-w-3xl px-4">
+              <p className="antetitulo">Orientativo</p>
+              <h2 id="plan" className="mt-2 font-display text-3xl font-extrabold">
+                Un plan de tres meses
+              </h2>
+              <p className="mt-2 text-pizarra">No es un calendario oficial. Ajústalo a tu fecha y a las horas que tengas.</p>
+              <ol className="mt-6 grid gap-3">
+                {guia.plan.map((p, i) => (
+                  <li key={p.t} className="tarjeta flex gap-4 p-5">
+                    <span className="grid size-10 shrink-0 place-items-center rounded-full bg-pino-boton font-display font-black text-[#facc15]">{i + 1}</span>
+                    <span>
+                      <span className="block font-display text-lg font-black">{p.t}</span>
+                      <span className="mt-1 block text-pizarra">{p.d}</span>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </section>
+        )}
 
         {tests.length > 0 && (
           <section aria-labelledby="tests" className="px-4 pb-8">
@@ -177,6 +244,26 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
           </section>
         )}
 
+        {guia.relacionadas && guia.relacionadas.length > 0 && (
+          <section aria-labelledby="relacionadas" className="px-4 pb-8">
+            <div className="mx-auto max-w-3xl">
+              <h2 id="relacionadas" className="font-display text-2xl font-extrabold">
+                Sigue por aquí
+              </h2>
+              <ul className="mt-4 flex flex-col gap-2">
+                {guia.relacionadas.map((r) => (
+                  <li key={r.href}>
+                    <Link href={r.href} className="tarjeta flex min-h-14 items-center justify-between gap-3 px-4 py-3 hover:border-pino/50">
+                      <span className="font-semibold">{r.texto}</span>
+                      <ArrowRight aria-hidden size={18} className="text-pino" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
         <section aria-labelledby="faq" className="bloque">
           <div className="mx-auto max-w-3xl px-4">
             <h2 id="faq" className="font-display text-3xl font-extrabold">
@@ -188,11 +275,28 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
           </div>
         </section>
 
+        {guia.fuentes && guia.fuentes.length > 0 && (
+          <section aria-labelledby="fuentes" className="px-4 pb-8">
+            <div className="mx-auto max-w-3xl">
+              <h2 id="fuentes" className="text-lg font-bold">
+                Fuentes oficiales
+              </h2>
+              <ul className="mt-3 grid gap-2 text-sm text-pizarra">
+                {guia.fuentes.map((f) => (
+                  <li key={f} className="rounded-2xl border border-filete bg-superficie px-4 py-3">
+                    {f}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
         <section className="px-4 pb-16">
           <div className="mx-auto flex max-w-3xl flex-col items-center gap-4 rounded-[2rem] bg-pino-boton px-6 py-10 text-center text-sobre-pino">
             <Clara pose="senala" className="size-24" />
             <h2 className="font-display text-3xl font-black">Pasa de la guía al test</h2>
-            <p className="max-w-md text-white/90">Diez preguntas, la explicación y el artículo. Sin registro.</p>
+            <p className="max-w-md text-white/90">Hasta tres test de diez, la explicación y el artículo. Sin registro.</p>
             <div className="flex flex-wrap justify-center gap-3 text-sm font-semibold text-white/90">
               <span className="inline-flex items-center gap-1">
                 <Check aria-hidden size={16} /> Sin tarjeta

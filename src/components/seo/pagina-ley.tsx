@@ -48,7 +48,7 @@ export function PaginaLey({
   const faq = [
     {
       q: `¿Cuántas preguntas hay ${deNorma(ley.nombreCorto)}?`,
-      a: `En el banco hay ${pagina.totalBanco} validadas. Esta página enseña ${pagina.preguntas.length}, que cambian cada semana. Con una cuenta sigues con el resto.`,
+      a: `En el banco hay ${pagina.totalBanco} validadas. Esta página enseña hasta ${pagina.preguntas.length}, en tandas de diez, y cambian cada semana. Con una cuenta sigues con el resto.`,
     },
     {
       q: "¿Sirve si cambia la convocatoria?",
@@ -60,7 +60,7 @@ export function PaginaLey({
     },
     {
       q: "¿Tengo que registrarme?",
-      a: "No para estas preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con treinta preguntas al día.",
+      a: "No para estos test. Puedes hacer hasta tres tandas de diez. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con treinta preguntas al día.",
     },
   ];
 
@@ -106,7 +106,7 @@ export function PaginaLey({
   ].filter(Boolean);
 
   const iconos = [
-    { icono: ListChecks, texto: `${pagina.preguntas.length} preguntas` },
+    { icono: ListChecks, texto: `Hasta ${pagina.preguntas.length}` },
     { icono: BookOpen, texto: "Artículo del BOE" },
     { icono: Scale, texto: "Sin registro" },
   ];
@@ -185,10 +185,10 @@ export function PaginaLey({
         {pagina.preguntas.length > 0 && (
           <section aria-labelledby="muestra" className="mt-12">
             <h2 id="muestra" className="font-display text-2xl font-extrabold">
-              Prueba {pagina.preguntas.length} preguntas
+              Prueba el primer test gratis
             </h2>
             <p className="mt-2 text-pizarra">Abre cada una para ver la respuesta, la explicación y el artículo.</p>
-            <MuestraPreguntas preguntas={pagina.preguntas} />
+            <MuestraPreguntas preguntas={pagina.preguntas.slice(0, 10)} />
           </section>
         )}
 

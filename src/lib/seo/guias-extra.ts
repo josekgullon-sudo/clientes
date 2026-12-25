@@ -1,0 +1,564 @@
+import { examenEstimado } from "@/lib/examen";
+import { LANDING_OPOSICION } from "@/lib/sitio";
+import type { GuiaSeo } from "./guias";
+
+
+function nota(slug: string) {
+  return examenEstimado(slug)?.nota ?? "La fecha oficial la publica el BOE.";
+}
+
+/** Guías nuevas: dos de preparación y el primer paquete long-tail de sueldo y requisitos. */
+export const GUIAS_EXTRA: GuiaSeo[] = [
+  {
+    slug: "como-preparar-agente-hacienda",
+    ruta: "/guias/como-preparar-agente-hacienda",
+    titulo: "Cómo preparar Agente Hacienda",
+    descripcion:
+      "Cómo preparar Agente de la Hacienda Pública (C1): 80 preguntas, temario tributario, penalización de un cuarto y plan de estudio.",
+    keywords: [
+      "cómo preparar agente de hacienda",
+      "estudiar agente hacienda pública",
+      "temario agente aeat",
+      "examen agente hacienda 80 preguntas",
+    ],
+    h1: "Cómo preparar Agente de la Hacienda Pública (C1)",
+    entradilla:
+      "El primer ejercicio son 80 preguntas en 90 minutos, con nota sobre 10. Aquí tienes el mapa de los 32 temas y cómo entrenar el test.",
+    oposicion: "agente-aeat",
+    landing: LANDING_OPOSICION["agente-aeat"],
+    nombreLanding: "Agente de Hacienda",
+    grupo: "Agente de Hacienda",
+    examen: [
+      { n: "80", l: "preguntas en el primer ejercicio" },
+      { n: "90 min", l: "para el cuestionario" },
+      { n: "32", l: "temas del programa" },
+      { n: "1/4", l: "resta cada error" },
+    ],
+    bloques: [
+      {
+        titulo: "Materias comunes",
+        texto: "Constitución, organización del Estado y Unión Europea. Base corta: ficha y test al día siguiente.",
+        temas: "Temas 1 a 7",
+      },
+      {
+        titulo: "Derecho administrativo",
+        texto: "Acto, procedimiento, contratos y personal. Relees la Ley 39/2015 y la 40/2015, luego testas.",
+        temas: "Temas 8 a 12",
+      },
+      {
+        titulo: "Hacienda y tributos",
+        texto: "LGT, IRPF, IVA, Sociedades y Aduanas. Es el bloque que más pesa. Un tema, diez preguntas, y a por el siguiente.",
+        temas: "Temas 13 a 32",
+      },
+    ],
+    errores: [
+      { t: "Dejar el bloque tributario", d: "Son 20 de los 32 temas. Si solo estudias lo común, llegas corto al cuestionario de 80." },
+      { t: "Ignorar la penalización", d: "Cada error resta un cuarto. Contestar a boleo baja la nota sobre 10. Si no sabes, deja en blanco." },
+      { t: "Hacer test sin el artículo", d: "Marca, lee la explicación y abre la ley. El fallo que no entiendes vuelve en el examen." },
+      { t: "Olvidar el segundo ejercicio", d: "Los supuestos prácticos no se practican aquí con test. Reserva horas de desarrollo desde el principio." },
+    ],
+    plan: [
+      { t: "Semanas 1 a 3", d: "Temas 1 a 12: comunes y Derecho administrativo. Test de diez al acabar cada tema." },
+      { t: "Semanas 4 a 8", d: "LGT y procedimientos. Mezcla preguntas de varios temas dos días por semana." },
+      { t: "Semanas 9 a 12", d: "IRPF, IVA, Sociedades y Aduanas. Un simulacro de 80 preguntas cada semana." },
+      { t: "Último mes", d: "Repaso de fallos y simulacros con reloj. Sin temas nuevos los últimos días." },
+    ],
+    tests: [
+      { oposicion: "agente-aeat", numero: 1, texto: "Tema 1 · Constitución" },
+      { oposicion: "agente-aeat", numero: 13, texto: "Tema 13 · Derecho tributario" },
+      { oposicion: "agente-aeat", numero: 27, texto: "Tema 27 · IRPF" },
+    ],
+    faq: [
+      {
+        q: "¿Cómo es el examen de Agente de Hacienda?",
+        a: "El primer ejercicio es un cuestionario de 80 preguntas, 90 minutos y nota de 0 a 10. Cada error resta un cuarto. El segundo son supuestos prácticos: no se practican aquí con test.",
+      },
+      {
+        q: "¿Qué título piden?",
+        a: "Es grupo C1: Bachiller o Técnico. La convocatoria oficial lo detalla en el BOE.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: nota("agente-aeat"),
+      },
+      {
+        q: "¿Puedo probar un tema ahora?",
+        a: "Sí. En la landing de Agente de Hacienda eliges un tema y haces hasta tres test de diez sin registrarte.",
+      },
+    ],
+    relacionadas: [{ href: "/agente-hacienda", texto: "Test de Agente de Hacienda" }],
+  },
+  {
+    slug: "como-preparar-tramitacion-procesal",
+    ruta: "/guias/como-preparar-tramitacion-procesal",
+    titulo: "Cómo preparar Tramitación",
+    descripcion:
+      "Cómo preparar Tramitación Procesal (C1): 100 preguntas, Derecho procesal, ofimática y un plan de estudio por bloques del temario.",
+    keywords: [
+      "cómo preparar tramitación procesal",
+      "estudiar tramitación procesal justicia",
+      "temario tramitación procesal",
+      "examen tramitación procesal 100 preguntas",
+    ],
+    h1: "Cómo preparar Tramitación Procesal (C1)",
+    entradilla:
+      "El primer ejercicio son 100 preguntas en 100 minutos. Luego hay caso práctico y ofimática. Aquí ves el mapa de los 37 temas.",
+    oposicion: "tramitacion-procesal",
+    landing: LANDING_OPOSICION["tramitacion-procesal"],
+    nombreLanding: "Tramitación Procesal",
+    grupo: "Tramitación Procesal",
+    examen: [
+      { n: "100", l: "preguntas del primer ejercicio" },
+      { n: "100 min", l: "para el test de temas 1 a 31" },
+      { n: "37", l: "temas del programa" },
+      { n: "1/4", l: "resta cada error" },
+    ],
+    bloques: [
+      {
+        titulo: "Organización del Estado",
+        texto: "Constitución, igualdad, Gobierno y Administración. Base común: test cortos y artículo al lado.",
+        temas: "Temas 1 a 5",
+      },
+      {
+        titulo: "Administración de Justicia",
+        texto: "Órganos, personal y oficina judicial. Aquí se nota si has leído la LOPJ con calma.",
+        temas: "Temas 6 a 15",
+      },
+      {
+        titulo: "Derecho procesal",
+        texto: "Civil, penal, contencioso, laboral y Registro Civil. Es el bloque más largo: un orden, no saltos.",
+        temas: "Temas 16 a 31",
+      },
+      {
+        titulo: "Ofimática",
+        texto: "Windows y Microsoft 365. El tercer ejercicio son 20 preguntas. Practica el gesto, no solo la teoría.",
+        temas: "Temas 32 a 37",
+      },
+    ],
+    errores: [
+      { t: "Estudiar solo Constitución", d: "El grueso está en Justicia y procesal. Si te quedas en los primeros temas, el test de 100 se hace largo." },
+      { t: "Dejar la ofimática", d: "El tercer ejercicio es eliminatorio en la práctica del proceso. Windows y Office se olvidan si no se tocan." },
+      { t: "Ignorar la penalización", d: "Cada error resta un cuarto. En 100 preguntas, diez fallos al azar se notan." },
+      { t: "Olvidar el caso práctico", d: "El segundo ejercicio no se practica aquí. Reserva horas para redactar desde el segundo mes." },
+    ],
+    plan: [
+      { t: "Semanas 1 a 3", d: "Temas 1 a 15: Estado y Justicia. Test de diez al acabar cada tema." },
+      { t: "Semanas 4 a 8", d: "Procesal civil y penal. Mezcla preguntas y abre la LEC o la LECrim en cada fallo." },
+      { t: "Semanas 9 a 12", d: "Resto de procesal, Registro Civil y ofimática tres días por semana." },
+      { t: "Último mes", d: "Simulacro de test y ofimática. El caso práctico, en papel, dos veces por semana." },
+    ],
+    tests: [
+      { oposicion: "tramitacion-procesal", numero: 1, texto: "Tema 1 · Constitución" },
+      { oposicion: "tramitacion-procesal", numero: 16, texto: "Tema 16 · Proceso civil" },
+      { oposicion: "tramitacion-procesal", numero: 32, texto: "Tema 32 · Informática básica" },
+    ],
+    faq: [
+      {
+        q: "¿Cómo es el examen de Tramitación Procesal?",
+        a: "El primer ejercicio son 100 preguntas de los temas 1 a 31, en 100 minutos. El error resta un cuarto. El tercero son 20 preguntas de ofimática. El caso práctico no se practica aquí.",
+      },
+      {
+        q: "¿Qué título piden?",
+        a: "Es grupo C1: Bachiller o Técnico. Lo concreta la convocatoria del BOE.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: nota("tramitacion-procesal"),
+      },
+      {
+        q: "¿Puedo probar un tema ahora?",
+        a: "Sí. En la landing de Tramitación Procesal eliges un tema y haces hasta tres test de diez sin registrarte.",
+      },
+    ],
+    relacionadas: [{ href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" }],
+  },
+  {
+    slug: "sueldo-policia-nacional",
+    ruta: "/guias/sueldo-policia-nacional",
+    titulo: "Sueldo Policía Nacional",
+    descripcion:
+      "Sueldo de Policía Nacional, Escala Básica: sueldo C1, destino, específico, pagas extras y trienios. Sin cifras inventadas del puesto.",
+    keywords: [
+      "sueldo policía nacional",
+      "nómina policía nacional escala básica",
+      "complemento específico policía",
+      "retribuciones policía nacional c1",
+    ],
+    h1: "Sueldo de Policía Nacional (Escala Básica)",
+    entradilla:
+      "La Escala Básica es subgrupo C1. El sueldo base y los trienios salen de las tablas oficiales. El específico, la turnicidad y la territorialidad dependen del puesto y del destino.",
+    oposicion: "policia-nacional",
+    landing: LANDING_OPOSICION["policia-nacional"],
+    nombreLanding: "Policía Nacional",
+    grupo: "Policía Nacional",
+    examen: [
+      { n: "C1", l: "subgrupo de la Escala Básica" },
+      { n: "17", l: "nivel mínimo de destino · Policía" },
+      { n: "14", l: "pagas al año (12 + 2 extras)" },
+      { n: "3", l: "años por cada trienio" },
+    ],
+    bloques: [
+      {
+        titulo: "Retribuciones básicas",
+        texto: "Sueldo del subgrupo C1 y trienios. Los fija la normativa presupuestaria de cada año, igual para todo el C1.",
+        temas: "TREBEP arts. 22 y 23 · LO 9/2015 art. 17",
+      },
+      {
+        titulo: "Complemento de destino",
+        texto: "La categoría Policía tiene nivel mínimo 17. Si el puesto o el grado personal es superior, cobras ese nivel.",
+        temas: "RD 950/2005, anexo II",
+      },
+      {
+        titulo: "Complemento específico",
+        texto: "Paga el riesgo y la dedicación policial. Tiene componente general (por categoría) y singular (por puesto).",
+        temas: "RD 950/2005, art. 4.B",
+      },
+      {
+        titulo: "Destino y turnos",
+        texto: "Turnicidad y territorialidad, cuando el puesto las tiene, cambian con la plantilla. No hay una cifra única para toda España.",
+        temas: "Catálogo de puestos · varía por destino",
+      },
+    ],
+    errores: [],
+    plan: [],
+    tablas: [
+      {
+        titulo: "Cuantías básicas C1 en 2026",
+        columnas: ["Concepto", "Importe oficial"],
+        filas: [
+          ["Sueldo anual (12 pagas)", "10.807,56 €"],
+          ["Sueldo de cada paga extra", "778,42 €"],
+          ["Un trienio al año (12 pagas)", "395,52 €"],
+          ["Trienio en cada paga extra", "28,45 €"],
+          ["Destino nivel 17 (12 pagas)", "5.589,00 €"],
+        ],
+        nota: "Fuente: tablas SEPG 2026 (RD-ley 14/2025). El destino se cobra también en las pagas extras. No incluye complemento específico.",
+      },
+      {
+        titulo: "Qué cambia con el destino",
+        columnas: ["Concepto", "De qué depende"],
+        filas: [
+          ["Complemento específico general", "De la categoría. Lo fija la norma de retribuciones policiales."],
+          ["Complemento específico singular", "Del puesto: dificultad, responsabilidad o penosidad."],
+          ["Turnicidad", "Del régimen de turnos del puesto, si lo tiene asignado."],
+          ["Territorialidad", "De la plantilla. Hay destinos con ella y destinos sin ella."],
+        ],
+        nota: "Estas cuantías no se publican como una tabla única en el BOE para cada destino. Míralas en el catálogo de puestos o en tu toma de posesión. No uses una nómina ajena como si fuera la tuya.",
+      },
+    ],
+    tests: [{ oposicion: "policia-nacional", numero: 8, texto: "Tema 8 · Dirección General de la Policía" }],
+    faq: [
+      {
+        q: "¿Cuánto cobra un Policía Nacional al mes?",
+        a: "No hay una cifra única. Suma el sueldo C1, el destino del puesto, el específico y, si toca, turnos y territorialidad. El específico y el destino concreto salen del catálogo, no de un número fijo del cuerpo.",
+      },
+      {
+        q: "¿La Escala Básica es C1?",
+        a: "Sí. La Ley Orgánica 9/2015 clasifica la Escala Básica en el grupo C, subgrupo C1.",
+      },
+      {
+        q: "¿El nivel de destino de Policía es siempre 17?",
+        a: "El anexo II del RD 950/2005 asigna nivel 17 a la categoría Policía como mínimo. Si el puesto o el grado consolidado es superior, se aplica ese nivel.",
+      },
+      {
+        q: "¿Puedo practicar el examen mientras miro el sueldo?",
+        a: "Sí. Abre un test de Policía Nacional y haz hasta tres tandas de diez sin registrarte.",
+      },
+    ],
+    relacionadas: [
+      { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
+      { href: "/guias/requisitos-policia-nacional", texto: "Requisitos de Policía Nacional" },
+    ],
+    fuentes: [
+      "Ley Orgánica 9/2015, art. 17 (Escala Básica, subgrupo C1) y art. 82 (retribuciones).",
+      "Real Decreto 950/2005, arts. 4 y anexos II y III.",
+      "TREBEP, arts. 22 a 24.",
+      "Tablas SEPG de retribuciones del personal funcionario 2026 (RD-ley 14/2025).",
+    ],
+  },
+  {
+    slug: "requisitos-policia-nacional",
+    ruta: "/guias/requisitos-policia-nacional",
+    titulo: "Requisitos Policía Nacional",
+    descripcion:
+      "Requisitos de Policía Nacional, Escala Básica: nacionalidad, edad, Bachiller, carnet B, idioma A2 y pruebas del proceso. BOE.",
+    keywords: [
+      "requisitos policía nacional",
+      "requisitos policía nacional escala básica",
+      "edad policía nacional",
+      "carnet B policía nacional",
+    ],
+    h1: "Requisitos para Policía Nacional (Escala Básica)",
+    entradilla:
+      "Las bases de la última convocatoria (BOE-A-2026-15055) piden nacionalidad española, 18 años, Bachiller, carnet B e idioma A2. Luego vienen las pruebas eliminatorias.",
+    oposicion: "policia-nacional",
+    landing: LANDING_OPOSICION["policia-nacional"],
+    nombreLanding: "Policía Nacional",
+    grupo: "Policía Nacional",
+    examen: [
+      { n: "18", l: "años cumplidos, mínimo" },
+      { n: "Bach.", l: "título de Bachiller o equivalente" },
+      { n: "B", l: "permiso de conducción" },
+      { n: "A2", l: "inglés o francés" },
+    ],
+    bloques: [
+      {
+        titulo: "Nacionalidad y edad",
+        texto: "Nacionalidad española. Dieciocho años cumplidos y no superar la edad máxima de jubilación en la Policía Nacional.",
+        temas: "Base 2.1.1.a y 2.1.1.b",
+      },
+      {
+        titulo: "Titulación y carnet",
+        texto: "Bachiller o equivalente. Permiso de conducción de la clase B, sin restricción sobre el vehículo.",
+        temas: "Base 2.1.1.g y 2.1.1.h",
+      },
+      {
+        titulo: "Antecedentes y compromiso",
+        texto: "Sin condena por delito doloso grave o menos grave. Compromiso de portar armas. No consumir drogas, salvo prescripción.",
+        temas: "Base 2.1.1.c, e y f",
+      },
+      {
+        titulo: "Salud e idioma",
+        texto: "No estar en el cuadro médico de exclusiones (RD 326/2021). Acreditar al menos A2 de inglés o francés.",
+        temas: "Base 2.1.1.d e i",
+      },
+    ],
+    errores: [],
+    plan: [],
+    tablas: [
+      {
+        titulo: "Pruebas del proceso (eliminatorias)",
+        columnas: ["Prueba", "Qué es"],
+        filas: [
+          ["1.ª Conocimientos", "100 preguntas en 50 minutos, tres opciones. Nota de 0 a 10."],
+          ["2.ª Aptitud física", "Los ejercicios del anexo II. Media mínima de 5."],
+          ["3.ª Reconocimiento médico", "Cuadro de exclusiones del RD 326/2021. Apto o no apto."],
+          ["3.ª Entrevista", "Idoneidad profesional y personal. Apto o no apto."],
+          ["3.ª Psicotécnicos", "Hasta 60 minutos. Aptitudes para la función policial."],
+        ],
+        nota: "Fuente: BOE-A-2026-15055, base 6. La nota de corte de cada prueba la marca esa convocatoria y el número de plazas: no es un aprobado fijo de un año para otro.",
+      },
+    ],
+    tests: [{ oposicion: "policia-nacional", numero: 2, texto: "Tema 2 · Constitución" }],
+    faq: [
+      {
+        q: "¿Hace falta Bachiller para Policía Nacional?",
+        a: "Sí. La convocatoria pide el título de Bachiller o equivalente. Las equivalencias las marca Educación.",
+      },
+      {
+        q: "¿Hay edad máxima?",
+        a: "Hay que tener 18 años cumplidos y no superar la edad máxima de jubilación en la Policía Nacional. Esa edad la fija la normativa de personal, no un rumor de academia.",
+      },
+      {
+        q: "¿Piden carnet de conducir?",
+        a: "Sí. Permiso de la clase B, sin restricción sobre el vehículo a conducir, al cierre del plazo de solicitudes.",
+      },
+      {
+        q: "¿Puedo ver el tipo de test?",
+        a: "Sí. En la landing de Policía Nacional eliges un tema y haces hasta tres test de diez. El examen real tiene tres opciones; aquí entrenas con cuatro y penalización equivalente.",
+      },
+    ],
+    relacionadas: [
+      { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
+      { href: "/guias/sueldo-policia-nacional", texto: "Sueldo de Policía Nacional" },
+    ],
+    fuentes: [
+      "Resolución de 7 de julio de 2026, BOE-A-2026-15055, bases 2 y 6.",
+      "Real Decreto 326/2021, cuadro médico de exclusiones.",
+      "Ministerio del Interior, ficha de requisitos de la Escala Básica.",
+    ],
+  },
+  {
+    slug: "sueldo-auxiliar-administrativo",
+    ruta: "/guias/sueldo-auxiliar-administrativo",
+    titulo: "Sueldo Auxiliar Administrativo",
+    descripcion:
+      "Sueldo de Auxiliar Administrativo del Estado (C2): sueldo base, niveles 14 a 18, pagas extras y trienios. El específico depende del puesto.",
+    keywords: [
+      "sueldo auxiliar administrativo del estado",
+      "nómina auxiliar administrativo c2",
+      "complemento destino auxiliar administrativo",
+      "retribuciones auxiliar age",
+    ],
+    h1: "Sueldo de Auxiliar Administrativo del Estado (C2)",
+    entradilla:
+      "El Auxiliar es subgrupo C2. El sueldo base y los trienios son oficiales y fijos. El nivel de destino y el complemento específico los marca el puesto que elijas.",
+    oposicion: "aux-age",
+    landing: LANDING_OPOSICION["aux-age"],
+    nombreLanding: "Auxiliar Administrativo",
+    grupo: "Auxiliar Administrativo",
+    examen: [
+      { n: "C2", l: "subgrupo del cuerpo" },
+      { n: "14-18", l: "niveles de destino habituales" },
+      { n: "14", l: "pagas al año (12 + 2 extras)" },
+      { n: "3", l: "años por cada trienio" },
+    ],
+    bloques: [
+      {
+        titulo: "Retribuciones básicas",
+        texto: "Sueldo C2 y trienios. Los fija cada año la normativa presupuestaria. Son iguales para todo el subgrupo C2.",
+        temas: "TREBEP arts. 22 y 23",
+      },
+      {
+        titulo: "Complemento de destino",
+        texto: "Cada puesto tiene un nivel. En el Auxiliar de la AGE es habitual ver niveles 14 a 18. El nivel es del puesto, no tuyo.",
+        temas: "Tablas SEPG · relación de puestos",
+      },
+      {
+        titulo: "Complemento específico",
+        texto: "Paga la dificultad, la responsabilidad o la dedicación del puesto. Cambia de un ministerio a otro. No hay una cifra única del cuerpo.",
+        temas: "TREBEP art. 24 · relación de puestos",
+      },
+      {
+        titulo: "Pagas extras y trienios",
+        texto: "Hay dos pagas extras, en junio y diciembre. Cada trienio suma una cantidad C2 cada tres años de servicio.",
+        temas: "TREBEP arts. 22.4 y 23.b",
+      },
+    ],
+    errores: [],
+    plan: [],
+    tablas: [
+      {
+        titulo: "Cuantías básicas C2 en 2026",
+        columnas: ["Concepto", "Importe oficial"],
+        filas: [
+          ["Sueldo anual (12 pagas)", "8.994,96 €"],
+          ["Sueldo de cada paga extra", "742,75 €"],
+          ["Un trienio al año (12 pagas)", "269,28 €"],
+          ["Trienio en cada paga extra", "22,20 €"],
+        ],
+        nota: "Fuente: tablas SEPG 2026 (RD-ley 14/2025). No incluye destino ni complemento específico.",
+      },
+      {
+        titulo: "Complemento de destino C2 (2026)",
+        columnas: ["Nivel", "Anual (12 pagas)", "Al mes"],
+        filas: [
+          ["14", "4.578,84 €", "381,57 €"],
+          ["15", "4.915,08 €", "409,59 €"],
+          ["16", "5.252,76 €", "437,73 €"],
+          ["17", "5.589,00 €", "465,75 €"],
+          ["18", "5.926,32 €", "493,86 €"],
+        ],
+        nota: "Importes anuales de 12 mensualidades según SEPG 2026. El destino también se cobra en las dos pagas extras. El nivel concreto lo trae el puesto ofertado.",
+      },
+    ],
+    tests: [{ oposicion: "aux-age", numero: 1, texto: "Tema 1 · La Constitución" }],
+    faq: [
+      {
+        q: "¿Cuánto cobra un Auxiliar Administrativo al mes?",
+        a: "Suma el sueldo C2, el destino del puesto y el complemento específico. El específico no es único: lo fija la relación de puestos. Por eso no publicamos un neto inventado.",
+      },
+      {
+        q: "¿Qué nivel de destino tiene el Auxiliar?",
+        a: "El nivel es del puesto. En la AGE es habitual el intervalo 14 a 18 para este cuerpo. Lo ves en la relación de puestos cuando eliges destino.",
+      },
+      {
+        q: "¿El complemento específico es igual en todos los destinos?",
+        a: "No. Retribuye las condiciones de cada puesto. Dos plazas del mismo cuerpo pueden tener específicos distintos.",
+      },
+      {
+        q: "¿Puedo practicar el examen ya?",
+        a: "Sí. Abre un test del Auxiliar y haz hasta tres tandas de diez sin registrarte.",
+      },
+    ],
+    relacionadas: [
+      { href: "/guias/como-preparar-auxiliar-administrativo", texto: "Cómo preparar Auxiliar AGE" },
+      { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar Administrativo" },
+    ],
+    fuentes: [
+      "TREBEP, arts. 22 a 24.",
+      "Tablas SEPG de retribuciones del personal funcionario 2026 (RD-ley 14/2025).",
+      "La relación de puestos de trabajo de cada destino fija nivel y complemento específico.",
+    ],
+  },
+  {
+    slug: "requisitos-auxiliar-administrativo",
+    ruta: "/guias/requisitos-auxiliar-administrativo",
+    titulo: "Requisitos Auxiliar AGE",
+    descripcion:
+      "Requisitos del Auxiliar Administrativo del Estado (C2): nacionalidad, 16 años, ESO y examen único con cuestionario y ofimática.",
+    keywords: [
+      "requisitos auxiliar administrativo del estado",
+      "titulación auxiliar administrativo c2",
+      "edad auxiliar administrativo age",
+      "examen auxiliar administrativo requisitos",
+    ],
+    h1: "Requisitos del Auxiliar Administrativo del Estado (C2)",
+    entradilla:
+      "La convocatoria AGE pide ESO o equivalente, 16 años y los requisitos generales de empleo público. El examen es único: cuestionario, psicotécnicos y ofimática.",
+    oposicion: "aux-age",
+    landing: LANDING_OPOSICION["aux-age"],
+    nombreLanding: "Auxiliar Administrativo",
+    grupo: "Auxiliar Administrativo",
+    examen: [
+      { n: "16", l: "años cumplidos, mínimo" },
+      { n: "ESO", l: "título o equivalente" },
+      { n: "C2", l: "subgrupo del cuerpo" },
+      { n: "90 min", l: "ejercicio único" },
+    ],
+    bloques: [
+      {
+        titulo: "Nacionalidad",
+        texto: "Nacionalidad española. También pueden participar, con las condiciones del TREBEP, nacionales de la UE y determinados familiares.",
+        temas: "BOE-A-2025-26262, base 3.2",
+      },
+      {
+        titulo: "Edad y capacidad",
+        texto: "Dieciséis años cumplidos y no superar la edad máxima de jubilación forzosa, 65 años en esas bases. Capacidad funcional para las tareas.",
+        temas: "Bases 3.3 y 3.4",
+      },
+      {
+        titulo: "Titulación",
+        texto: "Graduado en Educación Secundaria, equivalencias de la Orden EDU/1603/2009, o título superior.",
+        temas: "Anexo I · titulación C2",
+      },
+      {
+        titulo: "Habilitación",
+        texto: "No haber sido separado del servicio ni estar inhabilitado. No pertenecer ya al mismo cuerpo.",
+        temas: "Base 3.5",
+      },
+    ],
+    errores: [],
+    plan: [],
+    tablas: [
+      {
+        titulo: "El examen: un ejercicio único",
+        columnas: ["Parte", "Qué entra"],
+        filas: [
+          ["Primera parte", "Hasta 30 preguntas del bloque I y 30 psicotécnicas. Hay que aprobarla."],
+          ["Segunda parte", "Hasta 50 preguntas de ofimática: Windows 11 y Microsoft 365."],
+          ["Tiempo", "90 minutos para las dos partes, juntas."],
+          ["Penalización", "Cada error resta un tercio. El blanco no resta."],
+        ],
+        nota: "Fuente: BOE-A-2025-26262, anexo I. La nota de corte de cada OEP la fija el tribunal con las plazas de esa convocatoria: no copies la del año anterior.",
+      },
+    ],
+    tests: [{ oposicion: "aux-age", numero: 11, texto: "Tema 11 · Procedimiento administrativo" }],
+    faq: [
+      {
+        q: "¿Hace falta Bachiller para Auxiliar?",
+        a: "No. El Auxiliar es C2: se pide ESO o equivalente. El Administrativo es C1 y pide Bachiller o Técnico.",
+      },
+      {
+        q: "¿Puedo presentarme con 16 años?",
+        a: "Sí, si tienes 16 cumplidos al cierre del plazo de solicitudes y no superas la edad máxima de jubilación forzosa que marcan las bases.",
+      },
+      {
+        q: "¿El examen es tipo test?",
+        a: "Sí. Un ejercicio único con dos partes eliminatorias: cuestionario y psicotécnicos, luego ofimática. Todo en 90 minutos.",
+      },
+      {
+        q: "¿Puedo probar el test ahora?",
+        a: "Sí. En la landing del Auxiliar eliges un tema y haces hasta tres tandas de diez, con la explicación y el artículo.",
+      },
+    ],
+    relacionadas: [
+      { href: "/guias/como-preparar-auxiliar-administrativo", texto: "Cómo preparar Auxiliar AGE" },
+      { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar Administrativo" },
+    ],
+    fuentes: [
+      "Resolución de 18 de diciembre de 2025, BOE-A-2025-26262, bases comunes 3 y anexo I.",
+      "TREBEP, requisitos de acceso al empleo público.",
+    ],
+  },
+];

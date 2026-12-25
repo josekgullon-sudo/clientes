@@ -78,7 +78,7 @@ const FAQ = [
   },
   {
     q: "¿Qué puedo hacer gratis?",
-    a: `${CUOTA_GRATIS} preguntas al día con su explicación, el repaso de tus fallos y los niveles 1 y 2 de cada tema, sin tarjeta. Los test públicos de cada tema no piden registro.`,
+    a: `${CUOTA_GRATIS} preguntas al día con su explicación, el repaso de tus fallos y los niveles 1 y 2 de cada tema, sin tarjeta. En cada tema público haces hasta tres test de diez preguntas sin registrarte.`,
   },
   {
     q: "¿Qué incluye Premium?",
@@ -287,7 +287,7 @@ export default function Policia() {
               Test gratis por tema, con {preguntas > 0 ? `${String(preguntas).replace(/\B(?=(\d{3})+(?!\d))/g, ".")} preguntas` : "cientos de preguntas"}
             </h2>
             <p className="mt-3 max-w-2xl text-lg text-pizarra">
-              Elige un tema y haz hasta diez preguntas sin registrarte. Si te gusta, sigues dentro con el banco completo.
+              Elige un tema y haz hasta tres test de diez preguntas sin registrarte. Si te gusta, sigues dentro con el banco completo.
             </p>
             <div className="mt-8 flex flex-col gap-6">
               {bloques.map((b) => {
@@ -351,11 +351,23 @@ export default function Policia() {
             <h2 id="como" className="font-display text-3xl leading-tight font-extrabold md:text-4xl">
               Así preparas Policía Nacional en tres pasos
             </h2>
-            <p className="mt-3">
-              <Link href="/guias/como-preparar-policia-nacional" className="enlace">
-                Cómo preparar Policía Nacional, paso a paso
-              </Link>
-            </p>
+            <ul className="mt-3 flex flex-col gap-2">
+              <li>
+                <Link href="/guias/como-preparar-policia-nacional" className="enlace">
+                  Cómo preparar Policía Nacional, paso a paso
+                </Link>
+              </li>
+              <li>
+                <Link href="/guias/sueldo-policia-nacional" className="enlace">
+                  Sueldo de Policía Nacional
+                </Link>
+              </li>
+              <li>
+                <Link href="/guias/requisitos-policia-nacional" className="enlace">
+                  Requisitos de Policía Nacional
+                </Link>
+              </li>
+            </ul>
             <ol className="mt-8 grid gap-4 md:grid-cols-3">
               {[
                 { t: "Haz tu test del día", d: "Diez preguntas de un tema. Con la explicación y el artículo al corregir." },

@@ -70,10 +70,42 @@ export function mezclar<T>(items: readonly T[], semilla: string): T[] {
   return copia;
 }
 
+/** Preguntas de cada test público. */
+export const PREGUNTAS_POR_TANDA = 10;
+
+/** Tandas gratuitas por página `/test/*` (hasta 30 preguntas distintas). */
+export const TANDAS_GRATIS = 3;
+
+/** Tope de la muestra pública: 3 tandas de 10. */
+export const MUESTRA_PUBLICA = PREGUNTAS_POR_TANDA * TANDAS_GRATIS;
+
 /** 10 preguntas distintas cada semana. Si hay menos, devuelve todas, en orden estable. */
 export function elegirSemana<T>(items: readonly T[], clave: string, fecha: Date, n = 10): T[] {
   if (items.length <= n) return [...items];
   return mezclar(items, `${clave}:${semanaISO(fecha)}`).slice(0, n);
+}
+
+/**
+ * Hasta 30 preguntas distintas de la semana (3 tandas de 10).
+ * Si el bloque tiene menos, devuelve todas, en el mismo orden determinista.
+ */
+export function elegirMuestraPublica<T>(items: readonly T[], clave: string, fecha: Date): T[] {
+  return elegirSemana(items, clave, fecha, MUESTRA_PUBLICA);
+}
+
+/** Parte la muestra en tandas de 10. La última puede ser más corta (p. ej. 10 + 10 + 9). */
+export function partirEnTandas<T>(items: readonly T[], tamano = PREGUNTAS_POR_TANDA): T[][] {
+  if (items.length === 0) return [];
+  const tandas: T[][] = [];
+  for (let i = 0; i < items.length; i += tamano) {
+    tandas.push(items.slice(i, i + tamano));
+  }
+  return tandas;
+}
+
+export function textoIndicadorTanda(actual: number, total: number): string {
+  if (total <= 1) return "Test gratis";
+  return `Test ${actual} de ${total} gratis`;
 }
 
 /** `ambito`: «aux» son las páginas del Auxiliar (reto, portada); «otra», las de las demás oposiciones. */

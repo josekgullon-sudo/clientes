@@ -56,7 +56,12 @@ export function descripcionLey(input: {
   auxiliar: boolean;
   oposiciones: string[];
 }): string {
-  const cuantas = input.preguntas === 1 ? "1 pregunta gratis" : `${input.preguntas} preguntas gratis`;
+  const cuantas =
+    input.preguntas === 1
+      ? "1 pregunta gratis"
+      : input.preguntas > 10
+        ? `Hasta ${input.preguntas} preguntas gratis`
+        : `${input.preguntas} preguntas gratis`;
   if (input.auxiliar) {
     return descripcionSeo(
       `${cuantas} de ${input.nombreCorto} para preparar el Auxiliar Administrativo del Estado. Cada respuesta, explicada con el artículo del BOE. Sin registro.`,

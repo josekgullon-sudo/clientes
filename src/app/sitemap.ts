@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { rutasPublicas } from "@/lib/seo/banco";
-import { GUIAS } from "@/lib/seo/guias";
+import { TODAS_LAS_GUIAS } from "@/lib/seo/guias";
 import { LANDING_OPOSICION, urlAbsoluta } from "@/lib/sitio";
 
 export const revalidate = 3600;
@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     })),
     { url: urlAbsoluta("/guias"), changeFrequency: "weekly", priority: 0.8 },
-    ...GUIAS.map((g) => ({
+    ...TODAS_LAS_GUIAS.map((g) => ({
       url: urlAbsoluta(g.ruta),
       changeFrequency: "monthly" as const,
       priority: 0.8,

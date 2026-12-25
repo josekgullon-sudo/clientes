@@ -89,7 +89,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
     },
     {
       q: "¿Tengo que registrarme?",
-      a: "No para estas diez preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con treinta preguntas al día.",
+      a: "No para estos test. Puedes hacer hasta tres tandas de diez preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con treinta preguntas al día.",
     },
   ];
 
@@ -148,7 +148,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
         : `de la ${pagina.ley?.nombreCorto ?? pagina.titulo}`;
   const entradilla =
     pagina.preguntas.length > 0
-      ? `${pagina.preguntas.length} preguntas ${deQue} con la respuesta explicada y el artículo exacto del BOE.`
+      ? `Hasta ${pagina.preguntas.length} preguntas ${deQue}, en tandas de diez, con la respuesta explicada y el artículo exacto del BOE.`
       : null;
   const resto = parrafos;
 
@@ -181,7 +181,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
         {entradilla && <p className="mt-4 text-lg text-pizarra">{entradilla}</p>}
 
         <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold">
-          {[`${pagina.preguntas.length} preguntas`, "Sin registro", "5 minutos"].map((t) => (
+          {[`Hasta ${pagina.preguntas.length} preguntas`, "3 test gratis", "Sin registro"].map((t) => (
             <li key={t} className="cifras flex items-center gap-1.5 rounded-full border border-filete bg-superficie px-3 py-1.5">
               <Check aria-hidden size={14} className="text-pino" strokeWidth={3} /> {t}
             </li>
@@ -194,7 +194,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
               Qué te vas a encontrar
             </h2>
             <ol className="tarjeta mt-3 divide-y divide-filete">
-              {pagina.preguntas.map((p, i) => (
+              {pagina.preguntas.slice(0, 10).map((p, i) => (
                 <li key={p.id} className="flex gap-3 px-4 py-3.5">
                   <span className="cifras w-6 shrink-0 font-bold text-pizarra">{i + 1}</span>
                   <span className="leading-snug">

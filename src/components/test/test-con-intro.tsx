@@ -5,6 +5,7 @@ import { useState, type ReactNode } from "react";
 import { Boton } from "@/components/boton";
 import type { PreguntaTest } from "@/lib/test/tipos";
 import { evento } from "@/components/evento";
+import { partirEnTandas } from "@/lib/seo/seleccion";
 import { TestPublico } from "./test-publico";
 import type { DatosConversion } from "./tarjeta-conversion";
 
@@ -25,6 +26,11 @@ export function TestConIntro({
   children: ReactNode;
 }) {
   const [empezado, setEmpezado] = useState(false);
+  const tandas = partirEnTandas(preguntas);
+  const textoEmpezar =
+    tandas.length > 1
+      ? `Empezar test 1 de ${tandas.length} gratis`
+      : `Empezar test de ${preguntas.length} preguntas`;
   if (empezado) {
     return (
       <TestPublico preguntas={preguntas} salirA={salirA} origen={origen} siguiente={siguiente} conversion={conversion} />
@@ -43,7 +49,7 @@ export function TestConIntro({
               window.scrollTo({ top: 0 });
             }}
           >
-            Empezar test de {preguntas.length} preguntas <ArrowRight aria-hidden size={20} />
+            {textoEmpezar} <ArrowRight aria-hidden size={20} />
           </Boton>
         </div>
       </div>

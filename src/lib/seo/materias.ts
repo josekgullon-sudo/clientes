@@ -45,7 +45,7 @@ const FAQ_OFI = [
   },
   {
     q: "¿Sirve para Auxiliar, Administrativo y Tramitación?",
-    a: "Sí. Windows 11 y Microsoft 365 entran en esas oposiciones. Elige el bloque y practica diez preguntas.",
+    a: "Sí. Windows 11 y Microsoft 365 entran en esas oposiciones. Elige el bloque y practica hasta tres test de diez.",
   },
   {
     q: "¿Tengo que registrarme?",

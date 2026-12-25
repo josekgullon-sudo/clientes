@@ -10,6 +10,13 @@ export type BloqueGuia = {
   temas: string;
 };
 
+export type TablaGuia = {
+  titulo: string;
+  columnas: string[];
+  filas: string[][];
+  nota?: string;
+};
+
 export type GuiaSeo = {
   slug: string;
   ruta: string;
@@ -21,12 +28,16 @@ export type GuiaSeo = {
   oposicion: string;
   landing: string;
   nombreLanding: string;
+  grupo: string;
   examen: { n: string; l: string }[];
   bloques: BloqueGuia[];
   errores: { t: string; d: string }[];
   plan: { t: string; d: string }[];
   tests: { oposicion: string; numero: number; texto: string }[];
   faq: FaqItem[];
+  tablas?: TablaGuia[];
+  relacionadas?: EnlaceGuia[];
+  fuentes?: string[];
 };
 
 function nota(slug: string) {
@@ -52,6 +63,11 @@ export const GUIAS: GuiaSeo[] = [
     oposicion: "policia-nacional",
     landing: LANDING_OPOSICION["policia-nacional"],
     nombreLanding: "Policía Nacional",
+    grupo: "Policía Nacional",
+    relacionadas: [
+      { href: "/guias/sueldo-policia-nacional", texto: "Sueldo de Policía Nacional" },
+      { href: "/guias/requisitos-policia-nacional", texto: "Requisitos de Policía Nacional" },
+    ],
     examen: [
       { n: "100", l: "preguntas en la primera prueba" },
       { n: "50 min", l: "para el test de conocimientos" },
@@ -114,7 +130,7 @@ export const GUIAS: GuiaSeo[] = [
       },
       {
         q: "¿Puedo practicar ya con test?",
-        a: "Sí. En la landing de Policía Nacional tienes los temas con preguntas. Elige uno y haz hasta diez sin registrarte.",
+        a: "Sí. En la landing de Policía Nacional tienes los temas con preguntas. Elige uno y haz hasta tres test de diez sin registrarte.",
       },
     ],
   },
@@ -136,6 +152,11 @@ export const GUIAS: GuiaSeo[] = [
     oposicion: "aux-age",
     landing: LANDING_OPOSICION["aux-age"],
     nombreLanding: "Auxiliar Administrativo",
+    grupo: "Auxiliar Administrativo",
+    relacionadas: [
+      { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar Administrativo" },
+      { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar Administrativo" },
+    ],
     examen: [
       { n: "110", l: "preguntas (60 + 50)" },
       { n: "90 min", l: "para las dos partes" },
@@ -192,7 +213,7 @@ export const GUIAS: GuiaSeo[] = [
       },
       {
         q: "¿Puedo probar test sin registrarme?",
-        a: "Sí. En la landing del Auxiliar eliges un tema y haces hasta diez preguntas con la explicación y el artículo.",
+        a: "Sí. En la landing del Auxiliar eliges un tema y haces hasta tres test de diez preguntas con la explicación y el artículo.",
       },
     ],
   },
@@ -214,6 +235,7 @@ export const GUIAS: GuiaSeo[] = [
     oposicion: "admin-age",
     landing: LANDING_OPOSICION["admin-age"],
     nombreLanding: "Administrativo del Estado",
+    grupo: "Administrativo del Estado",
     examen: [
       { n: "70", l: "preguntas en el cuestionario" },
       { n: "20", l: "preguntas del supuesto" },
@@ -276,19 +298,33 @@ export const GUIAS: GuiaSeo[] = [
       },
       {
         q: "¿Puedo probar un tema ahora?",
-        a: "Sí. En la landing del Administrativo eliges un tema y haces hasta diez preguntas sin registrarte, con la explicación y el artículo.",
+        a: "Sí. En la landing del Administrativo eliges un tema y haces hasta tres test de diez sin registrarte, con la explicación y el artículo.",
       },
     ],
   },
 ];
 
+import { GUIAS_EXTRA } from "./guias-extra";
+
+export { GUIAS_EXTRA };
+
+export const TODAS_LAS_GUIAS: GuiaSeo[] = [...GUIAS, ...GUIAS_EXTRA];
+
 export function guiaPorSlug(slug: string): GuiaSeo | undefined {
-  return GUIAS.find((g) => g.slug === slug);
+  return TODAS_LAS_GUIAS.find((g) => g.slug === slug);
 }
+
+export const GRUPOS_GUIAS = [
+  "Policía Nacional",
+  "Auxiliar Administrativo",
+  "Administrativo del Estado",
+  "Agente de Hacienda",
+  "Tramitación Procesal",
+] as const;
 
 export const INDICE_GUIAS = {
   titulo: "Guías para opositar",
   descripcion:
-    "Guías prácticas para preparar Policía Nacional, Auxiliar y Administrativo: examen, temario, test con penalización y plan de estudio.",
+    "Guías para preparar Policía, Auxiliar, Administrativo, Hacienda y Justicia: examen, requisitos, sueldo oficial y test gratis.",
   ruta: "/guias",
 };
