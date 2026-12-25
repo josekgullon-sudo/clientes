@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Nacional, tema 44: seguridad activa y pasiva en turismos y motocicletas. Fuentes consultadas: RACE y DGT (descargadas en fuentes/web) y RGC (RD 1428/2003, 2026-12-22).",
+  "preguntas": [
+    {
+      "id": "pn-t44-001",
+      "ley": null,
+      "articulo": "Qué es la seguridad activa",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "La seguridad activa de un vehículo es la que:",
+      "opciones": [
+        "Protege a los ocupantes una vez producido el accidente",
+        "Reduce el coste de reparación del vehículo tras una colisión",
+        "Avisa a los servicios de emergencia tras el impacto",
+        "Asiste al conductor para que evite tener un accidente"
+      ],
+      "correcta": 3,
+      "explicacion": "Según el RACE, la seguridad activa «es la que asiste a los conductores para que eviten tener un accidente».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-002",
+      "ley": null,
+      "articulo": "Qué es la seguridad pasiva",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "La seguridad pasiva de un vehículo es la que:",
+      "opciones": [
+        "Protege a los ocupantes una vez que se ha producido el accidente",
+        "Ayuda a mantener el control del vehículo antes de la colisión",
+        "Avisa al conductor de la presencia de obstáculos",
+        "Evita el bloqueo de las ruedas al frenar con fuerza"
+      ],
+      "correcta": 0,
+      "explicacion": "Según el RACE, la seguridad pasiva «protege a los ocupantes del vehículo una vez que se ha producido el accidente».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-003",
+      "ley": null,
+      "articulo": "Principales elementos de la seguridad activa",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "El sistema antibloqueo de frenos (ABS) sirve para:",
+      "opciones": [
+        "Mantener la trayectoria cuando hay riesgo de derrape",
+        "Evitar que las ruedas patinen al acelerar sobre mojado",
+        "Impedir el bloqueo de los frenos en una frenada fuerte",
+        "Avisar al conductor de que la presión de los neumáticos es baja"
+      ],
+      "correcta": 2,
+      "explicacion": "El ABS «impide el bloqueo de los frenos en una frenada fuerte».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-004",
+      "ley": null,
+      "articulo": "Principales elementos de la seguridad activa",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "El control de estabilidad (ESP) es un sistema que:",
+      "opciones": [
+        "Impide el bloqueo de los frenos en una frenada fuerte",
+        "Avisa cuando el vehículo se sale de su carril",
+        "Mantiene la trayectoria del vehículo en caso de riesgo de derrape",
+        "Ajusta automáticamente la velocidad según el vehículo precedente"
+      ],
+      "correcta": 2,
+      "explicacion": "El control de estabilidad o ESP «mantiene la trayectoria en caso de riesgo de derrape».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-005",
+      "ley": null,
+      "articulo": "Principales elementos de la seguridad activa",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "El control de tracción tiene como función:",
+      "opciones": [
+        "Impedir que las ruedas se bloqueen al frenar",
+        "Reducir las lesiones del cuello en una colisión trasera",
+        "Absorber parte de la energía cinética del cuerpo en el choque",
+        "Evitar que las ruedas pierdan adherencia y patinen"
+      ],
+      "correcta": 3,
+      "explicacion": "El control de tracción «evita que las ruedas pierdan adherencia y patinen».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-006",
+      "ley": null,
+      "articulo": "Principales elementos de la seguridad activa",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "El control de presión de neumáticos es un sistema de seguridad activa que:",
+      "opciones": [
+        "Infla automáticamente los neumáticos durante la marcha",
+        "Avisa al conductor cuando la presión es incorrecta",
+        "Reduce la potencia del motor cuando los neumáticos se calientan",
+        "Bloquea el arranque si la presión es inferior a la indicada"
+      ],
+      "correcta": 1,
+      "explicacion": "El control de presión de neumáticos «avisa al conductor cuando la presión es incorrecta».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-007",
+      "ley": null,
+      "articulo": "Nuevos sistemas de seguridad activa (ADAS)",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "En la frenada automática de emergencia, ante riesgo de colisión, el propio vehículo:",
+      "opciones": [
+        "Avisa con un sonido y deja la decisión al conductor",
+        "Reduce la velocidad y aumenta la presión sobre el freno",
+        "Desconecta el motor y activa los airbags por anticipado",
+        "Cambia de carril para esquivar el obstáculo detectado"
+      ],
+      "correcta": 1,
+      "explicacion": "En este sistema «el propio vehículo reduce la velocidad y aumenta la presión sobre el freno para evitar una colisión».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-008",
+      "ley": null,
+      "articulo": "Nuevos sistemas de seguridad activa (ADAS)",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "El detector de fatiga alerta al conductor cuando detecta señales de somnolencia mediante:",
+      "opciones": [
+        "Una descarga eléctrica leve en el asiento",
+        "El apagado progresivo del motor del vehículo",
+        "Señales sonoras o una vibración en el volante",
+        "El cierre automático de las ventanillas del habitáculo"
+      ],
+      "correcta": 2,
+      "explicacion": "El detector de fatiga «Alerta al conductor con señales sonoras o con una vibración en el volante cuando detecta ciertas señales de somnolencia».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-009",
+      "ley": null,
+      "articulo": "Nuevos sistemas de seguridad activa (ADAS)",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "El control de crucero adaptativo (ACC) se caracteriza por que el coche:",
+      "opciones": [
+        "Mantiene siempre la misma velocidad sin tener en cuenta el tráfico",
+        "Reconoce las señales de tráfico y frena en las limitadas",
+        "Ajusta la velocidad de forma automática según el vehículo que le precede",
+        "Corrige la dirección para mantenerse entre dos líneas"
+      ],
+      "correcta": 2,
+      "explicacion": "En el ACC, «El coche ajusta la velocidad de forma automática en función del vehículo que le precede sin exceder del límite y la distancia que se le marque previamente».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-010",
+      "ley": null,
+      "articulo": "Principales elementos de la seguridad activa",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "¿Cuál de los siguientes es un sistema de seguridad activa?",
+      "opciones": [
+        "El control de estabilidad ESP",
+        "El airbag frontal",
+        "El reposacabezas",
+        "El chasis deformable"
+      ],
+      "correcta": 0,
+      "explicacion": "El RACE incluye entre los elementos de la seguridad activa el ABS y el control de estabilidad o ESP, que «mantiene la trayectoria en caso de riesgo de derrape»; airbag, reposacabezas y chasis son seguridad pasiva.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-011",
+      "ley": null,
+      "articulo": "Principales elementos de la seguridad pasiva",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "¿Cuál de los siguientes elementos pertenece a la seguridad pasiva?",
+      "opciones": [
+        "El parabrisas laminado",
+        "El control de tracción",
+        "La alerta de salida de carril",
+        "El asistente de marcha atrás"
+      ],
+      "correcta": 0,
+      "explicacion": "El RACE incluye entre los elementos de la seguridad pasiva «El parabrisas laminado», junto al cinturón, los airbags, el reposacabezas, el eCall y el chasis deformable.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-012",
+      "ley": null,
+      "articulo": "Principales elementos de la seguridad pasiva",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "El chasis deformable de un vehículo está diseñado para:",
+      "opciones": [
+        "Evitar que el vehículo derrape en las curvas",
+        "Facilitar el frenado en superficies resbaladizas",
+        "Minimizar los riesgos en el habitáculo",
+        "Avisar de la proximidad de otros vehículos"
+      ],
+      "correcta": 2,
+      "explicacion": "El RACE lo describe como «El chasis deformable diseñado para minimizar los riesgos en el habitáculo», dentro de la seguridad pasiva.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-013",
+      "ley": null,
+      "articulo": "Cuadro comparativo (relación con el conductor)",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "Frente a la seguridad activa, los elementos de la seguridad pasiva se caracterizan por:",
+      "opciones": [
+        "Actuar solo antes de que se produzca el accidente",
+        "Funcionar de forma automática, sin intervención del conductor",
+        "Depender de que el conductor los active manualmente",
+        "Ser exclusivamente tecnológicos y electrónicos"
+      ],
+      "correcta": 1,
+      "explicacion": "En la comparativa del RACE, la seguridad pasiva se define por su «Funcionamiento automático sin intervención del conductor» y actúa «Durante y después del accidente».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-014",
+      "ley": null,
+      "articulo": "Cinturón de seguridad y sistemas SRI",
+      "fuente": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/",
+      "enunciado": "Según la DGT, el cinturón de seguridad es el elemento más importante de la seguridad pasiva porque es:",
+      "opciones": [
+        "El único freno del cuerpo en caso de impacto",
+        "El único elemento que activa el airbag en una colisión",
+        "El único sistema que protege a los ocupantes delanteros",
+        "El único dispositivo que evita lesiones cervicales"
+      ],
+      "correcta": 0,
+      "explicacion": "La DGT afirma que «El cinturón es el elemento más importante para la seguridad pasiva porque es el único freno del cuerpo en caso de impacto».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-015",
+      "ley": null,
+      "articulo": "Airbag o bolsa de aire",
+      "fuente": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/",
+      "enunciado": "Respecto al cinturón de seguridad, el airbag es:",
+      "opciones": [
+        "Un sustituto del cinturón en choques frontales",
+        "Un elemento independiente que protege sin el cinturón",
+        "Un complemento del cinturón, no su sustituto",
+        "Un sistema de seguridad activa que evita el choque"
+      ],
+      "correcta": 2,
+      "explicacion": "La DGT señala: «El airbag es el complemento del cinturón de seguridad, no su sustituto».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-016",
+      "ley": null,
+      "articulo": "¿Cómo funciona un Airbag?",
+      "fuente": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/",
+      "enunciado": "Para que se dispare un airbag, en general, es necesario que unos sensores especiales detecten:",
+      "opciones": [
+        "Una temperatura elevada en el habitáculo",
+        "La apertura brusca de una puerta del vehículo",
+        "La presión del ocupante sobre el volante",
+        "Una deceleración muy fuerte"
+      ],
+      "correcta": 3,
+      "explicacion": "La DGT explica que «para que se dispare el airbag es necesario que unos sensores especiales detecten una deceleración muy fuerte».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-017",
+      "ley": null,
+      "articulo": "Tipos de Airbags",
+      "fuente": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/",
+      "enunciado": "Los airbags de techo o de cortinilla protegen sobre todo:",
+      "opciones": [
+        "El tórax, en caso de golpe lateral",
+        "La cabeza y el tórax, en choque frontal",
+        "Las piernas, en caso de impacto frontal",
+        "La cabeza, especialmente en caso de vuelco"
+      ],
+      "correcta": 3,
+      "explicacion": "Los airbags «De techo o de cortinilla» están «situados en los laterales del techo, por encima de las ventanillas. Protegen la cabeza, especialmente en caso de vuelco».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-018",
+      "ley": null,
+      "articulo": "Reposacabezas",
+      "fuente": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/",
+      "enunciado": "Según la DGT, el reposacabezas, bien colocado, sirve para:",
+      "opciones": [
+        "Evitar el efecto látigo y minimizar las lesiones cervicales",
+        "Dar mayor comodidad al conductor en trayectos largos",
+        "Sujetar la cabeza en caso de choque lateral únicamente",
+        "Evitar que el cinturón de seguridad oprima el cuello"
+      ],
+      "correcta": 0,
+      "explicacion": "La DGT afirma que «El reposacabezas no es un elemento de confort, sino de seguridad pasiva que bien colocado evita el efecto látigo y minimiza las lesiones cervicales».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-019",
+      "ley": null,
+      "articulo": "Principales elementos de la seguridad pasiva",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "Para que el reposacabezas cumpla su función, el RACE indica que debe situarse con su borde superior a la altura de:",
+      "opciones": [
+        "Las orejas",
+        "Los ojos",
+        "La coronilla",
+        "La nuca"
+      ],
+      "correcta": 1,
+      "explicacion": "El RACE explica que el reposacabezas «debe colocarse correctamente, situando su borde superior a la altura de los ojos».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-020",
+      "ley": null,
+      "articulo": "Cinturón de seguridad y sistemas SRI",
+      "fuente": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/",
+      "enunciado": "Según la DGT, ¿dónde deben ir, como norma general, los niños que viajan con sistemas de retención infantil?",
+      "opciones": [
+        "En el asiento del acompañante",
+        "En la plaza central delantera",
+        "En el asiento del conductor",
+        "En los asientos traseros"
+      ],
+      "correcta": 3,
+      "explicacion": "La DGT indica: «Como normal general, deben ir siempre en los asientos traseros».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-021",
+      "ley": "rd-1428-2003",
+      "articulo": "117.1",
+      "enunciado": "Según el Reglamento General de Circulación, el conductor y los ocupantes de un vehículo con cinturones instalados deben usarlos abrochados:",
+      "opciones": [
+        "Tanto en vías urbanas como interurbanas",
+        "Solo en vías interurbanas",
+        "Solo en autopistas y autovías",
+        "Solo el conductor, en cualquier tipo de vía"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 117.1 establece que «El conductor y los ocupantes de los vehículos estarán obligados a utilizar, debidamente abrochados, los cinturones de seguridad homologados, tanto en la circulación por vías urbanas como interurbanas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-022",
+      "ley": "rd-1428-2003",
+      "articulo": "117.1",
+      "enunciado": "Durante el traslado de un detenido en un turismo con cinturones instalados, su uso es:",
+      "opciones": [
+        "Voluntario para el detenido, por razones de seguridad policial",
+        "Obligatorio también para el detenido, como ocupante del vehículo",
+        "Obligatorio solo para el conductor y el acompañante",
+        "Voluntario en vías urbanas e interurbanas con baja velocidad"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 117.1 obliga a «El conductor y los ocupantes de los vehículos» a utilizar «los cinturones de seguridad homologados, tanto en la circulación por vías urbanas como interurbanas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-023",
+      "ley": "rd-1428-2003",
+      "articulo": "117.1",
+      "enunciado": "Los menores de edad de estatura igual o inferior a determinada altura deben utilizar sistemas de retención infantil. ¿Cuál?",
+      "opciones": [
+        "120 centímetros",
+        "150 centímetros",
+        "110 centímetros",
+        "135 centímetros"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 117.1 dispone que «los menores de edad de estatura igual o inferior a 135 centímetros deberán utilizar sistemas de retención infantil».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-024",
+      "ley": "rd-1428-2003",
+      "articulo": "117.3",
+      "enunciado": "Un menor ocupa el asiento delantero de un vehículo con airbag frontal en un sistema de retención orientado hacia atrás. Esto solo es posible si:",
+      "opciones": [
+        "El menor es mayor de tres años",
+        "El vehículo es de más de nueve plazas",
+        "El airbag ha sido desactivado",
+        "El conductor tiene la guía de pertenencia"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 117.3 dice que, si ocupan los asientos delanteros y hay airbag frontal, «únicamente podrán utilizar sistemas de retención orientados hacia atrás si el airbag ha sido desactivado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-025",
+      "ley": "rd-1428-2003",
+      "articulo": "118.1.a",
+      "enunciado": "Los conductores y pasajeros de motocicletas deben utilizar casco de protección homologado adecuadamente abrochado:",
+      "opciones": [
+        "Solo en vías interurbanas",
+        "En todo tipo de vías",
+        "Solo en vías urbanas",
+        "Solo en autopistas y autovías"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 118.1.a) obliga a utilizar «Cascos de protección homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de vías».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-026",
+      "ley": "rd-1428-2003",
+      "articulo": "118.1.b",
+      "enunciado": "Los conductores de motocicletas están obligados a llevar guantes de protección cuando circulen:",
+      "opciones": [
+        "Por vías interurbanas",
+        "Por cualquier tipo de vía",
+        "Solo por vías urbanas",
+        "Solo por autopistas y autovías"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 118.1.b) exige «Guantes de protección cuando circulen por vías interurbanas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    },
+    {
+      "id": "pn-t44-027",
+      "ley": "rd-1428-2003",
+      "articulo": "118.1.c",
+      "enunciado": "El calzado exigido a los conductores de motocicletas debe ser:",
+      "opciones": [
+        "Cualquiera, en vías urbanas",
+        "Cerrado, cubriendo todo el pie, en todo tipo de vías",
+        "Con puntera reforzada, solo en vías interurbanas",
+        "Tipo bota alta, en autopistas y autovías"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 118.1.c) exige «Calzado cerrado, que cubra todo el pie, cuando circulen en todo tipo de vías».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 44
+      }
+    }
+  ]
+}
