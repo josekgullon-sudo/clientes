@@ -283,7 +283,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     },
     {
@@ -306,7 +307,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     },
     {
@@ -329,7 +331,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     },
     {
@@ -352,7 +355,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     },
     {
@@ -375,7 +379,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     },
     {
@@ -398,7 +403,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     },
     {
@@ -421,7 +427,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     },
     {
@@ -444,7 +451,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     },
     {
@@ -467,7 +475,8 @@
         "aux-age": 8,
         "admin-age": 8,
         "agente-aeat": 3,
-        "tramitacion-procesal": 3
+        "tramitacion-procesal": 3,
+        "policia-nacional": 5
       }
     }
   ]
