@@ -13,7 +13,17 @@ import { LETRAS, type PreguntaTest } from "@/lib/test/tipos";
  * Una pregunta real que se responde en la propia portada: el producto en diez segundos.
  * Al responder enseña la corrección con su artículo y lleva al test de diez.
  */
-export function PreguntaPortada({ preguntas }: { preguntas: PreguntaTest[] }) {
+export function PreguntaPortada({
+  preguntas,
+  cta = { href: "/demo", texto: "Haz el test de 10" },
+  titulo = "¡Pruébalo ahora!",
+  claraTraje,
+}: {
+  preguntas: PreguntaTest[];
+  cta?: { href: string; texto: string };
+  titulo?: string;
+  claraTraje?: "policia";
+}) {
   const [n, setN] = useState(0);
   const [elegida, setElegida] = useState<number | null>(null);
   const p = preguntas[n % preguntas.length];
@@ -34,12 +44,13 @@ export function PreguntaPortada({ preguntas }: { preguntas: PreguntaTest[] }) {
       <Clara
         key={`${p.id}-${elegida}`}
         pose={!respondida ? "hola" : acierto ? "celebra" : "animo"}
+        traje={claraTraje}
         saludoInfinito={!respondida}
         className="absolute -top-[4.75rem] right-3 z-10 size-24"
       />
     <div className="tarjeta overflow-hidden shadow-alta">
       <div className="flex items-center justify-between gap-3 border-b-2 border-filete px-5 py-3">
-        <p className="font-display font-black text-pino">¡Pruébalo ahora!</p>
+        <p className="font-display font-black text-pino">{titulo}</p>
       </div>
 
       <div className="p-5">
@@ -110,8 +121,8 @@ export function PreguntaPortada({ preguntas }: { preguntas: PreguntaTest[] }) {
                 </p>
               </div>
               <div className="mt-4 flex flex-col gap-2 sm:flex-row">
-                <EnlaceBoton href="/demo" ancho className="sm:flex-1">
-                  Haz el test de 10 <ArrowRight aria-hidden size={18} />
+                <EnlaceBoton href={cta.href} ancho className="sm:flex-1">
+                  {cta.texto} <ArrowRight aria-hidden size={18} />
                 </EnlaceBoton>
                 {preguntas.length > 1 && (
                   <button

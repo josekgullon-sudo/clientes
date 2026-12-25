@@ -3,12 +3,13 @@ import { redirect } from "next/navigation";
 import { Cabecera } from "@/components/cabecera";
 import { estadisticasUsuario } from "@/lib/datos/estudio";
 import { progresoPorTema } from "@/lib/datos/usuario";
-import { OPOSICIONES } from "@/lib/sitio";
+import { OPOSICIONES, esOposicion } from "@/lib/sitio";
 import { OnboardingForm } from "./onboarding-form";
 
 export const metadata: Metadata = { title: "Empieza", robots: { index: false } };
 
-export default async function Onboarding() {
+export default async function Onboarding({ searchParams }: PageProps<"/app/onboarding">) {
+  const q = await searchParams;
   const [estadisticas, progreso] = await Promise.all([estadisticasUsuario(), progresoPorTema()]);
   if (estadisticas?.onboarding_completado) redirect("/app");
   const hayPreguntas = progreso.some((t) => t.total > 0);
@@ -16,7 +17,7 @@ export default async function Onboarding() {
     <>
       <Cabecera inicio="/app" derecha={null} />
       <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-6 pb-16">
-        <OnboardingForm hayPreguntas={hayPreguntas} inicial={estadisticas?.oposicion ?? OPOSICIONES[0].slug} />
+        <OnboardingForm hayPreguntas={hayPreguntas} inicial={esOposicion(q.oposicion) ? q.oposicion : (estadisticas?.oposicion ?? OPOSICIONES[0].slug)} />
       </main>
     </>
   );

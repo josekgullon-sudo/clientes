@@ -217,6 +217,28 @@ export function indiceOtrasOposiciones() {
   };
 }
 
+/** Resumen de una oposición distinta del Auxiliar: temas con test, preguntas y una muestra corta para la portada. */
+export function detalleOposicion(slug: string) {
+  const d = cargar();
+  const temas = (d.temasOtras.get(slug) ?? []).map((t) => ({ ...t, total: d.porTemaOtras.get(t.slug)?.length ?? 0 }));
+  const muestra: PreguntaPublica[] = [];
+  // Primero los temas más reconocibles del oficio (Policía, delitos, detención, extranjería).
+  const orden = [8, 17, 21, 14, 18, 10, 2, 26, 39];
+  const prio = (n: number) => (orden.includes(n) ? orden.indexOf(n) : 99);
+  for (const t of [...temas].sort((a, b) => prio(a.numero) - prio(b.numero))) {
+    const candidata = (d.porTemaOtras.get(t.slug) ?? [])
+      .filter((f) => f.enunciado.length <= 140 && Math.max(...f.opciones.map((o) => o.length)) <= 70 && f.ley)
+      .sort((a, b) => a.dificultad - b.dificultad || a.id.localeCompare(b.id))[0];
+    if (candidata) muestra.push(aPregunta(candidata));
+  }
+  // Unas cuantas de temas distintos, repartidas por el programa.
+  return {
+    temas,
+    preguntas: temas.reduce((n, t) => n + t.total, 0),
+    muestra: muestra.slice(0, 5),
+  };
+}
+
 export function resumenBanco() {
   const { filas, temas, porTema } = cargar();
   const conPreguntas = temas.filter((t) => (porTema.get(t.numero)?.length ?? 0) > 0);
