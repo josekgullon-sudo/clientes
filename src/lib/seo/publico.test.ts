@@ -44,6 +44,15 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-policia-nacional"));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-auxiliar-administrativo"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-auxiliar-administrativo"));
+    expect(urls).toContain(urlAbsoluta("/calculadora-nota"));
+    expect(urls).toContain(urlAbsoluta("/guias/sueldo-administrativo-estado"));
+    expect(urls).toContain(urlAbsoluta("/guias/requisitos-administrativo-estado"));
+    expect(urls).toContain(urlAbsoluta("/guias/sueldo-agente-hacienda"));
+    expect(urls).toContain(urlAbsoluta("/guias/requisitos-agente-hacienda"));
+    expect(urls).toContain(urlAbsoluta("/guias/sueldo-tramitacion-procesal"));
+    expect(urls).toContain(urlAbsoluta("/guias/requisitos-tramitacion-procesal"));
+    expect(urls).toContain(urlAbsoluta("/guias/sueldo-auxilio-judicial"));
+    expect(urls).toContain(urlAbsoluta("/guias/requisitos-auxilio-judicial"));
     for (const ruta of Object.values(LANDING_OPOSICION)) expect(urls).toContain(urlAbsoluta(ruta));
     for (const g of TODAS_LAS_GUIAS) expect(urls).toContain(urlAbsoluta(g.ruta));
     const mapa = robots();
@@ -92,6 +101,12 @@ describe("landings y guías SEO", () => {
       ...LANDINGS.map((l) => ({ titulo: l.titulo, descripcion: l.descripcion, ruta: l.ruta })),
       ...TODAS_LAS_GUIAS.map((g) => ({ titulo: g.titulo, descripcion: g.descripcion, ruta: g.ruta })),
       {
+        titulo: "Calculadora nota oposición",
+        descripcion:
+          "Calculadora de nota de oposición: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia y Policía. Nota sobre 10 al momento.",
+        ruta: "/calculadora-nota",
+      },
+      {
         titulo: "Test Policía Nacional 2027",
         descripcion:
           "Test de Policía Nacional, Escala Básica: temario, psicotécnicos y simulacro. Cada pregunta explica la respuesta y cita el BOE.",
@@ -136,6 +151,25 @@ describe("landings y guías SEO", () => {
     expect(landing?.titulo.length).toBeLessThanOrEqual(MAX_TITULO);
     expect(landing?.descripcion.length).toBeGreaterThanOrEqual(MIN_DESCRIPCION);
     expect(landing?.descripcion.length).toBeLessThanOrEqual(MAX_DESCRIPCION);
+  });
+
+  it("agrupa sueldo y requisitos de cada cuerpo y cruza las tres guías", () => {
+    const cuerpos = [
+      ["Administrativo del Estado", "como-preparar-administrativo-estado", "sueldo-administrativo-estado", "requisitos-administrativo-estado"],
+      ["Agente de Hacienda", "como-preparar-agente-hacienda", "sueldo-agente-hacienda", "requisitos-agente-hacienda"],
+      ["Tramitación Procesal", "como-preparar-tramitacion-procesal", "sueldo-tramitacion-procesal", "requisitos-tramitacion-procesal"],
+      ["Auxilio Judicial", "como-preparar-auxilio-judicial", "sueldo-auxilio-judicial", "requisitos-auxilio-judicial"],
+    ] as const;
+    for (const [grupo, preparar, sueldo, requisitos] of cuerpos) {
+      const delGrupo = TODAS_LAS_GUIAS.filter((g) => g.grupo === grupo).map((g) => g.slug);
+      expect(delGrupo).toEqual(expect.arrayContaining([preparar, sueldo, requisitos]));
+      const guiaSueldo = TODAS_LAS_GUIAS.find((g) => g.slug === sueldo);
+      const guiaReq = TODAS_LAS_GUIAS.find((g) => g.slug === requisitos);
+      expect(guiaSueldo?.relacionadas?.some((r) => r.href === `/guias/${preparar}`)).toBe(true);
+      expect(guiaSueldo?.relacionadas?.some((r) => r.href === `/guias/${requisitos}`)).toBe(true);
+      expect(guiaReq?.relacionadas?.some((r) => r.href === `/guias/${preparar}`)).toBe(true);
+      expect(guiaReq?.relacionadas?.some((r) => r.href === `/guias/${sueldo}`)).toBe(true);
+    }
   });
 
   it("resuelve slugs públicos reales para los test que enlazan las guías", () => {

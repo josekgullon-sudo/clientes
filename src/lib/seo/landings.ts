@@ -103,6 +103,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/como-preparar-auxiliar-administrativo", texto: "Cómo preparar Auxiliar AGE" },
       { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar Administrativo" },
       { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar Administrativo" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
     ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
@@ -157,6 +158,12 @@ export const LANDINGS: LandingOposicion[] = [
       ...FAQ_COMUN("el Administrativo del Estado"),
     ],
     guia: "/guias/como-preparar-administrativo-estado",
+    guias: [
+      { href: "/guias/como-preparar-administrativo-estado", texto: "Cómo preparar Administrativo" },
+      { href: "/guias/sueldo-administrativo-estado", texto: "Sueldo de Administrativo del Estado" },
+      { href: "/guias/requisitos-administrativo-estado", texto: "Requisitos de Administrativo del Estado" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+    ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
     psicotecnicosEnApp: false,
@@ -210,7 +217,12 @@ export const LANDINGS: LandingOposicion[] = [
       ...FAQ_COMUN("Agente de la Hacienda Pública"),
     ],
     guia: "/guias/como-preparar-agente-hacienda",
-    guias: [{ href: "/guias/como-preparar-agente-hacienda", texto: "Cómo preparar Agente de Hacienda" }],
+    guias: [
+      { href: "/guias/como-preparar-agente-hacienda", texto: "Cómo preparar Agente de Hacienda" },
+      { href: "/guias/sueldo-agente-hacienda", texto: "Sueldo de Agente de Hacienda" },
+      { href: "/guias/requisitos-agente-hacienda", texto: "Requisitos de Agente de Hacienda" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+    ],
     aviso:
       "Web independiente. No pertenece a la Agencia Tributaria ni al Ministerio de Hacienda. La convocatoria oficial se publica en el BOE y en la web de la AEAT.",
     psicotecnicosEnApp: false,
@@ -266,6 +278,9 @@ export const LANDINGS: LandingOposicion[] = [
     guia: "/guias/como-preparar-tramitacion-procesal",
     guias: [
       { href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" },
+      { href: "/guias/sueldo-tramitacion-procesal", texto: "Sueldo de Tramitación Procesal" },
+      { href: "/guias/requisitos-tramitacion-procesal", texto: "Requisitos de Tramitación Procesal" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/auxilio-judicial", texto: "También preparamos Auxilio Judicial" },
     ],
     aviso:
@@ -323,6 +338,9 @@ export const LANDINGS: LandingOposicion[] = [
     guia: "/guias/como-preparar-auxilio-judicial",
     guias: [
       { href: "/guias/como-preparar-auxilio-judicial", texto: "Cómo preparar Auxilio Judicial" },
+      { href: "/guias/sueldo-auxilio-judicial", texto: "Sueldo de Auxilio Judicial" },
+      { href: "/guias/requisitos-auxilio-judicial", texto: "Requisitos de Auxilio Judicial" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/tramitacion-procesal", texto: "También preparamos Tramitación Procesal" },
     ],
     aviso:

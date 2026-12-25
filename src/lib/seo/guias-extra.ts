@@ -86,7 +86,11 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
         a: "Sí. En la landing de Agente de Hacienda eliges un tema y haces hasta tres test de diez sin registrarte.",
       },
     ],
-    relacionadas: [{ href: "/agente-hacienda", texto: "Test de Agente de Hacienda" }],
+    relacionadas: [
+      { href: "/guias/sueldo-agente-hacienda", texto: "Sueldo de Agente de Hacienda" },
+      { href: "/guias/requisitos-agente-hacienda", texto: "Requisitos de Agente de Hacienda" },
+      { href: "/agente-hacienda", texto: "Test de Agente de Hacienda" },
+    ],
   },
   {
     slug: "como-preparar-tramitacion-procesal",
@@ -171,6 +175,8 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       },
     ],
     relacionadas: [
+      { href: "/guias/sueldo-tramitacion-procesal", texto: "Sueldo de Tramitación Procesal" },
+      { href: "/guias/requisitos-tramitacion-procesal", texto: "Requisitos de Tramitación Procesal" },
       { href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" },
       { href: "/auxilio-judicial", texto: "Test de Auxilio Judicial" },
       { href: "/guias/como-preparar-auxilio-judicial", texto: "Cómo preparar Auxilio Judicial" },
@@ -289,6 +295,8 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
     ],
     fuentes: ["BOE-A-2025-27053, Orden PJC/1549/2025, anexos V.a y VI.c"],
     relacionadas: [
+      { href: "/guias/sueldo-auxilio-judicial", texto: "Sueldo de Auxilio Judicial" },
+      { href: "/guias/requisitos-auxilio-judicial", texto: "Requisitos de Auxilio Judicial" },
       { href: "/auxilio-judicial", texto: "Test de Auxilio Judicial" },
       { href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" },
       { href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" },

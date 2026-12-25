@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     })),
     { url: urlAbsoluta("/guias"), changeFrequency: "weekly", priority: 0.8 },
+    { url: urlAbsoluta("/calculadora-nota"), changeFrequency: "monthly", priority: 0.8 },
     ...TODAS_LAS_GUIAS.map((g) => ({
       url: urlAbsoluta(g.ruta),
       changeFrequency: "monthly" as const,

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen } from "lucide-react";
+import { ArrowRight, BookOpen, Calculator } from "lucide-react";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { GRUPOS_GUIAS, INDICE_GUIAS, TODAS_LAS_GUIAS } from "@/lib/seo/guias";
@@ -49,6 +49,17 @@ export default function IndiceGuias() {
         <p className="mt-4 text-lg text-pizarra">
           Cómo es el examen, qué te piden, cómo se arma el sueldo y cómo hacer test cuando cada error resta.
         </p>
+
+        <Link href="/calculadora-nota" className="tarjeta mt-8 flex min-h-20 items-center gap-4 px-4 py-4 transition hover:border-pino/50">
+          <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-pino-suave text-pino">
+            <Calculator aria-hidden size={22} />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-display text-lg font-black">Calculadora de nota</span>
+            <span className="mt-1 block text-sm text-pizarra">Aciertos, fallos y penalización. Nota sobre 10 al momento.</span>
+          </span>
+          <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+        </Link>
 
         <div className="mt-10 flex flex-col gap-10">
           {GRUPOS_GUIAS.map((grupo) => {

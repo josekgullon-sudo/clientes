@@ -6,6 +6,7 @@ import { Faq } from "@/components/faq";
 import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { slugPublicoTema } from "@/lib/seo/banco";
+import { enlaceRegistro } from "@/lib/seo/conversion";
 import type { GuiaSeo } from "@/lib/seo/guias";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
 
@@ -78,6 +79,9 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
                   Probar un tema gratis
                 </EnlaceBoton>
               )}
+              <EnlaceBoton href={enlaceRegistro(guia.oposicion)} variante="texto">
+                Crear cuenta
+              </EnlaceBoton>
             </div>
           </div>
         </section>

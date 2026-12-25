@@ -36,6 +36,7 @@ describe("URL pública", () => {
       expect(urlAbsoluta(ruta)).not.toMatch(/https?:\/\/[^/]+\/\//);
     }
     expect(urlAbsoluta("/guias")).not.toMatch(/https?:\/\/[^/]+\/\//);
+    expect(urlAbsoluta("/calculadora-nota")).not.toMatch(/https?:\/\/[^/]+\/\//);
   });
 });
 

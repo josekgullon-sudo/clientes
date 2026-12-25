@@ -367,6 +367,11 @@ export default function Policia() {
                   Requisitos de Policía Nacional
                 </Link>
               </li>
+              <li>
+                <Link href="/calculadora-nota" className="enlace">
+                  Calculadora de nota de oposición
+                </Link>
+              </li>
             </ul>
             <ol className="mt-8 grid gap-4 md:grid-cols-3">
               {[

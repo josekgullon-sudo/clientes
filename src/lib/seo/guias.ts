@@ -236,6 +236,10 @@ export const GUIAS: GuiaSeo[] = [
     landing: LANDING_OPOSICION["admin-age"],
     nombreLanding: "Administrativo del Estado",
     grupo: "Administrativo del Estado",
+    relacionadas: [
+      { href: "/guias/sueldo-administrativo-estado", texto: "Sueldo de Administrativo del Estado" },
+      { href: "/guias/requisitos-administrativo-estado", texto: "Requisitos de Administrativo del Estado" },
+    ],
     examen: [
       { n: "70", l: "preguntas en el cuestionario" },
       { n: "20", l: "preguntas del supuesto" },
@@ -305,10 +309,11 @@ export const GUIAS: GuiaSeo[] = [
 ];
 
 import { GUIAS_EXTRA } from "./guias-extra";
+import { GUIAS_CUERPOS } from "./guias-cuerpos";
 
-export { GUIAS_EXTRA };
+export { GUIAS_EXTRA, GUIAS_CUERPOS };
 
-export const TODAS_LAS_GUIAS: GuiaSeo[] = [...GUIAS, ...GUIAS_EXTRA];
+export const TODAS_LAS_GUIAS: GuiaSeo[] = [...GUIAS, ...GUIAS_EXTRA, ...GUIAS_CUERPOS];
 
 export function guiaPorSlug(slug: string): GuiaSeo | undefined {
   return TODAS_LAS_GUIAS.find((g) => g.slug === slug);
