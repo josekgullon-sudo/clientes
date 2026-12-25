@@ -24,6 +24,8 @@ describe("títulos y descripciones SEO", () => {
   it("deja títulos de ley y tema únicos y cortos", () => {
     const ley = tituloSeo(tituloLey("Ley 39/2015", true));
     const otra = tituloSeo(tituloLey("LGT", false));
+    const organica = tituloSeo(tituloLey("LO 2/1986", false));
+    expect(organica).toContain("Ley Orgánica 2/1986");
     const tema = tituloSeo(tituloTema(14, "Policía Nacional", "La Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana"));
     expect(ley).toContain("Ley 39/2015");
     expect(otra).toContain("LGT");

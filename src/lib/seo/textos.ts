@@ -5,8 +5,17 @@ export function deNorma(nombre: string): string {
   return /^(Real Decreto|Tratado|TREBEP|TUE|TFUE|RD)\b/.test(nombre) ? `del ${nombre}` : `de la ${nombre}`;
 }
 
+export function nombreBusquedaLey(nombreCorto: string): string {
+  if (nombreCorto.startsWith("LO ")) return `Ley Orgánica ${nombreCorto.slice(3)}`;
+  return nombreCorto;
+}
+
 export function h1Ley(nombreCorto: string): string {
-  return `Test ${nombreCorto} gratis (Auxiliar Administrativo)`;
+  const nombre = nombreBusquedaLey(nombreCorto);
+  if (nombre === "TREBEP" || nombre === "Código Penal" || /^(Real Decreto|Tratado|TUE|TFUE|RD)\b/.test(nombre)) {
+    return `Test del ${nombre} gratis`;
+  }
+  return `Test de la ${nombre} gratis`;
 }
 
 function fechaLarga(iso: string): string {

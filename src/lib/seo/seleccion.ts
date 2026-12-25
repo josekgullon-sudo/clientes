@@ -77,7 +77,12 @@ export function elegirSemana<T>(items: readonly T[], clave: string, fecha: Date,
 }
 
 /** `ambito`: «aux» son las páginas del Auxiliar (reto, portada); «otra», las de las demás oposiciones. */
-export type RutaPublica = { slug: string; tipo: "ley" | "tema"; numero?: number; ambito?: "aux" | "otra" };
+export type RutaPublica = {
+  slug: string;
+  tipo: "ley" | "tema" | "materia";
+  numero?: number;
+  ambito?: "aux" | "otra";
+};
 
 export function construirRutas(input: {
   leyes: { slug: string }[];

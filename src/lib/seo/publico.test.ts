@@ -4,7 +4,8 @@ vi.mock("server-only", () => ({}));
 
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
-import { paginaPublica, rutasPublicas, slugPublicoTema } from "./banco";
+import { indiceMaterias, paginaPublica, rutasPublicas, slugPublicoTema } from "./banco";
+import { MATERIAS, MINIMO_MATERIA } from "./materias";
 import { GUIAS, INDICE_GUIAS } from "./guias";
 import { LANDINGS } from "./landings";
 import {
@@ -26,6 +27,12 @@ describe("sitemap y robots", () => {
     expect(urls.length).toBeGreaterThan(40);
     expect(urls.some((u) => DOBLE_BARRA.test(u))).toBe(false);
     expect(urls).toContain(urlAbsoluta("/reto"));
+    expect(urls).toContain(urlAbsoluta("/test/psicotecnicos"));
+    expect(urls).toContain(urlAbsoluta("/test/windows-11"));
+    expect(urls).toContain(urlAbsoluta("/test/ofimatica"));
+    expect(urls).toContain(urlAbsoluta("/test/lo-2-1986"));
+    expect(urls).toContain(urlAbsoluta("/test/lo-10-1995"));
+    expect(urls).toContain(urlAbsoluta("/test/trebep"));
     expect(urls).toContain(urlAbsoluta("/legal/privacidad"));
     expect(urls).toContain(urlAbsoluta("/guias"));
     for (const ruta of Object.values(LANDING_OPOSICION)) expect(urls).toContain(urlAbsoluta(ruta));
@@ -122,5 +129,40 @@ describe("landings y guías SEO", () => {
     expect(primero?.siguiente?.href).toBe(`/test/${temas[1].slug}`);
     expect(segundo?.anterior?.href).toBe(`/test/${temas[0].slug}`);
     expect(ultimo?.siguiente).toBeNull();
+  });
+});
+
+describe("micronichos de psicotécnicos, leyes y ofimática", () => {
+  it("publica solo materias con banco validado suficiente y recuento real", () => {
+    const indice = indiceMaterias();
+    expect(indice.length).toBeGreaterThanOrEqual(8);
+    for (const m of indice) {
+      expect(m.total).toBeGreaterThanOrEqual(MINIMO_MATERIA);
+      const pagina = paginaPublica(m.slug);
+      expect(pagina?.tipo).toBe("materia");
+      expect(pagina?.totalBanco).toBe(m.total);
+      expect(pagina?.preguntas.length).toBeGreaterThan(0);
+      expect(pagina?.preguntas.length).toBeLessThanOrEqual(10);
+    }
+    for (const materia of MATERIAS) {
+      const pagina = paginaPublica(materia.slug);
+      if (!pagina) continue;
+      expect(rutasPublicas().some((r) => r.slug === materia.slug && r.tipo === "materia")).toBe(true);
+    }
+  });
+
+  it("expone psicotécnicos, Código Penal, TREBEP y Windows 11 con H1 de búsqueda", () => {
+    const psico = paginaPublica("psicotecnicos");
+    expect(psico?.totalBanco).toBeGreaterThanOrEqual(200);
+    expect(psico?.h1).toMatch(/psicotécnicos/i);
+    expect(paginaPublica("lo-10-1995")?.h1).toBe("Test del Código Penal gratis");
+    expect(paginaPublica("lo-2-1986")?.h1).toBe("Test de la Ley Orgánica 2/1986 gratis");
+    expect(paginaPublica("trebep")?.h1).toBe("Test del TREBEP gratis");
+    expect(paginaPublica("windows-11")?.totalBanco).toBeGreaterThanOrEqual(MINIMO_MATERIA);
+    expect(paginaPublica("excel")?.totalBanco).toBeGreaterThanOrEqual(MINIMO_MATERIA);
+    expect(paginaPublica("word")?.totalBanco).toBeGreaterThanOrEqual(MINIMO_MATERIA);
+    expect(paginaPublica("ortografia")?.totalBanco).toBeGreaterThanOrEqual(MINIMO_MATERIA);
+    expect(paginaPublica("lo-2-1986")?.dondeSePregunta).toContain("Policía Nacional");
+    expect(paginaPublica("constitucion")?.dondeSePregunta.length).toBeGreaterThan(1);
   });
 });

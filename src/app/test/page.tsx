@@ -3,8 +3,11 @@ import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
+  Brain,
   Building2,
   Eye,
+  FileSpreadsheet,
+  FileText,
   Flag,
   Gavel,
   HeartHandshake,
@@ -12,6 +15,7 @@ import {
   Monitor,
   Scale,
   Shield,
+  SpellCheck,
   Users,
   type LucideIcon,
 } from "lucide-react";
@@ -19,7 +23,8 @@ import { EnlaceBoton } from "@/components/boton";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { AbrirAncla } from "@/components/seo/abrir-ancla";
-import { indiceOtrasOposiciones, paginaPublica, rutasPublicas } from "@/lib/seo/banco";
+import { indiceMaterias, indiceOtrasOposiciones, paginaPublica, rutasPublicas } from "@/lib/seo/banco";
+import { LEYES_DESTACADAS } from "@/lib/seo/materias";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
 import { ENLACES_OPOSICIONES, landingDeOposicion, urlAbsoluta } from "@/lib/sitio";
 import { tituloCorto } from "@/lib/tema";
@@ -43,6 +48,22 @@ const ICONOS: Record<string, LucideIcon> = {
   tue: Flag,
   tfue: Flag,
   "ley-50-1981": Gavel,
+  "lo-2-1986": Shield,
+  "lo-10-1995": Gavel,
+};
+
+const ICONO_MATERIA: Record<string, LucideIcon> = {
+  psicotecnicos: Brain,
+  "psicotecnicos-numericos": Brain,
+  "psicotecnicos-verbales": BookOpen,
+  "psicotecnicos-logicos": Brain,
+  "psicotecnicos-administrativos": BookOpen,
+  "psicotecnicos-policia-nacional": Shield,
+  ofimatica: Monitor,
+  "windows-11": Monitor,
+  excel: FileSpreadsheet,
+  word: FileText,
+  ortografia: SpellCheck,
 };
 
 export const metadata: Metadata = metadatosPublicos({
@@ -54,10 +75,14 @@ export const metadata: Metadata = metadatosPublicos({
 
 export default function IndiceTest() {
   const otras = indiceOtrasOposiciones();
+  const materias = indiceMaterias();
+  const psico = materias.filter((m) => m.grupo === "psico" && (m.slug === "psicotecnicos" || m.slug.startsWith("psicotecnicos-")));
+  const ofimatica = materias.filter((m) => m.grupo === "ofimatica" || m.grupo === "lengua");
   const leyes = rutasPublicas()
     .filter((r) => r.tipo === "ley" && r.ambito === "aux")
     .map((r) => paginaPublica(r.slug))
     .filter((p) => p && p.totalBanco > 0 && p.ley);
+  const destacadas = LEYES_DESTACADAS.map((slug) => paginaPublica(slug)).filter((p) => p && p.totalBanco > 0 && p.ley);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -115,7 +140,93 @@ export default function IndiceTest() {
           </ul>
         </section>
 
-        <ul className="mt-8 flex flex-col gap-3">
+        <section aria-labelledby="psicotecnicos" className="mt-10">
+          <h2 id="psicotecnicos" className="font-display text-2xl font-extrabold">
+            Psicotécnicos
+          </h2>
+          <p className="mt-2 text-pizarra">Series, cálculo, verbal y lógica, con la solución explicada.</p>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {psico.map((m) => {
+              const Icono = ICONO_MATERIA[m.slug] ?? Brain;
+              return (
+                <li key={m.slug}>
+                  <Link
+                    href={`/test/${m.slug}`}
+                    className="flex min-h-16 items-center gap-3 rounded-2xl border-2 border-filete bg-superficie px-4 py-3 transition hover:border-pino/50"
+                  >
+                    <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-cielo-suave text-cielo-texto">
+                      <Icono aria-hidden size={20} />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-bold">{m.titulo}</span>
+                      <span className="cifras text-sm text-pizarra">{m.total} preguntas validadas</span>
+                    </span>
+                    <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+
+        <section aria-labelledby="leyes-destacadas" className="mt-10">
+          <h2 id="leyes-destacadas" className="font-display text-2xl font-extrabold">
+            Leyes más preguntadas
+          </h2>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {destacadas.map((p) => {
+              const Icono = ICONOS[p!.slug] ?? BookOpen;
+              return (
+                <li key={p!.slug}>
+                  <Link
+                    href={`/test/${p!.slug}`}
+                    className="flex min-h-16 items-center gap-3 rounded-2xl border-2 border-filete bg-superficie px-4 py-3 transition hover:border-pino/50"
+                  >
+                    <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-oro-suave text-oro-texto">
+                      <Icono aria-hidden size={20} />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-bold">{p!.ley!.nombreCorto === "LO 2/1986" ? "Ley Orgánica 2/1986" : p!.ley!.nombreCorto}</span>
+                      <span className="cifras text-sm text-pizarra">{p!.totalBanco} preguntas en el banco</span>
+                    </span>
+                    <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+
+        <section aria-labelledby="ofimatica" className="mt-10">
+          <h2 id="ofimatica" className="font-display text-2xl font-extrabold">
+            Ofimática y ortografía
+          </h2>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {ofimatica.map((m) => {
+              const Icono = ICONO_MATERIA[m.slug] ?? Monitor;
+              return (
+                <li key={m.slug}>
+                  <Link
+                    href={`/test/${m.slug}`}
+                    className="flex min-h-16 items-center gap-3 rounded-2xl border-2 border-filete bg-superficie px-4 py-3 transition hover:border-pino/50"
+                  >
+                    <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-naranja-suave text-naranja-texto">
+                      <Icono aria-hidden size={20} />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-bold">{m.titulo}</span>
+                      <span className="cifras text-sm text-pizarra">{m.total} preguntas validadas</span>
+                    </span>
+                    <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+
+        <h2 className="mt-12 font-display text-2xl font-extrabold">Leyes del Auxiliar</h2>
+        <ul className="mt-4 flex flex-col gap-3">
           {leyes.map((p) => {
             const Icono = ICONOS[p!.slug] ?? BookOpen;
             return (

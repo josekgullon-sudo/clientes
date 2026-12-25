@@ -1,0 +1,259 @@
+import Link from "next/link";
+import { ArrowRight, BookOpen, Brain, ChevronRight, ListChecks, Monitor, SpellCheck } from "lucide-react";
+import { EnlaceBoton } from "@/components/boton";
+import { Cabecera } from "@/components/cabecera";
+import { Faq } from "@/components/faq";
+import { Pie } from "@/components/pie";
+import { TestConIntro } from "@/components/test/test-con-intro";
+import { NavVecinos } from "@/components/seo/nav-vecinos";
+import type { PaginaPublica } from "@/lib/seo/banco";
+import { materiaPorSlug } from "@/lib/seo/materias";
+import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
+import { LETRAS } from "@/lib/test/tipos";
+
+const ICONO = {
+  psico: Brain,
+  ofimatica: Monitor,
+  lengua: SpellCheck,
+} as const;
+
+export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
+  const materia = materiaPorSlug(pagina.slug);
+  if (!materia) return null;
+  const Icono = ICONO[materia.grupo];
+  const faq = materia.faq.map((f) =>
+    f.q === "¿Cuántas preguntas de psicotécnicos hay?"
+      ? {
+          ...f,
+          a: `En el banco hay ${pagina.totalBanco} preguntas validadas. Esta página enseña ${pagina.preguntas.length}, que cambian cada semana. Con una cuenta sigues con el resto.`,
+        }
+      : f,
+  );
+
+  const jsonLd = [
+    pagina.preguntas.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "Quiz",
+          name: pagina.h1,
+          educationalLevel: "Oposiciones",
+          url: urlAbsoluta(`/test/${pagina.slug}`),
+          about: materia.h1,
+          hasPart: pagina.preguntas.map((p) => ({
+            "@type": "Question",
+            name: p.enunciado,
+            eduQuestionType: "Multiple choice",
+            acceptedAnswer: { "@type": "Answer", text: p.opciones[p.correcta] },
+          })),
+        }
+      : null,
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faq.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },
+        { "@type": "ListItem", position: 2, name: "Test", item: urlAbsoluta("/test") },
+        { "@type": "ListItem", position: 3, name: pagina.titulo, item: urlAbsoluta(`/test/${pagina.slug}`) },
+      ],
+    },
+  ].filter(Boolean);
+
+  const cuerpo = (
+    <>
+      <Cabecera />
+      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
+        <nav aria-label="Migas" className="flex flex-wrap items-center gap-1.5 text-sm text-pizarra">
+          <Link href="/" className="hover:text-pino hover:underline">
+            Inicio
+          </Link>
+          <ChevronRight aria-hidden size={14} />
+          <Link href="/test" className="hover:text-pino hover:underline">
+            Test
+          </Link>
+          <ChevronRight aria-hidden size={14} />
+          <span>{pagina.titulo}</span>
+        </nav>
+
+        <p className="antetitulo mt-8">{materia.antetitulo}</p>
+        <h1 className="mt-3 font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
+          {pagina.h1}
+        </h1>
+        <p className="mt-4 text-lg leading-relaxed text-pizarra">{materia.resumen}</p>
+
+        <ul className="mt-6 grid grid-cols-3 gap-2">
+          {[
+            { icono: ListChecks, texto: `${pagina.preguntas.length} preguntas` },
+            { icono: Icono, texto: `${pagina.totalBanco} en el banco` },
+            { icono: BookOpen, texto: "Sin registro" },
+          ].map(({ icono: Ico, texto }) => (
+            <li
+              key={texto}
+              className="flex flex-col items-center gap-2 rounded-2xl border-2 border-filete bg-superficie px-2 py-3 text-center text-xs font-bold"
+            >
+              <Ico aria-hidden size={18} className="text-pino" />
+              {texto}
+            </li>
+          ))}
+        </ul>
+
+        {pagina.variantes.length > 0 && (
+          <section aria-labelledby="tipos" className="mt-10">
+            <h2 id="tipos" className="font-display text-2xl font-extrabold">
+              Elige el tipo de ejercicio
+            </h2>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {pagina.variantes.map((v) => (
+                <li key={v.slug}>
+                  <Link
+                    href={`/test/${v.slug}`}
+                    className="tarjeta flex min-h-16 items-center gap-3 px-4 py-3 transition hover:border-pino/50"
+                  >
+                    <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-pino-suave text-pino">
+                      <Icono aria-hidden size={20} />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-bold">{v.nombre}</span>
+                      <span className="cifras text-sm text-pizarra">{v.total} preguntas validadas</span>
+                    </span>
+                    <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {pagina.practica.length > 0 && (
+          <section aria-labelledby="cae" className="mt-10">
+            <h2 id="cae" className="text-lg font-bold">
+              Qué vas a practicar
+            </h2>
+            <ul className="mt-3 grid gap-2">
+              {pagina.practica.map((t) => (
+                <li key={t} className="flex items-start gap-2 rounded-2xl border-2 border-filete bg-superficie px-4 py-3 font-semibold">
+                  <span className="mt-1 size-2 shrink-0 rounded-full bg-pino" aria-hidden />
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {pagina.preguntas.length > 0 && (
+          <section aria-labelledby="muestra" className="mt-12">
+            <h2 id="muestra" className="font-display text-2xl font-extrabold">
+              Prueba {pagina.preguntas.length} preguntas
+            </h2>
+            <p className="mt-2 text-pizarra">Abre cada una para ver la respuesta y la explicación.</p>
+            <ol className="mt-4 flex flex-col gap-3">
+              {pagina.preguntas.map((p, i) => (
+                <li key={p.id}>
+                  <details className="group rounded-2xl border-2 border-filete bg-superficie open:bg-papel">
+                    <summary className="flex cursor-pointer list-none items-start gap-3 px-4 py-4 [&::-webkit-details-marker]:hidden">
+                      <span className="cifras grid size-8 shrink-0 place-items-center rounded-full bg-pino-suave text-sm font-extrabold text-pino">
+                        {i + 1}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block leading-snug font-semibold">{p.enunciado}</span>
+                        <span className="mt-1 block text-sm font-semibold text-pizarra">{p.articulo}</span>
+                      </span>
+                    </summary>
+                    <div className="border-t border-filete px-4 py-4">
+                      <p className="text-sm font-bold text-pizarra">La correcta es la {LETRAS[p.correcta]}.</p>
+                      <ul className="mt-3 flex flex-col gap-2">
+                        {p.opciones.map((opcion, indice) => (
+                          <li
+                            key={opcion}
+                            className={`rounded-xl border px-3 py-2 text-sm leading-snug ${
+                              indice === p.correcta ? "border-pino bg-pino-suave font-semibold" : "border-filete"
+                            }`}
+                          >
+                            <span className="cifras mr-2 font-extrabold text-pizarra">{LETRAS[indice]}</span>
+                            {opcion}
+                          </li>
+                        ))}
+                      </ul>
+                      <p className="mt-4 font-serif text-[1.0625rem] leading-relaxed">{p.explicacion}</p>
+                    </div>
+                  </details>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+
+        <section aria-labelledby="seguir" className="mt-12 rounded-[1.75rem] bg-pino-suave px-5 py-6">
+          <h2 id="seguir" className="font-display text-2xl font-extrabold">
+            Sigue con el test completo
+          </h2>
+          <p className="mt-2 text-tinta">
+            Estas preguntas son una muestra. Con una cuenta gratis guardamos tus fallos y abres el resto del banco.
+          </p>
+          <div className="mt-5 flex flex-col gap-3">
+            <EnlaceBoton href="/entrar?registro=1">Crear cuenta gratis</EnlaceBoton>
+            <EnlaceBoton href="/test" variante="secundario">
+              Ver más test
+            </EnlaceBoton>
+          </div>
+        </section>
+
+        {pagina.dondeSePregunta.length > 0 && (
+          <section aria-labelledby="oposiciones-materia" className="mt-12">
+            <h2 id="oposiciones-materia" className="text-lg font-bold">
+              Oposiciones donde entra
+            </h2>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {pagina.dondeSePregunta.map((nombre) => {
+                const slug = SLUG_POR_CORTO[nombre];
+                if (!slug) return null;
+                return (
+                  <li key={nombre}>
+                    <Link
+                      href={LANDING_OPOSICION[slug]}
+                      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border-2 border-filete bg-superficie px-4 font-semibold transition hover:border-pino/50 hover:text-pino"
+                    >
+                      {nombre} <ArrowRight aria-hidden size={15} />
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
+
+        <section aria-labelledby="faq" className="mt-12">
+          <h2 id="faq" className="text-lg font-bold">
+            Preguntas frecuentes
+          </h2>
+          <div className="mt-3">
+            <Faq items={faq} />
+          </div>
+        </section>
+
+        <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
+      </main>
+      <Pie />
+    </>
+  );
+
+  if (pagina.preguntas.length === 0) return cuerpo;
+
+  return (
+    <TestConIntro preguntas={pagina.preguntas} salirA={`/test/${pagina.slug}`} origen={pagina.slug} siguiente={pagina.siguiente}>
+      {cuerpo}
+    </TestConIntro>
+  );
+}

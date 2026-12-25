@@ -21,8 +21,9 @@ import { PreguntaPortada } from "@/components/inicio/pregunta-portada";
 import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
-import { detalleOposicion, temasDePrograma } from "@/lib/seo/banco";
+import { detalleOposicion, paginaPublica, temasDePrograma } from "@/lib/seo/banco";
 import type { LandingOposicion as ConfigLanding } from "@/lib/seo/landings";
+import { ENLACES_LANDING } from "@/lib/seo/materias";
 import { tituloCorto } from "@/lib/tema";
 import { SITIO, datosOposicion, urlAbsoluta } from "@/lib/sitio";
 
@@ -54,6 +55,13 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
   }));
   const registro = `/entrar?registro=1&siguiente=${encodeURIComponent(`/app/onboarding?oposicion=${config.oposicion}`)}`;
   const ctaTest = primero ? `/test/${primero.slug}` : registro;
+  const micronichos = (ENLACES_LANDING[config.oposicion] ?? [])
+    .map((e) => {
+      const slug = e.href.replace("/test/", "");
+      const pagina = paginaPublica(slug);
+      return pagina && pagina.totalBanco > 0 ? { ...e, total: pagina.totalBanco } : null;
+    })
+    .filter((e): e is { href: string; texto: string; total: number } => !!e);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -186,6 +194,32 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
           </div>
         </section>
 
+        {micronichos.length > 0 && (
+          <section aria-labelledby="micronichos" className="bloque">
+            <div className="mx-auto max-w-6xl px-4">
+              <h2 id="micronichos" className="font-display text-3xl leading-tight font-extrabold md:text-4xl">
+                Practica lo que más se pregunta
+              </h2>
+              <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                {micronichos.map((e) => (
+                  <li key={e.href}>
+                    <Link
+                      href={e.href}
+                      className="tarjeta flex min-h-16 items-center gap-3 px-4 py-3 transition hover:border-pino/50"
+                    >
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-bold">{e.texto}</span>
+                        <span className="cifras text-sm text-pizarra">{e.total} preguntas validadas</span>
+                      </span>
+                      <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
         <section aria-labelledby="temario" className="bloque border-y border-filete bg-superficie">
           <div className="mx-auto max-w-6xl px-4">
             <p className="antetitulo">Temario {op.corto}</p>
@@ -211,7 +245,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                         </h3>
                         <p className="cifras text-sm font-semibold text-pizarra">
                           {psico
-                            ? "Entrenamiento dentro de la app"
+                            ? "Test público de psicotécnicos"
                             : hechos === b.temas.length
                               ? `${b.temas.length} temas con test`
                               : `${hechos} de ${b.temas.length} temas con test`}
@@ -236,7 +270,13 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                               <span className="min-w-0 flex-1 leading-snug" title={t.titulo}>
                                 {tituloCorto(t.titulo)}
                               </span>
-                              <span className="shrink-0 rounded-full bg-papel-hundido px-2 py-0.5 text-xs font-bold">{psico ? "En la app" : "Pronto"}</span>
+                              {psico ? (
+                                <Link href="/test/psicotecnicos" className="shrink-0 rounded-full bg-pino-suave px-2 py-0.5 text-xs font-bold text-pino">
+                                  Test gratis
+                                </Link>
+                              ) : (
+                                <span className="shrink-0 rounded-full bg-papel-hundido px-2 py-0.5 text-xs font-bold">Pronto</span>
+                              )}
                             </div>
                           )}
                         </li>

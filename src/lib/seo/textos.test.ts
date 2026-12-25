@@ -37,7 +37,10 @@ const corto = {
 
 describe("introducción de las páginas por ley", () => {
   it("usa el H1 pedido y el artículo correcto", () => {
-    expect(h1Ley("Ley 39/2015")).toBe("Test Ley 39/2015 gratis (Auxiliar Administrativo)");
+    expect(h1Ley("Ley 39/2015")).toBe("Test de la Ley 39/2015 gratis");
+    expect(h1Ley("LO 2/1986")).toBe("Test de la Ley Orgánica 2/1986 gratis");
+    expect(h1Ley("TREBEP")).toBe("Test del TREBEP gratis");
+    expect(h1Ley("Código Penal")).toBe("Test del Código Penal gratis");
     expect(deNorma("Ley 39/2015")).toBe("de la Ley 39/2015");
     expect(deNorma("TREBEP")).toBe("del TREBEP");
     expect(deNorma("Real Decreto 208/1996, de 9 de febrero")).toBe("del Real Decreto 208/1996, de 9 de febrero");

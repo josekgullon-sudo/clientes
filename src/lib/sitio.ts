@@ -54,6 +54,7 @@ export const ENLACES_OPOSICIONES = [
 
 /** Nombre corto de las páginas públicas → slug interno de la oposición. */
 export const SLUG_POR_CORTO: Record<string, SlugLanding> = {
+  "Auxiliar Administrativo": "aux-age",
   Administrativo: "admin-age",
   "Agente de Hacienda": "agente-aeat",
   "Tramitación Procesal": "tramitacion-procesal",

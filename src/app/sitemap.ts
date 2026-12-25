@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...paginas.map((p) => ({
       url: urlAbsoluta(`/test/${p.slug}`),
       changeFrequency: "weekly" as const,
-      priority: p.tipo === "ley" ? 0.8 : 0.7,
+      priority: p.tipo === "ley" || p.tipo === "materia" ? 0.8 : 0.7,
     })),
     ...["aviso-legal", "privacidad", "cookies", "condiciones"].map((p) => ({
       url: urlAbsoluta(`/legal/${p}`),

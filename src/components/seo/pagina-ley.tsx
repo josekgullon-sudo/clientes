@@ -158,6 +158,26 @@ export function PaginaLey({
           ))}
         </div>
 
+        {pagina.articulos.length > 0 && (
+          <section aria-labelledby="cae" className="mt-10">
+            <h2 id="cae" className="text-lg font-bold">
+              Qué cae en el examen
+            </h2>
+            <p className="mt-2 text-pizarra">Artículos que más se preguntan ahora en el banco validado.</p>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {pagina.articulos.map((a) => (
+                <li
+                  key={a.articulo}
+                  className="cifras inline-flex min-h-11 items-center rounded-full border-2 border-filete bg-superficie px-4 text-sm font-bold"
+                >
+                  Art. {a.articulo}
+                  <span className="ml-2 font-semibold text-pizarra">{a.veces}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {pagina.preguntas.length > 0 && (
           <section aria-labelledby="muestra" className="mt-12">
             <h2 id="muestra" className="font-display text-2xl font-extrabold">
@@ -172,7 +192,7 @@ export function PaginaLey({
           <h2 id="seguir" className="font-display text-2xl font-extrabold">
             Sigue con el test completo
           </h2>
-          <p className="mt-2 text-pizarra">
+          <p className="mt-2 text-tinta">
             Estas preguntas son una muestra. Con una cuenta gratis guardamos tus fallos y abres el resto del banco, diez
             al día.
           </p>
@@ -222,20 +242,20 @@ export function PaginaLey({
           </section>
         )}
 
-        {pagina.oposiciones.length > 1 && (
+        {pagina.dondeSePregunta.length > 0 && (
           <section aria-labelledby="oposiciones-norma" className="mt-12">
             <h2 id="oposiciones-norma" className="text-lg font-bold">
               Oposiciones donde entra
             </h2>
             <ul className="mt-3 flex flex-wrap gap-2">
-              {pagina.oposiciones.map((nombre) => {
+              {pagina.dondeSePregunta.map((nombre) => {
                 const slug = SLUG_POR_CORTO[nombre];
                 if (!slug) return null;
                 return (
                   <li key={nombre}>
                     <Link
                       href={LANDING_OPOSICION[slug]}
-                      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-filete bg-superficie px-4 font-semibold transition hover:border-pino/50 hover:text-pino"
+                      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border-2 border-filete bg-superficie px-4 font-semibold transition hover:border-pino/50 hover:text-pino"
                     >
                       {nombre} <ArrowRight aria-hidden size={15} />
                     </Link>

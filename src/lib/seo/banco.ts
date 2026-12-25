@@ -5,6 +5,7 @@ import { esquemaArchivo, esquemaLey, esquemaOposicion, type Pregunta } from "@/l
 import type { PreguntaTest } from "@/lib/test/tipos";
 import { elegirSemana, slugTema, type RutaPublica } from "./seleccion";
 import { descripcionLey, descripcionTema } from "./metadatos";
+import { MATERIAS, MINIMO_MATERIA, materiaPorSlug, type MateriaPublica } from "./materias";
 import { h1Ley } from "./textos";
 import { tituloCorto } from "@/lib/tema";
 
@@ -31,7 +32,7 @@ export type OposicionPublica = {
 
 export type PaginaPublica = {
   slug: string;
-  tipo: "ley" | "tema" | "demo";
+  tipo: "ley" | "tema" | "demo" | "materia";
   titulo: string;
   h1: string;
   descripcion: string;
@@ -49,16 +50,25 @@ export type PaginaPublica = {
   oposicion: OposicionPublica | null;
   /** Páginas de una norma que no es del Auxiliar: oposiciones donde se pregunta. */
   oposiciones: string[];
+  /** Oposiciones donde entra esta página, para el enlazado interno. */
+  dondeSePregunta: string[];
+  /** Subpáginas de un hub (psicotécnicos, ofimática). */
+  variantes: { slug: string; nombre: string; total: number }[];
+  /** Bloques reales que cubre una materia, sacados del banco. */
+  practica: string[];
 };
 
 type Fila = Pregunta & { leyInfo: LeyInfo | null; temaInfo: TemaInfo | null };
 
 const CORTO: Record<string, string> = {
+  "aux-age": "Auxiliar Administrativo",
   "admin-age": "Administrativo",
   "agente-aeat": "Agente de Hacienda",
   "tramitacion-procesal": "Tramitación Procesal",
   "policia-nacional": "Policía Nacional",
 };
+
+const ORDEN_OPOSICION = ["aux-age", "admin-age", "agente-aeat", "tramitacion-procesal", "policia-nacional"];
 
 type Datos = {
   leyes: LeyInfo[];
@@ -72,6 +82,9 @@ type Datos = {
   oposicionesOtras: OposicionPublica[];
   temasOtras: Map<string, TemaInfo[]>;
   porTemaOtras: Map<string, Fila[]>;
+  psico: Fila[];
+  materias: Map<string, Fila[]>;
+  catalogoMaterias: MateriaPublica[];
 };
 
 let cache: Datos | null = null;
@@ -100,11 +113,20 @@ function cargar() {
   const temaPorNumero = new Map(temas.map((t) => [t.numero, t]));
   const filas: Fila[] = [];
   const todas: Pregunta[] = [];
+  const psico: Fila[] = [];
   for (const archivo of readdirSync(join(raiz, "preguntas")).filter((f) => f.endsWith(".json") && f !== "publicas.json")) {
     const parsed = esquemaArchivo.safeParse(JSON.parse(readFileSync(join(raiz, "preguntas", archivo), "utf8")));
     if (!parsed.success) continue;
     for (const p of parsed.data.preguntas) {
-      if (p.estado !== "validada" || p.ley === "psicotecnico") continue;
+      if (p.estado !== "validada") continue;
+      if (p.ley === "psicotecnico") {
+        psico.push({
+          ...p,
+          leyInfo: leyPorSlug.get("psicotecnico") ?? null,
+          temaInfo: null,
+        });
+        continue;
+      }
       todas.push(p);
       const numero = p.temas["aux-age"] ?? null;
       if (numero === null) continue;
@@ -174,8 +196,52 @@ function cargar() {
     porLeyOtras.set(p.ley, lista);
   }
   const leyesOtras = leyes.filter((l) => porLeyOtras.has(l.slug));
-  cache = { leyes: leyesConBanco, temas, filas, porLey, porTema, leyesOtras, porLeyOtras, oposicionesOtras, temasOtras, porTemaOtras };
+  const bancoMaterias: Pregunta[] = [...todas, ...psico];
+  const materias = new Map<string, Fila[]>();
+  const catalogoMaterias: MateriaPublica[] = [];
+  for (const materia of MATERIAS) {
+    const delGrupo = bancoMaterias
+      .filter(materia.filtra)
+      .map((p) => ({
+        ...p,
+        leyInfo: p.ley ? (leyPorSlug.get(p.ley) ?? null) : null,
+        temaInfo: null,
+      }));
+    if (delGrupo.length < MINIMO_MATERIA) continue;
+    materias.set(materia.slug, delGrupo);
+    catalogoMaterias.push(materia);
+  }
+  cache = {
+    leyes: leyesConBanco,
+    temas,
+    filas,
+    porLey,
+    porTema,
+    leyesOtras,
+    porLeyOtras,
+    oposicionesOtras,
+    temasOtras,
+    porTemaOtras,
+    psico,
+    materias,
+    catalogoMaterias,
+  };
   return cache;
+}
+
+function oposicionesDe(filas: Fila[]): string[] {
+  return ORDEN_OPOSICION.filter((slug) => filas.some((f) => f.temas[slug] !== undefined)).map((slug) => CORTO[slug]);
+}
+
+function variantesDe(datos: Datos, materia: MateriaPublica) {
+  return materia.hijos
+    .map((slug) => {
+      const hijo = materiaPorSlug(slug);
+      const total = datos.materias.get(slug)?.length ?? 0;
+      if (!hijo || total < MINIMO_MATERIA) return null;
+      return { slug, nombre: hijo.titulo, total };
+    })
+    .filter((v): v is { slug: string; nombre: string; total: number } => !!v);
 }
 
 function aPregunta(f: Fila): PreguntaPublica {
@@ -202,13 +268,26 @@ function articulosDe(filas: Fila[]) {
 }
 
 export function rutasPublicas(): RutaPublica[] {
-  const { leyes, temas, leyesOtras, temasOtras } = cargar();
+  const { leyes, temas, leyesOtras, temasOtras, catalogoMaterias } = cargar();
   return [
     ...leyes.map((l) => ({ slug: l.slug, tipo: "ley" as const, ambito: "aux" as const })),
     ...temas.map((t) => ({ slug: t.slug, tipo: "tema" as const, numero: t.numero, ambito: "aux" as const })),
     ...leyesOtras.map((l) => ({ slug: l.slug, tipo: "ley" as const, ambito: "otra" as const })),
     ...[...temasOtras.values()].flat().map((t) => ({ slug: t.slug, tipo: "tema" as const, numero: t.numero, ambito: "otra" as const })),
+    ...catalogoMaterias.map((m) => ({ slug: m.slug, tipo: "materia" as const, ambito: "otra" as const })),
   ];
+}
+
+/** Índice de psicotécnicos, ofimática y lengua, con el recuento real del banco. */
+export function indiceMaterias() {
+  const datos = cargar();
+  return datos.catalogoMaterias.map((m) => ({
+    slug: m.slug,
+    grupo: m.grupo,
+    titulo: m.h1,
+    resumen: m.resumen,
+    total: datos.materias.get(m.slug)?.length ?? 0,
+  }));
 }
 
 /** Para el índice: oposiciones distintas del Auxiliar con sus temas y las normas que solo ellas usan. */
@@ -324,8 +403,14 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
       enPreparacion: preguntas.length === 0,
       oposicion: null,
       oposiciones: [],
+      dondeSePregunta: ["Auxiliar Administrativo"],
+      variantes: [],
+      practica: [],
     };
   }
+
+  const materia = datos.catalogoMaterias.find((m) => m.slug === slug);
+  if (materia) return paginaMateria(datos, materia, fecha);
 
   const ley = datos.leyes.find((l) => l.slug === slug);
   const tema = datos.temas.find((t) => t.slug === slug);
@@ -360,6 +445,9 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
       enPreparacion: filas.length === 0,
       oposicion: null,
       oposiciones: [],
+      dondeSePregunta: oposicionesDe(filas),
+      variantes: [],
+      practica: [],
     };
   }
 
@@ -391,6 +479,39 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
     enPreparacion: filas.length === 0,
     oposicion: null,
     oposiciones: [],
+    dondeSePregunta: ["Auxiliar Administrativo"],
+    variantes: [],
+    practica: [],
+  };
+}
+
+function paginaMateria(datos: Datos, materia: MateriaPublica, fecha: Date): PaginaPublica {
+  const filas = datos.materias.get(materia.slug) ?? [];
+  const preguntas = elegirSemana(filas, materia.slug, fecha).map(aPregunta);
+  const hermanas = datos.catalogoMaterias.filter((m) => m.grupo === materia.grupo);
+  const indice = hermanas.findIndex((m) => m.slug === materia.slug);
+  const nav = vecinos(hermanas, indice, (m) => m.h1);
+  return {
+    slug: materia.slug,
+    tipo: "materia",
+    titulo: materia.titulo,
+    h1: materia.h1,
+    descripcion: materia.descripcion,
+    ley: null,
+    tema: null,
+    preguntas,
+    totalBanco: filas.length,
+    articulos: articulosDe(filas),
+    temasRelacionados: [],
+    leyesRelacionadas: [],
+    siguiente: nav.siguiente,
+    anterior: nav.anterior,
+    enPreparacion: filas.length === 0,
+    oposicion: null,
+    oposiciones: materia.oposiciones,
+    dondeSePregunta: oposicionesDe(filas).length > 0 ? oposicionesDe(filas) : materia.oposiciones,
+    variantes: variantesDe(datos, materia),
+    practica: materia.quePracticas,
   };
 }
 
@@ -413,7 +534,7 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
       slug,
       tipo: "ley",
       titulo: `Test ${leyOtra.nombreCorto} gratis`,
-      h1: `Test ${leyOtra.nombreCorto} gratis (oposiciones)`,
+      h1: h1Ley(leyOtra.nombreCorto),
       descripcion: descripcionLey({
         nombreCorto: leyOtra.nombreCorto,
         preguntas: preguntas.length,
@@ -432,6 +553,9 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
       enPreparacion: filas.length === 0,
       oposicion: null,
       oposiciones: nombres,
+      dondeSePregunta: oposicionesDe(filas),
+      variantes: [],
+      practica: [],
     };
   }
 
@@ -465,6 +589,9 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
       enPreparacion: false,
       oposicion: o,
       oposiciones: [],
+      dondeSePregunta: [o.corto],
+      variantes: [],
+      practica: [],
     };
   }
   return null;

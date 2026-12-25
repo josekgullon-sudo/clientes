@@ -38,6 +38,9 @@ export function descripcionSeo(texto: string): string {
 }
 
 export function tituloLey(nombreCorto: string, auxiliar: boolean): string {
+  const nombre = nombreCorto.startsWith("LO ") ? `Ley Orgánica ${nombreCorto.slice(3)}` : nombreCorto;
+  const candidato = `Test ${nombre} gratis`;
+  if (candidato.length <= MAX_TITULO) return candidato;
   return auxiliar ? `Test ${nombreCorto} Auxiliar` : `Test ${nombreCorto} oposiciones`;
 }
 
@@ -73,7 +76,7 @@ export function descripcionTema(input: { numero: number; oposicion: string; titu
 }
 
 type PaginaSeo = {
-  tipo: "ley" | "tema" | "demo";
+  tipo: "ley" | "tema" | "demo" | "materia";
   slug: string;
   titulo: string;
   descripcion: string;

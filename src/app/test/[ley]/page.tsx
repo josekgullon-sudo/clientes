@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { PaginaLey } from "@/components/seo/pagina-ley";
+import { PaginaMateria } from "@/components/seo/pagina-materia";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { NavVecinos } from "@/components/seo/nav-vecinos";
 import { paginaPublica, rutasPublicas } from "@/lib/seo/banco";
@@ -37,6 +38,8 @@ export async function generateMetadata({ params }: PageProps<"/test/[ley]">): Pr
 export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
   const pagina = paginaPublica((await params).ley);
   if (!pagina || pagina.tipo === "demo") notFound();
+
+  if (pagina.tipo === "materia") return <PaginaMateria pagina={pagina} />;
 
   if (pagina.tipo === "ley") {
     const ambito = pagina.oposiciones.length > 0 ? "otra" : "aux";
