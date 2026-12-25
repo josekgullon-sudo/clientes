@@ -188,7 +188,7 @@ export default function Policia() {
         </section>
 
         {/* Cifras */}
-        <section aria-label="El examen en cifras" className="relative z-10 mx-auto -mt-10 max-w-5xl px-4">
+        <section aria-label="El examen en cifras" className="relative z-10 mx-auto -mt-10 max-w-6xl px-4">
           <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
             {[
               { n: "100", l: "preguntas en la primera prueba", i: ListChecks },
@@ -208,7 +208,7 @@ export default function Policia() {
         {/* Prueba en vivo */}
         {muestra.length > 0 && (
           <section aria-labelledby="prueba" className="px-4 pt-16">
-            <div className="mx-auto grid max-w-5xl items-center gap-8 md:grid-cols-[1fr_1.1fr]">
+            <div className="mx-auto grid max-w-6xl items-center gap-8 md:grid-cols-[1fr_1.1fr]">
               <div>
                 <p className="antetitulo">Pruébalo aquí</p>
                 <h2 id="prueba" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
@@ -230,7 +230,7 @@ export default function Policia() {
 
         {/* Por qué */}
         <section aria-labelledby="motivos" className="bloque">
-          <div className="mx-auto max-w-5xl px-4">
+          <div className="mx-auto max-w-6xl px-4">
             <p className="antetitulo">Hecho para opositar</p>
             <h2 id="motivos" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
               Para aprobar no basta con hacer test: hay que entender los fallos
@@ -251,7 +251,7 @@ export default function Policia() {
 
         {/* Temario */}
         <section aria-labelledby="temario" className="bloque border-y border-filete bg-superficie">
-          <div className="mx-auto max-w-5xl px-4">
+          <div className="mx-auto max-w-6xl px-4">
             <p className="antetitulo">Temario Policía Nacional</p>
             <h2 id="temario" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
               Test gratis por tema, con {preguntas > 0 ? `${String(preguntas).replace(/\B(?=(\d{3})+(?!\d))/g, ".")} preguntas` : "cientos de preguntas"}
@@ -311,7 +311,7 @@ export default function Policia() {
 
         {/* Cómo funciona */}
         <section aria-labelledby="como" className="bloque">
-          <div className="mx-auto max-w-5xl px-4">
+          <div className="mx-auto max-w-6xl px-4">
             <h2 id="como" className="font-display text-3xl leading-tight font-extrabold md:text-4xl">
               Así preparas Policía Nacional en tres pasos
             </h2>
@@ -333,7 +333,7 @@ export default function Policia() {
 
         {/* Planes */}
         <section id="planes" aria-labelledby="planes-titulo" className="bloque scroll-mt-16 border-t border-filete bg-superficie">
-          <div className="mx-auto max-w-5xl px-4">
+          <div className="mx-auto max-w-6xl px-4">
             <h2 id="planes-titulo" className="text-center font-display text-3xl leading-tight font-extrabold md:text-4xl">
               Empieza gratis. Pasa a Premium cuando quieras.
             </h2>
