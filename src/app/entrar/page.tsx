@@ -37,7 +37,7 @@ export default async function Entrar({ searchParams }: PageProps<"/entrar">) {
         </h1>
         {registro ? (
           <ul className="mx-auto mt-4 flex w-fit flex-col gap-2">
-            {["20 preguntas al día, con su explicación", "Tu racha y tu progreso por tema", "Los fallos de tu test, guardados"].map((t) => (
+            {["30 preguntas al día, con su explicación", "Tu racha y tu progreso por tema", "Los fallos de tu test, guardados"].map((t) => (
               <li key={t} className="flex items-center gap-2.5">
                 <span className="grid size-5 shrink-0 place-items-center rounded-full bg-pino-suave text-pino" aria-hidden="true">
                   <Check size={13} strokeWidth={3.5} />

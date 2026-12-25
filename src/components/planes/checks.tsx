@@ -18,5 +18,5 @@ export function Checks({ puntos, claro = false }: { puntos: string[]; claro?: bo
   );
 }
 
-export const PUNTOS_GRATIS = ["20 preguntas al día", "Explicación y artículo en cada una", "Repaso de tus fallos", "Niveles 1 y 2 de cada tema", "1 simulacro de prueba"];
+export const PUNTOS_GRATIS = ["30 preguntas al día", "Explicación y artículo en cada una", "Repaso de tus fallos", "Niveles 1 y 2 de cada tema", "1 simulacro de prueba"];
 export const PUNTOS_PREMIUM = ["Preguntas sin límite", "Todos los niveles y exámenes de tema", "Simulacros ilimitados", "Test a medida por temas", "Predicción de nota y estadísticas"];

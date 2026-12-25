@@ -56,7 +56,7 @@ export function PaginaLey({
     },
     {
       q: "¿Tengo que registrarme?",
-      a: "No para estas preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con veinte preguntas al día.",
+      a: "No para estas preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con treinta preguntas al día.",
     },
   ];
 

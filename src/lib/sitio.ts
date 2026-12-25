@@ -4,7 +4,7 @@ export const SITIO = {
   lema: "Test de oposiciones con cada respuesta explicada",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   descripcion:
-    "Test para preparar el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal y Policía Nacional con la explicación de cada respuesta y el artículo exacto de la ley. 20 preguntas al día gratis.",
+    "Test para preparar el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal y Policía Nacional con la explicación de cada respuesta y el artículo exacto de la ley. 30 preguntas al día gratis.",
   avisoNoOficial:
     "No somos una plataforma oficial ni estamos vinculados al INAP ni a ningún organismo público.",
 } as const;
@@ -22,7 +22,7 @@ export const eur = new Intl.NumberFormat("es-ES", { style: "currency", currency:
 export const precioMesEquivalente = PRECIOS.anual / 12;
 
 /** Preguntas de la sesión gratuita diaria (camino de temas y repaso de fallos). */
-export const CUOTA_GRATIS = 20;
+export const CUOTA_GRATIS = 30;
 
 /** Oposición por defecto (portada, páginas públicas y cuentas sin elegir). */
 export const OPOSICION = "aux-age";

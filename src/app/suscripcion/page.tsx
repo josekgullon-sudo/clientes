@@ -14,7 +14,7 @@ import { supabaseServidor } from "@/lib/supabase/servidor";
 export const metadata: Metadata = { title: "Planes", robots: { index: false } };
 
 const motivos: Record<string, { titulo: string; texto: string }> = {
-  cuota: { titulo: "Sigue estudiando hoy", texto: "Has usado tus 20 preguntas gratis. Con Premium no hay límite." },
+  cuota: { titulo: "Sigue estudiando hoy", texto: "Has usado tus 30 preguntas gratis. Con Premium no hay límite." },
   simulacro: { titulo: "Simulacros sin límite", texto: "Ya has hecho tu simulacro de prueba. Con Premium haces todos los que quieras." },
   personalizado: { titulo: "Test a medida", texto: "Elige los temas y el número de preguntas que quieras." },
   premium: { titulo: "Esto es de Premium", texto: "Niveles avanzados, simulacros y estadísticas completas." },

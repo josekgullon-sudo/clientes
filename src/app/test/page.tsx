@@ -155,7 +155,7 @@ export default function IndiceTest() {
 
         <section className="mt-12 rounded-[1.75rem] bg-pino-suave px-5 py-6">
           <h2 className="font-display text-2xl font-extrabold">¿Quieres guardar los fallos?</h2>
-          <p className="mt-2 text-pizarra">Crea una cuenta gratis. Veinte preguntas al día y el repaso de lo que fallas.</p>
+          <p className="mt-2 text-pizarra">Crea una cuenta gratis. Treinta preguntas al día y el repaso de lo que fallas.</p>
           <div className="mt-5">
             <EnlaceBoton href="/entrar?registro=1">Crear cuenta gratis</EnlaceBoton>
           </div>
