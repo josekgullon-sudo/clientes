@@ -1,0 +1,635 @@
+{
+  "descripcion": "Tema 41 Policía Nacional. Ciberdelincuencia y amenazas: botnet, DoS, ingeniería social, phishing, pharming, BEC, malware, ransomware, SQLi, XSS, zero-day, spoofing, insider threat, APT, Cyber Kill Chain. Fuentes: NIST CSRC, CISA, FBI IC3, OWASP, MITRE ATT&CK y Wikipedia (Cyber kill chain, pues la web de Lockheed Martin devolvió 403). Sin cobertura de spear phishing, cartas nigerianas, cryptojacking, skimming, CaaS ni hacktivistas (sin fuente consultada).",
+  "preguntas": [
+    {
+      "id": "pn-t41-001",
+      "ley": null,
+      "articulo": "Botnet",
+      "fuente": "https://csrc.nist.gov/glossary/term/botnet",
+      "enunciado": "Una botnet, en ciberseguridad, es:",
+      "opciones": [
+        "Un programa que cifra los archivos y pide un rescate",
+        "Un conjunto de equipos infectados que un delincuente controla de forma remota",
+        "Una página falsa que imita a un banco",
+        "Un fallo de software aún desconocido para el fabricante"
+      ],
+      "correcta": 1,
+      "explicacion": "El NIST la define como un grupo de ordenadores comprometidos que el criminal «can remotely manage», organizados como una red de bots.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-002",
+      "ley": null,
+      "articulo": "Botnet",
+      "fuente": "https://www.cisa.gov/news-events/news/understanding-denial-service-attacks",
+      "enunciado": "Las botnets se utilizan con frecuencia para:",
+      "opciones": [
+        "Firmar documentos electrónicos",
+        "Cifrar copias de seguridad legítimas",
+        "Actualizar el sistema operativo de la víctima",
+        "Lanzar ataques distribuidos de denegación de servicio (DDoS)"
+      ],
+      "correcta": 3,
+      "explicacion": "CISA explica que las botnets alimentan los ataques DDoS y que algunas se alquilan a servicios de «attack-for-hire».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-003",
+      "ley": null,
+      "articulo": "Denegación de servicio (DoS)",
+      "fuente": "https://csrc.nist.gov/glossary/term/denial_of_service",
+      "enunciado": "La denegación de servicio (DoS) consiste en:",
+      "opciones": [
+        "Impedir el acceso autorizado a recursos o retrasar operaciones críticas",
+        "Robar credenciales de acceso mediante un correo falso",
+        "Inyectar comandos SQL en un formulario web",
+        "Instalar un programa que registra las pulsaciones del teclado"
+      ],
+      "correcta": 0,
+      "explicacion": "El NIST (CNSSI 4009) define la DoS como «the prevention of authorized access to resources or the delaying of time-critical operations».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-004",
+      "ley": null,
+      "articulo": "Denegación de servicio distribuida (DDoS)",
+      "fuente": "https://www.cisa.gov/news-events/news/understanding-denial-service-attacks",
+      "enunciado": "Un ataque DDoS se diferencia de un DoS simple en que:",
+      "opciones": [
+        "Solo utiliza correo electrónico como vector",
+        "Requiere acceso físico al servidor",
+        "Varios equipos atacan a la vez a un mismo objetivo",
+        "Cifra los datos del objetivo"
+      ],
+      "correcta": 2,
+      "explicacion": "CISA indica que un DDoS es un ataque DoS en el que múltiples máquinas actúan a la vez contra un objetivo, lo que aumenta el volumen y dificulta identificar el origen.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-005",
+      "ley": null,
+      "articulo": "Ingeniería social",
+      "fuente": "https://csrc.nist.gov/glossary/term/social_engineering",
+      "enunciado": "La ingeniería social es:",
+      "opciones": [
+        "Un fallo de programación en una aplicación web",
+        "Un tipo de cortafuegos de nueva generación para empresas",
+        "El intento de engañar a alguien para que revele información útil para un ataque",
+        "Un protocolo de cifrado para el correo electrónico"
+      ],
+      "correcta": 2,
+      "explicacion": "El NIST (SP 800-82r3) la define como «an attempt to trick someone into revealing information (e.g., a password) that can be used to attack systems or networks».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-006",
+      "ley": null,
+      "articulo": "Ingeniería social",
+      "fuente": "https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks",
+      "enunciado": "El phishing es una forma de ingeniería social que:",
+      "opciones": [
+        "Usa correos o sitios web que suplantan a una organización de confianza",
+        "Cifra los archivos de la víctima y pide un rescate",
+        "Satura un servidor con tráfico procedente de muchos equipos",
+        "Aprovecha un fallo desconocido del software del fabricante"
+      ],
+      "correcta": 0,
+      "explicacion": "CISA lo describe como un tipo de ingeniería social que, mediante correo o sitios maliciosos, obtiene información personal haciéndose pasar por una organización fiable.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-007",
+      "ley": null,
+      "articulo": "Pharming",
+      "fuente": "https://csrc.nist.gov/glossary/term/pharming",
+      "enunciado": "El pharming consiste en:",
+      "opciones": [
+        "Enviar correos electrónicos con adjuntos infectados",
+        "Cifrar los archivos de la víctima para pedir un rescate",
+        "Saturar un servidor de nombres con peticiones masivas",
+        "Redirigir a los usuarios con medios técnicos hacia un sitio web falso"
+      ],
+      "correcta": 3,
+      "explicacion": "El NIST (SP 800-44) lo define como el uso de «technical means to redirect users into accessing a fake Web site»; puede lograrse comprometiendo, por ejemplo, el DNS.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-008",
+      "ley": null,
+      "articulo": "Business Email Compromise (BEC)",
+      "fuente": "https://www.ic3.gov/PSA/2019/psa190910",
+      "enunciado": "En el fraude BEC (Business Email Compromise), el delincuente:",
+      "opciones": [
+        "Satura el servidor de correo de la empresa con tráfico",
+        "Compromete una cuenta de correo legítima para ordenar transferencias no autorizadas",
+        "Cifra los buzones de correo y exige un rescate",
+        "Instala un lector de tarjetas en el cajero de la empresa"
+      ],
+      "correcta": 1,
+      "explicacion": "El FBI/IC3 lo describe como una estafa en la que se compromete una cuenta de correo legítima, mediante ingeniería social o intrusión informática, para realizar transferencias no autorizadas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-009",
+      "ley": null,
+      "articulo": "Business Email Compromise (BEC)",
+      "fuente": "https://www.ic3.gov/PSA/2019/psa190910",
+      "enunciado": "Algunas variantes del fraude BEC no buscan una transferencia, sino:",
+      "opciones": [
+        "Aumentar el ancho de banda disponible para la víctima",
+        "Bloquear el acceso al servidor web de la empresa",
+        "Instalar un navegador alternativo en los equipos",
+        "Que se entreguen datos personales de empleados o formularios fiscales"
+      ],
+      "correcta": 3,
+      "explicacion": "El IC3 señala que en algunas variantes el atacante usa la cuenta comprometida para pedir a empleados datos personales (PII) o formularios W-2.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-010",
+      "ley": null,
+      "articulo": "Malware",
+      "fuente": "https://csrc.nist.gov/glossary/term/malware",
+      "enunciado": "El NIST define el malware como:",
+      "opciones": [
+        "Un servidor que reenvía las peticiones de sus clientes a otros servidores",
+        "Un dispositivo que limita el acceso entre dos redes",
+        "Hardware, firmware o software insertado en un sistema con un propósito dañino",
+        "Un mecanismo para repartir direcciones IP a los equipos"
+      ],
+      "correcta": 2,
+      "explicacion": "El glosario del NIST: «hardware, firmware, or software that is intentionally included or inserted in a system for a harmful purpose»; incluye virus, gusanos, troyanos y spyware.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-011",
+      "ley": null,
+      "articulo": "Troyano",
+      "fuente": "https://csrc.nist.gov/glossary/term/trojan_horse",
+      "enunciado": "Un troyano es un programa que:",
+      "opciones": [
+        "Aparenta tener una función útil pero oculta una función maliciosa",
+        "Se replica solo sin necesidad de un programa anfitrión",
+        "Cifra únicamente los archivos de configuración",
+        "Solo actúa si el equipo está apagado"
+      ],
+      "correcta": 0,
+      "explicacion": "El NIST lo define como un programa que «appears to have a useful function, but also has a hidden and potentially malicious function».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-012",
+      "ley": null,
+      "articulo": "Spyware",
+      "fuente": "https://csrc.nist.gov/glossary/term/spyware",
+      "enunciado": "El spyware es software que:",
+      "opciones": [
+        "Cifra los datos de la víctima y exige un pago",
+        "Se instala de forma oculta para recopilar información sin conocimiento del usuario",
+        "Se hace pasar por un cortafuegos legítimo del sistema",
+        "Reduce el tráfico de la red local para ahorrar ancho de banda"
+      ],
+      "correcta": 1,
+      "explicacion": "El NIST (CNSSI 4009 y SP 800-53) lo define como software instalado de forma secreta en un sistema de información para recoger datos; es malware que viola la privacidad del usuario.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-013",
+      "ley": null,
+      "articulo": "Ransomware",
+      "fuente": "https://www.cisa.gov/stopransomware/ransomware-101",
+      "enunciado": "El ransomware es un malware diseñado para:",
+      "opciones": [
+        "Cifrar archivos de un equipo e inutilizarlos para exigir un pago por recuperarlos",
+        "Espiar las pulsaciones del teclado sin alterar archivos",
+        "Redirigir al usuario a una web falsa mediante el DNS",
+        "Saturar un servicio con peticiones masivas"
+      ],
+      "correcta": 0,
+      "explicacion": "CISA lo describe como malware «designed to encrypt files on a device», lo que hace inutilizables archivos y sistemas, tras lo cual el atacante pide un pago.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-014",
+      "ley": null,
+      "articulo": "Ransomware",
+      "fuente": "https://www.cisa.gov/stopransomware/ransomware-101",
+      "enunciado": "Además de cifrar archivos, algunos atacantes de ransomware presionan a la víctima:",
+      "opciones": [
+        "Reduciendo la velocidad de su conexión",
+        "Cambiando su dirección IP pública",
+        "Amenazando con vender o filtrar los datos robados si no paga",
+        "Instalando un navegador nuevo"
+      ],
+      "correcta": 2,
+      "explicacion": "CISA describe la táctica de amenazar con vender o filtrar datos o credenciales robados si no se paga el rescate, además del bloqueo de los archivos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-015",
+      "ley": null,
+      "articulo": "Inyección SQL",
+      "fuente": "https://csrc.nist.gov/glossary/term/sql_injection",
+      "enunciado": "La inyección SQL es un ataque contra sitios web que:",
+      "opciones": [
+        "Reciben tráfico masivo procedente de muchos equipos",
+        "Pasan a la base de datos entradas del usuario insuficientemente tratadas",
+        "Utilizan certificados digitales ya caducados",
+        "Almacenan las contraseñas de los usuarios sin cifrar"
+      ],
+      "correcta": 1,
+      "explicacion": "El NIST (NISTIR 7682) define la inyección SQL como ataques contra sitios web que pasan a las bases de datos entradas de usuario insuficientemente procesadas.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-016",
+      "ley": null,
+      "articulo": "Inyección SQL",
+      "fuente": "https://community.owasp.org/attacks/SQL_Injection",
+      "enunciado": "Según OWASP, en una inyección SQL el atacante:",
+      "opciones": [
+        "Intercepta el correo electrónico del administrador del sitio",
+        "Satura los puertos del servidor web con peticiones",
+        "Sustituye el servidor DNS del navegador del usuario",
+        "Inserta comandos SQL en los datos de entrada para que se ejecuten en una consulta"
+      ],
+      "correcta": 3,
+      "explicacion": "OWASP la describe como la «insertion or “injection” of a SQL query via the input data from the client to the application».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-017",
+      "ley": null,
+      "articulo": "Cross-Site Scripting (XSS)",
+      "fuente": "https://community.owasp.org/attacks/xss",
+      "enunciado": "El XSS (Cross-Site Scripting) permite al atacante:",
+      "opciones": [
+        "Cifrar la base de datos del servidor y pedir un rescate",
+        "Inyectar código malicioso en un sitio web que, por lo demás, es de confianza",
+        "Redirigir el DNS de toda una red hacia otro servidor",
+        "Interceptar las llamadas telefónicas VoIP de la víctima"
+      ],
+      "correcta": 1,
+      "explicacion": "OWASP lo define como una inyección en la que se insertan «malicious scripts» en sitios web benignos y de confianza, de forma que el navegador de la víctima los ejecuta.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-018",
+      "ley": null,
+      "articulo": "Cross-Site Scripting (XSS)",
+      "fuente": "https://community.owasp.org/attacks/xss",
+      "enunciado": "En el XSS almacenado (stored) el código malicioso:",
+      "opciones": [
+        "Solo se ejecuta al pulsar un enlace manipulado, sin guardarse",
+        "Se transmite únicamente por llamadas de voz",
+        "Se aloja en el equipo del atacante",
+        "Se guarda en el servidor y se ejecuta para cada usuario que carga ese contenido"
+      ],
+      "correcta": 3,
+      "explicacion": "OWASP distingue el XSS almacenado (persistente), guardado en el servidor, del reflejado, que depende de una petición y respuesta concretas, y del basado en DOM.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-019",
+      "ley": null,
+      "articulo": "Zero-day",
+      "fuente": "https://csrc.nist.gov/glossary/term/zero_day_attack",
+      "enunciado": "Un ataque zero-day es el que:",
+      "opciones": [
+        "Explota una vulnerabilidad de hardware, firmware o software hasta entonces desconocida",
+        "Solo se produce el primer día de cada mes natural",
+        "Se basa en suplantar al remitente de un correo electrónico",
+        "Cifra los archivos del equipo y exige un rescate"
+      ],
+      "correcta": 0,
+      "explicacion": "El NIST define el zero-day attack como «an attack that exploits a previously unknown hardware, firmware, or software vulnerability».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-020",
+      "ley": null,
+      "articulo": "Spoofing",
+      "fuente": "https://csrc.nist.gov/glossary/term/spoofing",
+      "enunciado": "Según el NIST, el spoofing es:",
+      "opciones": [
+        "Almacenar las contraseñas de los usuarios en forma cifrada",
+        "Aislar una red interna mediante un cortafuegos",
+        "Intentar acceder a un sistema haciéndose pasar por un usuario autorizado",
+        "Instalar parches de seguridad en los servidores"
+      ],
+      "correcta": 2,
+      "explicacion": "El NIST (CNSSI 4009) define el spoofing como «an attempt to gain access to a system by posing as an authorized user»; suplantar, enmascarar o imitar son formas de spoofing.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-021",
+      "ley": null,
+      "articulo": "Insider threat",
+      "fuente": "https://www.cisa.gov/topics/physical-security/insider-threat-mitigation",
+      "enunciado": "Según CISA, la amenaza interna (insider threat) es el riesgo de que alguien con confianza en la organización:",
+      "opciones": [
+        "Sea atacado por un programa de ransomware externo",
+        "Sufra un ataque de denegación de servicio distribuido",
+        "Use su acceso autorizado para causarle daño, de forma deliberada o accidental",
+        "Reciba un correo de phishing desde fuera de la organización"
+      ],
+      "correcta": 2,
+      "explicacion": "CISA la define como el riesgo de que una persona de confianza explote esa confianza para dañar a la organización; el daño puede ser deliberado o accidental.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-022",
+      "ley": null,
+      "articulo": "APT",
+      "fuente": "https://csrc.nist.gov/glossary/term/advanced_persistent_threat",
+      "enunciado": "Una amenaza persistente avanzada (APT) es un adversario que:",
+      "opciones": [
+        "Posee gran pericia y recursos y mantiene su ataque de forma repetida y prolongada",
+        "Actúa una sola vez con herramientas de uso público",
+        "Solo ataca a equipos domésticos aislados de la red",
+        "Es siempre un empleado descontento de la organización"
+      ],
+      "correcta": 0,
+      "explicacion": "El NIST la describe como un adversario con experiencia y recursos significativos que utiliza múltiples vectores y persigue sus objetivos repetidamente durante un periodo prolongado, adaptándose a las defensas.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-023",
+      "ley": null,
+      "articulo": "Grupos de amenaza (MITRE ATT&CK)",
+      "fuente": "https://attack.mitre.org/groups/",
+      "enunciado": "En MITRE ATT&CK, los grupos de amenaza son:",
+      "opciones": [
+        "Cuerpos policiales especializados en ciberdelincuencia",
+        "Empresas que fabrican cortafuegos",
+        "Equipos de respuesta a incidentes de cada país",
+        "Agrupaciones de actividad que la comunidad de seguridad rastrea bajo un nombre común"
+      ],
+      "correcta": 3,
+      "explicacion": "MITRE los describe como «activity clusters that are tracked by a common name in the security community»; distintas organizaciones pueden rastrear grupos solapados.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-024",
+      "ley": null,
+      "articulo": "Cyber Kill Chain: orden",
+      "fuente": "https://en.wikipedia.org/wiki/Cyber_kill_chain",
+      "enunciado": "La Cyber Kill Chain de Lockheed Martin consta de:",
+      "opciones": [
+        "Cuatro fases, desde la entrega hasta el cifrado",
+        "Siete fases, desde el reconocimiento hasta las acciones sobre los objetivos",
+        "Cinco fases, desde la instalación hasta la difusión",
+        "Diez fases, desde el phishing hasta la extorsión"
+      ],
+      "correcta": 1,
+      "explicacion": "El modelo tiene siete fases: reconocimiento, armamento, entrega, explotación, instalación, mando y control, y acciones sobre los objetivos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-025",
+      "ley": null,
+      "articulo": "Cyber Kill Chain: reconocimiento",
+      "fuente": "https://en.wikipedia.org/wiki/Cyber_kill_chain",
+      "enunciado": "En la Cyber Kill Chain, la primera fase, en la que el atacante elige y estudia el objetivo y busca puntos débiles, es:",
+      "opciones": [
+        "Armamento",
+        "Entrega",
+        "Instalación",
+        "Reconocimiento"
+      ],
+      "correcta": 3,
+      "explicacion": "La primera fase es el reconocimiento (reconnaissance): el atacante selecciona y estudia el objetivo y busca debilidades.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-026",
+      "ley": null,
+      "articulo": "Cyber Kill Chain: armamento",
+      "fuente": "https://en.wikipedia.org/wiki/Cyber_kill_chain",
+      "enunciado": "En la Cyber Kill Chain, la fase en que el atacante crea el malware dirigido a vulnerabilidades concretas es:",
+      "opciones": [
+        "Reconocimiento del objetivo",
+        "Explotación de la vulnerabilidad",
+        "Armamento",
+        "Mando y control remoto"
+      ],
+      "correcta": 2,
+      "explicacion": "La segunda fase, el armamento, consiste en construir el malware (un virus o gusano) para vulnerabilidades específicas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-027",
+      "ley": null,
+      "articulo": "Cyber Kill Chain: entrega",
+      "fuente": "https://en.wikipedia.org/wiki/Cyber_kill_chain",
+      "enunciado": "En la Cyber Kill Chain, hacer llegar el arma a la víctima por correo, sitio web o USB corresponde a la fase de:",
+      "opciones": [
+        "Entrega",
+        "Armamento",
+        "Instalación",
+        "Explotación"
+      ],
+      "correcta": 0,
+      "explicacion": "La tercera fase es la entrega: el atacante hace llegar el arma al objetivo por medios como el correo, una web o una unidad USB.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-028",
+      "ley": null,
+      "articulo": "Cyber Kill Chain: explotación e instalación",
+      "fuente": "https://en.wikipedia.org/wiki/Cyber_kill_chain",
+      "enunciado": "En la Cyber Kill Chain, la fase en la que el malware se ejecuta aprovechando una vulnerabilidad, justo antes de la instalación, es:",
+      "opciones": [
+        "Entrega",
+        "Explotación",
+        "Mando y control",
+        "Acciones sobre los objetivos"
+      ],
+      "correcta": 1,
+      "explicacion": "Las fases 4 y 5 son la explotación (el malware se ejecuta y aprovecha una vulnerabilidad) y la instalación (se crea un acceso oculto como una puerta trasera).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-029",
+      "ley": null,
+      "articulo": "Cyber Kill Chain: mando y control",
+      "fuente": "https://en.wikipedia.org/wiki/Cyber_kill_chain",
+      "enunciado": "La fase de la Cyber Kill Chain en que el atacante mantiene control remoto continuado sobre la red comprometida es:",
+      "opciones": [
+        "Mando y control",
+        "Instalación",
+        "Entrega",
+        "Reconocimiento"
+      ],
+      "correcta": 0,
+      "explicacion": "La sexta fase es el mando y control, en la que el atacante mantiene un control remoto continuado de la red comprometida.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    },
+    {
+      "id": "pn-t41-030",
+      "ley": null,
+      "articulo": "Cyber Kill Chain: acciones sobre los objetivos",
+      "fuente": "https://en.wikipedia.org/wiki/Cyber_kill_chain",
+      "enunciado": "En la Cyber Kill Chain, la última fase, en que se roban, destruyen o cifran datos con fines de rescate, es:",
+      "opciones": [
+        "Mando y control de la red comprometida",
+        "Explotación de la vulnerabilidad",
+        "Acciones sobre los objetivos",
+        "Armamento del malware"
+      ],
+      "correcta": 2,
+      "explicacion": "La séptima fase, acciones sobre los objetivos, es donde el atacante cumple su fin último: robar, destruir o cifrar datos para pedir un rescate.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 41
+      }
+    }
+  ]
+}

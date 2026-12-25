@@ -1,0 +1,619 @@
+{
+  "descripcion": "Tema 4 de Policía Nacional (UE, derecho derivado, instituciones, cooperación policial). Citas de TUE y TFUE (versión consolidada DOUE C 202 de 7.6.2016); resto con ley null y fuente oficial de la UE, INTERPOL y EUR-Lex.",
+  "preguntas": [
+    {
+      "id": "pn-t04-001",
+      "ley": "tue",
+      "articulo": "4.2",
+      "enunciado": "Según el TUE, ¿de quién es la responsabilidad exclusiva de la seguridad nacional?",
+      "opciones": [
+        "De la Unión Europea",
+        "Del Consejo Europeo",
+        "De la Comisión Europea junto con Europol",
+        "De cada Estado miembro"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4.2 TUE dispone que «la seguridad nacional seguirá siendo responsabilidad exclusiva de cada Estado miembro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-002",
+      "ley": "tue",
+      "articulo": "5.3",
+      "enunciado": "Según el principio de subsidiariedad, en los ámbitos que no son de su competencia exclusiva la Unión interviene solo si:",
+      "opciones": [
+        "Lo solicita el Parlamento Europeo",
+        "Lo decide el Consejo Europeo por unanimidad",
+        "Los objetivos no pueden ser alcanzados de manera suficiente por los Estados miembros",
+        "Los Estados miembros no han legislado antes sobre la materia"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 5.3 TUE exige que «los objetivos de la acción pretendida no puedan ser alcanzados de manera suficiente por los Estados miembros» y puedan alcanzarse mejor a escala de la Unión.",
+      "dificultad": 2,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-003",
+      "ley": "tue",
+      "articulo": "5.4",
+      "enunciado": "¿Qué principio impone que el contenido y la forma de la acción de la Unión no excedan de lo necesario para alcanzar los objetivos de los Tratados?",
+      "opciones": [
+        "Atribución",
+        "Proporcionalidad",
+        "Subsidiariedad",
+        "Cooperación leal"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5.4 TUE establece que «el contenido y la forma de la acción de la Unión no excederán de lo necesario para alcanzar los objetivos de los Tratados»; es el principio de proporcionalidad.",
+      "dificultad": 1,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-004",
+      "ley": "tue",
+      "articulo": "6.1",
+      "enunciado": "Según el TUE, la Carta de los Derechos Fundamentales de la Unión Europea tiene:",
+      "opciones": [
+        "Valor de simple recomendación",
+        "El mismo valor jurídico que los Tratados",
+        "Rango inferior al Derecho derivado",
+        "Valor únicamente interpretativo"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6.1 TUE reconoce los derechos de la Carta, «la cual tendrá el mismo valor jurídico que los Tratados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-005",
+      "ley": "tue",
+      "articulo": "6.2",
+      "enunciado": "El artículo 6.2 del TUE establece que la Unión:",
+      "opciones": [
+        "Se adherirá al Convenio Europeo de Derechos Humanos",
+        "Sustituirá al Convenio Europeo de Derechos Humanos",
+        "Ratificará la Declaración Universal de Derechos Humanos",
+        "Creará su propio tribunal de derechos humanos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.2 TUE dice: «La Unión se adherirá al Convenio Europeo para la Protección de los Derechos Humanos y de las Libertades Fundamentales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-006",
+      "ley": "tue",
+      "articulo": "7.2",
+      "enunciado": "¿Quién puede constatar la existencia de una violación grave y persistente de los valores de la Unión por un Estado miembro, según el artículo 7.2 TUE?",
+      "opciones": [
+        "El Tribunal de Justicia, a petición de la Comisión",
+        "El Consejo, por mayoría cualificada",
+        "El Parlamento Europeo por mayoría simple",
+        "El Consejo Europeo, por unanimidad y previa aprobación del Parlamento Europeo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 7.2 TUE atribuye esa constatación al «Consejo Europeo, por unanimidad y a propuesta de un tercio de los Estados miembros o de la Comisión y previa aprobación del Parlamento Europeo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-007",
+      "ley": "tue",
+      "articulo": "49",
+      "enunciado": "¿Cómo se pronuncia el Consejo sobre la solicitud de ingreso de un Estado europeo en la Unión?",
+      "opciones": [
+        "Por mayoría cualificada, sin intervención del Parlamento",
+        "Por mayoría simple, con aprobación del Consejo Europeo",
+        "Por unanimidad, tras consultar a la Comisión y con aprobación del Parlamento Europeo",
+        "Por unanimidad, sin consultar a la Comisión"
+      ],
+      "correcta": 2,
+      "explicacion": "Según el artículo 49 TUE, el Estado solicitante dirige su solicitud al Consejo, «que se pronunciará por unanimidad después de haber consultado a la Comisión y previa aprobación del Parlamento Europeo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-008",
+      "ley": "tue",
+      "articulo": "50.3",
+      "enunciado": "Si no hay acuerdo de retirada, los Tratados dejan de aplicarse al Estado que se retira:",
+      "opciones": [
+        "A los seis meses de la notificación",
+        "Al año de la notificación",
+        "A los dos años de la notificación al Consejo Europeo",
+        "A los tres años de la notificación"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 50.3 TUE prevé que los Tratados dejarán de aplicarse «a los dos años de la notificación a que se refiere el apartado 2», salvo prórroga unánime del Consejo Europeo.",
+      "dificultad": 3,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-009",
+      "ley": "tfue",
+      "articulo": "267",
+      "enunciado": "Un órgano jurisdiccional nacional cuyas decisiones no sean susceptibles de ulterior recurso, ante una cuestión sobre interpretación de los Tratados:",
+      "opciones": [
+        "Puede o no plantearla libremente",
+        "Está obligado a someter la cuestión al Tribunal de Justicia",
+        "Debe remitirla al Tribunal Europeo de Derechos Humanos",
+        "Debe remitirla a la Comisión Europea"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 267 TFUE señala que en ese caso el órgano jurisdiccional nacional «estará obligado a someter la cuestión al Tribunal».",
+      "dificultad": 3,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-010",
+      "ley": "tfue",
+      "articulo": "288",
+      "enunciado": "Según el TFUE, el reglamento europeo:",
+      "opciones": [
+        "Es obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro",
+        "Obliga solo en cuanto al resultado",
+        "No es vinculante para los Estados miembros",
+        "Solo obliga a los destinatarios que designe"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 288 TFUE establece que el reglamento «será obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-011",
+      "ley": "tfue",
+      "articulo": "67.2",
+      "enunciado": "Según el TFUE, en el espacio de libertad, seguridad y justicia la Unión garantiza:",
+      "opciones": [
+        "La ausencia de controles en las fronteras exteriores",
+        "Un único cuerpo policial para toda la Unión",
+        "La supresión de las políticas nacionales de asilo",
+        "La ausencia de controles de las personas en las fronteras interiores"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 67.2 TFUE señala que la Unión «garantizará la ausencia de controles de las personas en las fronteras interiores» y desarrollará una política común de asilo, inmigración y control de las fronteras exteriores.",
+      "dificultad": 1,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-012",
+      "ley": "tfue",
+      "articulo": "87.1",
+      "enunciado": "La cooperación policial de la Unión prevista en el artículo 87 TFUE implica a:",
+      "opciones": [
+        "Solo a los cuerpos de policía nacionales",
+        "Exclusivamente a Europol y a Interpol",
+        "Únicamente a las autoridades judiciales",
+        "Todas las autoridades competentes de los Estados miembros, incluidos policía y aduanas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 87.1 TFUE prevé una cooperación «en la que participen todas las autoridades competentes de los Estados miembros, incluidos los servicios de policía, los servicios de aduanas y otros servicios con funciones coercitivas especializados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-013",
+      "ley": "tfue",
+      "articulo": "88.1",
+      "enunciado": "Según el TFUE, la función de Europol es:",
+      "opciones": [
+        "Sustituir a las policías nacionales en la lucha contra el terrorismo",
+        "Dirigir las investigaciones penales de los Estados miembros",
+        "Apoyar y reforzar la actuación de las autoridades policiales de los Estados miembros y su colaboración mutua",
+        "Juzgar los delitos de delincuencia organizada transfronteriza"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 88.1 TFUE establece que su función «es apoyar y reforzar la actuación de las autoridades policiales y de los demás servicios con funciones coercitivas de los Estados miembros, así como su colaboración mutua».",
+      "dificultad": 1,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-014",
+      "ley": "tfue",
+      "articulo": "88.3",
+      "enunciado": "Según el TFUE, ¿a quién corresponde la aplicación de medidas coercitivas en una actividad operativa de Europol?",
+      "opciones": [
+        "A los agentes de Europol",
+        "Exclusivamente a las autoridades nacionales competentes",
+        "A Europol y a la Comisión conjuntamente",
+        "Al Consejo de la Unión Europea"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 88.3 TFUE dispone que «la aplicación de medidas coercitivas corresponderá exclusivamente a las autoridades nacionales competentes».",
+      "dificultad": 3,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-015",
+      "ley": "tfue",
+      "articulo": "85.1",
+      "enunciado": "Según el TFUE, la función de Eurojust es apoyar y reforzar la coordinación y cooperación entre autoridades nacionales encargadas de:",
+      "opciones": [
+        "Investigar y perseguir la delincuencia grave que afecte a dos o más Estados miembros",
+        "Controlar las fronteras exteriores de la Unión",
+        "Ejecutar las sentencias del Tribunal de Justicia",
+        "Gestionar el Sistema de Información de Schengen"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 85.1 TFUE define la función de Eurojust como «apoyar y reforzar la coordinación y la cooperación entre las autoridades nacionales encargadas de investigar y perseguir la delincuencia grave que afecte a dos o más Estados miembros».",
+      "dificultad": 3,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-016",
+      "ley": "tfue",
+      "articulo": "86.1",
+      "enunciado": "Para crear una Fiscalía Europea a partir de Eurojust, el Consejo se pronuncia:",
+      "opciones": [
+        "Por unanimidad, previa aprobación del Parlamento Europeo",
+        "Por mayoría cualificada, previa consulta al Parlamento",
+        "Por mayoría simple, a propuesta de Europol",
+        "Por unanimidad, sin intervención del Parlamento"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 86.1 TFUE establece que «el Consejo se pronunciará por unanimidad, previa aprobación del Parlamento Europeo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-017",
+      "ley": null,
+      "articulo": "Historia de la UE 1945-59",
+      "fuente": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_es",
+      "enunciado": "¿Qué ministro francés presentó el 9 de mayo de 1950 el plan para integrar las industrias del carbón y del acero?",
+      "opciones": [
+        "Jean Monnet",
+        "Konrad Adenauer",
+        "Paul-Henri Spaak",
+        "Robert Schuman"
+      ],
+      "correcta": 3,
+      "explicacion": "El 9 de mayo de 1950 el ministro francés de Asuntos Exteriores, Robert Schuman, propone integrar las industrias del carbón y del acero; esa fecha se celebra como Día de Europa.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-018",
+      "ley": null,
+      "articulo": "Historia de la UE 1945-59",
+      "fuente": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_es",
+      "enunciado": "La Comunidad Europea del Carbón y del Acero, según el Plan Schuman, fue firmada en 1951 por:",
+      "opciones": [
+        "Cuatro países: Alemania, Francia, Bélgica y Luxemburgo",
+        "Seis países, entre ellos España y Portugal",
+        "Seis países: Alemania, Francia, Italia, los Países Bajos, Bélgica y Luxemburgo",
+        "Doce países de Europa Occidental"
+      ],
+      "correcta": 2,
+      "explicacion": "El 18 de abril de 1951 seis países (Alemania, Francia, Italia, Países Bajos, Bélgica y Luxemburgo) firman el tratado de la CECA, que se crea en 1952.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-019",
+      "ley": null,
+      "articulo": "Historia de la UE 1945-59",
+      "fuente": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_es",
+      "enunciado": "Los Tratados de Roma, firmados el 25 de marzo de 1957, crearon:",
+      "opciones": [
+        "La Comunidad Europea del Carbón y del Acero y el Consejo de Europa",
+        "La Comunidad Económica Europea y la Comunidad Europea de la Energía Atómica",
+        "La Unión Europea y el euro",
+        "El Espacio Schengen y Europol"
+      ],
+      "correcta": 1,
+      "explicacion": "Los dos tratados de 1957 crean la Comunidad Económica Europea (CEE) y la Comunidad Europea de la Energía Atómica (Euratom), que nacen el 1 de enero de 1958.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-020",
+      "ley": null,
+      "articulo": "Historia de la UE 1980-89",
+      "fuente": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es",
+      "enunciado": "¿En qué año ingresó España en las Comunidades Europeas, junto con Portugal?",
+      "opciones": [
+        "1981",
+        "1986",
+        "1992",
+        "1995"
+      ],
+      "correcta": 1,
+      "explicacion": "El 1 de enero de 1986 España y Portugal entran en las Comunidades Europeas, que pasan a tener doce Estados miembros.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-021",
+      "ley": null,
+      "articulo": "Historia de la UE 1990-99",
+      "fuente": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_es",
+      "enunciado": "El Tratado de la Unión Europea (Tratado de Maastricht) se firmó en 1992 y entró en vigor en:",
+      "opciones": [
+        "1993, creando oficialmente la «Unión Europea»",
+        "1986, creando el mercado único",
+        "1999, creando el euro",
+        "2009, sustituyendo a los Tratados de Roma"
+      ],
+      "correcta": 0,
+      "explicacion": "El Tratado de Maastricht se firma el 7 de febrero de 1992 y entra en vigor el 1 de noviembre de 1993; crea oficialmente la «Unión Europea».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-022",
+      "ley": null,
+      "articulo": "Historia de la UE 1990-99",
+      "fuente": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_es",
+      "enunciado": "El Acuerdo de Schengen entró en vigor el 26 de marzo de 1995 en siete países. ¿Cuál de estos era uno de ellos?",
+      "opciones": [
+        "Italia",
+        "Irlanda",
+        "Austria",
+        "España"
+      ],
+      "correcta": 3,
+      "explicacion": "Según la web oficial de la UE, entró en vigor en Alemania, Bélgica, Francia, España, Luxemburgo, los Países Bajos y Portugal.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-023",
+      "ley": null,
+      "articulo": "Historia de la UE 2000-09",
+      "fuente": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_es",
+      "enunciado": "El Tratado de Lisboa, firmado en 2007 por los veintisiete Estados miembros, entró en vigor el:",
+      "opciones": [
+        "1 de enero de 2007",
+        "1 de noviembre de 1993",
+        "1 de diciembre de 2009",
+        "1 de mayo de 2004"
+      ],
+      "correcta": 2,
+      "explicacion": "El Tratado de Lisboa se firma el 13 de diciembre de 2007 y, tras la ratificación de todos los países, entra en vigor el 1 de diciembre de 2009.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-024",
+      "ley": null,
+      "articulo": "Capítulo 2 (Decisión Prüm)",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/LSU/?uri=CELEX:32008D0615",
+      "enunciado": "La Decisión Prüm (2008/615/JAI) regula el acceso automatizado de los Estados miembros a perfiles de ADN, datos dactiloscópicos y:",
+      "opciones": [
+        "Los historiales médicos de los detenidos",
+        "Los registros penitenciarios de cada Estado",
+        "Ciertos datos de los registros nacionales de matriculación de vehículos",
+        "Las huellas de los solicitantes de visado únicamente"
+      ],
+      "correcta": 2,
+      "explicacion": "La síntesis de EUR-Lex indica que la Decisión regula el acceso automatizado a perfiles de ADN, datos dactiloscópicos y ciertos datos de los registros nacionales de matriculación de vehículos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-025",
+      "ley": null,
+      "articulo": "Capítulo 2 (Decisión Prüm)",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/LSU/?uri=CELEX:32008D0615",
+      "enunciado": "Las consultas de perfiles de ADN y de huellas entre Estados miembros según la Decisión Prüm se realizan:",
+      "opciones": [
+        "Directamente por cualquier agente, accediendo a todo el fichero extranjero",
+        "A través de los puntos de contacto nacionales, en casos concretos y con el procedimiento de concordancia o no concordancia",
+        "Solo mediante comisión rogatoria judicial",
+        "Exclusivamente a través de Interpol"
+      ],
+      "correcta": 1,
+      "explicacion": "La síntesis de EUR-Lex señala que las consultas se hacen por los puntos de contacto nacionales, solo para casos individuales y mediante un procedimiento de concordancia/no concordancia.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-026",
+      "ley": null,
+      "articulo": "Artículo 4.5 y artículo 62 (Reglamento (UE) 2016/794)",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0794",
+      "enunciado": "¿Dónde tiene su sede Europol?",
+      "opciones": [
+        "En La Haya",
+        "En Lyon",
+        "En Bruselas",
+        "En Estrasburgo"
+      ],
+      "correcta": 0,
+      "explicacion": "El Reglamento (UE) 2016/794 establece que Europol tendrá su sede en La Haya.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-027",
+      "ley": null,
+      "articulo": "Artículo 4.5 (Reglamento (UE) 2016/794)",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0794",
+      "enunciado": "Según el Reglamento de Europol, en la realización de sus tareas Europol:",
+      "opciones": [
+        "Podrá detener a sospechosos en cualquier Estado miembro",
+        "Podrá practicar registros domiciliarios por sí misma",
+        "Ejercerá la acción penal ante los tribunales nacionales",
+        "No aplicará medidas coercitivas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4.5 del Reglamento (UE) 2016/794 establece que «Europol no aplicará medidas coercitivas en la realización de sus tareas».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-028",
+      "ley": null,
+      "articulo": "Artículo 7 (Reglamento (UE) 2016/794)",
+      "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0794",
+      "enunciado": "En cada Estado miembro, el enlace entre las autoridades nacionales competentes y Europol es:",
+      "opciones": [
+        "El juez de enlace",
+        "La oficina consular",
+        "El Comisario Europeo de Interior",
+        "La unidad nacional"
+      ],
+      "correcta": 3,
+      "explicacion": "El Reglamento (UE) 2016/794 crea en cada Estado miembro una «unidad nacional» que sirve de enlace entre las autoridades nacionales competentes y Europol.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-029",
+      "ley": null,
+      "articulo": "Acerca de INTERPOL",
+      "fuente": "https://www.interpol.int/content/download/624/file/INTERPOL%20Safer%20World%20Trifold_jan2022_EN_LR.pdf",
+      "enunciado": "¿En qué ciudad está la Secretaría General de INTERPOL?",
+      "opciones": [
+        "La Haya",
+        "Ginebra",
+        "Lyon",
+        "Viena"
+      ],
+      "correcta": 2,
+      "explicacion": "El folleto oficial de INTERPOL sitúa su Secretaría General en Lyon (Francia).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    },
+    {
+      "id": "pn-t04-030",
+      "ley": null,
+      "articulo": "Espacio Schengen",
+      "fuente": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+      "enunciado": "¿Cuál de estos países no pertenece a la UE pero forma parte del espacio Schengen?",
+      "opciones": [
+        "Reino Unido",
+        "Noruega",
+        "Turquía",
+        "Serbia"
+      ],
+      "correcta": 1,
+      "explicacion": "La Comisión Europea indica que son miembros de Schengen no pertenecientes a la UE Islandia, Noruega, Suiza y Liechtenstein.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 4
+      }
+    }
+  ]
+}

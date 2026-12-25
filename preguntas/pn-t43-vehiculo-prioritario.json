@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Nacional, tema 43: vehículo prioritario. RGC (RD 1428/2003) y Ley de Tráfico (RDLeg 6/2015), versión 2026-12-22.",
+  "preguntas": [
+    {
+      "id": "pn-t43-001",
+      "ley": "rdleg-6-2015",
+      "articulo": "27",
+      "enunciado": "Según la Ley de Tráfico, los vehículos de servicio de urgencia, cuando se hallen en servicio de tal carácter:",
+      "opciones": [
+        "Deben respetar los límites de velocidad, pero tienen preferencia de paso",
+        "Solo tienen preferencia de paso en las intersecciones reguladas por agentes",
+        "Están exentos de cumplir cualquier norma de circulación, sin condiciones",
+        "Tienen preferencia de paso y pueden circular por encima de los límites de velocidad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 27 dice que «Tienen preferencia de paso sobre los demás vehículos y otros usuarios de la vía los vehículos de servicio de urgencia» y que «Pueden circular por encima de los límites de velocidad establecidos y están exentos de cumplir otras normas o señales, en los términos que reglamentariamente se determine».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-002",
+      "ley": "rdleg-6-2015",
+      "articulo": "44.4",
+      "enunciado": "Los vehículos de servicios de urgencia y otros vehículos especiales podrán utilizar otras señales ópticas y acústicas:",
+      "opciones": [
+        "En cualquier circunstancia, a criterio del conductor",
+        "En los casos y condiciones que reglamentariamente se determinen",
+        "Solo de noche y en vías interurbanas",
+        "Únicamente con autorización de la autoridad municipal"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 44.4 establece: «Los vehículos de servicios de urgencia y otros vehículos especiales podrán utilizar otras señales ópticas y acústicas en los casos y en las condiciones que reglamentariamente se determinen».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-003",
+      "ley": "rd-1428-2003",
+      "articulo": "67.1",
+      "enunciado": "Según el Reglamento General de Circulación, tienen prioridad de paso los vehículos de servicios de urgencia:",
+      "opciones": [
+        "Solo los públicos, en cualquier circunstancia",
+        "Públicos o privados, siempre que circulen con las luces de cruce",
+        "Solo los de titularidad policial, cuando circulen en servicio",
+        "Públicos o privados, cuando se hallen en servicio de tal carácter"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 67.1 dispone: «Tendrán prioridad de paso sobre los demás vehículos y otros usuarios de la vía los vehículos de servicios de urgencia, públicos o privados, cuando se hallen en servicio de tal carácter».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-004",
+      "ley": "rd-1428-2003",
+      "articulo": "67.2",
+      "enunciado": "Los conductores de vehículos de servicios de urgencia harán uso de su régimen especial:",
+      "opciones": [
+        "Ponderado y únicamente cuando circulen en prestación de un servicio urgente",
+        "Siempre que circulen con el vehículo rotulado",
+        "Ponderado y en todo desplazamiento oficial, sea urgente o no",
+        "Sin limitación alguna, mientras avisen con las señales especiales"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 67.2 señala que harán «uso ponderado de su régimen especial únicamente cuando circulen en prestación de un servicio urgente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-005",
+      "ley": "rd-1428-2003",
+      "articulo": "67.2",
+      "enunciado": "Antes de vulnerar la prioridad de paso en una intersección o un semáforo, el conductor de un vehículo prioritario debe:",
+      "opciones": [
+        "Reducir la velocidad a 30 km/h y continuar la marcha",
+        "Detenerse siempre por completo y esperar la orden de un agente",
+        "Adoptar extremadas precauciones hasta cerciorarse de que no hay riesgo de atropello y de que los demás conductores se detienen o facilitan el paso",
+        "Conectar solo la señal acústica y continuar si no ve peatones"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 67.2 exige «adoptar extremadas precauciones, hasta cerciorarse de que no existe riesgo de atropello a peatones y de que los conductores de otros vehículos han detenido su marcha o se disponen a facilitar la suya».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-006",
+      "ley": "rd-1428-2003",
+      "articulo": "67.3",
+      "enunciado": "La instalación de aparatos emisores de luces y señales acústicas especiales en vehículos prioritarios requiere autorización de:",
+      "opciones": [
+        "La Subdelegación del Gobierno de la provincia",
+        "La Dirección General de la Policía",
+        "El ayuntamiento del municipio de residencia del titular",
+        "La Jefatura Provincial de Tráfico correspondiente"
+      ],
+      "correcta": 3,
+      "explicacion": "Según el artículo 67.3, «requerirá autorización de la Jefatura Provincial de Tráfico correspondiente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-007",
+      "ley": "rd-1428-2003",
+      "articulo": "68.1",
+      "enunciado": "Un conductor de vehículo prioritario, tras cerciorarse de que no pone en peligro a ningún usuario, puede dejar de cumplir las normas de los títulos II, III y IV, pero siempre debe cumplir:",
+      "opciones": [
+        "Las órdenes y señales de los agentes",
+        "Las señales de los semáforos de las intersecciones",
+        "Los límites de velocidad de las vías interurbanas",
+        "Las señales de prohibición de adelantar"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 68.1 permite dejar de cumplir «bajo su exclusiva responsabilidad las normas de los títulos II, III y IV, salvo las órdenes y señales de los agentes, que son siempre de obligado cumplimiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-008",
+      "ley": "rd-1428-2003",
+      "articulo": "68.1",
+      "enunciado": "En autopista o autovía, en servicio urgente y sin comprometer la seguridad, un vehículo prioritario puede excepcionalmente circular en sentido contrario siempre que lo haga:",
+      "opciones": [
+        "Por el carril de la izquierda",
+        "Por el arcén",
+        "Por el carril de emergencia",
+        "Por cualquier carril, con señales acústicas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 68.1 permite «circular en sentido contrario al correspondiente a la calzada, siempre que lo hagan por el arcén, o penetrar en la mediana o en los pasos transversales de ésta».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-009",
+      "ley": "rd-1428-2003",
+      "articulo": "68.2",
+      "enunciado": "¿Cuál de estos vehículos tiene carácter de prioritario cuando circula en servicio urgente según el Reglamento General de Circulación?",
+      "opciones": [
+        "El de auxilio en vías públicas (grúa)",
+        "El de transporte de mercancías perecederas",
+        "El de asistencia sanitaria, pública o privada",
+        "El de mantenimiento y conservación de carreteras"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 68.2 indica que tendrán carácter de prioritarios «los vehículos de los servicios de policía, extinción de incendios, protección civil y salvamento, y de asistencia sanitaria, pública o privada, que circulen en servicio urgente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-010",
+      "ley": "rd-1428-2003",
+      "articulo": "68.2",
+      "enunciado": "Para ser considerado prioritario, el conductor debe advertir su presencia utilizando:",
+      "opciones": [
+        "Solo la señal acústica especial en todo caso",
+        "La señal luminosa y las luces indicadoras de dirección con señal de emergencia",
+        "De forma simultánea, la señal luminosa y el aparato emisor de señales acústicas especiales",
+        "La señal luminosa y el avisador acústico del vehículo"
+      ],
+      "correcta": 2,
+      "explicacion": "Los vehículos prioritarios son los que circulen en servicio urgente y «cuyos conductores adviertan de su presencia mediante la utilización simultánea de la señal luminosa y del aparato emisor de señales acústicas especiales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-011",
+      "ley": "rd-1428-2003",
+      "articulo": "68.2",
+      "enunciado": "El conductor de un vehículo prioritario podrá utilizar la señal luminosa aisladamente cuando:",
+      "opciones": [
+        "Circule por vía urbana, de noche",
+        "Lo autorice un agente de tráfico presente en el lugar",
+        "La omisión de las señales acústicas especiales no entrañe peligro alguno para los demás usuarios",
+        "El vehículo sea de un servicio de asistencia sanitaria"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 68.2 prevé que «deberán utilizar la señal luminosa aisladamente cuando la omisión de las señales acústicas especiales no entrañe peligro alguno para los demás usuarios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-012",
+      "ley": "rd-1428-2003",
+      "articulo": "68.3",
+      "enunciado": "Las infracciones a las normas sobre facultades de los conductores de vehículos prioritarios tienen la consideración de:",
+      "opciones": [
+        "Graves",
+        "Leves",
+        "Muy graves",
+        "Graves solo si se produce un accidente"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 68.3 establece que «Las infracciones a las normas de este precepto tendrán la consideración de graves, conforme se prevé en el artículo 65.4.c) del texto articulado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-013",
+      "ley": "rd-1428-2003",
+      "articulo": "69",
+      "enunciado": "Al percibir las señales especiales que anuncien la proximidad de un vehículo prioritario, los demás conductores deben facilitarle el paso:",
+      "opciones": [
+        "Apartándose normalmente a su izquierda y reduciendo la marcha",
+        "Deteniéndose siempre en el lugar en que se encuentren",
+        "Acelerando para abandonar cuanto antes la calzada",
+        "Apartándose normalmente a su derecha o deteniéndose si fuera preciso"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 69 manda adoptar «las medidas adecuadas, según las circunstancias del momento y lugar, para facilitarles el paso, apartándose normalmente a su derecha o deteniéndose si fuera preciso».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-014",
+      "ley": "rd-1428-2003",
+      "articulo": "69",
+      "enunciado": "Si un vehículo de policía situado detrás de otro activa una luz roja intermitente hacia adelante, el conductor del vehículo precedido deberá:",
+      "opciones": [
+        "Detenerlo en el carril en que circula y descender para identificarse",
+        "Detenerlo con precauciones en el lado derecho, delante del vehículo policial, y permanecer en su interior",
+        "Apartarse al arcén izquierdo y continuar la marcha lentamente",
+        "Continuar la marcha hasta un área de servicio próxima"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 69 señala que el conductor «deberá detenerlo con las debidas precauciones en el lado derecho, delante del vehículo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios, y permanecerá en su interior».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-015",
+      "ley": "rd-1428-2003",
+      "articulo": "70.1",
+      "enunciado": "Si un conductor de vehículo no prioritario se ve forzado a efectuar un servicio normalmente reservado a los prioritarios, para advertir su situación podrá:",
+      "opciones": [
+        "Conectar la señal luminosa V-1 de su vehículo",
+        "Circular con las luces de largo alcance y el claxon continuo",
+        "Usar el avisador acústico de forma intermitente y la luz de emergencia, o agitar un pañuelo",
+        "Hacer sonar la sirena del vehículo y circular por el arcén"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 70.1 dice que procurará que los demás usuarios adviertan su situación «utilizando para ello el avisador acústico en forma intermitente y conectando la luz de emergencia, si se dispusiera de ella, o agitando un pañuelo o procedimiento similar».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-016",
+      "ley": "rd-1428-2003",
+      "articulo": "70.2",
+      "enunciado": "Los conductores de vehículos no prioritarios que efectúen un servicio de urgencia por circunstancias especialmente graves:",
+      "opciones": [
+        "Quedan exentos de las normas de circulación en las intersecciones",
+        "Deben respetar las normas de circulación, sobre todo en las intersecciones",
+        "Pueden superar los límites de velocidad en vías interurbanas",
+        "Solo deben respetar las señales de los agentes"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 70.2 dispone que «deberán respetar las normas de circulación, sobre todo en las intersecciones».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-017",
+      "ley": "rd-1428-2003",
+      "articulo": "32.1",
+      "enunciado": "En una autopista con dos carriles en el mismo sentido, ante una retención, el carril de emergencia para el paso de vehículos prioritarios debe formarse:",
+      "opciones": [
+        "En el centro de la vía, entre esos dos carriles",
+        "En el arcén derecho, ocupándolo los vehículos retenidos",
+        "Entre el carril de la izquierda y la mediana",
+        "En el carril de la derecha, desplazándose todos hacia el centro"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 32.1 indica que «el carril de emergencia deberá formarse en el centro de la vía, entre esos dos carriles».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-018",
+      "ley": "rd-1428-2003",
+      "articulo": "32.1",
+      "enunciado": "En una autopista con tres o más carriles por sentido, el carril de emergencia debe formarse:",
+      "opciones": [
+        "Entre el carril situado más a la izquierda y el contiguo a él",
+        "Entre los dos carriles situados más a la derecha",
+        "En el centro de la calzada, entre los carriles centrales",
+        "Entre el carril de la derecha y el arcén"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 32.1 dice que «el carril de emergencia deberá formarse entre el carril situado más a la izquierda y el carril contiguo a él».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-019",
+      "ley": "rd-1428-2003",
+      "articulo": "35.2.c",
+      "enunciado": "¿Qué vehículos pueden utilizar los carriles reservados a determinados vehículos cuando están en servicio de urgencia?",
+      "opciones": [
+        "Solo los de policía y los de asistencia sanitaria",
+        "Todos los vehículos de servicios públicos de una administración",
+        "Los de policía y los de transporte público de viajeros",
+        "Los de policía, extinción de incendios, protección civil y salvamento y asistencia sanitaria"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 35.2.c) señala que «Los vehículos de policía, extinción de incendios, protección civil y salvamento y asistencia sanitaria en servicio de urgencia […] podrán utilizar los carriles reservados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-020",
+      "ley": "rd-1428-2003",
+      "articulo": "36.4",
+      "enunciado": "Para utilizar el arcén y acceder a un servicio de urgencia, los vehículos de auxilio en vías públicas no deben superar 30 km/h, con la excepción de:",
+      "opciones": [
+        "Los vehículos de policía en servicio no urgente",
+        "Los vehículos prioritarios en servicio de urgencia",
+        "Los vehículos especiales con señal V-2",
+        "Los equipos de mantenimiento de infraestructuras"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 36.4.b) exige que «No circulen a velocidad superior a 30 km/h, excepto los vehículos prioritarios en servicio de urgencia».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-021",
+      "ley": "rd-1428-2003",
+      "articulo": "96.3",
+      "enunciado": "Ningún usuario debe entrar en un túnel si un semáforo en su boca no le permite el paso, con excepción de:",
+      "opciones": [
+        "Cualquier vehículo con la señal de emergencia conectada",
+        "Solo los vehículos de policía en servicio urgente",
+        "Los vehículos de transporte público de viajeros",
+        "Los equipos de los servicios de urgencia, asistencia mecánica y conservación de carreteras"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 96.3 dispone que «Ningún usuario deberá penetrar en un túnel o paso inferior si en la boca de éste un semáforo no le permite el paso, con excepción de los equipos de los servicios de urgencia, asistencia mecánica y conservación de carreteras».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-022",
+      "ley": "rd-1428-2003",
+      "articulo": "119.2",
+      "enunciado": "La exención de cinturón de seguridad para conductores y pasajeros de vehículos en servicios de urgencia se aplica:",
+      "opciones": [
+        "En cualquier vía, siempre que el servicio sea urgente",
+        "Solo en autopistas y autovías, por razones de rapidez",
+        "En vías interurbanas, pero no en poblado",
+        "En poblado, pero nunca en autopistas, autovías o carreteras convencionales"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 119.2 señala que la exención alcanza a quienes circulen «en poblado, pero en ningún caso cuando lo hagan por autopistas, autovías o carreteras convencionales, a los conductores y pasajeros de los vehículos en servicios de urgencia».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-023",
+      "ley": "rd-1428-2003",
+      "articulo": "122.5",
+      "enunciado": "Al percibir señales ópticas o acústicas de vehículos prioritarios, los peatones deben:",
+      "opciones": [
+        "Detenerse en el lugar en que se encuentren",
+        "Cruzar con rapidez para dejar libre la vía",
+        "Despejar la calzada y permanecer en refugios o zonas peatonales, o alejarse de la zona de circulación",
+        "Ponerse junto al bordillo, de cara al tráfico"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 122.5 manda que «los peatones deberán despejar la calzada y permanecer en los refugios o zonas peatonales, si existen, o, en su defecto, alejarse de la zona de circulación de los vehículos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-024",
+      "ley": "rd-1428-2003",
+      "articulo": "125.2",
+      "enunciado": "Los ocupantes de vehículos de servicios de urgencia pueden transitar a pie por autopistas y autovías:",
+      "opciones": [
+        "Siempre que sea estrictamente indispensable para el servicio y adoptando medidas para no comprometer su seguridad ni la de los demás",
+        "Siempre que lo hagan por la mediana y con chaleco reflectante",
+        "Solo cuando la vía esté cerrada al tráfico",
+        "En cualquier caso, por ser vehículos de servicio público"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 125.2 permite transitar «siempre que sea estrictamente indispensable para la prestación del correspondiente servicio y adoptando las medidas oportunas para no comprometer ni su seguridad ni la del resto de los usuarios».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-025",
+      "ley": "rd-1428-2003",
+      "articulo": "173.2",
+      "enunciado": "La señal de vehículo V-1 indica que se trata de un vehículo prioritario en servicio urgente si se utiliza:",
+      "opciones": [
+        "De forma simultánea con el aparato emisor de señales acústicas especiales",
+        "Junto con las luces de emergencia intermitentes",
+        "Solo en horario nocturno y fuera de poblado",
+        "Con las luces de cruce y el avisador acústico"
+      ],
+      "correcta": 0,
+      "explicacion": "La V-1 «Indica que se trata de un vehículo de los servicios de policía, de extinción de incendios, protección civil y salvamento o de asistencia sanitaria, en servicio urgente, si se utiliza de forma simultánea con el aparato emisor de señales acústicas especiales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-026",
+      "ley": "rd-1428-2003",
+      "articulo": "173.2",
+      "enunciado": "La señal V-3 señaliza un vehículo de policía:",
+      "opciones": [
+        "En servicio urgente",
+        "En servicio de escolta de transporte especial",
+        "En servicio no urgente",
+        "En servicio de auxilio en vías públicas"
+      ],
+      "correcta": 2,
+      "explicacion": "La señal V-3 corresponde a «Vehículo de policía. Señaliza un vehículo de esta clase en servicio no urgente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-027",
+      "ley": "rd-1428-2003",
+      "articulo": "112",
+      "enunciado": "Los conductores de vehículos de policía, extinción de incendios, protección civil y asistencia sanitaria que circulan en servicio urgente advertirán su presencia:",
+      "opciones": [
+        "Mediante la señal luminosa V-2",
+        "De conformidad con lo dispuesto en el artículo 68.2",
+        "Solo con el aparato emisor de señales acústicas especiales",
+        "Con las luces indicadoras de dirección con señal de emergencia"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 112 establece que los conductores de esos vehículos, «cuando circulen en servicio urgente, advertirán su presencia de conformidad con lo dispuesto en el artículo 68.2».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    },
+    {
+      "id": "pn-t43-028",
+      "ley": "rd-1428-2003",
+      "articulo": "67.1",
+      "enunciado": "Los vehículos de servicios de urgencia, en los casos y condiciones del Reglamento, pueden:",
+      "opciones": [
+        "Circular por encima de los límites de velocidad, pero cumpliendo todas las señales",
+        "Circular por encima de los límites de velocidad y estar exentos de cumplir otras normas o señales",
+        "Ignorar los semáforos, pero no los límites de velocidad",
+        "Estacionar en cualquier lugar, aunque no estén en servicio"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 67.1 señala que «Podrán circular por encima de los límites de velocidad y estarán exentos de cumplir otras normas o señales en los casos y con las condiciones que se determinan en esta sección».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 43
+      }
+    }
+  ]
+}

@@ -197,10 +197,10 @@
       "fuente": "https://developer.android.com/guide/platform",
       "enunciado": "En Android, la capa de abstracción de hardware (HAL) sirve para:",
       "opciones": [
-        "Compilar el código Java de cada aplicación",
-        "Gestionar el ciclo de vida de las aplicaciones",
+        "Compilar el código Java de las aplicaciones a bytecode DEX",
+        "Gestionar el ciclo de vida y la pila de navegación de las apps",
         "Exponer las capacidades del hardware al framework de Java mediante interfaces estándar",
-        "Almacenar las notificaciones del usuario"
+        "Almacenar y mostrar las notificaciones del usuario en pantalla"
       ],
       "correcta": 2,
       "explicacion": "La HAL proporciona interfaces estándar que exponen las capacidades del hardware (cámara, Bluetooth…) al framework de la API de Java.",
@@ -260,12 +260,12 @@
       "fuente": "https://developer.android.com/guide/platform",
       "enunciado": "El formato de bytecode que ejecuta ART, optimizado para poca memoria, es:",
       "opciones": [
-        "DEX (Dalvik Executable)",
         "EXE",
+        "DEX",
         "ELF",
         "APFS"
       ],
-      "correcta": 0,
+      "correcta": 1,
       "explicacion": "La documentación explica que ART ejecuta archivos DEX (Dalvik Executable), un bytecode diseñado para Android con una huella de memoria mínima.",
       "dificultad": 1,
       "fecha_version_boe": null,
@@ -281,10 +281,10 @@
       "fuente": "https://developer.android.com/guide/platform",
       "enunciado": "En el framework de Android, el gestor de actividades (activity manager):",
       "opciones": [
-        "Muestra las alertas en la barra de estado",
-        "Da acceso a cadenas y gráficos no código",
+        "Muestra las alertas de las aplicaciones en la barra de estado",
+        "Da acceso a cadenas localizadas, gráficos y archivos de diseño",
         "Gestiona el ciclo de vida de las aplicaciones y la pila de navegación",
-        "Comparte datos entre aplicaciones"
+        "Permite a una aplicación acceder a los datos de otra"
       ],
       "correcta": 2,
       "explicacion": "El activity manager «manages the lifecycle of apps and provides a common navigation back stack»; las alertas son del notification manager y el intercambio de datos de los content providers.",
@@ -302,10 +302,10 @@
       "fuente": "https://developer.android.com/guide/platform",
       "enunciado": "En Android, los proveedores de contenido (content providers) permiten:",
       "opciones": [
-        "Mostrar notificaciones en la barra de estado",
+        "Mostrar notificaciones personalizadas en la barra de estado",
         "A una aplicación acceder a datos de otras, como Contactos, o compartir los suyos",
-        "Compilar bytecode DEX en código máquina",
-        "Cargar módulos de hardware de la cámara"
+        "Compilar el bytecode DEX en código máquina antes de instalar",
+        "Cargar el módulo de hardware correspondiente a la cámara"
       ],
       "correcta": 1,
       "explicacion": "La documentación indica que los content providers permiten a las apps acceder a datos de otras apps, como la de Contactos, o compartir los propios.",
@@ -344,10 +344,10 @@
       "fuente": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemTechnology/SystemTechnology.html",
       "enunciado": "En macOS, la capa BSD proporciona, entre otros elementos:",
       "opciones": [
-        "Solo el sistema de ventanas",
+        "Únicamente el sistema de ventanas y la interfaz gráfica",
         "El modelo de procesos, los permisos de archivo y los sockets BSD",
-        "Únicamente los controladores gráficos",
-        "El motor de ejecución DEX"
+        "Solo los controladores gráficos y de audio del equipo",
+        "El motor de ejecución de bytecode DEX de las aplicaciones"
       ],
       "correcta": 1,
       "explicacion": "La documentación de Apple indica que la capa BSD ofrece el modelo de procesos (IDs, señales), permisos de archivo, hilos POSIX y sockets BSD.",
@@ -365,12 +365,12 @@
       "fuente": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemTechnology/SystemTechnology.html",
       "enunciado": "En macOS, los controladores de dispositivo se desarrollan con:",
       "opciones": [
-        "El Registro de Windows",
-        "La HAL de Android",
-        "Un framework en Visual Basic",
-        "I/O Kit, un framework escrito en un subconjunto restringido de C++"
+        "El Registro de Windows, con claves por controlador",
+        "La HAL de Android, con módulos de biblioteca por hardware",
+        "I/O Kit, un framework escrito en un subconjunto restringido de C++",
+        "Un framework escrito en Visual Basic para cada fabricante"
       ],
-      "correcta": 3,
+      "correcta": 2,
       "explicacion": "Según la documentación de Apple, los controladores usan I/O Kit, escrito en un subconjunto restringido de C++, con plug and play, conexión en caliente y gestión de energía.",
       "dificultad": 1,
       "fecha_version_boe": null,
@@ -407,10 +407,10 @@
       "fuente": "https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry",
       "enunciado": "El Registro de Windows es:",
       "opciones": [
-        "Un servidor que asigna direcciones IP",
-        "Un antivirus integrado de Windows",
+        "Un servidor que asigna direcciones IP a los equipos de la red",
+        "Un antivirus integrado que analiza los archivos del sistema",
         "Una base de datos definida por el sistema donde se guarda la configuración",
-        "Un formato de archivo de imagen de disco"
+        "Un formato de archivo para guardar imágenes completas de disco"
       ],
       "correcta": 2,
       "explicacion": "Microsoft define el registro como «a system-defined database in which applications and system components store and retrieve configuration data».",
@@ -533,10 +533,10 @@
       "fuente": "https://learn.microsoft.com/en-us/windows-server/storage/refs/refs-overview",
       "enunciado": "ReFS (Resilient File System) detecta corrupciones mediante:",
       "opciones": [
-        "Copias de seguridad en la nube obligatorias",
-        "Un diario de transacciones exclusivo de FAT32",
+        "Copias de seguridad en la nube de carácter obligatorio",
+        "Un diario de transacciones exclusivo del sistema FAT32",
         "Sumas de verificación (checksums) de metadatos y, opcionalmente, de datos",
-        "Cuotas de disco por usuario"
+        "Cuotas de disco aplicadas a cada usuario del sistema"
       ],
       "correcta": 2,
       "explicacion": "Microsoft explica que ReFS usa «checksums for metadata and optionally for file data» (integrity streams) para detectar corrupciones de forma fiable.",

@@ -134,12 +134,12 @@
       "fuente": "https://www.rfc-editor.org/rfc/rfc9293",
       "enunciado": "La fiabilidad de TCP se logra detectando pérdidas y errores mediante:",
       "opciones": [
-        "Direcciones MAC y retransmisión por difusión",
-        "Solo sumas de verificación sin retransmisión",
-        "Encaminamiento redundante en routers",
-        "Números de secuencia y sumas de verificación por segmento, corrigiendo con retransmisión"
+        "Direcciones MAC y retransmisión mediante difusión",
+        "Solo sumas de verificación, sin retransmisión de segmentos",
+        "Números de secuencia y sumas de verificación, con retransmisión",
+        "Encaminamiento redundante a través de varios routers"
       ],
-      "correcta": 3,
+      "correcta": 2,
       "explicacion": "El RFC 9293 indica que TCP detecta pérdidas con números de secuencia y errores con checksums por segmento, y los corrige retransmitiendo.",
       "dificultad": 2,
       "fecha_version_boe": null,
@@ -156,7 +156,7 @@
       "enunciado": "Una dirección IPv4 tiene una longitud de:",
       "opciones": [
         "16 bits",
-        "32 bits (cuatro octetos)",
+        "32 bits",
         "48 bits",
         "128 bits"
       ],
@@ -323,12 +323,12 @@
       "fuente": "https://www.rfc-editor.org/rfc/rfc8200",
       "enunciado": "En IPv6, la fragmentación de paquetes la realiza:",
       "opciones": [
-        "Cualquier router del camino",
-        "Únicamente el destino",
-        "Siempre el servidor DHCP",
-        "Solo el nodo origen, no los routers intermedios"
+        "Cualquier router situado en el camino del paquete",
+        "Únicamente el nodo destino, al reensamblar el paquete",
+        "Solo el nodo origen, no los routers intermedios",
+        "Siempre el servidor DHCP de la red local"
       ],
-      "correcta": 3,
+      "correcta": 2,
       "explicacion": "El RFC 8200 establece que «fragmentation in IPv6 is performed only by source nodes, not by routers along a packet's delivery path».",
       "dificultad": 1,
       "fecha_version_boe": null,
@@ -365,12 +365,12 @@
       "fuente": "https://www.rfc-editor.org/rfc/rfc8200",
       "enunciado": "La cabecera IPv6, a diferencia de la IPv4:",
       "opciones": [
-        "Incluye dos sumas de verificación",
-        "Tiene longitud variable por defecto",
-        "Solo admite direcciones de 32 bits",
-        "No incluye suma de verificación de la cabecera en la capa de internet"
+        "Incluye dos sumas de verificación de la cabecera",
+        "Tiene longitud variable por defecto en todos los paquetes",
+        "No incluye suma de verificación de la cabecera en la capa de internet",
+        "Solo admite direcciones de 32 bits de longitud"
       ],
-      "correcta": 3,
+      "correcta": 2,
       "explicacion": "El RFC 8200 señala que la cabecera IPv6 tiene formato fijo y no está cubierta por una suma de verificación de la capa de internet, a diferencia de IPv4.",
       "dificultad": 1,
       "fecha_version_boe": null,
@@ -512,12 +512,12 @@
       "fuente": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top",
       "enunciado": "Un cliente DHCP que acepta una oferta de arrendamiento recibe:",
       "opciones": [
-        "Un certificado digital y una clave de cifrado",
-        "Solo el nombre de dominio del servidor",
-        "Una dirección MAC nueva",
-        "Una dirección IP válida para su subred y las opciones solicitadas, como puerta de enlace y servidores DNS"
+        "Un certificado digital y una clave de cifrado de sesión",
+        "Solo el nombre de dominio del servidor que le responde",
+        "Una dirección IP válida para su subred y opciones como puerta de enlace y servidores DNS",
+        "Una dirección MAC nueva asignada por el servidor"
       ],
-      "correcta": 3,
+      "correcta": 2,
       "explicacion": "Microsoft indica que el cliente recibe una dirección IP válida para la subred y opciones DHCP, como router (puerta de enlace), servidores DNS y dominio DNS.",
       "dificultad": 3,
       "fecha_version_boe": null,

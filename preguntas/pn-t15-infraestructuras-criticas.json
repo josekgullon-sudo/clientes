@@ -407,10 +407,10 @@
       "articulo": "14.5",
       "enunciado": "Los Planes de Apoyo Operativo deben ser elaborados por:",
       "opciones": [
-        "El cuerpo policial estatal o, en su caso, autonómico con competencia en la demarcación",
-        "Los operadores críticos de la infraestructura",
-        "El Responsable de Seguridad y Enlace",
-        "El Delegado de Seguridad de la infraestructura"
+        "El cuerpo policial, estatal o autonómico, competente en la demarcación",
+        "Los operadores críticos propietarios de la infraestructura",
+        "El Responsable de Seguridad y Enlace del operador",
+        "El Delegado de Seguridad de cada infraestructura"
       ],
       "correcta": 0,
       "explicacion": "El artículo 14.5 dispone que «Los Planes de Apoyo Operativo deberán ser elaborados por el Cuerpo Policial estatal o, en su caso, autonómico, con competencia en la demarcación».",

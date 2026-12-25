@@ -247,10 +247,10 @@
       "articulo": "18.2",
       "enunciado": "Un agente de la autoridad estima necesario, para prevenir un delito, ocupar temporalmente un arma que su titular porta con licencia. ¿Puede hacerlo?",
       "opciones": [
-        "No, el arma con licencia nunca puede ocuparse",
-        "Sí, la ley permite ocupar temporalmente incluso las armas que se porten con licencia",
-        "Solo con autorización judicial previa",
-        "Solo si el titular consiente la ocupación"
+        "No, un arma con licencia no puede ocuparse temporalmente en ningún caso",
+        "Sí, puede ocupar temporalmente incluso las armas que se porten con licencia",
+        "Solo si cuenta con autorización judicial previa y por escrito",
+        "Solo si el propio titular del arma consiente expresamente la ocupación"
       ],
       "correcta": 1,
       "explicacion": "El artículo 18.2 permite «la ocupación temporal de cualesquiera objetos, instrumentos o medios de agresión, incluso de las armas que se porten con licencia, permiso o autorización si se estima necesario, con objeto de prevenir la comisión de cualquier delito».",

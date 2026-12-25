@@ -8,7 +8,7 @@
       "fuente": "https://www.intelligence.gov/how-the-ic-works",
       "enunciado": "En el ciclo de inteligencia descrito por intelligence.gov, la primera fase es:",
       "opciones": [
-        "Colección",
+        "Recopilación",
         "Planificación",
         "Análisis",
         "Difusión"
@@ -323,12 +323,12 @@
       "fuente": "https://csrc.nist.gov/glossary/term/cyber_threat_intelligence",
       "enunciado": "Según el glosario del NIST, la inteligencia de amenazas cibernéticas (CTI) es información sobre amenazas que ha sido:",
       "opciones": [
-        "Solo almacenada sin tratamiento",
-        "Obtenida únicamente en la Dark Web",
-        "Cifrada y destruida tras su uso",
-        "Recopilada, procesada, analizada o enriquecida para dar contexto a quien decide"
+        "Solo almacenada, sin ningún tratamiento posterior",
+        "Obtenida únicamente a partir de la Dark Web",
+        "Recopilada, procesada, analizada o enriquecida para dar contexto a quien decide",
+        "Cifrada y destruida tras su primer uso"
       ],
-      "correcta": 3,
+      "correcta": 2,
       "explicacion": "El NIST define la CTI como información sobre amenazas «collected, processed, analyzed, explained, or enriched» cuyo fin es proporcionar el contexto necesario para la toma de decisiones.",
       "dificultad": 1,
       "fecha_version_boe": null,
@@ -344,10 +344,10 @@
       "fuente": "https://csrc.nist.gov/glossary/term/cyber_threat_intelligence",
       "enunciado": "La finalidad de la inteligencia de amenazas cibernéticas (CTI), según NIST, es:",
       "opciones": [
-        "Sustituir a los cortafuegos de la red",
-        "Proporcionar el contexto necesario para los procesos de toma de decisiones",
-        "Bloquear todo el tráfico entrante",
-        "Cifrar las comunicaciones de los usuarios"
+        "Sustituir a los cortafuegos de la red corporativa",
+        "Proporcionar el contexto necesario para la toma de decisiones",
+        "Bloquear todo el tráfico entrante no solicitado",
+        "Cifrar las comunicaciones de los usuarios finales"
       ],
       "correcta": 1,
       "explicacion": "El NIST (SP 800-61r3) indica que la CTI tiene por objeto «to provide the necessary context for decision-making processes».",
@@ -365,10 +365,10 @@
       "fuente": "https://attack.mitre.org/resources/",
       "enunciado": "MITRE ATT&CK es:",
       "opciones": [
-        "Un cortafuegos comercial de MITRE",
-        "Un protocolo de red de capa de transporte",
-        "Una norma ISO de gestión documental",
-        "Una base de conocimiento de técnicas de adversarios basada en observaciones del mundo real"
+        "Un cortafuegos comercial desarrollado por MITRE",
+        "Un protocolo de red de la capa de transporte",
+        "Una norma ISO para la gestión documental",
+        "Una base de conocimiento de técnicas de adversarios basada en observaciones reales"
       ],
       "correcta": 3,
       "explicacion": "La documentación de MITRE lo describe como una base de conocimiento de técnicas de adversarios construida a partir de observaciones reales.",
@@ -407,10 +407,10 @@
       "fuente": "https://attack.mitre.org/resources/",
       "enunciado": "En MITRE ATT&CK, las técnicas describen:",
       "opciones": [
-        "El porqué de la acción del adversario",
-        "El país de origen del atacante",
-        "El cómo: la forma en que los adversarios alcanzan un objetivo táctico",
-        "El coste económico del ataque"
+        "El porqué de la acción del adversario, su objetivo",
+        "El país de origen y la financiación del atacante",
+        "El cómo: la forma en que se alcanza un objetivo táctico",
+        "El coste económico estimado del ataque"
       ],
       "correcta": 2,
       "explicacion": "MITRE explica que las técnicas son el «how», la manera en que los adversarios logran un objetivo táctico.",
@@ -450,9 +450,9 @@
       "enunciado": "La Deep Web (web profunda) está formada por contenido:",
       "opciones": [
         "Que los buscadores estándar no indexan, como el correo web o la banca en línea",
-        "Accesible solo con Tor y sin contraseña",
-        "Indexado siempre por los buscadores",
-        "Alojado únicamente en redes I2P"
+        "Accesible solo con Tor y sin necesidad de contraseña",
+        "Siempre indexado por los buscadores estándar",
+        "Alojado únicamente en redes anónimas como I2P"
       ],
       "correcta": 0,
       "explicacion": "La Deep Web comprende partes de la web cuyo contenido no indexan los buscadores estándar, incluidas páginas con contraseña como correo web, banca en línea o servicios de pago.",
@@ -491,10 +491,10 @@
       "fuente": "https://en.wikipedia.org/wiki/Deep_web",
       "enunciado": "La Dark Web es:",
       "opciones": [
-        "Toda la Deep Web, sin excepción",
-        "La porción de la Deep Web oculta intencionadamente, a la que no se llega con navegadores y métodos habituales",
+        "Toda la Deep Web, sin excepción alguna",
+        "La porción de la Deep Web oculta intencionadamente, inaccesible con navegadores habituales",
         "La parte de la web que indexan los buscadores",
-        "Una red de fibra óptica reservada a la Policía"
+        "Una red de fibra óptica reservada a los cuerpos policiales"
       ],
       "correcta": 1,
       "explicacion": "La fuente la define como una parte de la Deep Web «hidden intentionally» que no se alcanza con navegadores y métodos estándar; Tor es una de las vías de acceso.",

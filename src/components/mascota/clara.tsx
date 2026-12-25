@@ -5,6 +5,10 @@
  * SVG puro, sin imágenes externas. Los colores son de marca y no cambian con el tema.
  */
 
+import { useId } from "react";
+
+export type TrajeClara = "policia";
+
 export type PoseClara = "hola" | "feliz" | "celebra" | "animo" | "piensa" | "duerme" | "premium" | "senala";
 
 const C = {
@@ -15,6 +19,8 @@ const C = {
   tinta: "#1A2620",
   mejilla: "#FB7185",
   oro: "#F59E0B",
+  azul: "#1E3A5F",
+  azulOscuro: "#0F2540",
 };
 
 type Brazo = "abajo" | "arriba" | "saluda" | "senala" | "cintura";
@@ -47,6 +53,7 @@ function trazoBrazo(lado: "izq" | "der", b: Brazo) {
       <g className={b === "saluda" ? "clara-saluda" : undefined}>
         <path d={c.d} fill="none" stroke={C.sombra} strokeWidth="7" strokeLinecap="round" />
         <circle cx={c.mano[0]} cy={c.mano[1]} r="5" fill={C.cuerpo} stroke={C.sombra} strokeWidth="2" />
+        <circle cx={c.mano[0] - 1.5} cy={c.mano[1] - 1.8} r="1.4" fill="#fff" opacity="0.55" />
       </g>
     </g>
   );
@@ -79,6 +86,18 @@ function Ojos({ pose }: { pose: PoseClara }) {
           <circle cx={x + mira[0] + 1.6} cy={72 + mira[1] - 1.8} r="1.5" fill="#fff" />
         </g>
       ))}
+      {(pose === "hola" || pose === "senala") && (
+        <g stroke={C.tinta} strokeWidth="2.2" strokeLinecap="round" fill="none" opacity="0.75">
+          <path d="M41 58 q7 -4 14 -1" />
+          <path d="M79 58 q-7 -4 -14 -1" />
+        </g>
+      )}
+      {pose === "piensa" && (
+        <g stroke={C.tinta} strokeWidth="2.2" strokeLinecap="round" fill="none" opacity="0.75">
+          <path d="M41 56 q7 -6 14 -2" />
+          <path d="M66 60 q6 -1 12 1" />
+        </g>
+      )}
       {pose === "animo" && (
         <g stroke={C.tinta} strokeWidth="2.6" strokeLinecap="round" fill="none">
           <path d="M41 59 q7 -5 13 -1" />
@@ -117,8 +136,11 @@ export function Clara({
   animada = true,
   saludoInfinito = false,
   titulo,
+  traje,
 }: {
   pose?: PoseClara;
+  /** Vestuario opcional. «policia»: gorra y chaleco azules genéricos, sin escudos ni emblemas oficiales. */
+  traje?: TrajeClara;
   className?: string;
   /** Rebote al aparecer, respiración, parpadeo y saludo. Respeta prefers-reduced-motion. */
   animada?: boolean;
@@ -128,6 +150,8 @@ export function Clara({
   titulo?: string;
 }) {
   const [izq, der] = brazos[pose];
+  const uid = useId().replace(/:/g, "");
+  const policia = traje === "policia";
   return (
     <svg
       viewBox="0 0 120 150"
@@ -136,6 +160,20 @@ export function Clara({
       aria-label={titulo}
       aria-hidden={titulo ? undefined : true}
     >
+      <defs>
+        <linearGradient id={`cuerpo-${uid}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#FDE047" />
+          <stop offset="1" stopColor={C.cuerpo} />
+        </linearGradient>
+        <linearGradient id={`capuchon-${uid}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#1B9248" />
+          <stop offset="1" stopColor={C.capuchon} />
+        </linearGradient>
+        <clipPath id={`recorte-${uid}`}>
+          <rect x="28" y="38" width="64" height="94" rx="26" />
+        </clipPath>
+      </defs>
+
       {/* Sombra en el suelo */}
       <ellipse cx="60" cy="140" rx="30" ry="5" fill={C.tinta} opacity="0.12" />
 
@@ -148,17 +186,29 @@ export function Clara({
       {trazoBrazo("der", der)}
 
       {/* Cuerpo del rotulador */}
-      <rect x="28" y="38" width="64" height="94" rx="26" fill={C.cuerpo} />
+      <rect x="28" y="38" width="64" height="94" rx="26" fill={`url(#cuerpo-${uid})`} />
       <path d="M78 42 q14 6 14 26 v38 q0 22 -18 25 q12 -10 12 -30 v-34 q0 -18 -8 -25z" fill={C.sombra} opacity="0.55" />
       <rect x="36" y="52" width="7" height="46" rx="3.5" fill="#fff" opacity="0.45" />
 
-      {/* Capuchón */}
-      <rect x="30" y="14" width="60" height="36" rx="17" fill={C.capuchon} />
-      <rect x="30" y="38" width="60" height="9" fill={C.capuchonOscuro} />
-      <rect x="80" y="17" width="6" height="28" rx="3" fill={C.capuchonOscuro} />
-      <rect x="38" y="20" width="16" height="5" rx="2.5" fill="#fff" opacity="0.3" />
+      {/* Capuchón (o gorra de policía) */}
+      {policia ? (
+        <g>
+          <rect x="31" y="16" width="58" height="28" rx="13" fill={C.azul} />
+          <rect x="31" y="34" width="58" height="9" fill={C.azulOscuro} />
+          <path d="M33 42 q27 13 54 0 q-4 9 -27 9 q-23 0 -27 -9z" fill={C.azulOscuro} />
+          <circle cx="60" cy="30" r="4.5" fill={C.oro} stroke="#B45309" strokeWidth="1.4" />
+          <rect x="38" y="21" width="14" height="4" rx="2" fill="#fff" opacity="0.25" />
+        </g>
+      ) : (
+        <g>
+          <rect x="30" y="14" width="60" height="36" rx="17" fill={`url(#capuchon-${uid})`} />
+          <rect x="30" y="38" width="60" height="9" fill={C.capuchonOscuro} />
+          <rect x="80" y="17" width="6" height="28" rx="3" fill={C.capuchonOscuro} />
+          <rect x="38" y="20" width="16" height="5" rx="2.5" fill="#fff" opacity="0.3" />
+        </g>
+      )}
 
-      {pose === "premium" && (
+      {pose === "premium" && !policia && (
         <path d="M38 18 l5 -17 l9 10 l8 -13 l8 13 l9 -10 l5 17 z" fill={C.oro} stroke="#B45309" strokeWidth="1.8" strokeLinejoin="round" />
       )}
 
@@ -168,8 +218,17 @@ export function Clara({
       <ellipse cx="82" cy="85" rx="5.5" ry="3.3" fill={C.mejilla} opacity="0.55" />
       <Boca pose={pose} />
 
-      {/* Trazo de subrayador en la barriga */}
-      <rect x="44" y="106" width="32" height="7" rx="3.5" fill={C.capuchon} opacity="0.85" />
+      {policia ? (
+        <g clipPath={`url(#recorte-${uid})`}>
+          <rect x="26" y="98" width="68" height="36" fill={C.azul} />
+          <path d="M44 98 l16 12 l16 -12 v-4 h-32z" fill="#fff" />
+          <path d="M60 110 v24" stroke={C.azulOscuro} strokeWidth="2" />
+          <path d="M33 104 h10 v9 q0 4 -5 4 q-5 0 -5 -4z" fill={C.oro} stroke="#B45309" strokeWidth="1.2" />
+        </g>
+      ) : (
+        /* Trazo de subrayador en la barriga */
+        <rect x="44" y="106" width="32" height="7" rx="3.5" fill={C.capuchon} opacity="0.85" />
+      )}
 
       </g>
 
