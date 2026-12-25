@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Calculator } from "lucide-react";
+import { ArrowRight, BookOpen, Calculator, CalendarDays } from "lucide-react";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { GRUPOS_GUIAS, INDICE_GUIAS, TODAS_LAS_GUIAS } from "@/lib/seo/guias";
@@ -57,6 +57,17 @@ export default function IndiceGuias() {
           <span className="min-w-0 flex-1">
             <span className="block font-display text-lg font-black">Calculadora de nota</span>
             <span className="mt-1 block text-sm text-pizarra">Aciertos, fallos y penalización. Nota sobre 10 al momento.</span>
+          </span>
+          <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+        </Link>
+
+        <Link href="/plan-estudio" className="tarjeta mt-3 flex min-h-20 items-center gap-4 px-4 py-4 transition hover:border-pino/50">
+          <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-pino-suave text-pino">
+            <CalendarDays aria-hidden size={22} />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-display text-lg font-black">Plan de estudio</span>
+            <span className="mt-1 block text-sm text-pizarra">Tres vueltas, calendario semanal y el temario real de tu oposición.</span>
           </span>
           <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
         </Link>

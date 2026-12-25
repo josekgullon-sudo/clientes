@@ -723,6 +723,32 @@ p {
   }
 }
 
+/* Planning imprimible: sin cabecera, pie, cookies ni botones. */
+@media print {
+  header,
+  footer,
+  .no-imprimir,
+  .cta-fija,
+  [data-aviso-cookies] {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: #1a2620;
+  }
+  .plan-estudio .tarjeta,
+  .tarjeta {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+  .plan-estudio .hidden {
+    display: block !important;
+  }
+  a[href]::after {
+    content: none !important;
+  }
+}
+
 /* Onda alrededor del tema actual del camino. */
 .nodo-pulso::before {
   content: "";

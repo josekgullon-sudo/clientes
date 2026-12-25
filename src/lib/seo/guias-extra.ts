@@ -90,6 +90,7 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/guias/sueldo-agente-hacienda", texto: "Sueldo de Agente de Hacienda" },
       { href: "/guias/requisitos-agente-hacienda", texto: "Requisitos de Agente de Hacienda" },
       { href: "/agente-hacienda", texto: "Test de Agente de Hacienda" },
+      { href: "/plan-estudio/agente-hacienda", texto: "Plan de estudio de Agente de Hacienda" },
     ],
   },
   {
@@ -180,6 +181,7 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" },
       { href: "/auxilio-judicial", texto: "Test de Auxilio Judicial" },
       { href: "/guias/como-preparar-auxilio-judicial", texto: "Cómo preparar Auxilio Judicial" },
+      { href: "/plan-estudio/tramitacion-procesal", texto: "Plan de estudio de Tramitación Procesal" },
     ],
   },
   {
@@ -300,6 +302,7 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/auxilio-judicial", texto: "Test de Auxilio Judicial" },
       { href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" },
       { href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" },
+      { href: "/plan-estudio/auxilio-judicial", texto: "Plan de estudio de Auxilio Judicial" },
     ],
   },
   {

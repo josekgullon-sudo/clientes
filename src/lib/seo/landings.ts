@@ -104,6 +104,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar Administrativo" },
       { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar Administrativo" },
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+      { href: "/plan-estudio/auxiliar-administrativo", texto: "Plan de estudio de Auxiliar Administrativo" },
     ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
@@ -163,6 +164,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/sueldo-administrativo-estado", texto: "Sueldo de Administrativo del Estado" },
       { href: "/guias/requisitos-administrativo-estado", texto: "Requisitos de Administrativo del Estado" },
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+      { href: "/plan-estudio/administrativo-estado", texto: "Plan de estudio de Administrativo del Estado" },
     ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
@@ -222,6 +224,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/sueldo-agente-hacienda", texto: "Sueldo de Agente de Hacienda" },
       { href: "/guias/requisitos-agente-hacienda", texto: "Requisitos de Agente de Hacienda" },
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+      { href: "/plan-estudio/agente-hacienda", texto: "Plan de estudio de Agente de Hacienda" },
     ],
     aviso:
       "Web independiente. No pertenece a la Agencia Tributaria ni al Ministerio de Hacienda. La convocatoria oficial se publica en el BOE y en la web de la AEAT.",
@@ -281,6 +284,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/sueldo-tramitacion-procesal", texto: "Sueldo de Tramitación Procesal" },
       { href: "/guias/requisitos-tramitacion-procesal", texto: "Requisitos de Tramitación Procesal" },
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+      { href: "/plan-estudio/tramitacion-procesal", texto: "Plan de estudio de Tramitación Procesal" },
       { href: "/auxilio-judicial", texto: "También preparamos Auxilio Judicial" },
     ],
     aviso:
@@ -341,6 +345,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/sueldo-auxilio-judicial", texto: "Sueldo de Auxilio Judicial" },
       { href: "/guias/requisitos-auxilio-judicial", texto: "Requisitos de Auxilio Judicial" },
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+      { href: "/plan-estudio/auxilio-judicial", texto: "Plan de estudio de Auxilio Judicial" },
       { href: "/tramitacion-procesal", texto: "También preparamos Tramitación Procesal" },
     ],
     aviso:

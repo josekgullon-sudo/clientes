@@ -67,6 +67,7 @@ export const GUIAS: GuiaSeo[] = [
     relacionadas: [
       { href: "/guias/sueldo-policia-nacional", texto: "Sueldo de Policía Nacional" },
       { href: "/guias/requisitos-policia-nacional", texto: "Requisitos de Policía Nacional" },
+      { href: "/plan-estudio/policia-nacional", texto: "Plan de estudio de Policía Nacional" },
     ],
     examen: [
       { n: "100", l: "preguntas en la primera prueba" },
@@ -156,6 +157,7 @@ export const GUIAS: GuiaSeo[] = [
     relacionadas: [
       { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar Administrativo" },
       { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar Administrativo" },
+      { href: "/plan-estudio/auxiliar-administrativo", texto: "Plan de estudio de Auxiliar Administrativo" },
     ],
     examen: [
       { n: "110", l: "preguntas (60 + 50)" },
@@ -239,6 +241,7 @@ export const GUIAS: GuiaSeo[] = [
     relacionadas: [
       { href: "/guias/sueldo-administrativo-estado", texto: "Sueldo de Administrativo del Estado" },
       { href: "/guias/requisitos-administrativo-estado", texto: "Requisitos de Administrativo del Estado" },
+      { href: "/plan-estudio/administrativo-estado", texto: "Plan de estudio de Administrativo del Estado" },
     ],
     examen: [
       { n: "70", l: "preguntas en el cuestionario" },

@@ -372,6 +372,11 @@ export default function Policia() {
                   Calculadora de nota de oposición
                 </Link>
               </li>
+              <li>
+                <Link href="/plan-estudio/policia-nacional" className="enlace">
+                  Plan de estudio de Policía Nacional
+                </Link>
+              </li>
             </ul>
             <ol className="mt-8 grid gap-4 md:grid-cols-3">
               {[

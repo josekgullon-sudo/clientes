@@ -5,8 +5,10 @@ vi.mock("server-only", () => ({}));
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
 import { detalleOposicion, indiceMaterias, paginaPublica, rutasPublicas, slugPublicoTema, temasDePrograma } from "./banco";
+import { temasParaPlan } from "./plan-estudio-datos";
 import { MATERIAS, MINIMO_MATERIA } from "./materias";
 import { INDICE_GUIAS, TODAS_LAS_GUIAS } from "./guias";
+import { INDICE_PLAN, PLANES_ESTUDIO } from "./planes-estudio";
 import { MUESTRA_PUBLICA } from "./seleccion";
 import { LANDINGS } from "./landings";
 import {
@@ -45,6 +47,14 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-auxiliar-administrativo"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-auxiliar-administrativo"));
     expect(urls).toContain(urlAbsoluta("/calculadora-nota"));
+    expect(urls).toContain(urlAbsoluta("/plan-estudio"));
+    expect(urls).toContain(urlAbsoluta("/plan-estudio/auxiliar-administrativo"));
+    expect(urls).toContain(urlAbsoluta("/plan-estudio/administrativo-estado"));
+    expect(urls).toContain(urlAbsoluta("/plan-estudio/agente-hacienda"));
+    expect(urls).toContain(urlAbsoluta("/plan-estudio/tramitacion-procesal"));
+    expect(urls).toContain(urlAbsoluta("/plan-estudio/auxilio-judicial"));
+    expect(urls).toContain(urlAbsoluta("/plan-estudio/policia-nacional"));
+    for (const p of PLANES_ESTUDIO) expect(urls).toContain(urlAbsoluta(p.ruta));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-administrativo-estado"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-administrativo-estado"));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-agente-hacienda"));
@@ -106,6 +116,8 @@ describe("landings y guías SEO", () => {
           "Calculadora de nota de oposición: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia y Policía. Nota sobre 10 al momento.",
         ruta: "/calculadora-nota",
       },
+      { titulo: INDICE_PLAN.titulo, descripcion: INDICE_PLAN.descripcion, ruta: INDICE_PLAN.ruta },
+      ...PLANES_ESTUDIO.map((p) => ({ titulo: p.titulo, descripcion: p.descripcion, ruta: p.ruta })),
       {
         titulo: "Test Policía Nacional 2027",
         descripcion:
@@ -234,5 +246,25 @@ describe("micronichos de psicotécnicos, leyes y ofimática", () => {
     expect(paginaPublica("ortografia")?.totalBanco).toBeGreaterThanOrEqual(MINIMO_MATERIA);
     expect(paginaPublica("lo-2-1986")?.dondeSePregunta).toContain("Policía Nacional");
     expect(paginaPublica("constitucion")?.dondeSePregunta.length).toBeGreaterThan(1);
+  });
+});
+
+describe("plan de estudio", () => {
+  it("usa los temas reales y solo enlaza tests públicos existentes", () => {
+    const slugs = new Set(rutasPublicas().map((r) => r.slug));
+    for (const plan of PLANES_ESTUDIO) {
+      const programa = temasDePrograma(plan.oposicion);
+      const temas = temasParaPlan(plan.oposicion);
+      expect(temas).toHaveLength(programa.length);
+      for (const tema of temas) {
+        const oficial = programa.find((t) => t.numero === tema.numero);
+        expect(oficial?.titulo).toBe(tema.titulo);
+        if (!tema.hrefTest) continue;
+        expect(tema.hrefTest.startsWith("/test/")).toBe(true);
+        const slug = tema.hrefTest.slice("/test/".length);
+        expect(slugs.has(slug), `${plan.oposicion} tema ${tema.numero} → ${slug}`).toBe(true);
+        expect(paginaPublica(slug)?.preguntas.length).toBeGreaterThan(0);
+      }
+    }
   });
 });

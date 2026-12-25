@@ -36,7 +36,7 @@ export function AvisoCookies() {
     <div
       role="region"
       aria-label="Cookies"
-      className="fixed inset-x-3 bottom-3 z-40 mx-auto max-w-xl rounded-2xl border border-filete bg-superficie p-3 shadow-alta pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:p-4 sm:bottom-5"
+      className="no-imprimir fixed inset-x-3 bottom-3 z-40 mx-auto max-w-xl rounded-2xl border border-filete bg-superficie p-3 shadow-alta pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:p-4 sm:bottom-5"
     >
       <p className="text-[0.8125rem] leading-snug sm:text-sm">
         Usamos cookies técnicas. Si aceptas, también las de Google Ads, para saber qué anuncios nos traen visitas.{" "}
