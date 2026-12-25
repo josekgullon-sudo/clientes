@@ -5,7 +5,8 @@ import { Analitica } from "@/components/analitica";
 import { AvisoCookies } from "@/components/aviso-cookies";
 import { CapturaOrigen } from "@/components/captura-origen";
 import { GoogleAds } from "@/components/google-ads";
-import { SITIO } from "@/lib/sitio";
+import { SITIO, urlAbsoluta } from "@/lib/sitio";
+import { tituloSeo } from "@/lib/seo/metadatos";
 import "./globals.css";
 
 // Figtree: muy legible y con cifras limpias (el cero sin tachar) para contadores y botones.
@@ -33,13 +34,19 @@ const lectura = Source_Serif_4({
 export const metadata: Metadata = {
   metadataBase: new URL(SITIO.url),
   title: {
-    default: `${SITIO.nombre} · ${SITIO.lema}`,
+    default: tituloSeo("Test de oposiciones gratis"),
     template: `%s · ${SITIO.nombre}`,
   },
   description: SITIO.descripcion,
   applicationName: SITIO.nombre,
-  alternates: { canonical: "/" },
-  openGraph: { type: "website", siteName: SITIO.nombre, locale: "es_ES", url: SITIO.url },
+  openGraph: {
+    type: "website",
+    siteName: SITIO.nombre,
+    locale: "es_ES",
+    url: urlAbsoluta("/"),
+    title: tituloSeo("Test de oposiciones gratis"),
+    description: SITIO.descripcion,
+  },
   twitter: { card: "summary_large_image" },
   appleWebApp: { capable: true, title: "Op. Claras", statusBarStyle: "default" },
 };
@@ -69,8 +76,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@graph": [
-                { "@type": "WebSite", name: SITIO.nombre, url: SITIO.url, inLanguage: "es" },
-                { "@type": "Organization", name: SITIO.nombre, url: SITIO.url, logo: `${SITIO.url}/icon.svg` },
+                { "@type": "WebSite", name: SITIO.nombre, url: urlAbsoluta("/"), inLanguage: "es" },
+                { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/"), logo: urlAbsoluta("/icon.svg") },
               ],
             }).replace(/</g, "\\u003c"),
           }}

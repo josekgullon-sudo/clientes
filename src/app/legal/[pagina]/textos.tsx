@@ -22,7 +22,8 @@ const Titular = () => (
 export const TEXTOS: Record<string, TextoLegal> = {
   "aviso-legal": {
     titulo: "Aviso legal",
-    descripcion: "Datos del titular y condiciones de uso de la web.",
+    descripcion:
+      "Titular, condiciones de uso y propiedad intelectual de Oposiciones Claras. Plataforma privada de test para oposiciones, no oficial.",
     contenido: (
       <>
         <h2>Quién está detrás de {SITIO.nombre}</h2>
@@ -60,7 +61,8 @@ export const TEXTOS: Record<string, TextoLegal> = {
 
   privacidad: {
     titulo: "Política de privacidad",
-    descripcion: "Qué datos tratamos, para qué y cuáles son tus derechos.",
+    descripcion:
+      "Qué datos trata Oposiciones Claras, para qué los usa y cuáles son tus derechos de acceso, rectificación, oposición y baja.",
     contenido: (
       <>
         <h2>Responsable</h2>
@@ -142,7 +144,8 @@ export const TEXTOS: Record<string, TextoLegal> = {
 
   cookies: {
     titulo: "Política de cookies",
-    descripcion: "Qué cookies usamos, para qué y cómo cambiar tu elección.",
+    descripcion:
+      "Qué cookies usa Oposiciones Claras, para qué sirven y cómo puedes cambiar tu elección cuando quieras desde el aviso de la web.",
     contenido: (
       <>
         <h2>Qué usamos</h2>
@@ -276,7 +279,8 @@ export const TEXTOS: Record<string, TextoLegal> = {
 
   condiciones: {
     titulo: "Condiciones de suscripción",
-    descripcion: "Precio, renovación, cancelación y desistimiento.",
+    descripcion:
+      "Precio, renovación, cancelación y desistimiento de Premium en Oposiciones Claras. Sin permanencia: cancelas cuando quieras.",
     contenido: (
       <>
         <h2>Qué incluye</h2>

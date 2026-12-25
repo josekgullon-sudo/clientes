@@ -1,5 +1,6 @@
 import "server-only";
 import Stripe from "stripe";
+import { SITIO } from "@/lib/sitio";
 
 let cliente: Stripe | null = null;
 
@@ -24,5 +25,5 @@ export function planDePrecio(priceId: string | undefined): Plan | null {
 }
 
 export function origenWeb(request: Request) {
-  return process.env.NEXT_PUBLIC_SITE_URL ?? new URL(request.url).origin;
+  return process.env.NEXT_PUBLIC_SITE_URL ? SITIO.url : new URL(request.url).origin;
 }

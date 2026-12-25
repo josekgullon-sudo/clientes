@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
+import { metadatosPublicos } from "@/lib/seo/metadatos";
 import { TITULAR, TITULAR_INCOMPLETO } from "@/lib/sitio";
 import { TEXTOS } from "./textos";
 
@@ -12,8 +13,9 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: PageProps<"/legal/[pagina]">): Promise<Metadata> {
-  const t = TEXTOS[(await params).pagina];
-  return t ? { title: t.titulo, description: t.descripcion } : {};
+  const pagina = (await params).pagina;
+  const t = TEXTOS[pagina];
+  return t ? metadatosPublicos({ titulo: t.titulo, descripcion: t.descripcion, ruta: `/legal/${pagina}` }) : {};
 }
 
 export default async function PaginaLegal({ params }: PageProps<"/legal/[pagina]">) {

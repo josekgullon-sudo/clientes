@@ -4,7 +4,8 @@ import { join } from "node:path";
 import { esquemaArchivo, esquemaLey, esquemaOposicion, type Pregunta } from "@/lib/preguntas/esquema";
 import type { PreguntaTest } from "@/lib/test/tipos";
 import { elegirSemana, slugTema, type RutaPublica } from "./seleccion";
-import { deNorma, h1Ley } from "./textos";
+import { descripcionLey, descripcionTema } from "./metadatos";
+import { h1Ley } from "./textos";
 import { tituloCorto } from "@/lib/tema";
 
 export type PreguntaPublica = PreguntaTest & { dificultad: 1 | 2 | 3 };
@@ -272,7 +273,7 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
       tipo: "demo",
       titulo: "Test de prueba de 10 preguntas",
       h1: "Test de prueba",
-      descripcion: "Prueba un test del Auxiliar Administrativo del Estado sin registrarte.",
+      descripcion: "Prueba un test del Auxiliar Administrativo del Estado sin registrarte, con la explicación de cada respuesta.",
       ley: null,
       tema: null,
       preguntas,
@@ -302,7 +303,12 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
       tipo: "ley",
       titulo: `Test ${ley.nombreCorto} gratis`,
       h1: h1Ley(ley.nombreCorto),
-      descripcion: `${preguntas.length} preguntas gratis ${deNorma(ley.nombreCorto)} para el Auxiliar Administrativo del Estado, con explicación y artículo del BOE.`,
+      descripcion: descripcionLey({
+        nombreCorto: ley.nombreCorto,
+        preguntas: preguntas.length,
+        auxiliar: true,
+        oposiciones: [],
+      }),
       ley,
       tema: null,
       preguntas,
@@ -328,7 +334,11 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
     tipo: "tema",
     titulo: `Tema ${tema.numero}. ${tituloCorto(tema.titulo)}`,
     h1: `Test del tema ${tema.numero}: ${tituloCorto(tema.titulo)}`,
-    descripcion: `Preguntas del tema ${tema.numero} del Auxiliar Administrativo del Estado (bloque ${tema.bloque}), con explicación y artículo.`,
+    descripcion: descripcionTema({
+      numero: tema.numero,
+      oposicion: "Auxiliar Administrativo",
+      titulo: tema.titulo,
+    }),
     ley: null,
     tema,
     preguntas,
@@ -363,7 +373,12 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
       tipo: "ley",
       titulo: `Test ${leyOtra.nombreCorto} gratis`,
       h1: `Test ${leyOtra.nombreCorto} gratis (oposiciones)`,
-      descripcion: `${preguntas.length} preguntas gratis ${deNorma(leyOtra.nombreCorto)} para oposiciones (${nombres.join(", ")}), con explicación y artículo del BOE.`,
+      descripcion: descripcionLey({
+        nombreCorto: leyOtra.nombreCorto,
+        preguntas: preguntas.length,
+        auxiliar: false,
+        oposiciones: nombres,
+      }),
       ley: leyOtra,
       tema: null,
       preguntas,
@@ -391,7 +406,11 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
       tipo: "tema",
       titulo: `${o.corto}, tema ${tema.numero}. ${tituloCorto(tema.titulo)}`,
       h1: `Test del tema ${tema.numero} de ${o.nombre.replace(/\s*\(.*\)/, "")}: ${tituloCorto(tema.titulo)}`,
-      descripcion: `Preguntas del tema ${tema.numero} de ${o.nombre} (bloque ${tema.bloque}), con explicación y artículo del BOE.`,
+      descripcion: descripcionTema({
+        numero: tema.numero,
+        oposicion: o.nombre.replace(/\s*\(.*\)/, ""),
+        titulo: tema.titulo,
+      }),
       ley: null,
       tema,
       preguntas,

@@ -24,7 +24,7 @@ export default async function PaginaCorreos({ searchParams }: PageProps<"/admin/
   const q = await searchParams;
   const error = typeof q.error === "string" ? AVISOS[q.error] : "";
   const enviado = typeof q.enviado === "string" ? q.enviado : "";
-  const origen = (process.env.NEXT_PUBLIC_SITE_URL ?? SITIO.url).replace(/\/$/, "");
+  const origen = SITIO.url;
   const baja = `${origen}/baja?t=vista`;
 
   return (

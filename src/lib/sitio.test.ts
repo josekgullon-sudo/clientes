@@ -1,11 +1,34 @@
 import { describe, expect, it } from "vitest";
-import { PRECIOS, TITULAR, TITULAR_INCOMPLETO, precioMesEquivalente } from "./sitio";
+import {
+  PRECIOS,
+  TITULAR,
+  TITULAR_INCOMPLETO,
+  normalizarUrlBase,
+  precioMesEquivalente,
+  urlAbsoluta,
+} from "./sitio";
 
 describe("precios publicados", () => {
   it("el anual coincide con lo que cobra Stripe", () => {
     expect(PRECIOS.anual).toBe(69);
     expect(PRECIOS.mensual).toBe(9.99);
     expect(precioMesEquivalente).toBeCloseTo(5.75, 2);
+  });
+});
+
+describe("URL pública", () => {
+  it("quita la barra final de la base", () => {
+    expect(normalizarUrlBase("https://oposicionesclaras.com/")).toBe("https://oposicionesclaras.com");
+    expect(normalizarUrlBase("https://oposicionesclaras.com///")).toBe("https://oposicionesclaras.com");
+    expect(normalizarUrlBase("  https://oposicionesclaras.com/  ")).toBe("https://oposicionesclaras.com");
+  });
+
+  it("nunca genera doble barra al unir la ruta", () => {
+    expect(urlAbsoluta("/")).not.toMatch(/https?:\/\/[^/]+\/\//);
+    expect(urlAbsoluta("/test")).toBe(`${urlAbsoluta("/")}/test`);
+    expect(urlAbsoluta("/sitemap.xml")).toBe(`${urlAbsoluta("/")}/sitemap.xml`);
+    expect(urlAbsoluta("/reto")).not.toContain("//reto");
+    expect(`${normalizarUrlBase("https://oposicionesclaras.com/")}/test`).toBe("https://oposicionesclaras.com/test");
   });
 });
 

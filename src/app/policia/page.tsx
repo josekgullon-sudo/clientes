@@ -25,15 +25,17 @@ import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
 import { detalleOposicion, temasDePrograma } from "@/lib/seo/banco";
 import { tituloCorto } from "@/lib/tema";
-import { CUOTA_GRATIS, SITIO, datosOposicion } from "@/lib/sitio";
+import { metadatosPublicos } from "@/lib/seo/metadatos";
+import { CUOTA_GRATIS, SITIO, datosOposicion, urlAbsoluta } from "@/lib/sitio";
 
-const TITULO = "Test Policía Nacional 2027: temario, simulacro y psicotécnicos";
+const TITULO = "Test Policía Nacional 2027";
 const DESCRIPCION =
-  "Test para las oposiciones de Policía Nacional (Escala Básica): preguntas de los 45 temas con la explicación y el artículo del BOE, psicotécnicos y simulacro de 100 preguntas. Empieza gratis.";
+  "Test de Policía Nacional, Escala Básica: temario, psicotécnicos y simulacro. Cada pregunta explica la respuesta y cita el BOE.";
 
-export const metadata: Metadata = {
-  title: { absolute: `${TITULO} · ${SITIO.nombre}` },
-  description: DESCRIPCION,
+export const metadata: Metadata = metadatosPublicos({
+  titulo: TITULO,
+  descripcion: DESCRIPCION,
+  ruta: "/policia",
   keywords: [
     "test policía nacional",
     "oposiciones policía nacional",
@@ -43,9 +45,7 @@ export const metadata: Metadata = {
     "simulacro policía nacional",
     "escala básica policía nacional",
   ],
-  alternates: { canonical: `${SITIO.url}/policia` },
-  openGraph: { title: TITULO, description: DESCRIPCION, url: `${SITIO.url}/policia`, type: "website" },
-};
+});
 
 const REGISTRO = "/entrar?registro=1&siguiente=%2Fapp%2Fonboarding%3Foposicion%3Dpolicia-nacional";
 const NAVY = "bg-[#10234a]";
@@ -122,15 +122,15 @@ export default function Policia() {
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Inicio", item: SITIO.url },
-          { "@type": "ListItem", position: 2, name: "Policía Nacional", item: `${SITIO.url}/policia` },
+          { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },
+          { "@type": "ListItem", position: 2, name: "Policía Nacional", item: urlAbsoluta("/policia") },
         ],
       },
       {
         "@type": "Course",
         name: "Test de oposiciones de Policía Nacional (Escala Básica)",
         description: DESCRIPCION,
-        provider: { "@type": "Organization", name: SITIO.nombre, url: SITIO.url },
+        provider: { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/") },
         inLanguage: "es",
         educationalLevel: "Preparación de oposiciones",
         isAccessibleForFree: true,

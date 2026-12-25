@@ -18,8 +18,10 @@ import {
 import { EnlaceBoton } from "@/components/boton";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
+import { AbrirAncla } from "@/components/seo/abrir-ancla";
 import { indiceOtrasOposiciones, paginaPublica, rutasPublicas } from "@/lib/seo/banco";
-import { SITIO } from "@/lib/sitio";
+import { metadatosPublicos } from "@/lib/seo/metadatos";
+import { urlAbsoluta } from "@/lib/sitio";
 import { tituloCorto } from "@/lib/tema";
 
 const ICONOS: Record<string, LucideIcon> = {
@@ -43,12 +45,12 @@ const ICONOS: Record<string, LucideIcon> = {
   "ley-50-1981": Gavel,
 };
 
-export const metadata: Metadata = {
-  title: "Test gratis por ley y por tema",
-  description:
-    "Test gratis de oposiciones de la Administración: Auxiliar, Administrativo, Agente de Hacienda, Tramitación Procesal y Policía Nacional. Por ley y por tema, con diez preguntas y el artículo del BOE.",
-  alternates: { canonical: `${SITIO.url}/test` },
-};
+export const metadata: Metadata = metadatosPublicos({
+  titulo: "Test de oposiciones por ley",
+  descripcion:
+    "Test gratis de oposiciones por ley y por tema: Auxiliar, Administrativo, Hacienda, Justicia y Policía. Con el artículo del BOE.",
+  ruta: "/test",
+});
 
 export default function IndiceTest() {
   const otras = indiceOtrasOposiciones();
@@ -65,16 +67,19 @@ export default function IndiceTest() {
       "@type": "ListItem",
       position: i + 1,
       name: p!.h1,
-      url: `${SITIO.url}/test/${p!.slug}`,
+      url: urlAbsoluta(`/test/${p!.slug}`),
     })),
   };
 
   return (
     <>
       <Cabecera />
+      <AbrirAncla />
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-8 pb-16">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
-        <p className="antetitulo">Oposiciones de la Administración</p>
+        <p id="aux-age" className="antetitulo scroll-mt-20">
+          Oposiciones de la Administración
+        </p>
         <h1 className="mt-3 font-display text-[2rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.75rem]">
           Test gratis por ley y por tema
         </h1>
@@ -135,7 +140,7 @@ export default function IndiceTest() {
             </h2>
             <div className="mt-4 flex flex-col gap-3">
               {otras.oposiciones.map((o) => (
-                <details key={o.slug} className="rounded-2xl border-2 border-filete bg-superficie px-4 py-3">
+                <details key={o.slug} id={o.slug} className="scroll-mt-20 rounded-2xl border-2 border-filete bg-superficie px-4 py-3">
                   <summary className="min-h-11 cursor-pointer font-bold">
                     {o.nombre} <span className="cifras text-sm font-semibold text-pizarra">· {o.temas.length} temas</span>
                   </summary>

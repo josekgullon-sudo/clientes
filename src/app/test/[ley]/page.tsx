@@ -8,8 +8,9 @@ import { Pie } from "@/components/pie";
 import { PaginaLey } from "@/components/seo/pagina-ley";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { paginaPublica, rutasPublicas } from "@/lib/seo/banco";
+import { descripcionDePaginaPublica, metadatosPublicos, tituloDePaginaPublica } from "@/lib/seo/metadatos";
 import { parrafosTema, parrafosTemaOposicion } from "@/lib/seo/textos";
-import { SITIO } from "@/lib/sitio";
+import { urlAbsoluta } from "@/lib/sitio";
 import { tituloCorto } from "@/lib/tema";
 
 export const revalidate = 3600;
@@ -22,9 +23,11 @@ export async function generateMetadata({ params }: PageProps<"/test/[ley]">): Pr
   const pagina = paginaPublica((await params).ley);
   if (!pagina) return {};
   return {
-    title: pagina.tipo === "ley" ? pagina.h1 : `${pagina.titulo} · Preguntas con solución`,
-    description: pagina.descripcion,
-    alternates: { canonical: `${SITIO.url}/test/${pagina.slug}` },
+    ...metadatosPublicos({
+      titulo: tituloDePaginaPublica(pagina),
+      descripcion: descripcionDePaginaPublica(pagina),
+      ruta: `/test/${pagina.slug}`,
+    }),
     robots: pagina.enPreparacion ? { index: true, follow: true } : undefined,
   };
 }
@@ -89,7 +92,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
           "@type": "Quiz",
           name: pagina.h1,
           educationalLevel: "Oposiciones",
-          url: `${SITIO.url}/test/${pagina.slug}`,
+          url: urlAbsoluta(`/test/${pagina.slug}`),
           about: pagina.ley ? { "@type": "Legislation", name: pagina.ley.nombre } : pagina.tema?.titulo,
           hasPart: pagina.preguntas.map((p) => ({
             "@type": "Question",
@@ -112,9 +115,9 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Inicio", item: SITIO.url },
-        { "@type": "ListItem", position: 2, name: "Test", item: `${SITIO.url}/test` },
-        { "@type": "ListItem", position: 3, name: pagina.titulo, item: `${SITIO.url}/test/${pagina.slug}` },
+        { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },
+        { "@type": "ListItem", position: 2, name: "Test", item: urlAbsoluta("/test") },
+        { "@type": "ListItem", position: 3, name: pagina.titulo, item: urlAbsoluta(`/test/${pagina.slug}`) },
       ],
     },
   ].filter(Boolean);

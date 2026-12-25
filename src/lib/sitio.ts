@@ -1,13 +1,40 @@
+/** Quita espacios y barras finales para que `${base}/ruta` nunca genere `//`. */
+export function normalizarUrlBase(url: string): string {
+  return url.trim().replace(/\/+$/, "");
+}
+
+const URL_POR_DEFECTO = "http://localhost:3000";
+
 // Nombre y lema: se cambian aquí y se propagan a toda la web.
 export const SITIO = {
   nombre: "Oposiciones Claras",
   lema: "Test de oposiciones con cada respuesta explicada",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: normalizarUrlBase(process.env.NEXT_PUBLIC_SITE_URL || URL_POR_DEFECTO),
   descripcion:
-    "Test para preparar el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal y Policía Nacional con la explicación de cada respuesta y el artículo exacto de la ley. 30 preguntas al día gratis.",
+    "Test de oposiciones para Auxiliar, Administrativo, Hacienda, Justicia y Policía Nacional. Cada respuesta, explicada con el artículo del BOE.",
   avisoNoOficial:
     "No somos una plataforma oficial ni estamos vinculados al INAP ni a ningún organismo público.",
 } as const;
+
+/**
+ * URL absoluta del sitio. Pasa siempre por aquí (canonical, sitemap, robots, Open Graph, JSON-LD).
+ * Aunque `NEXT_PUBLIC_SITE_URL` lleve barra final, el resultado no tiene doble barra.
+ */
+export function urlAbsoluta(ruta = "/"): string {
+  const base = SITIO.url;
+  if (!ruta || ruta === "/") return base;
+  const path = ruta.startsWith("/") ? ruta : `/${ruta}`;
+  return `${base}${path.replace(/\/{2,}/g, "/")}`;
+}
+
+/** Enlaces públicos a las cinco oposiciones. Las landings propias de las otras cuatro llegan después. */
+export const ENLACES_OPOSICIONES = [
+  { href: "/test#aux-age", nombre: "Auxiliar AGE", detalle: "Grupo C2" },
+  { href: "/test#admin-age", nombre: "Administrativo AGE", detalle: "Grupo C1" },
+  { href: "/test#agente-aeat", nombre: "Agente de Hacienda", detalle: "Grupo C1" },
+  { href: "/test#tramitacion-procesal", nombre: "Tramitación Procesal", detalle: "Justicia" },
+  { href: "/policia", nombre: "Policía Nacional", detalle: "Escala Básica" },
+] as const;
 
 // Precios mostrados en la web. Stripe cobra 69 € al año y 9,99 € al mes
 // (STRIPE_PRICE_MENSUAL y STRIPE_PRICE_ANUAL). Estos importes tienen que coincidir.

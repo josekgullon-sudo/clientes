@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Check, Crown, Flame, Gauge, RotateCcw, Timer, Zap } from "lucide-react";
 import { EnlaceBoton } from "@/components/boton";
@@ -11,7 +12,14 @@ import { Comparativa } from "@/components/planes/comparativa";
 import { CuentaAnimada } from "@/components/ui/cuenta-animada";
 import { diasHastaExamenEstimado, examenEstimado } from "@/lib/examen";
 import { paginaPublica, resumenBanco, rutasPublicas } from "@/lib/seo/banco";
-import { CUOTA_GRATIS } from "@/lib/sitio";
+import { metadatosPublicos } from "@/lib/seo/metadatos";
+import { CUOTA_GRATIS, ENLACES_OPOSICIONES, SITIO } from "@/lib/sitio";
+
+export const metadata: Metadata = metadatosPublicos({
+  titulo: "Test de oposiciones gratis",
+  descripcion: SITIO.descripcion,
+  ruta: "/",
+});
 
 export default function Inicio() {
   const banco = resumenBanco();
@@ -149,6 +157,31 @@ export default function Inicio() {
               *Estimación: {examen.etiqueta}. La fecha oficial la publica el BOE.
             </p>
           )}
+        </section>
+
+        <section aria-labelledby="oposiciones" className="px-4 pt-10">
+          <div className="mx-auto max-w-6xl">
+            <h2 id="oposiciones" className="font-display text-2xl font-extrabold md:text-3xl">
+              Elige tu oposición
+            </h2>
+            <p className="mt-2 max-w-2xl text-pizarra">Entra al temario o a los test de cada una. Sin registro para probar.</p>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {ENLACES_OPOSICIONES.map((o) => (
+                <li key={o.href}>
+                  <Link
+                    href={o.href}
+                    className="tarjeta flex min-h-16 items-center justify-between gap-3 px-5 py-4 transition hover:border-pino/50"
+                  >
+                    <span>
+                      <span className="block font-bold">{o.nombre}</span>
+                      <span className="text-sm text-pizarra">{o.detalle}</span>
+                    </span>
+                    <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </section>
 
         <section aria-labelledby="policia" className="px-4 pt-10">

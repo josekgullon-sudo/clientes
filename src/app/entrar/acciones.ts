@@ -3,6 +3,7 @@
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { alEntrar, fijarOrigenAlta } from "@/lib/crm/eventos";
+import { SITIO, normalizarUrlBase } from "@/lib/sitio";
 import { supabaseServidor } from "@/lib/supabase/servidor";
 
 export type EstadoEntrar = { enviado?: string; error?: string };
@@ -16,7 +17,8 @@ function rutaSegura(siguiente: FormDataEntryValue | null) {
 
 async function origen() {
   const h = await headers();
-  return process.env.NEXT_PUBLIC_SITE_URL ?? `${h.get("x-forwarded-proto") ?? "http"}://${h.get("host")}`;
+  if (process.env.NEXT_PUBLIC_SITE_URL) return SITIO.url;
+  return normalizarUrlBase(`${h.get("x-forwarded-proto") ?? "http"}://${h.get("host")}`);
 }
 
 export async function enviarEnlace(_: EstadoEntrar, datos: FormData): Promise<EstadoEntrar> {

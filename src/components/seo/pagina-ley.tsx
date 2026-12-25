@@ -8,7 +8,7 @@ import { TestConIntro } from "@/components/test/test-con-intro";
 import { MuestraPreguntas } from "@/components/seo/muestra-preguntas";
 import type { PaginaPublica } from "@/lib/seo/banco";
 import { deNorma, introLey, introLeyOposiciones } from "@/lib/seo/textos";
-import { SITIO } from "@/lib/sitio";
+import { urlAbsoluta } from "@/lib/sitio";
 
 export function PaginaLey({
   pagina,
@@ -67,7 +67,7 @@ export function PaginaLey({
           "@type": "Quiz",
           name: pagina.h1,
           educationalLevel: "Oposiciones",
-          url: `${SITIO.url}/test/${pagina.slug}`,
+          url: urlAbsoluta(`/test/${pagina.slug}`),
           about: { "@type": "Legislation", name: ley.nombre },
           hasPart: pagina.preguntas.map((p) => ({
             "@type": "Question",
@@ -90,9 +90,9 @@ export function PaginaLey({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Inicio", item: SITIO.url },
-        { "@type": "ListItem", position: 2, name: "Test", item: `${SITIO.url}/test` },
-        { "@type": "ListItem", position: 3, name: ley.nombreCorto, item: `${SITIO.url}/test/${pagina.slug}` },
+        { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },
+        { "@type": "ListItem", position: 2, name: "Test", item: urlAbsoluta("/test") },
+        { "@type": "ListItem", position: 3, name: ley.nombreCorto, item: urlAbsoluta(`/test/${pagina.slug}`) },
       ],
     },
   ].filter(Boolean);

@@ -41,7 +41,7 @@ function secretoBaja() {
 }
 
 function origenWeb() {
-  return (process.env.NEXT_PUBLIC_SITE_URL ?? SITIO.url).replace(/\/$/, "");
+  return SITIO.url;
 }
 
 function tokenBaja(usuarioId: string) {
