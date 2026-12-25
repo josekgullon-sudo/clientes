@@ -30,22 +30,21 @@ export function AvisoCookies() {
     ruta.startsWith("/vista");
   if (!visible || oculto) return null;
 
-  const boton = "min-h-11 flex-1 rounded-xl px-4 text-sm font-bold sm:flex-none";
+  const boton = "min-h-10 flex-1 rounded-xl px-4 text-sm font-bold sm:flex-none";
 
   return (
     <div
       role="region"
       aria-label="Cookies"
-      className="fixed inset-x-3 bottom-3 z-40 mx-auto max-w-xl rounded-2xl border border-filete bg-superficie p-4 shadow-alta pb-[max(1rem,env(safe-area-inset-bottom))] sm:bottom-5"
+      className="fixed inset-x-3 bottom-3 z-40 mx-auto max-w-xl rounded-2xl border border-filete bg-superficie p-3 shadow-alta pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:p-4 sm:bottom-5"
     >
-      <p className="text-sm leading-snug">
-        Usamos cookies técnicas para que la web funcione. Si aceptas, también cookies de Google Ads para saber qué
-        anuncios nos traen visitas.{" "}
+      <p className="text-[0.8125rem] leading-snug sm:text-sm">
+        Usamos cookies técnicas. Si aceptas, también las de Google Ads, para saber qué anuncios nos traen visitas.{" "}
         <Link href="/legal/cookies" className="enlace">
           Más información
         </Link>
       </p>
-      <div className="mt-3 flex gap-2 sm:justify-end">
+      <div className="mt-2 flex gap-2 sm:mt-3 sm:justify-end">
         <button type="button" onClick={() => guardarConsentimiento("no")} className={`${boton} bg-tinta text-papel`}>
           Rechazar
         </button>

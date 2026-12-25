@@ -1,0 +1,635 @@
+{
+  "descripcion": "Tema 27 de Policía Nacional (Derechos Humanos). ley null; fuentes: Declaración Universal (ACNUDH), Convenio Europeo (Consejo de Europa), Convención contra la Tortura y Protocolo Facultativo (BOE), Defensor del Pueblo.",
+  "preguntas": [
+    {
+      "id": "pn-t27-001",
+      "ley": null,
+      "articulo": "Preámbulo y resolución 217 A (III)",
+      "fuente": "https://acnudh.org/wp-content/uploads/2018/10/UDHR-2017-text-S-compressed.pdf",
+      "enunciado": "¿Cuándo fue adoptada y proclamada la Declaración Universal de Derechos Humanos por la Asamblea General de la ONU?",
+      "opciones": [
+        "El 4 de noviembre de 1950",
+        "El 10 de diciembre de 1984",
+        "El 18 de diciembre de 2002",
+        "El 10 de diciembre de 1948"
+      ],
+      "correcta": 3,
+      "explicacion": "La Declaración fue proclamada por la Asamblea General en su resolución 217 A (III), el 10 de diciembre de 1948. Las otras fechas corresponden al Convenio Europeo (1950), la Convención contra la Tortura (1984) y su Protocolo Facultativo (2002).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-002",
+      "ley": null,
+      "articulo": "Artículo 3",
+      "fuente": "https://acnudh.org/wp-content/uploads/2018/10/UDHR-2017-text-S-compressed.pdf",
+      "enunciado": "Según la Declaración Universal de Derechos Humanos, todo individuo tiene derecho a:",
+      "opciones": [
+        "La vida, la propiedad y la nacionalidad",
+        "La libertad, la igualdad y la fraternidad",
+        "La vida, la libertad y la seguridad de su persona",
+        "La seguridad, el trabajo y la educación"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3 de la Declaración dice: «Todo individuo tiene derecho a la vida, a la libertad y a la seguridad de su persona».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-003",
+      "ley": null,
+      "articulo": "Artículo 5",
+      "fuente": "https://acnudh.org/wp-content/uploads/2018/10/UDHR-2017-text-S-compressed.pdf",
+      "enunciado": "¿Qué prohíbe el artículo 5 de la Declaración Universal de Derechos Humanos?",
+      "opciones": [
+        "Privar arbitrariamente de la propiedad",
+        "Someter a alguien a torturas o a penas o tratos crueles, inhumanos o degradantes",
+        "Detener arbitrariamente a una persona",
+        "Obligar a pertenecer a una asociación"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5 establece: «Nadie será sometido a torturas ni a penas o tratos crueles, inhumanos o degradantes».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-004",
+      "ley": null,
+      "articulo": "Artículo 9",
+      "fuente": "https://acnudh.org/wp-content/uploads/2018/10/UDHR-2017-text-S-compressed.pdf",
+      "enunciado": "Según la Declaración Universal de Derechos Humanos, nadie podrá ser arbitrariamente:",
+      "opciones": [
+        "Juzgado ni condenado",
+        "Detenido, preso ni desterrado",
+        "Identificado ni registrado",
+        "Extraditado ni expulsado"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 9 dispone: «Nadie podrá ser arbitrariamente detenido, preso ni desterrado».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-005",
+      "ley": null,
+      "articulo": "Artículo 11.1",
+      "fuente": "https://acnudh.org/wp-content/uploads/2018/10/UDHR-2017-text-S-compressed.pdf",
+      "enunciado": "Conforme a la Declaración Universal, toda persona acusada de delito tiene derecho a que:",
+      "opciones": [
+        "Se presuma su inocencia mientras no se pruebe su culpabilidad",
+        "Se le asigne siempre un abogado de oficio",
+        "Su juicio se celebre a puerta cerrada",
+        "Se le conceda la libertad provisional sin condiciones"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 11.1 reconoce el derecho de toda persona acusada de delito «a que se presuma su inocencia mientras no se pruebe su culpabilidad, conforme a la ley y en juicio público».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-006",
+      "ley": null,
+      "articulo": "Preámbulo y título",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "El Convenio Europeo para la Protección de los Derechos Humanos y de las Libertades Fundamentales se firmó en:",
+      "opciones": [
+        "París, el 10 de diciembre de 1948",
+        "Estrasburgo, el 3 de septiembre de 1953",
+        "Nueva York, el 10 de diciembre de 1984",
+        "Roma, el 4 de noviembre de 1950"
+      ],
+      "correcta": 3,
+      "explicacion": "El texto oficial del Convenio lleva la fecha «Roma, 4.XI.1950». Entró en vigor el 3 de septiembre de 1953.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-007",
+      "ley": null,
+      "articulo": "Artículo 3",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "El artículo 3 del Convenio Europeo de Derechos Humanos prohíbe:",
+      "opciones": [
+        "La esclavitud y el trabajo forzado",
+        "La pena de muerte en todo caso",
+        "La tortura y las penas o tratos inhumanos o degradantes",
+        "Las detenciones sin orden judicial"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3 dice: «Nadie podrá ser sometido a tortura ni a penas o tratos inhumanos o degradantes».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-008",
+      "ley": null,
+      "articulo": "Artículo 15.2",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "¿Cuál de estos derechos del Convenio Europeo no admite derogación en caso de guerra o peligro público, salvo muertes por actos lícitos de guerra?",
+      "opciones": [
+        "El derecho a la libertad y a la seguridad (artículo 5)",
+        "La libertad de expresión (artículo 10)",
+        "El derecho a la vida (artículo 2)",
+        "El derecho al respeto de la vida privada (artículo 8)"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 15.2 declara que no autoriza «ninguna derogación del artículo 2, salvo para el caso de muertes resultantes de actos lícitos de guerra, ni de los artículos 3, 4 (párrafo 1) y 7».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-009",
+      "ley": null,
+      "articulo": "Artículo 5.3",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "Conforme al Convenio Europeo, la persona detenida preventivamente por indicios de delito debe ser conducida:",
+      "opciones": [
+        "En 72 horas ante el Ministerio Fiscal",
+        "Sin dilación ante un juez u otra autoridad habilitada por la ley para ejercer poderes judiciales",
+        "Antes de 10 días ante el Comité de Ministros",
+        "Ante el Tribunal Europeo de Derechos Humanos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5.3 dispone que será conducida «sin dilación ante un juez u otra autoridad habilitada por la ley para ejercer poderes judiciales».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-010",
+      "ley": null,
+      "articulo": "Artículo 6.2 y 6.3.e",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "Según el artículo 6 del Convenio Europeo, todo acusado tiene derecho a ser asistido gratuitamente de un intérprete si:",
+      "opciones": [
+        "No comprende o no habla la lengua empleada en la audiencia",
+        "Es extranjero, en todo caso",
+        "Lo solicita su abogado defensor",
+        "Carece de medios económicos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.3.e) reconoce el derecho «a ser asistido gratuitamente de un intérprete si no comprende o no habla la lengua empleada en la audiencia».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-011",
+      "ley": null,
+      "articulo": "Artículo 8.1",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "El artículo 8 del Convenio Europeo de Derechos Humanos protege el derecho al respeto de:",
+      "opciones": [
+        "La propiedad y los bienes",
+        "La libertad de reunión y asociación",
+        "El derecho a un recurso efectivo",
+        "La vida privada y familiar, el domicilio y la correspondencia"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 8.1 establece que «toda persona tiene derecho al respeto de su vida privada y familiar, de su domicilio y de su correspondencia».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-012",
+      "ley": null,
+      "articulo": "Artículo 11.2",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "El artículo 11 del Convenio Europeo permite imponer restricciones legítimas al ejercicio de la libertad de reunión y asociación por parte de:",
+      "opciones": [
+        "Los funcionarios judiciales únicamente",
+        "Los extranjeros no residentes",
+        "Los representantes sindicales",
+        "Los miembros de las fuerzas armadas, de la policía o de la Administración del Estado"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 11.2 añade que no prohíbe «que se impongan restricciones legítimas al ejercicio de estos derechos por los miembros de las fuerzas armadas, de la policía o de la Administración del Estado».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-013",
+      "ley": null,
+      "articulo": "Artículo 34",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "Según el Convenio Europeo, el Tribunal Europeo de Derechos Humanos puede conocer de una demanda presentada por:",
+      "opciones": [
+        "Solo los Estados parte",
+        "Únicamente personas con nacionalidad de un Estado parte",
+        "Cualquier persona física, organización no gubernamental o grupo de particulares que se considere víctima de una violación",
+        "El Comité de Ministros exclusivamente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 34 permite al Tribunal conocer de una demanda presentada por «cualquier persona física, organización no gubernamental o grupo de particulares que se considere víctima de una violación».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-014",
+      "ley": null,
+      "articulo": "Artículo 35.1",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "Para acudir al Tribunal Europeo de Derechos Humanos hay que agotar las vías de recurso internas y presentar la demanda en el plazo de:",
+      "opciones": [
+        "Seis meses desde la violación",
+        "Cuatro meses desde la decisión interna definitiva",
+        "Un año desde la decisión interna definitiva",
+        "Treinta días desde la decisión interna definitiva"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 35.1 exige agotar las vías internas «y en el plazo de cuatro meses a partir de la fecha de la decisión interna definitiva».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-015",
+      "ley": null,
+      "articulo": "Artículo 23.1",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "Los jueces del Tribunal Europeo de Derechos Humanos son elegidos por un período de:",
+      "opciones": [
+        "Nueve años, sin posibilidad de reelección",
+        "Seis años, reelegibles",
+        "Nueve años, reelegibles una vez",
+        "Doce años, no reelegibles"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 23.1 dice: «Los jueces son elegidos por un período de nueve años. No son reelegibles».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-016",
+      "ley": null,
+      "articulo": "Artículo 26.1",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "¿Cuántos jueces componen la Gran Sala del Tribunal Europeo de Derechos Humanos?",
+      "opciones": [
+        "Diecisiete",
+        "Siete",
+        "Tres",
+        "Cinco"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 26.1 indica que el Tribunal actúa en formación de juez único, en comités de tres jueces, en Salas de siete jueces o «en una Gran Sala de diecisiete jueces».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-017",
+      "ley": null,
+      "articulo": "Artículo 46.2",
+      "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
+      "enunciado": "Según el Convenio Europeo, ¿qué órgano vela por la ejecución de las sentencias definitivas del Tribunal?",
+      "opciones": [
+        "La Asamblea Parlamentaria",
+        "El Comisario de Derechos Humanos",
+        "La Comisión Europea",
+        "El Comité de Ministros"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 46.2 establece que la sentencia definitiva «se transmitirá al Comité de Ministros, que velará por su ejecución».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-018",
+      "ley": null,
+      "articulo": "Artículo 1.1",
+      "fuente": "https://www.boe.es/boe/dias/1987/11/09/pdfs/A33430-33436.pdf",
+      "enunciado": "La Convención contra la Tortura de la ONU exige, para definir la tortura, que los dolores o sufrimientos graves sean infligidos:",
+      "opciones": [
+        "Únicamente por agentes de las fuerzas armadas",
+        "Siempre por varias personas actuando de forma concertada",
+        "Por un funcionario público u otra persona en el ejercicio de funciones públicas, a instigación suya o con su consentimiento o aquiescencia",
+        "Exclusivamente con la finalidad de obtener una confesión"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 1.1 define la tortura como el acto con dolores o sufrimientos graves «infligidos por un funcionario público u otra persona en el ejercicio de funciones públicas, a instigación suya, o con su consentimiento o aquiescencia».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-019",
+      "ley": null,
+      "articulo": "Artículo 2.2",
+      "fuente": "https://www.boe.es/boe/dias/1987/11/09/pdfs/A33430-33436.pdf",
+      "enunciado": "Según la Convención contra la Tortura, ¿pueden invocarse circunstancias excepcionales como el estado de guerra o una emergencia pública para justificar la tortura?",
+      "opciones": [
+        "Sí, si lo autoriza el Gobierno",
+        "No, en ningún caso",
+        "Sí, durante el estado de guerra",
+        "Sí, con control posterior de un juez"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.2 dice: «En ningún caso, podrán invocarse circunstancias excepcionales tales como estado de guerra o amenaza de guerra, inestabilidad política interna o cualquier otra emergencia pública como justificación de la tortura».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-020",
+      "ley": null,
+      "articulo": "Artículo 2.3",
+      "fuente": "https://www.boe.es/boe/dias/1987/11/09/pdfs/A33430-33436.pdf",
+      "enunciado": "La Convención contra la Tortura establece que, como justificación de la tortura:",
+      "opciones": [
+        "Puede invocarse una orden escrita de un superior",
+        "No podrá invocarse una orden de un funcionario superior o de una autoridad pública",
+        "Puede invocarse la obediencia debida en operaciones policiales",
+        "Puede invocarse la orden de un juez"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.3 señala que «no podrá invocarse una orden de un funcionario superior o de una autoridad pública como justificación de la tortura».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-021",
+      "ley": null,
+      "articulo": "Artículo 3.1",
+      "fuente": "https://www.boe.es/boe/dias/1987/11/09/pdfs/A33430-33436.pdf",
+      "enunciado": "Según la Convención contra la Tortura, ningún Estado Parte procederá a la expulsión, devolución o extradición de una persona a otro Estado cuando:",
+      "opciones": [
+        "Haya razones fundadas para creer que estaría en peligro de ser sometida a tortura",
+        "La persona carezca de documentación en regla",
+        "El otro Estado no sea parte de la Convención",
+        "La persona haya sido condenada en el Estado de acogida"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 3.1 prohíbe la expulsión, devolución o extradición «cuando haya razones fundadas para creer que estaría en peligro de ser sometida a tortura».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-022",
+      "ley": null,
+      "articulo": "Artículo 15",
+      "fuente": "https://www.boe.es/boe/dias/1987/11/09/pdfs/A33430-33436.pdf",
+      "enunciado": "De acuerdo con la Convención contra la Tortura, una declaración que se demuestre hecha como resultado de tortura:",
+      "opciones": [
+        "Es válida si se ratifica ante el juez",
+        "Solo vale como prueba si la confirma otra persona",
+        "Es válida en procedimientos administrativos",
+        "No puede ser invocada como prueba en ningún procedimiento, salvo contra la persona acusada de tortura"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15 impone asegurarse de que ninguna declaración obtenida mediante tortura «pueda ser invocada como prueba en ningún procedimiento, salvo en contra de una persona acusada de tortura».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-023",
+      "ley": null,
+      "articulo": "Artículo 17.1",
+      "fuente": "https://www.boe.es/boe/dias/1987/11/09/pdfs/A33430-33436.pdf",
+      "enunciado": "¿Cuántos expertos componen el Comité contra la Tortura, según la Convención?",
+      "opciones": [
+        "Cinco",
+        "Quince",
+        "Diez",
+        "Veinticinco"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 17.1 prevé que «el Comité estará compuesto de diez expertos de gran integridad moral y reconocida competencia en materia de derechos humanos».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-024",
+      "ley": null,
+      "articulo": "Artículo 1",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128",
+      "enunciado": "El objetivo del Protocolo Facultativo de la Convención contra la Tortura es establecer:",
+      "opciones": [
+        "Un tribunal internacional para juzgar a los torturadores",
+        "Un registro mundial de detenidos",
+        "Un sistema de visitas periódicas a lugares de privación de libertad por órganos internacionales y nacionales independientes",
+        "Un sistema de sanciones económicas a los Estados"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 1 establece como objetivo «un sistema de visitas periódicas a cargo de órganos internacionales y nacionales independientes a los lugares en que se encuentren personas privadas de su libertad».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-025",
+      "ley": null,
+      "articulo": "Artículo 3",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128",
+      "enunciado": "Según el Protocolo Facultativo, cada Estado Parte establecerá, designará o mantendrá a nivel nacional:",
+      "opciones": [
+        "Una comisión de investigación penal permanente",
+        "Uno o varios órganos de visitas para la prevención de la tortura, el mecanismo nacional de prevención",
+        "Un tribunal especial contra la tortura",
+        "Una fiscalía especializada en derechos humanos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3 dice que cada Estado Parte «establecerá, designará o mantendrá, a nivel nacional, uno o varios órganos de visitas para la prevención de la tortura» (el mecanismo nacional de prevención).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-026",
+      "ley": null,
+      "articulo": "Artículo 17",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128",
+      "enunciado": "El Protocolo Facultativo obliga a cada Estado Parte a mantener, designar o crear los mecanismos nacionales de prevención a más tardar:",
+      "opciones": [
+        "Un año después de la entrada en vigor del Protocolo o de su ratificación o adhesión",
+        "Seis meses después de su ratificación",
+        "Dos años después de su ratificación",
+        "Tres años después de la entrada en vigor"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 17 exige hacerlo «a más tardar un año después de la entrada en vigor del presente Protocolo o de su ratificación o adhesión».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-027",
+      "ley": null,
+      "articulo": "Artículo 2.1",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128",
+      "enunciado": "El Subcomité para la Prevención de la Tortura creado por el Protocolo Facultativo es un órgano:",
+      "opciones": [
+        "Del Consejo de Europa",
+        "Del Tribunal Europeo de Derechos Humanos",
+        "De la Asamblea General de la ONU",
+        "Del Comité contra la Tortura"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.1 establece «un Subcomité para la Prevención de la Tortura y Otros Tratos o Penas Crueles, Inhumanos, o Degradantes del Comité contra la Tortura».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-028",
+      "ley": null,
+      "articulo": "Artículo 19",
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128",
+      "enunciado": "Entre las facultades mínimas de los mecanismos nacionales de prevención del Protocolo Facultativo figura:",
+      "opciones": [
+        "Imponer sanciones disciplinarias a los funcionarios",
+        "Dictar sentencias contra los responsables",
+        "Ordenar la puesta en libertad de los detenidos",
+        "Hacer recomendaciones a las autoridades competentes para mejorar el trato de las personas privadas de libertad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 19.b) incluye «hacer recomendaciones a las autoridades competentes con objeto de mejorar el trato y las condiciones de las personas privadas de su libertad y de prevenir la tortura».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-029",
+      "ley": null,
+      "articulo": "Mecanismo Nacional de Prevención de la Tortura",
+      "fuente": "https://www.defensordelpueblo.es/mnp/",
+      "enunciado": "¿Qué institución española fue designada Mecanismo Nacional de Prevención de la Tortura?",
+      "opciones": [
+        "El Ministerio Fiscal",
+        "El Consejo General del Poder Judicial",
+        "El Defensor del Pueblo",
+        "El Ministerio del Interior"
+      ],
+      "correcta": 2,
+      "explicacion": "El Defensor del Pueblo fue designado Mecanismo Nacional de Prevención de la Tortura (MNP) por la Ley Orgánica 1/2009, de 3 de noviembre, en aplicación del Protocolo Facultativo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    },
+    {
+      "id": "pn-t27-030",
+      "ley": null,
+      "articulo": "Mecanismo Nacional de Prevención de la Tortura",
+      "fuente": "https://www.defensordelpueblo.es/mnp/",
+      "enunciado": "Entre los lugares que visita el Mecanismo Nacional de Prevención de la Tortura figuran:",
+      "opciones": [
+        "Solo los centros penitenciarios",
+        "Comisarías de policía y puestos de la Guardia Civil, centros penitenciarios y centros de internamiento de extranjeros",
+        "Únicamente las dependencias judiciales",
+        "Exclusivamente los centros de menores"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el Defensor del Pueblo, el MNP realiza visitas periódicas a prisiones, comisarías, dependencias de la Guardia Civil, centros de internamiento de extranjeros, centros de menores y hospitales psiquiátricos, entre otros lugares.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 27
+      }
+    }
+  ]
+}

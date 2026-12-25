@@ -325,7 +325,7 @@
       "opciones": [
         "Solo almacenada, sin ningún tratamiento posterior",
         "Obtenida únicamente a partir de la Dark Web",
-        "Recopilada, procesada, analizada o enriquecida para dar contexto a quien decide",
+        "Recopilada, procesada y analizada para dar contexto al decisor",
         "Cifrada y destruida tras su primer uso"
       ],
       "correcta": 2,
@@ -365,10 +365,10 @@
       "fuente": "https://attack.mitre.org/resources/",
       "enunciado": "MITRE ATT&CK es:",
       "opciones": [
-        "Un cortafuegos comercial desarrollado por MITRE",
-        "Un protocolo de red de la capa de transporte",
-        "Una norma ISO para la gestión documental",
-        "Una base de conocimiento de técnicas de adversarios basada en observaciones reales"
+        "Un cortafuegos comercial desarrollado por la empresa MITRE",
+        "Un protocolo de red de la capa de transporte del modelo TCP/IP",
+        "Una norma ISO para la gestión documental de organizaciones",
+        "Una base de conocimiento de técnicas de adversarios basada en la realidad"
       ],
       "correcta": 3,
       "explicacion": "La documentación de MITRE lo describe como una base de conocimiento de técnicas de adversarios construida a partir de observaciones reales.",
