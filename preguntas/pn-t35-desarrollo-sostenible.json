@@ -1,0 +1,551 @@
+{
+  "descripcion": "Tema 35 de Policía Nacional (desarrollo sostenible y gestión ambiental). Fuentes consultadas: sdgs.un.org (Agenda 2030), MITECO y referencias (Wikipedia: Sustainable Development Goals, Earth Summit, Paris Agreement, EIA, Eco-label; BBVA/CEPAL sobre el Informe Brundtland).",
+  "preguntas": [
+    {
+      "id": "pn-t35-001",
+      "ley": null,
+      "articulo": "Informe Brundtland",
+      "fuente": "https://www.bbva.com/es/sostenibilidad/nuestro-futuro-comun-que-es-el-informe-brundtland-y-como-creo-los-cimientos-del-desarrollo-sostenible/",
+      "enunciado": "Según el Informe Brundtland, el desarrollo sostenible es el que:",
+      "opciones": [
+        "Prioriza el crecimiento económico sobre el medio ambiente",
+        "Congela el uso de recursos naturales",
+        "Satisface las necesidades del presente sin comprometer las de las generaciones futuras",
+        "Limita el desarrollo a los países ricos"
+      ],
+      "correcta": 2,
+      "explicacion": "El Informe Brundtland define el desarrollo sostenible como el que satisface las necesidades del presente sin comprometer la capacidad de las generaciones futuras de satisfacer las suyas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-002",
+      "ley": null,
+      "articulo": "Informe Brundtland",
+      "fuente": "https://www.bbva.com/es/sostenibilidad/nuestro-futuro-comun-que-es-el-informe-brundtland-y-como-creo-los-cimientos-del-desarrollo-sostenible/",
+      "enunciado": "El Informe Brundtland, «Nuestro futuro común», se publicó en:",
+      "opciones": [
+        "1987",
+        "1972",
+        "1992",
+        "2015"
+      ],
+      "correcta": 0,
+      "explicacion": "El informe «Nuestro futuro común» de la Comisión Mundial sobre el Medio Ambiente y el Desarrollo se publicó en 1987.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-003",
+      "ley": null,
+      "articulo": "Informe Brundtland",
+      "fuente": "https://www.bbva.com/es/sostenibilidad/nuestro-futuro-comun-que-es-el-informe-brundtland-y-como-creo-los-cimientos-del-desarrollo-sostenible/",
+      "enunciado": "El Informe Brundtland fue elaborado por una comisión de Naciones Unidas dirigida por:",
+      "opciones": [
+        "Kofi Annan",
+        "Javier Pérez de Cuéllar",
+        "Ban Ki-moon",
+        "Gro Harlem Brundtland"
+      ],
+      "correcta": 3,
+      "explicacion": "La Comisión Mundial sobre Medio Ambiente y Desarrollo estuvo presidida por Gro Harlem Brundtland, entonces primera ministra de Noruega.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-004",
+      "ley": null,
+      "articulo": "Agenda 2030",
+      "fuente": "https://sdgs.un.org/2030agenda",
+      "enunciado": "La Agenda 2030 para el Desarrollo Sostenible fue adoptada por la Asamblea General de Naciones Unidas en:",
+      "opciones": [
+        "Junio de 1992",
+        "Septiembre de 2015",
+        "Diciembre de 1997",
+        "Septiembre de 2000"
+      ],
+      "correcta": 1,
+      "explicacion": "Los jefes de Estado y de Gobierno adoptaron la Agenda 2030 en Nueva York, el 25-27 de septiembre de 2015; entró en vigor el 1 de enero de 2016.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-005",
+      "ley": null,
+      "articulo": "Agenda 2030",
+      "fuente": "https://sdgs.un.org/2030agenda",
+      "enunciado": "La Agenda 2030 contiene:",
+      "opciones": [
+        "8 ODS y 21 metas",
+        "12 ODS y 100 metas",
+        "17 ODS y 169 metas",
+        "17 ODS y 250 metas"
+      ],
+      "correcta": 2,
+      "explicacion": "La Agenda 2030 contiene 17 Objetivos de Desarrollo Sostenible y 169 metas asociadas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-006",
+      "ley": null,
+      "articulo": "Agenda 2030",
+      "fuente": "https://sdgs.un.org/2030agenda",
+      "enunciado": "Las tres dimensiones del desarrollo sostenible en la Agenda 2030 son la económica, la social y la:",
+      "opciones": [
+        "Ambiental",
+        "Política",
+        "Cultural",
+        "Tecnológica"
+      ],
+      "correcta": 0,
+      "explicacion": "La Agenda 2030 busca equilibrar el desarrollo sostenible «en sus tres dimensiones: económica, social y ambiental».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-007",
+      "ley": null,
+      "articulo": "Agenda 2030",
+      "fuente": "https://sdgs.un.org/2030agenda",
+      "enunciado": "Entre las «cinco P» de la Agenda 2030 NO figura:",
+      "opciones": [
+        "Planeta",
+        "Paz",
+        "Alianzas (Partnership)",
+        "Productividad"
+      ],
+      "correcta": 3,
+      "explicacion": "Las cinco P son personas, planeta, prosperidad, paz y alianzas; la productividad no figura.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-008",
+      "ley": null,
+      "articulo": "Agenda 2030",
+      "fuente": "https://sdgs.un.org/2030agenda",
+      "enunciado": "La Agenda 2030 afirma que el desarrollo sostenible no puede alcanzarse sin:",
+      "opciones": [
+        "Un mayor crecimiento demográfico",
+        "Paz y seguridad",
+        "Libre comercio sin regulación",
+        "Reducción de la cooperación internacional"
+      ],
+      "correcta": 1,
+      "explicacion": "La Agenda 2030 señala que «sustainable development cannot be realized without peace and security».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-009",
+      "ley": null,
+      "articulo": "Agenda 2030",
+      "fuente": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "enunciado": "Los ODS sustituyeron a los Objetivos de Desarrollo del Milenio, que abarcaban el periodo:",
+      "opciones": [
+        "1990-2005",
+        "1992-2012",
+        "2000-2015",
+        "2005-2020"
+      ],
+      "correcta": 2,
+      "explicacion": "Los ODM se aplicaron de 2000 a 2015; a diferencia de ellos, los ODS se aplican a todos los países.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-010",
+      "ley": null,
+      "articulo": "Agenda 2030",
+      "fuente": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "enunciado": "A diferencia de los ODM, los ODS se aplican:",
+      "opciones": [
+        "A todos los países",
+        "Solo a los países en desarrollo",
+        "Solo a los países de la OCDE",
+        "Solo a los miembros del Consejo de Seguridad"
+      ],
+      "correcta": 0,
+      "explicacion": "Los ODS, a diferencia de los ODM, se aplican a todos los países, no solo a los países en desarrollo.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-011",
+      "ley": null,
+      "articulo": "ODS",
+      "fuente": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "enunciado": "En la Agenda 2030, el ODS 13 es:",
+      "opciones": [
+        "Vida submarina",
+        "Energía asequible y no contaminante",
+        "Industria, innovación e infraestructura",
+        "Acción por el clima"
+      ],
+      "correcta": 3,
+      "explicacion": "El ODS 13 es Acción por el clima; el 14 es Vida submarina y el 15, Vida de ecosistemas terrestres.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-012",
+      "ley": null,
+      "articulo": "ODS",
+      "fuente": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "enunciado": "En la Agenda 2030, el ODS 7 se refiere a:",
+      "opciones": [
+        "Agua limpia y saneamiento",
+        "Energía asequible y no contaminante",
+        "Ciudades y comunidades sostenibles",
+        "Producción y consumo responsables"
+      ],
+      "correcta": 1,
+      "explicacion": "El ODS 7 es Energía asequible y no contaminante; el 6 es Agua limpia y saneamiento.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-013",
+      "ley": null,
+      "articulo": "ODS",
+      "fuente": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "enunciado": "En la Agenda 2030, el ODS 11 es:",
+      "opciones": [
+        "Reducción de las desigualdades",
+        "Industria, innovación e infraestructura",
+        "Ciudades y comunidades sostenibles",
+        "Producción y consumo responsables"
+      ],
+      "correcta": 2,
+      "explicacion": "El ODS 11 es Ciudades y comunidades sostenibles; el 10, Reducción de las desigualdades, y el 12, Producción y consumo responsables.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-014",
+      "ley": null,
+      "articulo": "ODS",
+      "fuente": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "enunciado": "En la Agenda 2030, el ODS 16 es:",
+      "opciones": [
+        "Paz, justicia e instituciones sólidas",
+        "Alianzas para lograr los objetivos",
+        "Igualdad de género",
+        "Fin de la pobreza"
+      ],
+      "correcta": 0,
+      "explicacion": "El ODS 16 es Paz, justicia e instituciones sólidas; el 17, Alianzas para lograr los objetivos.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-015",
+      "ley": null,
+      "articulo": "ODS",
+      "fuente": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "enunciado": "El ODS 17, sobre cooperación internacional, es:",
+      "opciones": [
+        "Paz, justicia e instituciones sólidas",
+        "Hambre cero",
+        "Trabajo decente y crecimiento económico",
+        "Alianzas para lograr los objetivos"
+      ],
+      "correcta": 3,
+      "explicacion": "El ODS 17 es Alianzas para lograr los objetivos, ligado a la cooperación y a una alianza mundial renovada.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-016",
+      "ley": null,
+      "articulo": "ODS",
+      "fuente": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "enunciado": "En la Agenda 2030, el ODS 12 se refiere a:",
+      "opciones": [
+        "Acción por el clima y la energía",
+        "Producción y consumo responsables",
+        "Educación de calidad e inclusiva",
+        "Salud y bienestar para todos"
+      ],
+      "correcta": 1,
+      "explicacion": "El ODS 12 es Producción y consumo responsables.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-017",
+      "ley": null,
+      "articulo": "Cooperación internacional",
+      "fuente": "https://en.wikipedia.org/wiki/Earth_Summit",
+      "enunciado": "La primera conferencia mundial de Naciones Unidas sobre medio ambiente se celebró en:",
+      "opciones": [
+        "Río de Janeiro, en 1992",
+        "París, en 2015",
+        "Estocolmo, en 1972",
+        "Kioto, en 1997"
+      ],
+      "correcta": 2,
+      "explicacion": "La Conferencia de las Naciones Unidas sobre el Medio Humano se celebró en Estocolmo en junio de 1972 y fue la primera conferencia mundial sobre el medio ambiente.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-018",
+      "ley": null,
+      "articulo": "Cooperación internacional",
+      "fuente": "https://en.wikipedia.org/wiki/Earth_Summit",
+      "enunciado": "La Cumbre de la Tierra de 1992 se celebró en:",
+      "opciones": [
+        "Río de Janeiro",
+        "Estocolmo",
+        "Johannesburgo",
+        "Nueva York"
+      ],
+      "correcta": 0,
+      "explicacion": "La Conferencia de Naciones Unidas sobre Medio Ambiente y Desarrollo se celebró en Río de Janeiro en junio de 1992.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-019",
+      "ley": null,
+      "articulo": "Cooperación internacional",
+      "fuente": "https://en.wikipedia.org/wiki/Earth_Summit",
+      "enunciado": "Entre los resultados de la Cumbre de la Tierra de 1992 NO figura:",
+      "opciones": [
+        "La Agenda 21",
+        "El Convenio sobre la Diversidad Biológica",
+        "La Convención Marco sobre Cambio Climático",
+        "El Acuerdo de París"
+      ],
+      "correcta": 3,
+      "explicacion": "En Río 1992 se aprobaron la Declaración de Río, la Agenda 21 y los convenios de cambio climático y diversidad biológica. El Acuerdo de París es de 2015.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-020",
+      "ley": null,
+      "articulo": "Cooperación internacional",
+      "fuente": "https://en.wikipedia.org/wiki/Paris_Agreement",
+      "enunciado": "El Acuerdo de París de 2015 busca mantener el aumento de temperatura global:",
+      "opciones": [
+        "Por debajo de 3 °C, sin objetivo más ambicioso",
+        "Muy por debajo de 2 °C, procurando limitarlo a 1,5 °C",
+        "Por debajo de 4 °C hasta 2100",
+        "En 0,5 °C respecto a 1990"
+      ],
+      "correcta": 1,
+      "explicacion": "Su objetivo es mantener el aumento de la temperatura media «well below 2 °C» sobre niveles preindustriales y proseguir esfuerzos para limitarlo a 1,5 °C.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-021",
+      "ley": null,
+      "articulo": "Cooperación internacional",
+      "fuente": "https://en.wikipedia.org/wiki/Paris_Agreement",
+      "enunciado": "El Protocolo de Kioto, derivado de la Convención Marco sobre Cambio Climático, se adoptó en:",
+      "opciones": [
+        "1972",
+        "1987",
+        "1997",
+        "2015"
+      ],
+      "correcta": 2,
+      "explicacion": "El Protocolo de Kioto se adoptó en 1997 y regulaba reducciones de emisiones entre 2008 y 2012.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-022",
+      "ley": null,
+      "articulo": "Instrumentos de gestión ambiental",
+      "fuente": "https://en.wikipedia.org/wiki/Environmental_impact_assessment",
+      "enunciado": "La evaluación de impacto ambiental se aplica por lo general a:",
+      "opciones": [
+        "Proyectos concretos",
+        "Políticas y planes de gobierno exclusivamente",
+        "Todas las actividades domésticas",
+        "Productos de consumo para su etiquetado"
+      ],
+      "correcta": 0,
+      "explicacion": "La EIA suele aplicarse a proyectos concretos de particulares o empresas, mientras que la evaluación ambiental estratégica se aplica a políticas, planes y programas.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-023",
+      "ley": null,
+      "articulo": "Instrumentos de gestión ambiental",
+      "fuente": "https://en.wikipedia.org/wiki/Environmental_impact_assessment",
+      "enunciado": "La evaluación ambiental estratégica se aplica sobre todo a:",
+      "opciones": [
+        "Proyectos concretos de empresas",
+        "Productos individuales",
+        "Solo a infraestructuras de transporte",
+        "Políticas, planes y programas"
+      ],
+      "correcta": 3,
+      "explicacion": "La EAE evalúa políticas, planes y programas, generalmente de las administraciones; en la UE la regula la Directiva 2001/42/CE.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-024",
+      "ley": null,
+      "articulo": "Instrumentos de gestión ambiental",
+      "fuente": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/evaluacion-ambiental/",
+      "enunciado": "Según el MITECO, en España la evaluación de impacto ambiental de proyectos existe en la ley desde:",
+      "opciones": [
+        "1972",
+        "1986",
+        "1992",
+        "2006"
+      ],
+      "correcta": 1,
+      "explicacion": "El MITECO indica que la evaluación de impacto ambiental para proyectos y actividades específicas forma parte de la ley española desde 1986; la de planes y programas, desde 2006.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-025",
+      "ley": null,
+      "articulo": "Instrumentos de gestión ambiental",
+      "fuente": "https://en.wikipedia.org/wiki/Eco-label",
+      "enunciado": "La Etiqueta Ecológica de la UE es una ecoetiqueta de tipo I (ISO 14024) y su uso es:",
+      "opciones": [
+        "Obligatorio para todo producto",
+        "Voluntario y autodeclarado por el fabricante",
+        "Voluntario y verificado por terceros independientes",
+        "Obligatorio solo para alimentos"
+      ],
+      "correcta": 2,
+      "explicacion": "Las ecoetiquetas de tipo I son programas voluntarios multicriterio en que una tercera parte independiente evalúa el ciclo de vida del producto.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    },
+    {
+      "id": "pn-t35-026",
+      "ley": null,
+      "articulo": "Instrumentos de gestión ambiental",
+      "fuente": "https://en.wikipedia.org/wiki/Eco-label",
+      "enunciado": "Las ecoetiquetas de tipo II (ISO 14021) son:",
+      "opciones": [
+        "Declaraciones ambientales autodeclaradas por fabricantes o distribuidores",
+        "Programas con verificación obligatoria de un tercero",
+        "Declaraciones cuantificadas del ciclo de vida sin valoración",
+        "Etiquetas obligatorias de la UE"
+      ],
+      "correcta": 0,
+      "explicacion": "Las de tipo II son declaraciones propias de fabricantes o distribuidores, sin necesidad de auditoría de un tercero.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 35
+      }
+    }
+  ]
+}

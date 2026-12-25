@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 9: LO 2/1986 de Fuerzas y Cuerpos de Seguridad. Citas comprobadas por script contra el texto consolidado del BOE (versión 2025-12-17).",
+  "preguntas": [
+    {
+      "id": "pn-t09-001",
+      "ley": "lo-2-1986",
+      "articulo": "1.1",
+      "enunciado": "Según la LO 2/1986, la Seguridad Pública es competencia exclusiva:",
+      "opciones": [
+        "Del Estado, y su mantenimiento corresponde al Gobierno de la Nación",
+        "De las Comunidades Autónomas, que la ejercen mediante sus Estatutos",
+        "Del Estado y de las Comunidades Autónomas, de forma compartida",
+        "Del Estado, y su mantenimiento corresponde al Ministerio del Interior"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1.1 dispone: «La Seguridad Pública es competencia exclusiva del Estado. Su mantenimiento corresponde al Gobierno de la Nación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-002",
+      "ley": "lo-2-1986",
+      "articulo": "4.2",
+      "enunciado": "¿Quiénes tienen especial obligación de auxiliar o colaborar en todo momento con las Fuerzas y Cuerpos de Seguridad?",
+      "opciones": [
+        "Los titulares de establecimientos abiertos al público en general",
+        "Quienes ejerzan funciones de vigilancia, seguridad o custodia de bienes o servicios",
+        "Los empleados públicos de las Corporaciones Locales y autonómicas",
+        "Los miembros de las Fuerzas Armadas destinados en el territorio"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 4.2 señala que las personas y entidades que ejerzan funciones de vigilancia, seguridad o custodia «tienen especial obligación de auxiliar o colaborar en todo momento con las Fuerzas y Cuerpos de Seguridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-003",
+      "ley": "lo-2-1986",
+      "articulo": "5.1.d",
+      "enunciado": "La obediencia debida, como principio de actuación de las Fuerzas y Cuerpos de Seguridad, no ampara en ningún caso las órdenes que:",
+      "opciones": [
+        "Sean verbales y no consten por escrito en la orden de servicio del mando",
+        "Procedan de un mando que no pertenezca al mismo Cuerpo o Escala del agente",
+        "Entrañen actos que manifiestamente constituyan delito o sean contrarios a la Constitución o a las Leyes",
+        "Supongan una modificación del horario o del lugar de servicio establecidos"
+      ],
+      "correcta": 2,
+      "explicacion": "Según el artículo 5.1.d), «En ningún caso, la obediencia debida podrá amparar órdenes que entrañen la ejecución de actos que manifiestamente constituyan delito o sean contrarios a la Constitución o a las Leyes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-004",
+      "ley": "lo-2-1986",
+      "articulo": "5.2.d",
+      "enunciado": "Los miembros de las Fuerzas y Cuerpos de Seguridad solamente deberán utilizar las armas cuando exista:",
+      "opciones": [
+        "Una agresión física, de cualquier entidad, contra un agente de la autoridad",
+        "Una orden expresa de un superior jerárquico para su empleo",
+        "Una resistencia pasiva de la persona a la que se pretende detener",
+        "Un riesgo racionalmente grave para su vida, su integridad física o la de terceras personas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 5.2.d) establece que solamente deberán utilizar las armas «en las situaciones en que exista un riesgo racionalmente grave para su vida, su integridad física o las de terceras personas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-005",
+      "ley": "lo-2-1986",
+      "articulo": "5.3.a",
+      "enunciado": "En el tratamiento de detenidos, los miembros de las Fuerzas y Cuerpos de Seguridad deberán identificarse debidamente como tales:",
+      "opciones": [
+        "En el momento de efectuar una detención",
+        "Únicamente cuando el detenido lo solicite",
+        "Al ingresar al detenido en las dependencias policiales",
+        "Cuando el detenido sea puesto a disposición judicial"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5.3.a) ordena que «deberán identificarse debidamente como tales en el momento de efectuar una detención».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-006",
+      "ley": "lo-2-1986",
+      "articulo": "5.4",
+      "enunciado": "Conforme al principio de dedicación profesional, los miembros de las Fuerzas y Cuerpos de Seguridad deben intervenir siempre en defensa de la Ley y de la seguridad ciudadana:",
+      "opciones": [
+        "Solo durante su jornada de servicio y en su demarcación",
+        "En cualquier tiempo y lugar, se hallen o no de servicio",
+        "Cuando estén de servicio o lo ordene un superior",
+        "En cualquier lugar, pero solo si se encuentran de servicio"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5.4 exige «intervenir siempre, en cualquier tiempo y lugar, se hallaren o no de servicio, en defensa de la Ley y de la seguridad ciudadana».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-007",
+      "ley": "lo-2-1986",
+      "articulo": "6.8",
+      "enunciado": "Respecto al derecho de huelga, los miembros de las Fuerzas y Cuerpos de Seguridad:",
+      "opciones": [
+        "Podrán ejercerlo si garantizan unos servicios mínimos",
+        "Podrán ejercerlo solo fuera del horario de servicio",
+        "Podrán ejercerlo previa autorización del Ministro del Interior",
+        "No podrán ejercerlo en ningún caso, ni acciones sustitutivas del mismo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 6.8 establece que «no podrán ejercer en ningún caso el derecho de huelga, ni acciones sustitutivas del mismo o concertadas con el fin de alterar el normal funcionamiento de los servicios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-008",
+      "ley": "lo-2-1986",
+      "articulo": "6.7",
+      "enunciado": "La pertenencia a las Fuerzas y Cuerpos de Seguridad es causa de incompatibilidad para el desempeño de cualquier otra actividad pública o privada, salvo:",
+      "opciones": [
+        "Las actividades exceptuadas de la legislación sobre incompatibilidades",
+        "Las actividades docentes o de investigación en cualquier caso",
+        "Las que se desarrollen fuera del horario de servicio",
+        "Las que autorice el superior jerárquico del interesado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.7 dispone que es causa de incompatibilidad para cualquier otra actividad pública o privada, «salvo aquellas actividades exceptuadas de la legislación sobre incompatibilidades».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-009",
+      "ley": "lo-2-1986",
+      "articulo": "7.1",
+      "enunciado": "En el ejercicio de sus funciones, los miembros de las Fuerzas y Cuerpos de Seguridad tienen a todos los efectos legales el carácter de:",
+      "opciones": [
+        "Autoridad pública",
+        "Agentes de la autoridad",
+        "Funcionarios de policía judicial",
+        "Delegados de la autoridad gubernativa"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 7.1 establece que «tendrán a todos los efectos legales el carácter de agentes de la autoridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-010",
+      "ley": "lo-2-1986",
+      "articulo": "7.2",
+      "enunciado": "Los miembros de las Fuerzas y Cuerpos de Seguridad tienen la consideración de autoridad, a efectos de su protección penal, cuando se cometa delito de atentado:",
+      "opciones": [
+        "Contra ellos mientras se encuentren de servicio, con cualquier medio de agresión",
+        "Contra ellos con ocasión de una manifestación o concentración pública",
+        "Empleando armas de fuego, explosivos u otros medios de agresión análogos que pongan en peligro grave su integridad",
+        "Con ocasión de una detención, aunque no se empleen armas ni explosivos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 7.2 prevé que cuando se cometa delito de atentado «empleando en su ejecución armas de fuego, explosivos u otros medios de agresión de análoga peligrosidad», tendrán la consideración de autoridad a efectos de su protección penal.",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-011",
+      "ley": "lo-2-1986",
+      "articulo": "7.3",
+      "enunciado": "La Guardia Civil tiene consideración de fuerza armada:",
+      "opciones": [
+        "En todas sus actuaciones, por su naturaleza militar",
+        "Solo en tiempo de guerra y durante el estado de sitio",
+        "Solo cuando dependa del Ministro del Interior",
+        "Solo en el cumplimiento de las misiones de carácter militar que se le encomienden"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 7.3 señala que «La Guardia Civil sólo tendrá consideración de fuerza armada en el cumplimiento de las misiones de carácter militar que se le encomienden».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-012",
+      "ley": "lo-2-1986",
+      "articulo": "8.2",
+      "enunciado": "El cumplimiento de la prisión preventiva y de las penas privativas de libertad por los miembros de las Fuerzas y Cuerpos de Seguridad se realizará:",
+      "opciones": [
+        "En establecimientos penitenciarios ordinarios, con separación del resto de detenidos o presos",
+        "En dependencias del propio Cuerpo al que pertenezcan",
+        "En establecimientos penitenciarios militares",
+        "En establecimientos ordinarios, sin ningún régimen de separación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 8.2 dispone que se realizará «en establecimientos penitenciarios ordinarios, con separación del resto de detenidos o presos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-013",
+      "ley": "lo-2-1986",
+      "articulo": "9.a",
+      "enunciado": "Según la LO 2/1986, el Cuerpo Nacional de Policía es:",
+      "opciones": [
+        "Un Instituto Armado de naturaleza militar, dependiente del Ministro del Interior",
+        "Un Instituto Armado de naturaleza civil, dependiente del Ministro del Interior",
+        "Un cuerpo civil no armado, dependiente del Director General de la Policía",
+        "Un Instituto Armado de naturaleza civil, dependiente del Gobierno de la Nación"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 9.a) define al Cuerpo Nacional de Policía como «un Instituto Armado de naturaleza civil, dependiente del Ministro del Interior».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-014",
+      "ley": "lo-2-1986",
+      "articulo": "9.b",
+      "enunciado": "La Guardia Civil, en tiempo de guerra y durante el estado de sitio, dependerá:",
+      "opciones": [
+        "Del Ministro del Interior y del Ministro de Defensa conjuntamente",
+        "Exclusivamente del Ministro del Interior",
+        "Exclusivamente del Ministro de Defensa",
+        "Del Director General de la Guardia Civil, bajo mando militar"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 9.b) establece que «En tiempo de guerra y durante el estado de sitio, dependerá exclusivamente del Ministro de Defensa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-015",
+      "ley": "lo-2-1986",
+      "articulo": "11.2",
+      "enunciado": "Conforme a la distribución territorial de competencias, el Cuerpo Nacional de Policía ejerce las funciones del artículo 11.1 en:",
+      "opciones": [
+        "El resto del territorio nacional y su mar territorial",
+        "Todos los municipios de más de veinte mil habitantes",
+        "Las capitales de provincia y los municipios que determine el Ministro del Interior",
+        "Las capitales de provincia y en los términos municipales y núcleos urbanos que el Gobierno determine"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 11.2.a) atribuye al Cuerpo Nacional de Policía ejercitar dichas funciones «en las capitales de provincia y en los términos municipales y núcleos urbanos que el Gobierno determine».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-016",
+      "ley": "lo-2-1986",
+      "articulo": "11.3",
+      "enunciado": "Los miembros del Cuerpo Nacional de Policía pueden ejercer en todo el territorio nacional las funciones de:",
+      "opciones": [
+        "Investigación de delitos y coordinación de los datos de interés para el orden y la seguridad pública",
+        "Mantenimiento y restablecimiento del orden y la seguridad ciudadana",
+        "Vigilancia y protección de edificios e instalaciones públicos",
+        "Auxilio y protección de personas y bienes en situación de peligro"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 11.3 dispone que podrán ejercer «las funciones de investigación y las de coordinación de los datos a que se refieren los apartados g) y h) del número 1 de este artículo, en todo el territorio nacional».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-017",
+      "ley": "lo-2-1986",
+      "articulo": "11.5",
+      "enunciado": "En caso de conflicto de competencias entre el Cuerpo Nacional de Policía y la Guardia Civil, se hará cargo del servicio:",
+      "opciones": [
+        "El Cuerpo que tenga competencia territorial en el municipio",
+        "El Cuerpo que haya realizado las primeras actuaciones, hasta que se resuelva lo procedente",
+        "El Cuerpo de mayor antigüedad en la plantilla de la zona",
+        "El Cuerpo designado en cada caso por el Ministro del Interior"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 11.5 señala que «se hará cargo del servicio el Cuerpo que haya realizado las primeras actuaciones, hasta que se resuelva lo procedente por el Gobernador civil o las instancias superiores del Ministerio del Interior».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-018",
+      "ley": "lo-2-1986",
+      "articulo": "12.1.A.a",
+      "enunciado": "¿Cuál de las siguientes funciones corresponde al Cuerpo Nacional de Policía según el reparto material de competencias?",
+      "opciones": [
+        "La vigilancia del tráfico en las vías públicas interurbanas",
+        "Las derivadas de la legislación sobre armas y explosivos",
+        "La expedición del documento nacional de identidad y de los pasaportes",
+        "El resguardo fiscal del Estado y la persecución del contrabando"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 12.1.A.a) atribuye al Cuerpo Nacional de Policía «La expedición del documento nacional de identidad y de los pasaportes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-019",
+      "ley": "lo-2-1986",
+      "articulo": "12.1.B.f",
+      "enunciado": "¿Cuál de las siguientes funciones corresponde a la Guardia Civil según el reparto material de competencias?",
+      "opciones": [
+        "El control de las entidades y servicios privados de seguridad",
+        "La vigilancia e inspección de la normativa en materia de juego",
+        "La investigación y persecución de los delitos relacionados con la droga",
+        "La conducción interurbana de presos y detenidos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 12.1.B.f) atribuye a la Guardia Civil «La conducción interurbana de presos y detenidos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-020",
+      "ley": "lo-2-1986",
+      "articulo": "12.3",
+      "enunciado": "Las dependencias del Cuerpo Nacional de Policía y de la Guardia Civil actuarán recíprocamente como:",
+      "opciones": [
+        "Centros de custodia de los detenidos por el otro Cuerpo en su demarcación",
+        "Oficinas para la recepción y tramitación de documentos dirigidos a las autoridades de ambos Institutos",
+        "Unidades de apoyo para la instrucción de atestados que correspondan al otro Cuerpo",
+        "Registros de las denuncias presentadas ante el otro Cuerpo por los ciudadanos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 12.3 establece que «actuarán recíprocamente como oficinas para la recepción y tramitación de los documentos dirigidos a las autoridades de cualquiera de los dos Institutos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-021",
+      "ley": "lo-2-1986",
+      "articulo": "29.2",
+      "enunciado": "Tienen carácter colaborador en las funciones de Policía Judicial de las Fuerzas y Cuerpos de Seguridad del Estado:",
+      "opciones": [
+        "Los servicios de seguridad privada debidamente autorizados",
+        "Los agentes de vigilancia de los organismos públicos",
+        "El personal de Policía de las Comunidades Autónomas y de las Corporaciones Locales",
+        "Los miembros de las Fuerzas Armadas que presten servicio de seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 29.2 dispone que tendrán carácter colaborador «el personal de Policía de las Comunidades Autónomas y de las Corporaciones Locales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-022",
+      "ley": "lo-2-1986",
+      "articulo": "31.1",
+      "enunciado": "Los funcionarios adscritos a Unidades de Policía Judicial dependen:",
+      "opciones": [
+        "Orgánicamente de los Jueces y Tribunales y funcionalmente del Ministerio del Interior",
+        "Orgánica y funcionalmente del Ministerio del Interior, que dirige la investigación",
+        "Orgánica y funcionalmente del Consejo General del Poder Judicial y del Fiscal General",
+        "Orgánicamente del Ministerio del Interior y funcionalmente de los Jueces, Tribunales o Ministerio Fiscal"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 31.1 establece que dependen «orgánicamente del Ministerio del Interior y funcionalmente de los Jueces, Tribunales o Ministerio Fiscal que estén conociendo del asunto objeto de su investigación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-023",
+      "ley": "lo-2-1986",
+      "articulo": "32",
+      "enunciado": "La posesión del diploma correspondiente es, para ocupar puestos en las Unidades de Policía Judicial que se constituyan:",
+      "opciones": [
+        "Un requisito necesario",
+        "Un mérito valorable en el concurso",
+        "Un requisito solo para los mandos de la Unidad",
+        "Un requisito que se exige únicamente a los funcionarios adscritos a Juzgados"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 32 dispone que «La posesión del diploma correspondiente será requisito necesario para ocupar puestos en las Unidades de Policía Judicial que se constituyan».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-024",
+      "ley": "lo-2-1986",
+      "articulo": "34.1",
+      "enunciado": "Los funcionarios de las Unidades de Policía Judicial no podrán ser removidos o apartados de la investigación concreta que se les hubiera encomendado hasta que finalice, salvo:",
+      "opciones": [
+        "Por decisión del Ministro del Interior en cualquier caso",
+        "Por decisión o con la autorización del Juez o Fiscal competente",
+        "Por propuesta del Director General de la Policía",
+        "Por razones de servicio apreciadas por su mando inmediato"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 34.1 prohíbe removerlos «hasta que finalice la misma o la fase del procedimiento judicial que la originara, si no es por decisión o con la autorización del Juez o Fiscal competente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-025",
+      "ley": "lo-2-1986",
+      "articulo": "42",
+      "enunciado": "Los cuerpos de policía de las Comunidades Autónomas solo podrán actuar fuera del ámbito territorial de su comunidad, como regla general:",
+      "opciones": [
+        "Cuando lo decida el Consejero de Interior de la Comunidad",
+        "En cualquier caso en que persigan a un presunto delincuente",
+        "En situaciones de emergencia, previo requerimiento de las autoridades estatales",
+        "Con la autorización de la Junta de Seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 42 establece que solo podrán actuar en el ámbito territorial de su comunidad «salvo en situaciones de emergencia, previo requerimiento de las autoridades estatales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-026",
+      "ley": "lo-2-1986",
+      "articulo": "43.1",
+      "enunciado": "Los Mandos de los Cuerpos de Policía de las Comunidades Autónomas se designarán por las autoridades competentes de la Comunidad Autónoma:",
+      "opciones": [
+        "Entre los miembros del propio Cuerpo de Policía autonómico, por promoción interna",
+        "Entre los candidatos propuestos por el Ministerio del Interior",
+        "Entre Jefes y Oficiales de las Fuerzas Armadas exclusivamente",
+        "Entre Jefes, Oficiales y Mandos de las Fuerzas Armadas y de las Fuerzas y Cuerpos de Seguridad del Estado"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 43.1 dispone que se designarán «entre Jefes, Oficiales y Mandos de las Fuerzas Armadas y de las Fuerzas y Cuerpos de Seguridad del Estado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-027",
+      "ley": "lo-2-1986",
+      "articulo": "48.1",
+      "enunciado": "El Consejo de Política de Seguridad estará presidido por:",
+      "opciones": [
+        "El Ministro del Interior",
+        "El Presidente del Gobierno",
+        "El Director General de la Policía",
+        "El Secretario de Estado de Seguridad"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 48.1 crea el Consejo de Política de Seguridad, «que estará presidido por el Ministro del Interior».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-028",
+      "ley": "lo-2-1986",
+      "articulo": "49.1",
+      "enunciado": "El Comité de Expertos que funciona dentro del Consejo de Política de Seguridad está integrado por:",
+      "opciones": [
+        "Seis representantes, tres del Estado y tres de las Comunidades Autónomas",
+        "Ocho representantes, cuatro del Estado y cuatro de las Comunidades Autónomas",
+        "Diez representantes, cinco del Estado y cinco de las Comunidades Autónomas",
+        "Ocho representantes, todos designados por el Ministro del Interior"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 49.1 prevé un Comité de Expertos «integrado por ocho representantes, cuatro del Estado y cuatro de las Comunidades Autónomas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-029",
+      "ley": "lo-2-1986",
+      "articulo": "53.1.c",
+      "enunciado": "Entre las funciones que deben ejercer los Cuerpos de Policía Local se encuentra:",
+      "opciones": [
+        "Expedir el documento nacional de identidad a los vecinos",
+        "Vigilar el tráfico en las vías interurbanas del término municipal",
+        "Instruir atestados por accidentes de circulación dentro del casco urbano",
+        "Controlar las entidades y servicios privados de seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 53.1.c) incluye entre sus funciones «Instruir atestados por accidentes de circulación dentro del casco urbano».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    },
+    {
+      "id": "pn-t09-030",
+      "ley": "lo-2-1986",
+      "articulo": "53.2",
+      "enunciado": "Las actuaciones de los Cuerpos de Policía Local en materia de atestados por accidentes de circulación y diligencias de prevención deben ser comunicadas:",
+      "opciones": [
+        "Al Alcalde y a la Junta Local de Seguridad",
+        "Al Delegado del Gobierno en la Comunidad Autónoma",
+        "Al Consejo de Política de Seguridad",
+        "A las Fuerzas y Cuerpos de Seguridad del Estado competentes"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 53.2 establece que las actuaciones previstas en los apartados c) y g) «deberán ser comunicadas a las Fuerzas y Cuerpos de Seguridad del Estado competentes».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 9
+      }
+    }
+  ]
+}

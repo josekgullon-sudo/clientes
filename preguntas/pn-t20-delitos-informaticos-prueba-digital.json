@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 20: delitos informáticos, intimidad (arts. 197 y ss. CP) y prueba digital: medidas de investigación tecnológica de la LECrim (arts. 588 bis a y ss.).",
+  "preguntas": [
+    {
+      "id": "pn-t20-001",
+      "ley": "lo-10-1995",
+      "articulo": "197.1",
+      "enunciado": "Se castiga con prisión de uno a cuatro años y multa de doce a veinticuatro meses a quien, para descubrir secretos o vulnerar la intimidad de otro, sin su consentimiento:",
+      "opciones": [
+        "Revele a terceros datos que conocía por su relación laboral",
+        "Se apodere de sus mensajes de correo electrónico o intercepte sus telecomunicaciones",
+        "Difunda imágenes obtenidas con su anuencia en un domicilio",
+        "Acceda a un sistema informático vulnerando sus medidas de seguridad"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 197.1 castiga al que «se apodere de sus papeles, cartas, mensajes de correo electrónico o cualesquiera otros documentos o efectos personales, intercepte sus telecomunicaciones» con «prisión de uno a cuatro años y multa de doce a veinticuatro meses».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-002",
+      "ley": "lo-10-1995",
+      "articulo": "197.2",
+      "enunciado": "El acceso sin autorización a datos reservados de carácter personal o familiar registrados en ficheros o soportes informáticos se castiga con:",
+      "opciones": [
+        "Prisión de seis meses a dos años",
+        "Multa de tres a doce meses",
+        "Prisión de tres a cinco años",
+        "Las mismas penas del artículo 197.1"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 197.2 dispone: «Iguales penas se impondrán a quien, sin estar autorizado, acceda por cualquier medio a los mismos y a quien los altere o utilice en perjuicio del titular de los datos o de un tercero».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-003",
+      "ley": "lo-10-1995",
+      "articulo": "197.3",
+      "enunciado": "Si se difunden, revelan o ceden a terceros los datos o hechos descubiertos o las imágenes captadas, la pena es de prisión de:",
+      "opciones": [
+        "Dos a cinco años",
+        "Uno a cuatro años",
+        "Tres a cinco años",
+        "Cuatro a siete años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 197.3 establece: «Se impondrá la pena de prisión de dos a cinco años si se difunden, revelan o ceden a terceros los datos o hechos descubiertos o las imágenes captadas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-004",
+      "ley": "lo-10-1995",
+      "articulo": "197.4",
+      "enunciado": "Las penas de los apartados 1 y 2 del artículo 197 son de prisión de tres a cinco años cuando los hechos se cometan:",
+      "opciones": [
+        "Con fines lucrativos por cualquier persona",
+        "Contra los datos de una persona jurídica",
+        "Por quienes tienen a su cargo los ficheros o registros",
+        "En el seno de una organización o grupo criminal"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 197.4.a) eleva la pena a «prisión de tres a cinco años» cuando se cometan «por las personas encargadas o responsables de los ficheros, soportes informáticos, electrónicos o telemáticos, archivos o registros».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-005",
+      "ley": "lo-10-1995",
+      "articulo": "197.5",
+      "enunciado": "Se imponen las penas en su mitad superior si los datos afectados revelan la ideología, religión, creencias, salud, origen racial o vida sexual, o si la víctima es:",
+      "opciones": [
+        "Una persona mayor de sesenta y cinco años de edad",
+        "Un funcionario público en el ejercicio de su cargo",
+        "Un menor de edad o una persona con discapacidad necesitada de protección",
+        "Un profesional sujeto a secreto por razón de su oficio"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 197.5 aplica las penas «en su mitad superior» cuando afecten a esos datos «o la víctima fuere un menor de edad o una persona con discapacidad necesitada de especial protección».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-006",
+      "ley": "lo-10-1995",
+      "articulo": "197.6",
+      "enunciado": "Si los hechos del artículo 197 se realizan con fines lucrativos y afectan a datos especialmente protegidos, la pena es de prisión de:",
+      "opciones": [
+        "Cuatro a siete años",
+        "Tres a cinco años",
+        "Dos a cinco años",
+        "Cinco a ocho años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 197.6 establece: «Si además afectan a datos de los mencionados en el apartado anterior, la pena a imponer será la de prisión de cuatro a siete años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-007",
+      "ley": "lo-10-1995",
+      "articulo": "197.7",
+      "enunciado": "Quien difunde, sin autorización, imágenes íntimas obtenidas con anuencia de la persona en un domicilio, cuando menoscabe gravemente su intimidad, es castigado con:",
+      "opciones": [
+        "Prisión de uno a cuatro años y multa de doce meses",
+        "Multa de uno a tres meses, sin pena de prisión",
+        "Prisión de dos a cinco años y multa de dieciocho meses",
+        "Prisión de tres meses a un año o multa de seis a doce meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 197.7 castiga al que «sin autorización de la persona afectada, difunda, revele o ceda a terceros imágenes o grabaciones audiovisuales de aquélla que hubiera obtenido con su anuencia en un domicilio» con «prisión de tres meses a un año o multa de seis a doce meses».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-008",
+      "ley": "lo-10-1995",
+      "articulo": "197 bis.1",
+      "enunciado": "Acceder a un sistema de información vulnerando las medidas de seguridad, sin estar autorizado, se castiga con prisión de:",
+      "opciones": [
+        "Tres meses a un año",
+        "Seis meses a dos años",
+        "Uno a tres años",
+        "Dos a cinco años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 197 bis.1 castiga a quien «vulnerando las medidas de seguridad establecidas para impedirlo, y sin estar debidamente autorizado, acceda […] al conjunto o una parte de un sistema de información o se mantenga en él» con «pena de prisión de seis meses a dos años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-009",
+      "ley": "lo-10-1995",
+      "articulo": "197 ter",
+      "enunciado": "Se castiga a quien, con la intención de facilitar los delitos de los artículos 197.1, 197.2 o 197 bis, produzca o facilite a terceros:",
+      "opciones": [
+        "Un programa informático concebido para cometerlos o una contraseña de acceso",
+        "Cualquier ordenador portátil adquirido para uso profesional",
+        "Un contrato de acceso a internet con un operador",
+        "Una dirección IP dinámica asignada por el operador"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 197 ter castiga a quien produzca, adquiera, importe o facilite «un programa informático, concebido o adaptado principalmente para cometer dichos delitos» o «una contraseña de ordenador, un código de acceso o datos similares».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-010",
+      "ley": "lo-10-1995",
+      "articulo": "198",
+      "enunciado": "La autoridad o funcionario público que, prevaliéndose de su cargo y fuera de los casos permitidos por la ley, realice las conductas del artículo 197 sufre las penas en su mitad superior y además:",
+      "opciones": [
+        "Inhabilitación especial por tiempo de uno a tres años",
+        "Suspensión de empleo por seis meses",
+        "Inhabilitación absoluta por tiempo de seis a doce años",
+        "Inhabilitación absoluta por tiempo de diez a quince años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 198 impone las penas del artículo 197 «en su mitad superior y, además, con la de inhabilitación absoluta por tiempo de seis a doce años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-011",
+      "ley": "lo-10-1995",
+      "articulo": "199.2",
+      "enunciado": "El profesional que, con incumplimiento de su obligación de sigilo o reserva, divulgue los secretos de otra persona es castigado con prisión de:",
+      "opciones": [
+        "Uno a tres años y multa de seis a doce meses",
+        "Uno a cuatro años, multa e inhabilitación especial para la profesión",
+        "Seis meses a dos años",
+        "Tres meses a un año o multa"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 199.2 castiga al profesional que divulgue secretos con «prisión de uno a cuatro años, multa de doce a veinticuatro meses e inhabilitación especial para dicha profesión por tiempo de dos a seis años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-012",
+      "ley": "lo-10-1995",
+      "articulo": "264.1",
+      "enunciado": "Borrar, dañar o hacer inaccesibles de manera grave datos informáticos ajenos, sin autorización y con resultado grave, se castiga con prisión de:",
+      "opciones": [
+        "Uno a tres años",
+        "Seis meses a dos años",
+        "Dos a cinco años",
+        "Seis meses a tres años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 264.1 castiga a quien «sin autorización y de manera grave borrase, dañase, deteriorase, alterase, suprimiese o hiciese inaccesibles datos informáticos» con «prisión de seis meses a tres años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-013",
+      "ley": "lo-10-1995",
+      "articulo": "264.2",
+      "enunciado": "Los daños informáticos se castigan con prisión de dos a cinco años y multa del tanto al décuplo del perjuicio cuando:",
+      "opciones": [
+        "Se cometan por una persona sin antecedentes",
+        "Se cometan contra el ordenador de un particular",
+        "El perjuicio sea inferior a 400 euros",
+        "Afecten al sistema informático de una infraestructura crítica"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 264.2 lo prevé cuando «Los hechos hayan afectado al sistema informático de una infraestructura crítica o se hubiera creado una situación de peligro grave para la seguridad del Estado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-014",
+      "ley": "lo-10-1995",
+      "articulo": "264 ter",
+      "enunciado": "Es delito producir o facilitar a terceros un programa informático concebido principalmente para cometer daños informáticos; la pena es de prisión de seis meses a dos años o:",
+      "opciones": [
+        "Multa de uno a tres meses",
+        "Multa de tres a dieciocho meses",
+        "Multa de seis a doce meses",
+        "Multa de doce a veinticuatro meses"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 264 ter castiga con «una pena de prisión de seis meses a dos años o multa de tres a dieciocho meses» a quien produzca o facilite «un programa informático, concebido o adaptado principalmente para cometer alguno de los delitos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-015",
+      "ley": "lo-10-1995",
+      "articulo": "249.1.a",
+      "enunciado": "La estafa informática exige que se consiga, con ánimo de lucro y mediante manipulación informática, una transferencia no consentida de:",
+      "opciones": [
+        "Dinero en efectivo superior a 400 euros",
+        "Datos personales de la víctima",
+        "Cualquier activo patrimonial en perjuicio de otro",
+        "Archivos de carácter reservado"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 249.1.a) exige que se «consigan una transferencia no consentida de cualquier activo patrimonial en perjuicio de otro».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-016",
+      "ley": "lo-10-1995",
+      "articulo": "270.1",
+      "enunciado": "El delito contra la propiedad intelectual de reproducir o plagiar una obra sin autorización, con ánimo de beneficio económico y en perjuicio de tercero, se castiga con prisión de:",
+      "opciones": [
+        "Seis meses a cuatro años y multa de doce a veinticuatro meses",
+        "Uno a tres años",
+        "Seis meses a dos años",
+        "Dos a cinco años y multa del doble del beneficio"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 270.1 castiga con «la pena de prisión de seis meses a cuatro años y multa de doce a veinticuatro meses» al que, con ánimo de beneficio económico y en perjuicio de tercero, «reproduzca, plagie, distribuya, comunique públicamente» una obra sin autorización.",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-017",
+      "ley": "lecrim",
+      "articulo": "588 bis a.2",
+      "enunciado": "El principio de especialidad exige que una medida de investigación tecnológica esté relacionada con:",
+      "opciones": [
+        "Cualquier delito grave pendiente de descubrir",
+        "La prevención de delitos futuros",
+        "La investigación de un delito concreto",
+        "Las sospechas de la Policía Judicial"
+      ],
+      "correcta": 2,
+      "explicacion": "Según el artículo 588 bis a.2, «El principio de especialidad exige que una medida esté relacionada con la investigación de un delito concreto».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-018",
+      "ley": "lecrim",
+      "articulo": "588 bis a.1",
+      "enunciado": "Las medidas de investigación tecnológica requieren autorización judicial con sujeción a los principios de especialidad, idoneidad, excepcionalidad, necesidad y:",
+      "opciones": [
+        "Proporcionalidad",
+        "Subsidiariedad",
+        "Publicidad",
+        "Contradicción"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 588 bis a.1 exige «autorización judicial dictada con plena sujeción a los principios de especialidad, idoneidad, excepcionalidad, necesidad y proporcionalidad de la medida».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-019",
+      "ley": "lecrim",
+      "articulo": "588 bis b.1",
+      "enunciado": "Las medidas de investigación tecnológica pueden ser acordadas por el juez de oficio o a instancia:",
+      "opciones": [
+        "De la Policía Judicial exclusivamente",
+        "Del Ministerio Fiscal o de la Policía Judicial",
+        "Solo del Ministerio Fiscal",
+        "De cualquier agente de la autoridad"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 588 bis b.1 dispone: «El juez podrá acordar las medidas reguladas en este capítulo de oficio o a instancia del Ministerio Fiscal o de la Policía Judicial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-020",
+      "ley": "lecrim",
+      "articulo": "588 bis c.1",
+      "enunciado": "El juez de instrucción resuelve sobre la solicitud de una medida de investigación tecnológica mediante auto motivado en el plazo máximo de:",
+      "opciones": [
+        "Cuarenta y ocho horas desde la solicitud",
+        "Setenta y dos horas desde la solicitud",
+        "Cinco días desde la solicitud",
+        "Veinticuatro horas desde la solicitud"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 588 bis c.1 señala: «Esta resolución se dictará en el plazo máximo de veinticuatro horas desde que se presente la solicitud».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-021",
+      "ley": "lecrim",
+      "articulo": "588 bis d",
+      "enunciado": "La solicitud y las actuaciones posteriores relativas a una medida de investigación tecnológica se tramitan en:",
+      "opciones": [
+        "Pieza separada y secreta, sin acordar expresamente el secreto de la causa",
+        "Las diligencias previas, con publicidad para las partes",
+        "Una pieza pública con acceso del investigado",
+        "Un expediente gubernativo del juzgado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 588 bis d establece que se sustanciarán «en una pieza separada y secreta, sin necesidad de que se acuerde expresamente el secreto de la causa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-022",
+      "ley": "lecrim",
+      "articulo": "588 ter g",
+      "enunciado": "La duración máxima inicial de la intervención de las comunicaciones telefónicas y telemáticas es de:",
+      "opciones": [
+        "Un mes, prorrogable hasta un máximo de tres",
+        "Seis meses, prorrogables hasta un máximo de veinticuatro",
+        "Dos meses, prorrogables hasta un máximo de doce",
+        "Tres meses, prorrogables hasta un máximo de dieciocho"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 588 ter g fija «tres meses, prorrogables por períodos sucesivos de igual duración hasta el plazo máximo de dieciocho meses».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-023",
+      "ley": "lecrim",
+      "articulo": "588 ter k",
+      "enunciado": "Cuando la Policía Judicial acceda a una dirección IP usada para cometer un delito sin conocer la identidad del usuario, debe solicitar la cesión de los datos de identificación:",
+      "opciones": [
+        "Directamente al prestador de servicios de la IP",
+        "Al Ministerio Fiscal, sin intervención del juez",
+        "Al juez de instrucción, que lo requerirá a los obligados a colaborar",
+        "Al Ministro del Interior o al Secretario de Estado de Seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 588 ter k indica que los agentes «solicitarán del juez de instrucción que requiera de los agentes sujetos al deber de colaboración […] la cesión de los datos que permitan la identificación y localización del terminal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-024",
+      "ley": "lecrim",
+      "articulo": "588 ter m",
+      "enunciado": "Para conocer la titularidad de un número de teléfono, el Ministerio Fiscal o la Policía Judicial pueden dirigirse:",
+      "opciones": [
+        "Solo al juez de instrucción",
+        "Directamente a los prestadores de servicios, sin autorización judicial",
+        "Solo al Ministerio del Interior",
+        "Únicamente a la Agencia de Protección de Datos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 588 ter m permite que «podrán dirigirse directamente a los prestadores de servicios de telecomunicaciones […] quienes estarán obligados a cumplir el requerimiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-025",
+      "ley": "lecrim",
+      "articulo": "588 quinquies a.1",
+      "enunciado": "La Policía Judicial puede obtener y grabar imágenes de la persona investigada en un lugar o espacio público:",
+      "opciones": [
+        "Solo con autorización judicial previa y motivada en todo caso",
+        "Si es necesario para identificarlo, localizar efectos del delito u obtener datos relevantes",
+        "Únicamente cuando se investigue un delito de terrorismo o de organización criminal",
+        "Solo si el investigado ha sido previamente detenido por la Policía"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 588 quinquies a.1 permite grabar imágenes del investigado en espacio público «si ello fuera necesario para facilitar su identificación, para localizar los instrumentos o efectos del delito u obtener datos relevantes para el esclarecimiento de los hechos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-026",
+      "ley": "lecrim",
+      "articulo": "588 quinquies c.1",
+      "enunciado": "La utilización de dispositivos técnicos de seguimiento y localización tiene una duración máxima inicial de tres meses desde su autorización y puede prorrogarse hasta:",
+      "opciones": [
+        "Seis meses",
+        "Doce meses",
+        "Dieciocho meses",
+        "Veinticuatro meses"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 588 quinquies c.1 fija una duración máxima de «tres meses» y permite prórrogas sucesivas «hasta un máximo de dieciocho meses».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-027",
+      "ley": "lecrim",
+      "articulo": "588 sexies a.2",
+      "enunciado": "La incautación de un dispositivo de almacenamiento masivo durante un registro domiciliario, por sí sola:",
+      "opciones": [
+        "Legitima el acceso inmediato a su contenido",
+        "Permite su volcado por la Policía Judicial sin comunicarlo",
+        "Autoriza su examen por el Ministerio Fiscal",
+        "No legitima el acceso a su contenido"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 588 sexies a.2 dispone que «La simple incautación de cualquiera de los dispositivos […] no legitima el acceso a su contenido, sin perjuicio de que dicho acceso pueda ser autorizado ulteriormente por el juez competente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-028",
+      "ley": "lecrim",
+      "articulo": "588 septies a.1",
+      "enunciado": "El registro remoto sobre equipos informáticos, sin conocimiento de su titular, puede autorizarse entre otros para delitos:",
+      "opciones": [
+        "Cometidos contra menores o personas con capacidad modificada judicialmente",
+        "Leves contra el patrimonio, cometidos de forma reiterada",
+        "Contra la seguridad vial, cuando haya resultado lesiones",
+        "Contra la propiedad industrial, cometidos en establecimientos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 588 septies a.1 lo permite para «c) Delitos cometidos contra menores o personas con capacidad modificada judicialmente», entre otros.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-029",
+      "ley": "lecrim",
+      "articulo": "588 septies c",
+      "enunciado": "El registro remoto sobre equipos informáticos tiene una duración máxima de:",
+      "opciones": [
+        "Un mes, prorrogable por iguales períodos hasta un máximo de tres",
+        "Tres meses, prorrogables hasta un máximo de dieciocho",
+        "Dos meses, prorrogables hasta un máximo de seis",
+        "Quince días, prorrogables hasta un máximo de dos meses"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 588 septies c establece: «La medida tendrá una duración máxima de un mes, prorrogable por iguales períodos hasta un máximo de tres meses».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    },
+    {
+      "id": "pn-t20-030",
+      "ley": "lecrim",
+      "articulo": "588 octies",
+      "enunciado": "La orden de conservación de datos del Ministerio Fiscal o la Policía Judicial obliga a conservarlos durante un máximo de noventa días, prorrogable una sola vez hasta:",
+      "opciones": [
+        "Ciento veinte días",
+        "Ciento ochenta días",
+        "Doscientos setenta días",
+        "Trescientos sesenta y cinco días"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 588 octies señala: «Los datos se conservarán durante un periodo máximo de noventa días, prorrogable una sola vez hasta que se autorice la cesión o se cumplan ciento ochenta días».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 20
+      }
+    }
+  ]
+}

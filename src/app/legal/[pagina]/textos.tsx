@@ -99,7 +99,7 @@ export const TEXTOS: Record<string, TextoLegal> = {
           </li>
           <li>
             <strong>Correos sobre tu estudio:</strong> la bienvenida, el recordatorio de racha, el aviso si llevas días
-            sin entrar, el de quien se registró y aún no ha hecho un test, el aviso al llegar a las 10 preguntas gratis
+            sin entrar, el de quien se registró y aún no ha hecho un test, el aviso al llegar a las 20 preguntas gratis
             y el resumen semanal. Sirven para ayudarte a seguir y contarte cómo va la semana. El de Premium no se envía
             si ya estás suscrito. Como mucho, un correo de estos al día. Base legal: interés legítimo en prestarte el
             servicio. Puedes apagarlos con el enlace de cada correo, sin entrar, o con la casilla «Recordatorio por

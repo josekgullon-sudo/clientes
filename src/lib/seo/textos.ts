@@ -54,7 +54,7 @@ export function introLey(input: {
     `En el banco hay ${input.total} preguntas validadas ${deNorma(input.nombreCorto)}. Aquí ves ${input.enPagina}, las mismas durante una semana. Hay cuatro opciones y una sola correcta. Un fallo resta un tercio, como en la convocatoria del BOE (BOE-A-2025-26262). Si la dejas en blanco, no resta.`,
     `${fecha} Los artículos que más aparecen ahora son ${artsTxt}. No son los únicos que pueden caer. Sirven para abrir la ley por el precepto justo, en vez de releerla entera.`,
     `Esta norma se estudia sobre todo en ${temasTxt}. Si fallas, mira el artículo antes de seguir. Desde aquí saltas a otra norma o al índice de test.`,
-    `Si creas una cuenta gratuita, guardamos los fallos y sigues con el resto del banco: diez preguntas al día. El plan de pago quita ese límite y abre los simulacros. Cancelas desde tu cuenta, sin permanencia.`,
+    `Si creas una cuenta gratuita, guardamos los fallos y sigues con el resto del banco: veinte preguntas al día. El plan de pago quita ese límite y abre los simulacros. Cancelas desde tu cuenta, sin permanencia.`,
   ];
 }
 
@@ -118,7 +118,7 @@ export function introLeyOposiciones(input: {
     `En el banco hay ${input.total} preguntas validadas ${deNorma(input.nombreCorto)}. Aquí ves ${input.enPagina}, las mismas durante una semana. Hay cuatro opciones y una sola correcta. Cada fallo resta una fracción del acierto, según la oposición, y dejar la pregunta en blanco no resta.`,
     `${fecha} Los artículos que más aparecen ahora son ${artsTxt}. No son los únicos que pueden caer. Sirven para abrir la norma por el precepto justo, en vez de releerla entera.`,
     `Si fallas, mira el artículo antes de seguir. Desde aquí saltas a otra norma o a los temas donde entra.`,
-    `Si creas una cuenta gratuita, guardamos los fallos y sigues con el resto del banco: diez preguntas al día. El plan de pago quita ese límite y abre los simulacros. Cancelas desde tu cuenta, sin permanencia.`,
+    `Si creas una cuenta gratuita, guardamos los fallos y sigues con el resto del banco: veinte preguntas al día. El plan de pago quita ese límite y abre los simulacros. Cancelas desde tu cuenta, sin permanencia.`,
   ];
 }
 

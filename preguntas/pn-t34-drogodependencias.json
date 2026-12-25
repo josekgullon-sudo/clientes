@@ -1,0 +1,467 @@
+{
+  "descripcion": "Tema 34 de Policía Nacional (drogodependencias). Fuentes consultadas: ficha de la OMS sobre drogas psicoactivas y Wikipedia (Drug tolerance, Psychoactive drug, Route of administration). Sin preguntas de tendencias de consumo ni de politoxicomanía: no se ha podido consultar una fuente oficial.",
+  "preguntas": [
+    {
+      "id": "pn-t34-001",
+      "ley": null,
+      "articulo": "Concepto de droga",
+      "fuente": "https://www.who.int/health-topics/drugs-psychoactive",
+      "enunciado": "Las drogas psicoactivas son sustancias que, al tomarlas, afectan a:",
+      "opciones": [
+        "Solo al aparato digestivo y la nutrición",
+        "Únicamente al ritmo cardiaco y respiratorio",
+        "La percepción, la conciencia, la cognición, el estado de ánimo y las emociones",
+        "Solo a la musculatura y la coordinación motora"
+      ],
+      "correcta": 2,
+      "explicacion": "Según la OMS, las drogas psicoactivas afectan a los procesos mentales: percepción, conciencia, cognición, estado de ánimo y emociones.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-002",
+      "ley": null,
+      "articulo": "Concepto de droga",
+      "fuente": "https://www.who.int/health-topics/drugs-psychoactive",
+      "enunciado": "Las sustancias psicoactivas incluyen, además de las drogas psicoactivas:",
+      "opciones": [
+        "El alcohol y la nicotina",
+        "Solo los medicamentos con receta",
+        "Solo las drogas ilegales",
+        "Los alimentos ricos en azúcar"
+      ],
+      "correcta": 0,
+      "explicacion": "Según la OMS, «sustancias psicoactivas» es una categoría más amplia que incluye también alcohol y nicotina.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-003",
+      "ley": null,
+      "articulo": "Concepto de dependencia",
+      "fuente": "https://www.who.int/health-topics/drugs-psychoactive",
+      "enunciado": "Según la OMS, que una sustancia sea psicoactiva significa:",
+      "opciones": [
+        "Que produce siempre dependencia física",
+        "Que es siempre ilegal",
+        "Que solo se consume por vía inyectada",
+        "No necesariamente que produzca dependencia"
+      ],
+      "correcta": 3,
+      "explicacion": "La OMS señala que «psicoactivo» no implica necesariamente producir dependencia.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-004",
+      "ley": null,
+      "articulo": "Tolerancia",
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance",
+      "enunciado": "La tolerancia a una droga consiste en:",
+      "opciones": [
+        "Un deseo intenso y persistente de consumirla",
+        "Una reacción menor a la sustancia tras su uso repetido",
+        "El conjunto de síntomas al dejar de consumirla",
+        "El consumo simultáneo de varias sustancias"
+      ],
+      "correcta": 1,
+      "explicacion": "La tolerancia es la reducción de la respuesta a una droga tras el uso repetido; se desarrolla gradualmente.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-005",
+      "ley": null,
+      "articulo": "Tolerancia",
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance",
+      "enunciado": "La tolerancia se desarrolla de forma:",
+      "opciones": [
+        "Súbita y permanente",
+        "Inmediata desde la primera dosis",
+        "Gradual y es reversible",
+        "Gradual y siempre irreversible"
+      ],
+      "correcta": 2,
+      "explicacion": "La tolerancia se desarrolla gradualmente con el tiempo y puede revertirse, por ejemplo con un periodo de descanso del fármaco.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-006",
+      "ley": null,
+      "articulo": "Tolerancia",
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance",
+      "enunciado": "Respecto a la dependencia o la adicción, la tolerancia:",
+      "opciones": [
+        "No está necesariamente asociada a ellas",
+        "Siempre las implica",
+        "Es sinónimo de dependencia psicológica",
+        "Solo aparece en la adicción grave"
+      ],
+      "correcta": 0,
+      "explicacion": "La tolerancia no está necesariamente asociada a la dependencia o la adicción.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-007",
+      "ley": null,
+      "articulo": "Dependencia",
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance",
+      "enunciado": "La dependencia se define como un estado adaptativo asociado a un síndrome de abstinencia:",
+      "opciones": [
+        "Al iniciar el primer consumo",
+        "Al aumentar la dosis habitual",
+        "Al mezclar dos sustancias distintas",
+        "Al cesar la exposición repetida a la sustancia"
+      ],
+      "correcta": 3,
+      "explicacion": "La dependencia es «an adaptive state associated with a withdrawal syndrome upon cessation of repeated exposure»: un estado adaptativo con síndrome de abstinencia al cesar el consumo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-008",
+      "ley": null,
+      "articulo": "Dependencia",
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance",
+      "enunciado": "La dependencia física se manifiesta sobre todo por:",
+      "opciones": [
+        "Deseo emocional sin ningún síntoma corporal",
+        "Síntomas corporales de abstinencia, como náuseas o delirium tremens",
+        "Disminución de la respuesta a la dosis",
+        "Consumo ocasional en grupo"
+      ],
+      "correcta": 1,
+      "explicacion": "La dependencia física implica síntomas corporales de abstinencia (por ejemplo delirium tremens o náuseas); la psicológica, síntomas emocionales y motivacionales.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-009",
+      "ley": null,
+      "articulo": "Dependencia",
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance",
+      "enunciado": "La dependencia psicológica se caracteriza por síntomas de abstinencia:",
+      "opciones": [
+        "Solo corporales, como temblores y sudoración",
+        "Solo musculares, como calambres y dolor",
+        "Emocionales y motivacionales, como anhedonia o ansiedad",
+        "Únicamente digestivos, como vómitos y diarrea"
+      ],
+      "correcta": 2,
+      "explicacion": "La dependencia psicológica implica síntomas emocionales y motivacionales de abstinencia, como anhedonia o ansiedad.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-010",
+      "ley": null,
+      "articulo": "Adicción",
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance",
+      "enunciado": "La adicción se describe como un trastorno neuropsicológico caracterizado por:",
+      "opciones": [
+        "Un impulso fuerte y persistente a consumir, aun queriendo dejarlo",
+        "Una reacción menor a dosis repetidas",
+        "El consumo exclusivo de drogas de diseño",
+        "Un consumo siempre controlado y esporádico"
+      ],
+      "correcta": 0,
+      "explicacion": "La adicción es un trastorno marcado por un deseo fuerte y persistente de consumir la droga; la persona continúa aunque quiera parar.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-011",
+      "ley": null,
+      "articulo": "Síndrome de abstinencia",
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance",
+      "enunciado": "El síndrome de abstinencia son los síntomas que aparecen:",
+      "opciones": [
+        "Al consumir por primera vez",
+        "Cuando aumenta la tolerancia",
+        "Al combinar alcohol y tabaco",
+        "Tras interrumpir un consumo repetido"
+      ],
+      "correcta": 3,
+      "explicacion": "La abstinencia (withdrawal) se refiere a los síntomas que aparecen después de dejar de consumir tras un uso repetido.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-012",
+      "ley": null,
+      "articulo": "Clasificación de las drogas",
+      "fuente": "https://en.wikipedia.org/wiki/Psychoactive_drug",
+      "enunciado": "Los depresores del sistema nervioso central:",
+      "opciones": [
+        "Aumentan su actividad, como la cocaína",
+        "Reducen su actividad, como el alcohol y los opioides",
+        "Alteran la percepción, como el LSD",
+        "Aumentan la alerta, como la cafeína"
+      ],
+      "correcta": 1,
+      "explicacion": "Los depresores reducen la actividad del sistema nervioso central; ejemplos: alcohol y opioides como morfina, fentanilo o codeína.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-013",
+      "ley": null,
+      "articulo": "Clasificación de las drogas",
+      "fuente": "https://en.wikipedia.org/wiki/Psychoactive_drug",
+      "enunciado": "Los estimulantes del sistema nervioso central:",
+      "opciones": [
+        "Reducen su actividad, como el alcohol y los opioides",
+        "Alteran la percepción, como el LSD y la mescalina",
+        "Aumentan su actividad, como la cocaína, la cafeína y la nicotina",
+        "Reducen el dolor, como la morfina y la codeína"
+      ],
+      "correcta": 2,
+      "explicacion": "Los estimulantes incrementan la actividad del sistema nervioso central y pueden aumentar la alerta y la atención; ejemplos: cafeína, cocaína y nicotina.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-014",
+      "ley": null,
+      "articulo": "Clasificación de las drogas",
+      "fuente": "https://en.wikipedia.org/wiki/Psychoactive_drug",
+      "enunciado": "El LSD se clasifica como un:",
+      "opciones": [
+        "Alucinógeno",
+        "Depresor del sistema nervioso central",
+        "Estimulante",
+        "Analgésico opioide"
+      ],
+      "correcta": 0,
+      "explicacion": "Los alucinógenos alteran la percepción y el estado emocional; el LSD es un psicodélico, subtipo de alucinógeno.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-015",
+      "ley": null,
+      "articulo": "Clasificación de las drogas",
+      "fuente": "https://en.wikipedia.org/wiki/Psychoactive_drug",
+      "enunciado": "La morfina, el fentanilo y la codeína son ejemplos de:",
+      "opciones": [
+        "Estimulantes",
+        "Alucinógenos",
+        "Psicodélicos",
+        "Opioides depresores"
+      ],
+      "correcta": 3,
+      "explicacion": "Morfina, fentanilo y codeína son opioides, drogas depresoras del sistema nervioso central.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-016",
+      "ley": null,
+      "articulo": "Clasificación de las drogas",
+      "fuente": "https://en.wikipedia.org/wiki/Psychoactive_drug",
+      "enunciado": "Los alucinógenos se caracterizan por alterar:",
+      "opciones": [
+        "Solo la frecuencia cardiaca y la tensión",
+        "La percepción, la sensación de espacio y tiempo y el estado emocional",
+        "Únicamente la coordinación motora y el equilibrio",
+        "Solo el apetito y el ritmo del sueño"
+      ],
+      "correcta": 1,
+      "explicacion": "Los alucinógenos alteran la percepción, la sensación de espacio y tiempo y el estado emocional.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-017",
+      "ley": null,
+      "articulo": "Métodos de administración",
+      "fuente": "https://en.wikipedia.org/wiki/Route_of_administration",
+      "enunciado": "La vía enteral es la administración de una sustancia a través de:",
+      "opciones": [
+        "Las vías respiratorias",
+        "La piel",
+        "El tubo digestivo",
+        "Una inyección"
+      ],
+      "correcta": 2,
+      "explicacion": "La vía enteral es la que utiliza el tracto gastrointestinal; incluye normalmente la oral y la rectal.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-018",
+      "ley": null,
+      "articulo": "Métodos de administración",
+      "fuente": "https://en.wikipedia.org/wiki/Route_of_administration",
+      "enunciado": "La vía parenteral es toda vía que:",
+      "opciones": [
+        "No es enteral, y en el uso común es sobre todo la inyectada",
+        "Pasa por el aparato digestivo",
+        "Se aplica solo en la piel",
+        "Se realiza por el tubo digestivo y la boca"
+      ],
+      "correcta": 0,
+      "explicacion": "Parenteral es toda vía no enteral; en el uso común se refiere sobre todo a las cuatro vías de inyección.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-019",
+      "ley": null,
+      "articulo": "Métodos de administración",
+      "fuente": "https://en.wikipedia.org/wiki/Route_of_administration",
+      "enunciado": "La vía intravenosa consiste en administrar la sustancia:",
+      "opciones": [
+        "En un músculo de forma profunda",
+        "Bajo la lengua para su absorción",
+        "Por la nariz para su absorción rápida",
+        "Directamente en una vena"
+      ],
+      "correcta": 3,
+      "explicacion": "La vía intravenosa introduce la sustancia en una vena; es una vía parenteral.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-020",
+      "ley": null,
+      "articulo": "Métodos de administración",
+      "fuente": "https://en.wikipedia.org/wiki/Route_of_administration",
+      "enunciado": "La vía sublingual consiste en administrar la sustancia:",
+      "opciones": [
+        "Entre la mejilla y la encía",
+        "Bajo la lengua",
+        "Por inyección muscular",
+        "Por la nariz"
+      ],
+      "correcta": 1,
+      "explicacion": "La vía sublingual consiste en aplicar la sustancia bajo la lengua; la bucal, entre mejilla y encía.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-021",
+      "ley": null,
+      "articulo": "Métodos de administración",
+      "fuente": "https://en.wikipedia.org/wiki/Route_of_administration",
+      "enunciado": "La vía intranasal consiste en administrar la sustancia:",
+      "opciones": [
+        "Bajo la piel",
+        "Por inhalación del humo exclusivamente",
+        "Por la nariz",
+        "Por el recto"
+      ],
+      "correcta": 2,
+      "explicacion": "La vía intranasal utiliza la nariz y tiene una absorción rápida.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    },
+    {
+      "id": "pn-t34-022",
+      "ley": null,
+      "articulo": "Métodos de administración",
+      "fuente": "https://en.wikipedia.org/wiki/Route_of_administration",
+      "enunciado": "La vía intramuscular y la subcutánea son vías:",
+      "opciones": [
+        "Parenterales por inyección",
+        "Enterales por el tubo digestivo",
+        "Tópicas sobre la piel",
+        "Respiratorias"
+      ],
+      "correcta": 0,
+      "explicacion": "La vía intramuscular (en un músculo) y la subcutánea (bajo la piel) son vías parenterales por inyección.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 34
+      }
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+  "descripcion": "Policía Nacional, tema 15: Ley 8/2011 de protección de infraestructuras críticas (incluida la seguridad de sistemas y comunicaciones, artículo 15). Lote borrador; citas comprobadas por script contra el texto consolidado del BOE (versión 2026-02-16).",
+  "preguntas": [
+    {
+      "id": "pn-t15-001",
+      "ley": "ley-8-2011",
+      "articulo": "2.a",
+      "enunciado": "A los efectos de la Ley 8/2011, se entiende por servicio esencial:",
+      "opciones": [
+        "El prestado en exclusiva por las Administraciones Públicas en régimen de monopolio",
+        "El que proporciona un sector estratégico cuya perturbación carece de impacto en la población",
+        "El necesario para mantener las funciones sociales básicas, la salud, la seguridad y el bienestar social y económico de los ciudadanos",
+        "El prestado por un operador designado como crítico, aunque no afecte a los ciudadanos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.a) define servicio esencial como «el servicio necesario para el mantenimiento de las funciones sociales básicas, la salud, la seguridad, el bienestar social y económico de los ciudadanos, o el eficaz funcionamiento de las Instituciones del Estado y las Administraciones Públicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-002",
+      "ley": "ley-8-2011",
+      "articulo": "2.e",
+      "enunciado": "Son infraestructuras críticas las infraestructuras estratégicas:",
+      "opciones": [
+        "Cuyo funcionamiento es indispensable y no permite soluciones alternativas",
+        "Que están situadas en más de una comunidad autónoma",
+        "Cuya titularidad corresponde a una Administración Pública",
+        "Que prestan cualquier servicio a más de un millón de ciudadanos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.e) las define como «las infraestructuras estratégicas cuyo funcionamiento es indispensable y no permite soluciones alternativas, por lo que su perturbación o destrucción tendría un grave impacto sobre los servicios esenciales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-003",
+      "ley": "ley-8-2011",
+      "articulo": "2.f",
+      "enunciado": "Una infraestructura crítica europea es aquella situada en un Estado miembro de la Unión Europea cuya perturbación o destrucción afectaría gravemente al menos a:",
+      "opciones": [
+        "Un Estado miembro",
+        "Tres Estados miembros",
+        "La mayoría de los Estados miembros",
+        "Dos Estados miembros"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.f) define las infraestructuras críticas europeas como aquellas «cuya perturbación o destrucción afectaría gravemente al menos a dos Estados miembros».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-004",
+      "ley": "ley-8-2011",
+      "articulo": "2.g",
+      "enunciado": "La zona crítica es aquella zona geográfica continua:",
+      "opciones": [
+        "La que rodea a una única infraestructura crítica y se declara de oficio por su propio operador",
+        "La que reúne varias infraestructuras críticas de operadores diferentes e interdependientes, declarada por la Autoridad competente",
+        "La que reúne infraestructuras estratégicas de un mismo operador, declarada por el Consejo de Ministros",
+        "La situada en frontera con otro Estado miembro y declarada por la Comisión Europea"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.g) la define como «aquella zona geográfica continua donde estén establecidas varias infraestructuras críticas a cargo de operadores diferentes e interdependientes, que sea declarada como tal por la Autoridad competente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-005",
+      "ley": "ley-8-2011",
+      "articulo": "2.h",
+      "enunciado": "No es uno de los criterios horizontales de criticidad de la ley:",
+      "opciones": [
+        "El coste de reposición de la infraestructura",
+        "El número de personas afectadas",
+        "El impacto económico",
+        "El impacto medioambiental"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.h) fija como criterios «El número de personas afectadas», «El impacto económico», «El impacto medioambiental, degradación en el lugar y sus alrededores» y el impacto público y social; el coste de reposición no figura entre ellos.",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-006",
+      "ley": "ley-8-2011",
+      "articulo": "2.m",
+      "enunciado": "Son operadores críticos:",
+      "opciones": [
+        "Los organismos de la Administración que clasifican las infraestructuras estratégicas del país",
+        "Las empresas de seguridad privada contratadas para vigilar una infraestructura crítica",
+        "Las entidades encargadas de elaborar los Planes Estratégicos Sectoriales de cada sector",
+        "Las entidades responsables de las inversiones o del funcionamiento diario de una infraestructura designada como crítica"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.m) los define como «Las entidades u organismos responsables de las inversiones o del funcionamiento diario de una instalación, red, sistema, o equipo físico o de tecnología de la información designada como infraestructura crítica con arreglo a la presente Ley».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-007",
+      "ley": "ley-8-2011",
+      "articulo": "3.2",
+      "enunciado": "Quedan exceptuadas de la aplicación de la Ley 8/2011 las infraestructuras dependientes de:",
+      "opciones": [
+        "Las comunidades autónomas con policía propia",
+        "El Ministerio de Defensa y de las Fuerzas y Cuerpos de Seguridad",
+        "Los operadores del sector del transporte",
+        "Las entidades locales de más de cien mil habitantes"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.2 establece que «Se exceptúan de su aplicación las infraestructuras dependientes del Ministerio de Defensa y de las Fuerzas y Cuerpos de Seguridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-008",
+      "ley": "ley-8-2011",
+      "articulo": "4.1",
+      "enunciado": "El responsable del Catálogo Nacional de Infraestructuras Estratégicas es:",
+      "opciones": [
+        "El Ministerio de Defensa, a través del Centro Nacional de Inteligencia",
+        "La Presidencia del Gobierno, a través del Consejo de Seguridad Nacional",
+        "El Ministerio del Interior, a través de la Secretaría de Estado de Seguridad",
+        "La Comisión Nacional para la Protección de las Infraestructuras Críticas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4.1 dispone que «El Ministerio del Interior, a través de la Secretaría de Estado de Seguridad, será el responsable del Catálogo Nacional de Infraestructuras Estratégicas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-009",
+      "ley": "ley-8-2011",
+      "articulo": "5.2.f",
+      "enunciado": "Es agente del Sistema de Protección de Infraestructuras Críticas:",
+      "opciones": [
+        "El Consejo General del Poder Judicial, a través de su Comisión Permanente",
+        "Las Cortes Generales, a través de la Comisión de Interior del Congreso",
+        "El Consejo de Seguridad Nacional, a través de su Comité Especializado",
+        "Las Corporaciones Locales, a través de la asociación de Entidades Locales de mayor implantación nacional"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 5.2.f) incluye entre los agentes del Sistema a «Las Corporaciones Locales, a través de la asociación de Entidades Locales de mayor implantación a nivel nacional».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-010",
+      "ley": "ley-8-2011",
+      "articulo": "6",
+      "enunciado": "El órgano superior del Ministerio del Interior responsable del Sistema de Protección de las infraestructuras críticas nacionales es:",
+      "opciones": [
+        "El Centro Nacional para la Protección de las Infraestructuras Críticas",
+        "La Secretaría de Estado de Seguridad",
+        "La Comisión Nacional para la Protección de las Infraestructuras Críticas",
+        "El Grupo de Trabajo Interdepartamental"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6 señala que «La Secretaría de Estado de Seguridad es el órgano superior del Ministerio del Interior responsable del Sistema de Protección de las infraestructuras críticas nacionales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-011",
+      "ley": "ley-8-2011",
+      "articulo": "7.2",
+      "enunciado": "El Centro Nacional para la Protección de las Infraestructuras Críticas (CNPIC) depende orgánicamente de:",
+      "opciones": [
+        "La Dirección General de la Policía",
+        "La Dirección General de Protección Civil",
+        "La Secretaría de Estado de Seguridad",
+        "La Presidencia del Gobierno"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 7.2 dice que «El CNPIC dependerá orgánicamente de la Secretaría de Estado de Seguridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-012",
+      "ley": "ley-8-2011",
+      "articulo": "7.3",
+      "enunciado": "La realización de altas, bajas y modificaciones de infraestructuras en el Catálogo, así como la determinación de su criticidad, corresponde al:",
+      "opciones": [
+        "Centro Nacional para la Protección de las Infraestructuras Críticas",
+        "Grupo de Trabajo Interdepartamental para la Protección de las Infraestructuras Críticas",
+        "Operador crítico responsable de cada una de las infraestructuras",
+        "Delegado del Gobierno en cada una de las comunidades autónomas"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 7.3 establece que «corresponderá al CNPIC la realización de altas, bajas y modificaciones de infraestructuras en el Catálogo, así como la determinación de la criticidad de las infraestructuras estratégicas incluidas en el mismo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-013",
+      "ley": "ley-8-2011",
+      "articulo": "9.2",
+      "enunciado": "La propuesta a la Secretaría de Estado de Seguridad de la declaración de una zona como crítica corresponde, en el desarrollo reglamentario, a:",
+      "opciones": [
+        "Los operadores críticos de la zona",
+        "Las Delegaciones del Gobierno",
+        "La Comisión Nacional para la Protección de las Infraestructuras Críticas",
+        "El Centro Nacional de Inteligencia"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 9.2 prevé que las facultades de los Delegados del Gobierno incluirán «la propuesta a la Secretaría de Estado de Seguridad de la declaración de una zona como crítica».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-014",
+      "ley": "ley-8-2011",
+      "articulo": "11.2",
+      "enunciado": "La Comisión Nacional para la Protección de las Infraestructuras Críticas designa a los operadores críticos:",
+      "opciones": [
+        "A propuesta del Centro Nacional para la Protección de las Infraestructuras Críticas",
+        "A petición del propio operador interesado en ser designado como tal",
+        "A propuesta del Grupo de Trabajo Interdepartamental para la Protección de las Infraestructuras Críticas",
+        "A propuesta del Delegado del Gobierno de la comunidad autónoma afectada"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 11.2 dice que la Comisión será competente «para designar a los operadores críticos, a propuesta del Grupo de Trabajo Interdepartamental para la Protección de Infraestructuras Críticas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-015",
+      "ley": "ley-8-2011",
+      "articulo": "12.2",
+      "enunciado": "Corresponde elaborar los Planes Estratégicos Sectoriales al:",
+      "opciones": [
+        "Grupo de Trabajo Interdepartamental para la Protección de las Infraestructuras Críticas",
+        "Centro Nacional para la Protección de las Infraestructuras Críticas",
+        "Operador crítico de cada sector",
+        "Cuerpo policial con competencia en la demarcación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 12.2 establece que le corresponderá al Grupo de Trabajo, «en todo caso, la elaboración de los diferentes Planes Estratégicos Sectoriales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-016",
+      "ley": "ley-8-2011",
+      "articulo": "13.1.a",
+      "enunciado": "Los operadores críticos deben actualizar los datos de las infraestructuras propias aportadas al Catálogo con periodicidad:",
+      "opciones": [
+        "Semestral y, en todo caso, a requerimiento de la Comisión",
+        "Trimestral exclusivamente",
+        "Bienal y, en todo caso, a requerimiento del Grupo de Trabajo",
+        "Anual y, en todo caso, a requerimiento del Ministerio del Interior"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 13.1.a) les obliga a asesorar al Ministerio del Interior, «actualizando los datos disponibles con una periodicidad anual y, en todo caso, a requerimiento del citado Ministerio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-017",
+      "ley": "ley-8-2011",
+      "articulo": "13.1",
+      "enunciado": "Un operador crítico gestiona tres infraestructuras consideradas críticas. Debe designar:",
+      "opciones": [
+        "Un único Delegado de Seguridad para las tres y un Responsable de Seguridad y Enlace por cada una",
+        "Solo un Responsable de Seguridad y Enlace, sin ningún Delegado de Seguridad",
+        "Un Responsable de Seguridad y Enlace y un Delegado de Seguridad por cada infraestructura crítica",
+        "Un Director de Seguridad por cada infraestructura, sin más figuras"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 13.1 obliga a «Designar a un Responsable de Seguridad y Enlace» (letra e) y a «Designar a un Delegado de Seguridad por cada una de sus infraestructuras consideradas Críticas o Críticas Europeas» (letra f).",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-018",
+      "ley": "ley-8-2011",
+      "articulo": "13.2",
+      "enunciado": "Para designar a una entidad como operador crítico, la ley exige que al menos una de las infraestructuras que gestione:",
+      "opciones": [
+        "Reúna la consideración de infraestructura crítica",
+        "Esté incluida en el Plan Nacional de Protección",
+        "Cuente con un Plan de Apoyo Operativo aprobado",
+        "Tenga carácter de infraestructura crítica europea"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 13.2 exige «que al menos una de las infraestructuras que gestionen reúna la consideración de Infraestructura Crítica».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-019",
+      "ley": "ley-8-2011",
+      "articulo": "14.1.e",
+      "enunciado": "Es un instrumento de planificación del Sistema de Protección de Infraestructuras Críticas:",
+      "opciones": [
+        "El Plan Territorial de Emergencias",
+        "El Plan Estratégico Nacional de Seguridad",
+        "El Plan Director de Seguridad Corporativa",
+        "El Plan de Apoyo Operativo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 14.1 enumera como planes de actuación el Plan Nacional, los Planes Estratégicos Sectoriales, los Planes de Seguridad del Operador, los Planes de Protección Específicos y «Los Planes de Apoyo Operativo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-020",
+      "ley": "ley-8-2011",
+      "articulo": "14.2",
+      "enunciado": "El Plan Nacional de Protección de las Infraestructuras Críticas es elaborado por:",
+      "opciones": [
+        "El Grupo de Trabajo Interdepartamental",
+        "El Ministerio del Interior, a través de la Secretaría de Estado de Seguridad",
+        "Los operadores críticos de cada sector",
+        "La Comisión Nacional para la Protección de las Infraestructuras Críticas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 14.2 señala que «El Ministerio del Interior, a través de la Secretaría de Estado de Seguridad, elaborará el Plan Nacional de Protección de las Infraestructuras Críticas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-021",
+      "ley": "ley-8-2011",
+      "articulo": "14.5",
+      "enunciado": "Los Planes de Apoyo Operativo deben ser elaborados por:",
+      "opciones": [
+        "El cuerpo policial estatal o, en su caso, autonómico con competencia en la demarcación",
+        "Los operadores críticos de la infraestructura",
+        "El Responsable de Seguridad y Enlace",
+        "El Delegado de Seguridad de la infraestructura"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 14.5 dispone que «Los Planes de Apoyo Operativo deberán ser elaborados por el Cuerpo Policial estatal o, en su caso, autonómico, con competencia en la demarcación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-022",
+      "ley": "ley-8-2011",
+      "articulo": "14.5",
+      "enunciado": "Los Planes de Apoyo Operativo se elaboran para cada infraestructura crítica o crítica europea que:",
+      "opciones": [
+        "Haya sido declarada zona crítica",
+        "Pertenezca a un sector estratégico de la Administración",
+        "Cuente con Delegado de Seguridad designado",
+        "Esté dotada de un Plan de Protección Específico"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 14.5 los prevé «para cada una de las infraestructuras clasificadas como Críticas o Críticas Europeas dotadas de un Plan de Protección Específico».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-023",
+      "ley": "ley-8-2011",
+      "articulo": "15.3",
+      "enunciado": "Los sistemas, comunicaciones e información sobre protección de infraestructuras críticas contarán con medidas de seguridad que garanticen su:",
+      "opciones": [
+        "Confidencialidad, autenticidad y trazabilidad",
+        "Confidencialidad, integridad y disponibilidad",
+        "Integridad, disponibilidad y no repudio",
+        "Confidencialidad, legalidad y publicidad"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 15.3 exige medidas de seguridad «que garanticen su confidencialidad, integridad y disponibilidad, según el nivel de clasificación que les sea asignado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-024",
+      "ley": "ley-8-2011",
+      "articulo": "16.2",
+      "enunciado": "El Responsable de Seguridad y Enlace de un operador crítico deberá contar con la habilitación de:",
+      "opciones": [
+        "Jefe de Seguridad expedida por la Dirección General de la Guardia Civil",
+        "Vigilante de seguridad expedida por la Delegación del Gobierno",
+        "Director de Seguridad expedida por el Ministerio del Interior, o la habilitación equivalente",
+        "Detective privado expedida por el Registro Nacional de Seguridad Privada"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 16.2 exige que cuente «con la habilitación de Director de Seguridad expedida por el Ministerio del Interior según lo previsto en la normativa de seguridad privada o con la habilitación equivalente, según su normativa específica».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-025",
+      "ley": "ley-8-2011",
+      "articulo": "17.1",
+      "enunciado": "La existencia de un Delegado de Seguridad de la infraestructura crítica se comunica a:",
+      "opciones": [
+        "La Comisión Nacional para la Protección de las Infraestructuras Críticas",
+        "El Centro Nacional de Inteligencia y su Centro Criptológico Nacional",
+        "El Consejo de Seguridad Nacional y sus órganos de apoyo",
+        "Las Delegaciones del Gobierno o, en su caso, el órgano competente de la comunidad autónoma"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 17.1 dice que los operadores «comunicarán a las Delegaciones del Gobierno o, en su caso, al órgano competente de la Comunidad Autónoma» la existencia de un Delegado de Seguridad.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    },
+    {
+      "id": "pn-t15-026",
+      "ley": "ley-8-2011",
+      "articulo": "DF 4.1",
+      "enunciado": "La Disposición final cuarta habilita al Gobierno para dictar el Reglamento de desarrollo de la Ley 8/2011 en el plazo de:",
+      "opciones": [
+        "Tres meses",
+        "Seis meses",
+        "Un año",
+        "Dos años"
+      ],
+      "correcta": 1,
+      "explicacion": "La disposición final cuarta establece: «Se habilita al Gobierno para que en plazo de seis meses dicte el Reglamento de la presente Ley».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-02-16",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 15
+      }
+    }
+  ]
+}

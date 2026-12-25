@@ -1,0 +1,635 @@
+{
+  "descripcion": "Policía Nacional, tema 37 (Ortografía de la lengua española). Fuentes de referencia: Ortografía de la lengua española (RAE-ASALE, 2010) y Diccionario panhispánico de dudas; lote en borrador.",
+  "preguntas": [
+    {
+      "id": "pn-t37-001",
+      "ley": null,
+      "articulo": "Tilde diacrítica: solo",
+      "fuente": "https://www.rae.es/dpd/solo",
+      "enunciado": "Según la norma actual de la RAE, ¿cuál está bien escrita?",
+      "opciones": [
+        "Solo vino ella.",
+        "Sólo vino ella.",
+        "Sòlo vino ella.",
+        "Sôlo vino ella."
+      ],
+      "correcta": 0,
+      "explicacion": "Desde 2010 el adverbio «solo» se escribe sin tilde, incluso si hay riesgo de ambigüedad.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-002",
+      "ley": null,
+      "articulo": "Monosílabos",
+      "fuente": "https://www.rae.es/dpd/guion",
+      "enunciado": "Según la ortografía vigente, ¿cuál es la forma correcta?",
+      "opciones": [
+        "Guión",
+        "Guion",
+        "Gión",
+        "Guíon"
+      ],
+      "correcta": 1,
+      "explicacion": "«Guion» es monosílabo a efectos ortográficos (diptongo ui) y no lleva tilde.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-003",
+      "ley": null,
+      "articulo": "Tilde diacrítica",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Cuál es la grafía correcta del pronombre en «Esto es para ___»?",
+      "opciones": [
+        "Tí",
+        "Ty",
+        "Ti",
+        "Tì"
+      ],
+      "correcta": 2,
+      "explicacion": "«Ti» es monosílabo y no lleva tilde; no existe un «ti» átono con el que confundirlo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-004",
+      "ley": null,
+      "articulo": "Monosílabos",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "Según las reglas actuales, ¿cuál de estas formas verbales está bien escrita?",
+      "opciones": [
+        "Fuí",
+        "Fúi",
+        "Fùi",
+        "Fui"
+      ],
+      "correcta": 3,
+      "explicacion": "Los monosílabos como «fui», «fue», «vio» y «dio» no llevan tilde.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-005",
+      "ley": null,
+      "articulo": "Tilde diacrítica",
+      "fuente": "https://www.rae.es/dpd/mas",
+      "enunciado": "¿En cuál de estas oraciones «mas» debe llevar tilde?",
+      "opciones": [
+        "Quiero más pan.",
+        "Quería ir, mas no pudo.",
+        "Lo intentó, mas fue en vano.",
+        "Es valiente, mas prudente."
+      ],
+      "correcta": 0,
+      "explicacion": "Con valor de adverbio de cantidad se escribe «más»; como conjunción adversativa («pero») no lleva tilde.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-006",
+      "ley": null,
+      "articulo": "Tilde diacrítica: aún/aun",
+      "fuente": "https://www.rae.es/dpd/aun",
+      "enunciado": "¿En cuál de estas oraciones se escribe «aún» con tilde?",
+      "opciones": [
+        "Aun así vendremos.",
+        "Aún no ha llegado.",
+        "Aun los niños lo saben.",
+        "Vino aun enfermo."
+      ],
+      "correcta": 1,
+      "explicacion": "«Aún» lleva tilde cuando equivale a «todavía»; en el resto de casos es «aun» sin tilde.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-007",
+      "ley": null,
+      "articulo": "Tilde diacrítica",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Cuál de estas oraciones está bien escrita?",
+      "opciones": [
+        "Yo se la respuesta.",
+        "Yo sè la respuesta.",
+        "Yo sé la respuesta.",
+        "Yo sé la respuesta,"
+      ],
+      "correcta": 2,
+      "explicacion": "«Sé» (de «saber» o «ser») lleva tilde diacrítica para distinguirse del pronombre «se».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-008",
+      "ley": null,
+      "articulo": "Hiatos",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Por qué lleva tilde «baúl»?",
+      "opciones": [
+        "Por ser llana acabada en consonante",
+        "Por ser esdrújula",
+        "Por ser monosílaba",
+        "Por formar hiato de vocal abierta átona y cerrada tónica"
+      ],
+      "correcta": 3,
+      "explicacion": "Es aguda acabada en -l, que no se tildaría; lleva tilde porque «a-ú» es un hiato.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-009",
+      "ley": null,
+      "articulo": "Diptongos",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Cuál de estas palabras contiene un diptongo?",
+      "opciones": [
+        "Cuidado",
+        "Poeta",
+        "Teatro",
+        "Leer"
+      ],
+      "correcta": 0,
+      "explicacion": "En «cuidado» la secuencia «ui» (vocal cerrada más cerrada) forma diptongo; las demás son hiatos.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-010",
+      "ley": null,
+      "articulo": "Triptongos",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Cuál de estas palabras contiene un triptongo?",
+      "opciones": [
+        "Cielo",
+        "Buey",
+        "Peine",
+        "Aula"
+      ],
+      "correcta": 1,
+      "explicacion": "En «buey» se encadenan tres vocales en una sola sílaba (cerrada, abierta, cerrada).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-011",
+      "ley": null,
+      "articulo": "Reglas de acentuación",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Cuál de estas palabras esdrújulas está bien escrita?",
+      "opciones": [
+        "Telefono",
+        "Telèfono",
+        "Teléfono",
+        "Telefóno"
+      ],
+      "correcta": 2,
+      "explicacion": "Las palabras esdrújulas se tildan siempre: «teléfono».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-012",
+      "ley": null,
+      "articulo": "Reglas de acentuación",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Por qué se escribe con tilde «lápiz»?",
+      "opciones": [
+        "Es aguda y termina en -z",
+        "Es esdrújula",
+        "Contiene un hiato",
+        "Es llana y no termina en -n, -s ni vocal"
+      ],
+      "correcta": 3,
+      "explicacion": "Las palabras llanas llevan tilde si acaban en consonante distinta de -n o -s.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-013",
+      "ley": null,
+      "articulo": "Adverbios en -mente",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Cuál de estas palabras está bien escrita?",
+      "opciones": [
+        "Fácilmente",
+        "Facilmente",
+        "Fácilmènte",
+        "Fácilménte"
+      ],
+      "correcta": 0,
+      "explicacion": "El adverbio conserva la tilde del adjetivo base («fácil») y no añade otra a «-mente».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-014",
+      "ley": null,
+      "articulo": "Tilde diacrítica: interrogativos",
+      "fuente": "https://www.rae.es/dpd/que",
+      "enunciado": "¿En cuál de estas oraciones debe llevar tilde «que»?",
+      "opciones": [
+        "Dijo que vendría.",
+        "No sé qué hacer.",
+        "El libro que compré es bueno.",
+        "Es más alto que yo."
+      ],
+      "correcta": 1,
+      "explicacion": "Es pronombre interrogativo en una interrogativa indirecta, de modo que es tónico y se tilda.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-015",
+      "ley": null,
+      "articulo": "porque, porqué, por qué",
+      "fuente": "https://www.rae.es/dpd/porque",
+      "enunciado": "¿Cuál de estas oraciones está bien escrita?",
+      "opciones": [
+        "Explícame el por qué de tu decisión.",
+        "Explícame el porque de tu decisión.",
+        "Explícame el porqué de tu decisión.",
+        "Explícame el por que de tu decisión."
+      ],
+      "correcta": 2,
+      "explicacion": "Precedido de artículo y con sentido de «motivo» se escribe «porqué», sustantivo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-016",
+      "ley": null,
+      "articulo": "sino / si no",
+      "fuente": "https://www.rae.es/dpd/sino",
+      "enunciado": "¿Cuál de estas oraciones está bien escrita?",
+      "opciones": [
+        "No vino Ana, si no Luis.",
+        "No vino Ana, sinó Luis.",
+        "No vino Ana, si nó Luis.",
+        "No vino Ana, sino Luis."
+      ],
+      "correcta": 3,
+      "explicacion": "«Sino» (conjunción adversativa) se escribe en una palabra y sin tilde.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-017",
+      "ley": null,
+      "articulo": "haber / a ver",
+      "fuente": "https://www.rae.es/dpd/haber",
+      "enunciado": "Completa: «Puede ___ un error en el texto».",
+      "opciones": [
+        "Haber",
+        "A ver",
+        "Aver",
+        "A haber"
+      ],
+      "correcta": 0,
+      "explicacion": "Aquí es el verbo «haber» en infinitivo; «a ver» es preposición más infinitivo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-018",
+      "ley": null,
+      "articulo": "Uso de b y v",
+      "fuente": "https://www.rae.es/dpd/hervir",
+      "enunciado": "¿Cuál de estas oraciones está bien escrita?",
+      "opciones": [
+        "Espera a que el agua hierba.",
+        "Espera a que el agua hierva.",
+        "Espera a que el agua ierva.",
+        "Espera a que el agua hyerva."
+      ],
+      "correcta": 1,
+      "explicacion": "«Hierva» es del verbo «hervir»; «hierba» es el sustantivo de la planta.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-019",
+      "ley": null,
+      "articulo": "Uso de g y j",
+      "fuente": "https://www.rae.es/dpd/dirigir",
+      "enunciado": "¿Cuál es la forma correcta de «dirigir» en primera persona del presente de indicativo?",
+      "opciones": [
+        "Dirigo",
+        "Diriho",
+        "Dirijo",
+        "Dirixo"
+      ],
+      "correcta": 2,
+      "explicacion": "Los verbos en «-gir» cambian la «g» en «j» ante «a» y «o»: «dirijo».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-020",
+      "ley": null,
+      "articulo": "Mayúsculas y minúsculas",
+      "fuente": "https://www.rae.es/dpd/mayúsculas",
+      "enunciado": "¿Cuál de estas fechas está bien escrita?",
+      "opciones": [
+        "El Lunes 5 de marzo.",
+        "El lunes, 5 de Marzo",
+        "El lunes; 5 de MARZO",
+        "El lunes 5 de marzo"
+      ],
+      "correcta": 3,
+      "explicacion": "Los nombres de los días y de los meses se escriben con minúscula inicial.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-021",
+      "ley": null,
+      "articulo": "Mayúsculas tras dos puntos",
+      "fuente": "https://www.rae.es/dpd/mayúsculas",
+      "enunciado": "Tras dos puntos, ¿cuándo se escribe la palabra siguiente con mayúscula inicial?",
+      "opciones": [
+        "Después del saludo de una carta",
+        "Siempre que sigue una enumeración",
+        "Siempre que hay un verbo",
+        "Nunca"
+      ],
+      "correcta": 0,
+      "explicacion": "Tras el saludo inicial de una carta («Estimado señor:») el texto siguiente empieza con mayúscula.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-022",
+      "ley": null,
+      "articulo": "Mayúsculas y minúsculas",
+      "fuente": "https://www.rae.es/dpd/mayúsculas",
+      "enunciado": "¿Cuál de estas oraciones está bien escrita?",
+      "opciones": [
+        "Mi profesor de Inglés es Argentina.",
+        "Mi profesor de inglés es argentino.",
+        "Mi profesor de Ingles es argentino.",
+        "Mi profesor de inglés es argentíno."
+      ],
+      "correcta": 1,
+      "explicacion": "Los nombres de lenguas y los gentilicios se escriben con minúscula inicial.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-023",
+      "ley": null,
+      "articulo": "Coma",
+      "fuente": "https://www.rae.es/dpd/coma",
+      "enunciado": "¿Cuál de estas oraciones está bien puntuada?",
+      "opciones": [
+        "Ana ven aquí.",
+        "Ana; ven aquí.",
+        "Ana, ven aquí.",
+        "Ana. ven aquí."
+      ],
+      "correcta": 2,
+      "explicacion": "El vocativo se separa del resto del enunciado con coma.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-024",
+      "ley": null,
+      "articulo": "Coma",
+      "fuente": "https://www.rae.es/dpd/coma",
+      "enunciado": "¿Cuál de estas oraciones presenta un error de puntuación?",
+      "opciones": [
+        "Los alumnos aprobaron el examen.",
+        "Ana, ven aquí.",
+        "Si llueve, nos quedamos en casa.",
+        "Los alumnos, aprobaron el examen."
+      ],
+      "correcta": 3,
+      "explicacion": "No debe escribirse coma entre el sujeto y el verbo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-025",
+      "ley": null,
+      "articulo": "Signos de interrogación",
+      "fuente": "https://www.rae.es/dpd/interrogación",
+      "enunciado": "¿Cuál de estas preguntas está bien escrita en español?",
+      "opciones": [
+        "¿Cómo te llamas?",
+        "Cómo te llamas?",
+        "¿Cómo te llamas¿",
+        "¿Cómo te llamas"
+      ],
+      "correcta": 0,
+      "explicacion": "El español exige signo de apertura y de cierre en interrogaciones.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-026",
+      "ley": null,
+      "articulo": "Expresiones numéricas",
+      "fuente": "https://www.rae.es/dpd/numeración",
+      "enunciado": "¿Cómo recomienda la ortografía académica escribir un número de seis cifras?",
+      "opciones": [
+        "123.456",
+        "123 456",
+        "123,456",
+        "123´456"
+      ],
+      "correcta": 1,
+      "explicacion": "Se recomienda separar de tres en tres con espacio, no con punto ni con coma.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-027",
+      "ley": null,
+      "articulo": "Números romanos",
+      "fuente": "https://www.rae.es/dpd/numeración",
+      "enunciado": "¿Cuál de estas expresiones está bien escrita?",
+      "opciones": [
+        "Siglo vigésimo primero.",
+        "El siglo 21",
+        "Siglo XXI",
+        "Siglo XXl"
+      ],
+      "correcta": 2,
+      "explicacion": "Los números romanos se escriben con mayúsculas; «siglo» va en minúscula.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-028",
+      "ley": null,
+      "articulo": "Extranjerismos",
+      "fuente": "https://www.rae.es/dpd/extranjerismos",
+      "enunciado": "¿Cómo se escribe, en el texto, un extranjerismo crudo como «hardware»?",
+      "opciones": [
+        "Con mayúscula inicial",
+        "Con tilde",
+        "Con guion intermedio",
+        "En cursiva o entre comillas"
+      ],
+      "correcta": 3,
+      "explicacion": "Los extranjerismos no adaptados se escriben resaltados, en cursiva o entre comillas.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-029",
+      "ley": null,
+      "articulo": "Símbolos",
+      "fuente": "https://www.rae.es/dpd/símbolo",
+      "enunciado": "¿Cuál de estas es la abreviatura correcta de kilómetros?",
+      "opciones": [
+        "5 km",
+        "5 kms.",
+        "5 Kms",
+        "5 km."
+      ],
+      "correcta": 0,
+      "explicacion": "Los símbolos no llevan punto ni plural y «km» va en minúscula.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    },
+    {
+      "id": "pn-t37-030",
+      "ley": null,
+      "articulo": "Tilde en mayúsculas",
+      "fuente": "https://www.rae.es/dpd/tilde",
+      "enunciado": "¿Cuál de estas escrituras en mayúsculas es correcta?",
+      "opciones": [
+        "AFRICA",
+        "ÁFRICA",
+        "AFRíCA",
+        "AFRICÁ"
+      ],
+      "correcta": 1,
+      "explicacion": "Las mayúsculas llevan tilde según las reglas generales.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 37
+      }
+    }
+  ]
+}

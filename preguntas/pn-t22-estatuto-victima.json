@@ -1,0 +1,525 @@
+{
+  "descripcion": "Policía Nacional, tema 22 (Ley 4/2015, del Estatuto de la víctima del delito: ámbito, concepto de víctima, derechos básicos, protección y medidas). Lote en borrador; citas comprobadas por script contra el texto consolidado del BOE.",
+  "preguntas": [
+    {
+      "id": "pn-t22-001",
+      "ley": "ley-4-2015",
+      "articulo": "1",
+      "enunciado": "La Ley 4/2015 es aplicable a las víctimas de delitos cometidos en España o que puedan ser perseguidos en España, con independencia de:",
+      "opciones": [
+        "Su nacionalidad, de si son mayores o menores de edad y de si disfrutan o no de residencia legal",
+        "Su nacionalidad, pero solo si son mayores de edad y residentes",
+        "Que hayan interpuesto denuncia dentro del plazo legal",
+        "Que dispongan de residencia legal en España en ese momento"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1 la hace aplicable «con independencia de su nacionalidad, de si son mayores o menores de edad o de si disfrutan o no de residencia legal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-002",
+      "ley": "ley-4-2015",
+      "articulo": "2.a",
+      "enunciado": "Según la Ley 4/2015, es víctima directa:",
+      "opciones": [
+        "Toda persona física o jurídica que haya sufrido un perjuicio económico derivado de un delito",
+        "Toda persona física que haya sufrido un daño o perjuicio sobre su propia persona o patrimonio directamente causado por un delito",
+        "Quien haya presenciado la comisión del delito y declarado como testigo",
+        "Quien haya denunciado los hechos ante la Policía o ante el Juzgado"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.a) define a la víctima directa como «toda persona física que haya sufrido un daño o perjuicio sobre su propia persona o patrimonio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-003",
+      "ley": "ley-4-2015",
+      "articulo": "2.b",
+      "enunciado": "En caso de muerte causada directamente por un delito, es víctima indirecta:",
+      "opciones": [
+        "El cónyuge no separado legalmente o de hecho de la persona fallecida",
+        "Cualquier persona que haya presenciado los hechos",
+        "El tercero que haya sufrido perjuicios derivados del delito",
+        "El responsable de los hechos, si es pariente de la víctima"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.b) considera víctima indirecta, en los casos de muerte o desaparición causada directamente por un delito, «A su cónyuge no separado legalmente o de hecho».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-004",
+      "ley": "ley-4-2015",
+      "articulo": "2",
+      "enunciado": "¿A quién no son aplicables las disposiciones de la Ley 4/2015?",
+      "opciones": [
+        "A las víctimas extranjeras sin residencia legal",
+        "A las víctimas menores de edad",
+        "A los familiares de la persona desaparecida a causa de un delito",
+        "A los terceros que hubieran sufrido perjuicios derivados del delito"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2 cierra con la regla: «Las disposiciones de esta Ley no serán aplicables a terceros que hubieran sufrido perjuicios derivados del delito».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-005",
+      "ley": "ley-4-2015",
+      "articulo": "3.1",
+      "enunciado": "En los supuestos de violencia sexual y de violencia de género, ¿qué está vedado según el artículo 3 de la Ley 4/2015?",
+      "opciones": [
+        "La participación activa de la víctima en el proceso",
+        "El acceso a los servicios de asistencia y apoyo",
+        "La mediación y la conciliación",
+        "La solicitud de medidas de protección"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3.1 señala: «En todo caso estará vedada la mediación y la conciliación en supuestos de violencia sexual y de violencia de género».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-006",
+      "ley": "ley-4-2015",
+      "articulo": "4",
+      "enunciado": "Desde el primer contacto con las autoridades o funcionarios, la víctima puede estar acompañada por:",
+      "opciones": [
+        "Una persona de su elección",
+        "Únicamente su abogado",
+        "Solo un familiar de primer grado",
+        "Un intérprete designado por la autoridad"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 4.c) dispone que «La víctima podrá estar acompañada de una persona de su elección desde el primer contacto con las autoridades y funcionarios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-007",
+      "ley": "ley-4-2015",
+      "articulo": "5.1",
+      "enunciado": "El derecho de la víctima a recibir información comprende desde el primer contacto con las autoridades, incluyendo:",
+      "opciones": [
+        "Solo el momento posterior a la sentencia",
+        "Únicamente la fase de enjuiciamiento",
+        "El momento previo a la presentación de la denuncia",
+        "Solo el momento en que se persone en la causa"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 5.1 reconoce el derecho a recibir información «desde el primer contacto con las autoridades y funcionarios, incluyendo el momento previo a la presentación de la denuncia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-008",
+      "ley": "ley-4-2015",
+      "articulo": "6",
+      "enunciado": "Toda víctima tiene derecho, en el momento de presentar su denuncia, a:",
+      "opciones": [
+        "Obtener copia íntegra del atestado policial",
+        "Que se le comunique la identidad del instructor del caso",
+        "Obtener una copia de la denuncia, debidamente certificada",
+        "Que el denunciado sea detenido de inmediato"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 6.a) reconoce el derecho «A obtener una copia de la denuncia, debidamente certificada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-009",
+      "ley": "ley-4-2015",
+      "articulo": "7.1",
+      "enunciado": "Toda víctima será informada de manera inmediata de:",
+      "opciones": [
+        "El contenido de las diligencias declaradas secretas del sumario",
+        "La identidad de todos los testigos propuestos por la acusación",
+        "La fecha, hora y lugar del juicio y el contenido de la acusación contra el infractor",
+        "La estrategia procesal que seguirá el Ministerio Fiscal en juicio"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 7.1 establece que será informada «de la fecha, hora y lugar del juicio, así como del contenido de la acusación dirigida contra el infractor».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-010",
+      "ley": "ley-4-2015",
+      "articulo": "7.3",
+      "enunciado": "En los delitos de violencia de género, las resoluciones sobre prisión, libertad o fuga del infractor y medidas cautelares de seguridad se notifican a la víctima:",
+      "opciones": [
+        "Solo si lo solicita expresamente y por escrito ante el Juzgado",
+        "Únicamente si se ha personado formalmente en la causa penal",
+        "Solo cuando el infractor haya sido condenado por sentencia firme",
+        "Sin necesidad de que lo solicite, salvo que manifieste su deseo de no recibirlas"
+      ],
+      "correcta": 3,
+      "explicacion": "Según el artículo 7.3, «les serán notificadas las resoluciones a las que se refieren las letras c) y d) del apartado 1, sin necesidad de que la víctima lo solicite, salvo en aquellos casos en los que manifieste su deseo de no recibir dichas notificaciones».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-011",
+      "ley": "ley-4-2015",
+      "articulo": "8.1",
+      "enunciado": "Abogados y procuradores no podrán ofrecer sus servicios a las víctimas de catástrofes con muchas víctimas hasta que transcurran:",
+      "opciones": [
+        "Quince días desde el hecho",
+        "Cuarenta y cinco días desde el hecho",
+        "Treinta días desde el hecho",
+        "Sesenta días desde el hecho"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 8.1 prohíbe dirigirse a ellas «para ofrecerles sus servicios profesionales hasta transcurridos 45 días desde el hecho».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-012",
+      "ley": "ley-4-2015",
+      "articulo": "9.1",
+      "enunciado": "La víctima que no hable o no entienda la lengua oficial tiene derecho a ser asistida gratuitamente por un intérprete cuando se le reciba declaración en la fase de investigación por:",
+      "opciones": [
+        "Únicamente el Juez de instrucción de la causa",
+        "Solo el Ministerio Fiscal en sus diligencias",
+        "El Juez, el Fiscal o funcionarios de policía",
+        "Exclusivamente los funcionarios de la Policía Judicial"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 9.1.a) reconoce el derecho a ser asistida por intérprete «cuando se le reciba declaración en la fase de investigación por el Juez, el Fiscal o funcionarios de policía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-013",
+      "ley": "ley-4-2015",
+      "articulo": "9.4",
+      "enunciado": "En actuaciones policiales, la decisión de no facilitar interpretación o traducción a la víctima podrá ser recurrida ante:",
+      "opciones": [
+        "El Ministerio Fiscal",
+        "La Audiencia Provincial",
+        "El Jefe de la unidad policial",
+        "El Juez de instrucción"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9.4 establece que «Cuando se trate de actuaciones policiales, la decisión de no facilitar interpretación o traducción a la víctima podrá ser recurrida ante el Juez de instrucción».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-014",
+      "ley": "ley-4-2015",
+      "articulo": "10",
+      "enunciado": "Las autoridades o funcionarios que entren en contacto con las víctimas deben derivarlas a las Oficinas de Asistencia a las Víctimas:",
+      "opciones": [
+        "Solo cuando la víctima haya sufrido lesiones físicas graves",
+        "Cuando resulte necesario por la gravedad del delito o la víctima lo solicite",
+        "Únicamente cuando el Juez lo acuerde expresamente por auto",
+        "En todo caso y sin necesidad de valoración alguna del caso"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 10 dice que deberán derivarlas a las Oficinas de Asistencia a las Víctimas «cuando resulte necesario en atención a la gravedad del delito o en aquellos casos en los que la víctima lo solicite».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-015",
+      "ley": "ley-4-2015",
+      "articulo": "12.2",
+      "enunciado": "Para recurrir la resolución de sobreseimiento, la víctima:",
+      "opciones": [
+        "No necesita haberse personado anteriormente en el proceso",
+        "Debe haberse personado antes como acusación particular",
+        "Debe contar con la autorización previa del Fiscal",
+        "Debe haber solicitado antes la apertura del juicio oral"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 12.2 dispone que podrá recurrir el sobreseimiento «sin que sea necesario para ello que se haya personado anteriormente en el proceso».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-016",
+      "ley": "ley-4-2015",
+      "articulo": "13",
+      "enunciado": "En los supuestos del artículo 13, la víctima debe interponer el recurso en el plazo de:",
+      "opciones": [
+        "Tres días desde la notificación",
+        "Cinco días desde la notificación",
+        "Diez días desde la notificación",
+        "Quince días desde la notificación"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 13 exige a la víctima «interponer el recurso dentro del plazo de quince días desde dicha notificación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-017",
+      "ley": "ley-4-2015",
+      "articulo": "19",
+      "enunciado": "En el caso de las víctimas menores de edad, ¿quién velará especialmente por el cumplimiento del derecho de protección?",
+      "opciones": [
+        "La Fiscalía",
+        "El Letrado de la Administración de Justicia",
+        "Las Oficinas de Asistencia a las Víctimas",
+        "La Policía Judicial"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 19 señala: «En el caso de las víctimas menores de edad, la Fiscalía velará especialmente por el cumplimiento de este derecho de protección».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-018",
+      "ley": "ley-4-2015",
+      "articulo": "21",
+      "enunciado": "Durante la investigación penal, las autoridades velarán por que se reciba declaración a las víctimas:",
+      "opciones": [
+        "Al menos dos veces, para poder contrastar su versión",
+        "Siempre en presencia del investigado y su defensa",
+        "Únicamente en sede judicial y con carácter público",
+        "El menor número de veces posible, y solo cuando sea estrictamente necesario"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 21.b) exige que «Se reciba declaración a las víctimas el menor número de veces posible, y únicamente cuando resulte estrictamente necesario para los fines de la investigación penal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-019",
+      "ley": "ley-4-2015",
+      "articulo": "22",
+      "enunciado": "Las autoridades adoptarán medidas para proteger la intimidad de las víctimas y, en particular, para impedir la difusión de información que facilite la identificación de:",
+      "opciones": [
+        "Víctimas que hayan declarado como testigos protegidos",
+        "Víctimas menores de edad o con discapacidad necesitadas de especial protección",
+        "Víctimas de delitos contra el patrimonio en general",
+        "Víctimas mayores de edad que lo hayan solicitado por escrito"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 22 ordena «impedir la difusión de cualquier información que pueda facilitar la identificación de las víctimas menores de edad o de víctimas con discapacidad necesitadas de especial protección».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-020",
+      "ley": "ley-4-2015",
+      "articulo": "23.2.b",
+      "enunciado": "En la evaluación individual de la víctima se valoran especialmente las necesidades de protección de las víctimas de delitos de:",
+      "opciones": [
+        "Daños leves",
+        "Conducción sin permiso",
+        "Falsedad documental",
+        "Trata de seres humanos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23.2.b) cita entre los delitos que se valorarán especialmente los «Delitos de trata de seres humanos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-021",
+      "ley": "ley-4-2015",
+      "articulo": "24.1",
+      "enunciado": "Durante la fase de enjuiciamiento, la valoración de las necesidades de la víctima y la determinación de las medidas de protección corresponden:",
+      "opciones": [
+        "Al Ministerio Fiscal que intervenga en la causa",
+        "Al Juez o Tribunal a los que corresponda el conocimiento de la causa",
+        "A los funcionarios de policía que reciban la denuncia",
+        "A las Oficinas de Asistencia a las Víctimas del partido"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 24.1.b) atribuye esa función, durante la fase de enjuiciamiento, «al Juez o Tribunal a los que correspondiera el conocimiento de la causa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-022",
+      "ley": "ley-4-2015",
+      "articulo": "24.2",
+      "enunciado": "Respecto de las medidas de protección acordadas conforme a los artículos 25 y 26, la víctima:",
+      "opciones": [
+        "Podrá renunciar a ellas",
+        "No puede renunciar a ellas en ningún caso, por ser de orden público",
+        "Solo puede renunciar con autorización expresa del Fiscal",
+        "Solo puede renunciar si es mayor de sesenta años de edad"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 24.2 establece que «La víctima podrá renunciar a las medidas de protección que hubieran sido acordadas de conformidad con los artículos 25 y 26».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-023",
+      "ley": "ley-4-2015",
+      "articulo": "25.2",
+      "enunciado": "¿Cuál de estas medidas puede adoptarse durante la fase de enjuiciamiento según el artículo 25.2?",
+      "opciones": [
+        "Que se reciba declaración en dependencias especialmente concebidas o adaptadas",
+        "Que todas las declaraciones sean tomadas por la misma persona",
+        "La celebración de la vista oral sin presencia de público",
+        "Que la declaración se tome por una persona del mismo sexo que la víctima"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 25.2 incluye entre las medidas de la fase de enjuiciamiento la «Celebración de la vista oral sin presencia de público».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-024",
+      "ley": "ley-4-2015",
+      "articulo": "26.1",
+      "enunciado": "En el caso de víctimas menores de edad, las declaraciones recibidas durante la fase de investigación serán:",
+      "opciones": [
+        "Recibidas siempre por el propio Juez, sin posibilidad de peritos",
+        "Grabadas por medios audiovisuales",
+        "Evitadas, sustituyendo su declaración por la de sus padres",
+        "Prestadas en audiencia pública y ante el investigado"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 26.1.a) señala que «Las declaraciones recibidas durante la fase de investigación serán grabadas por medios audiovisuales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-025",
+      "ley": "ley-4-2015",
+      "articulo": "26.2",
+      "enunciado": "¿Quién recaba del Juez o Tribunal la designación de un defensor judicial de la víctima menor cuando existe conflicto de intereses con sus representantes legales?",
+      "opciones": [
+        "La Policía Judicial que investiga",
+        "El Fiscal",
+        "El Letrado de la Administración de Justicia",
+        "La Oficina de Asistencia a las Víctimas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 26.2 dispone: «El Fiscal recabará del Juez o Tribunal la designación de un defensor judicial de la víctima».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    },
+    {
+      "id": "pn-t22-026",
+      "ley": "ley-4-2015",
+      "articulo": "26.3",
+      "enunciado": "Si existen dudas sobre la edad de la víctima y no puede determinarse con certeza, a los efectos de la Ley 4/2015 se presumirá que es:",
+      "opciones": [
+        "Una persona menor de edad",
+        "Una persona mayor de edad",
+        "Una persona de dieciséis años exactos",
+        "Una persona con discapacidad"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 26.3 prevé que «se presumirá que se trata de una persona menor de edad, a los efectos de lo dispuesto en esta Ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 22
+      }
+    }
+  ]
+}

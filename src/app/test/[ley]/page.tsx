@@ -77,7 +77,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
     },
     {
       q: "¿Tengo que registrarme?",
-      a: "No para estas diez preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con diez preguntas al día.",
+      a: "No para estas diez preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con veinte preguntas al día.",
     },
   ];
 

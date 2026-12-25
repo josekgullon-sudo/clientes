@@ -1,0 +1,509 @@
+{
+  "descripcion": "Policía Nacional, tema 29: actitudes y valores sociales. Definiciones estándar de manuales y fuentes de referencia (APA, Wikipedia).",
+  "preguntas": [
+    {
+      "id": "pn-t29-001",
+      "ley": null,
+      "articulo": "Definición",
+      "fuente": "https://dictionary.apa.org/attitude",
+      "enunciado": "Según la psicología social, una actitud es una evaluación:",
+      "opciones": [
+        "relativamente duradera y general de un objeto, persona, grupo o idea",
+        "momentánea y específica de una situación concreta",
+        "innata y heredada de los progenitores",
+        "exclusivamente racional, sin carga emocional alguna"
+      ],
+      "correcta": 0,
+      "explicacion": "Una actitud es una «evaluación relativamente duradera y general» de un objeto, persona, grupo, asunto o concepto, que va de lo negativo a lo positivo (diccionario de la APA).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-002",
+      "ley": null,
+      "articulo": "Componentes",
+      "fuente": "https://es.wikipedia.org/wiki/Actitud",
+      "enunciado": "En una actitud, el componente que consiste en la tendencia a reaccionar de un modo determinado ante el objeto es el:",
+      "opciones": [
+        "cognitivo",
+        "afectivo",
+        "normativo",
+        "conductual"
+      ],
+      "correcta": 3,
+      "explicacion": "El componente conductual es la tendencia a reaccionar ante los objetos de una manera determinada; es el componente activo de la actitud.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-003",
+      "ley": null,
+      "articulo": "Componentes",
+      "fuente": "https://es.wikipedia.org/wiki/Actitud",
+      "enunciado": "El componente cognitivo de una actitud está formado por:",
+      "opciones": [
+        "el sentimiento favorable o contrario hacia el objeto",
+        "la predisposición a actuar de una forma concreta",
+        "las percepciones, creencias e información sobre el objeto",
+        "las normas que impone el grupo de pertenencia"
+      ],
+      "correcta": 2,
+      "explicacion": "El componente cognitivo es la representación del objeto, integrada por «las percepciones y creencias hacia un objeto» y la información disponible sobre él. Sin conocimiento del objeto no hay actitud.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-004",
+      "ley": null,
+      "articulo": "Componentes",
+      "fuente": "https://es.wikipedia.org/wiki/Actitud",
+      "enunciado": "¿Qué componente de la actitud la distingue de las creencias y de las opiniones, por ser el más característico?",
+      "opciones": [
+        "El cognitivo, la información que se posee del objeto",
+        "El afectivo, el sentimiento a favor o en contra de un objeto social",
+        "El conductual, la conducta observable ante el objeto",
+        "El normativo, la presión del grupo de pertenencia"
+      ],
+      "correcta": 1,
+      "explicacion": "El componente afectivo es el sentimiento a favor o en contra de un objeto social; es el más característico de las actitudes y lo que las distingue de las creencias y las opiniones.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-005",
+      "ley": null,
+      "articulo": "Formación",
+      "fuente": "https://es.wikipedia.org/wiki/Actitud",
+      "enunciado": "Respecto a su formación, las actitudes se consideran principalmente:",
+      "opciones": [
+        "innatas y heredadas, inmutables a lo largo de la vida",
+        "aprendidas, organizadas con la experiencia y modificables",
+        "transmitidas genéticamente de padres a hijos",
+        "fijadas en la adolescencia y ya imposibles de cambiar"
+      ],
+      "correcta": 1,
+      "explicacion": "Las actitudes son aprendidas (Rokeach las describe como una «organización aprendida») y se estructuran con la experiencia; por eso pueden cambiar mediante la educación y la influencia del entorno social.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-006",
+      "ley": null,
+      "articulo": "Funciones",
+      "fuente": "https://es.wikipedia.org/wiki/Actitud",
+      "enunciado": "La función de las actitudes asociada al estudio de Adorno sobre la personalidad autoritaria es la:",
+      "opciones": [
+        "ego-defensiva",
+        "instrumental",
+        "de adaptación social",
+        "de conocimiento y orientación"
+      ],
+      "correcta": 0,
+      "explicacion": "Entre las funciones de las actitudes se distinguen la cognitiva, la instrumental, la expresiva, la de adaptación social y la ego-defensiva, esta última vinculada a los trabajos de Adorno sobre la personalidad autoritaria.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-007",
+      "ley": null,
+      "articulo": "Funciones",
+      "fuente": "https://es.wikipedia.org/wiki/Actitud",
+      "enunciado": "La función de adaptación social de las actitudes se relaciona con los trabajos de Sherif sobre:",
+      "opciones": [
+        "la personalidad autoritaria",
+        "la escala de dogmatismo",
+        "el aprendizaje por condicionamiento",
+        "la relación entre el endogrupo y el exogrupo"
+      ],
+      "correcta": 3,
+      "explicacion": "La función de adaptación social de las actitudes se vincula a los estudios de Sherif sobre el grupo propio (ingroup) y el ajeno (outgroup); la ego-defensiva se asocia a Adorno.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-008",
+      "ley": null,
+      "articulo": "Estereotipos",
+      "fuente": "https://es.wikipedia.org/wiki/Estereotipo",
+      "enunciado": "Un estereotipo es:",
+      "opciones": [
+        "un juicio individual basado en la experiencia directa con una persona",
+        "una conducta de rechazo hacia un grupo concreto",
+        "una creencia o percepción generalizada y rígida sobre un grupo o categoría de personas",
+        "una norma legal que regula el trato a las minorías"
+      ],
+      "correcta": 2,
+      "explicacion": "Un estereotipo es una percepción o creencia generalizada sobre un grupo o categoría de personas, a menudo rígida y poco ajustada a la realidad, moldeada por factores culturales, sociales y económicos.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-009",
+      "ley": null,
+      "articulo": "Prejuicio",
+      "fuente": "https://es.wikipedia.org/wiki/Prejuicio",
+      "enunciado": "Etimológicamente, el término «prejuicio» (praeiudicium) significa:",
+      "opciones": [
+        "juzgado con pruebas",
+        "rechazado por la ley",
+        "juzgado de antemano",
+        "aprendido en la escuela"
+      ],
+      "correcta": 2,
+      "explicacion": "El término procede del latín praeiudicium, «juzgado de antemano»: se forma un juicio sobre una persona, objeto o idea de manera anticipada.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-010",
+      "ley": null,
+      "articulo": "Prejuicio",
+      "fuente": "https://es.wikipedia.org/wiki/Prejuicio",
+      "enunciado": "El prejuicio se describe como una evaluación preconcebida, normalmente desfavorable, hacia una persona basada en:",
+      "opciones": [
+        "su comportamiento comprobado y reiterado en el tiempo",
+        "su pertenencia a un grupo (raza, religión, género, clase social)",
+        "los resultados de una investigación científica rigurosa",
+        "su historial penal y policial verificado"
+      ],
+      "correcta": 1,
+      "explicacion": "El prejuicio es una evaluación preconcebida, normalmente desfavorable, basada en características percibidas de la persona, como su raza, religión, género o clase social.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-011",
+      "ley": null,
+      "articulo": "Prejuicio",
+      "fuente": "https://es.wikipedia.org/wiki/Prejuicio",
+      "enunciado": "¿Qué autor definió en 1954 el prejuicio como una etiqueta negativa basada en generalizaciones sin verificar, que incluye sentimientos de desprecio, miedo y aversión?",
+      "opciones": [
+        "Gordon Allport",
+        "Theodor Adorno",
+        "Milton Rokeach",
+        "Muzafer Sherif"
+      ],
+      "correcta": 0,
+      "explicacion": "Gordon Allport (1954) define el prejuicio sobre todo como una etiquetación negativa basada en información generalizada y sin verificar; «pensar mal de otras personas» incluye sentimientos de desprecio, miedo y aversión.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-012",
+      "ley": null,
+      "articulo": "Discriminación",
+      "fuente": "https://es.wikipedia.org/wiki/Estereotipo",
+      "enunciado": "Actuar en perjuicio de una persona o grupo a partir de prejuicios es:",
+      "opciones": [
+        "estereotipo",
+        "actitud cognitiva",
+        "socialización",
+        "discriminación"
+      ],
+      "correcta": 3,
+      "explicacion": "En la secuencia estereotipo, prejuicio y discriminación, la discriminación es la acción: actuar sobre la base de los prejuicios, por ejemplo negando un empleo a alguien por su grupo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-013",
+      "ley": null,
+      "articulo": "Estereotipo-prejuicio-discriminación",
+      "fuente": "https://es.wikipedia.org/wiki/Estereotipo",
+      "enunciado": "En la secuencia estereotipo, prejuicio y discriminación, el prejuicio corresponde a:",
+      "opciones": [
+        "la atribución de rasgos al grupo, sin carga emocional",
+        "la conducta de exclusión del grupo",
+        "la adaptación del individuo al grupo mayoritario",
+        "los sentimientos negativos hacia un grupo basados en generalizaciones"
+      ],
+      "correcta": 3,
+      "explicacion": "El estereotipo atribuye rasgos a un grupo; el prejuicio es mantener sentimientos negativos hacia él a partir de esas generalizaciones; y la discriminación es actuar según esos prejuicios.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-014",
+      "ley": null,
+      "articulo": "Estereotipos",
+      "fuente": "https://es.wikipedia.org/wiki/Estereotipo",
+      "enunciado": "Respecto a los estereotipos, se afirma que:",
+      "opciones": [
+        "eliminan el prejuicio al simplificar la realidad",
+        "son siempre exactos y comprobables",
+        "facilitan el prejuicio y la discriminación",
+        "solo se dan hacia grupos mayoritarios"
+      ],
+      "correcta": 2,
+      "explicacion": "Los estereotipos «facilitan el prejuicio y la discriminación»: son la base cognitiva sobre la que suelen apoyarse los prejuicios.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-015",
+      "ley": null,
+      "articulo": "Personalidad autoritaria",
+      "fuente": "https://es.wikipedia.org/wiki/Personalidad_autoritaria",
+      "enunciado": "¿Quién es coautor de «La personalidad autoritaria» (1950)?",
+      "opciones": [
+        "Gordon Allport",
+        "Theodor W. Adorno",
+        "Solomon Asch",
+        "Henri Tajfel"
+      ],
+      "correcta": 1,
+      "explicacion": "La personalidad autoritaria (1950) fue obra de Theodor W. Adorno, Else Frenkel-Brunswik, Daniel Levinson y Nevitt Sanford, que describieron al «individuo potencialmente fascista».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-016",
+      "ley": null,
+      "articulo": "Personalidad autoritaria",
+      "fuente": "https://es.wikipedia.org/wiki/Personalidad_autoritaria",
+      "enunciado": "Es un rasgo de la personalidad autoritaria:",
+      "opciones": [
+        "conformidad con normas convencionales y sumisión a la autoridad",
+        "rechazo sistemático de toda norma convencional",
+        "apertura a las tendencias subjetivas y creativas",
+        "flexibilidad ante los valores de otros grupos sociales"
+      ],
+      "correcta": 0,
+      "explicacion": "Entre los rasgos descritos están el conformismo con las normas convencionales, la sumisión a las autoridades que las imponen y la agresión hacia quienes parecen violar esos valores.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-017",
+      "ley": null,
+      "articulo": "Personalidad autoritaria",
+      "fuente": "https://es.wikipedia.org/wiki/Personalidad_autoritaria",
+      "enunciado": "La personalidad autoritaria se asocia con la proyección de amenazas sobre grupos considerados «inferiores», lo que se manifiesta en:",
+      "opciones": [
+        "intolerancia, prejuicio, xenofobia y racismo",
+        "empatía y reconocimiento de la diversidad",
+        "pensamiento flexible y rechazo del estereotipo",
+        "apertura a otras culturas"
+      ],
+      "correcta": 0,
+      "explicacion": "Entre los rasgos de la personalidad autoritaria figuran la proyección de amenazas sobre grupos «inferiores» y la intolerancia, el prejuicio, la xenofobia y el racismo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-018",
+      "ley": null,
+      "articulo": "Xenofobia",
+      "fuente": "https://es.wikipedia.org/wiki/Xenofobia",
+      "enunciado": "La xenofobia consiste en:",
+      "opciones": [
+        "la admiración excesiva por lo extranjero",
+        "la creencia en la superioridad de una religión",
+        "el miedo a los espacios abiertos",
+        "el rechazo u odio al extranjero o inmigrante"
+      ],
+      "correcta": 3,
+      "explicacion": "La xenofobia es «el rechazo u odio al extranjero o inmigrante»; puede ir desde el simple rechazo hasta la agresión y suele basarse en un nacionalismo exacerbado.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-019",
+      "ley": null,
+      "articulo": "Dogmatismo",
+      "fuente": "https://es.wikipedia.org/wiki/Dogmatismo",
+      "enunciado": "El dogmatismo se caracteriza por:",
+      "opciones": [
+        "la duda permanente sobre cualquier afirmación",
+        "la aceptación de que toda verdad es relativa",
+        "la creencia en verdades absolutas e incuestionables",
+        "la revisión continua de las propias creencias"
+      ],
+      "correcta": 2,
+      "explicacion": "El dogmatismo sostiene la creencia en verdades absolutas e incuestionables (dogmas) y muestra poca disposición a someterlas a la falsabilidad; sus alternativas son el escepticismo, el relativismo y el criticismo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-020",
+      "ley": null,
+      "articulo": "Dogmatismo",
+      "fuente": "https://es.wikipedia.org/wiki/Personalidad_autoritaria",
+      "enunciado": "¿Quién propuso una escala de dogmatismo (escala D) para estudiar la creencia dogmática con independencia de la orientación política?",
+      "opciones": [
+        "Daniel Levinson",
+        "Milton Rokeach",
+        "Nevitt Sanford",
+        "Gordon Allport"
+      ],
+      "correcta": 1,
+      "explicacion": "Tras la escala F de la personalidad autoritaria, Rokeach propuso una escala de dogmatismo (escala D) para estudiar la creencia dogmática sea cual sea la orientación política.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-021",
+      "ley": null,
+      "articulo": "Grupos sociales",
+      "fuente": "https://es.wikipedia.org/wiki/Grupo_social",
+      "enunciado": "Desde el enfoque de la identidad social (Turner, 1982), la condición clave para que exista un grupo social es:",
+      "opciones": [
+        "que sus miembros vivan en el mismo domicilio",
+        "la conciencia de pertenecer a una categoría común",
+        "que exista un reglamento escrito",
+        "que tenga más de diez miembros"
+      ],
+      "correcta": 1,
+      "explicacion": "Para el enfoque de la identidad social la condición clave es «la conciencia de una pertenencia a una categoría común» (Turner, 1982); un grupo social son dos o más individuos con un papel social.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-022",
+      "ley": null,
+      "articulo": "Grupos sociales",
+      "fuente": "https://es.wikipedia.org/wiki/Grupo_social",
+      "enunciado": "Son ejemplos de grupo primario:",
+      "opciones": [
+        "la familia y los amigos íntimos",
+        "un sindicato",
+        "una asociación política",
+        "una empresa multinacional"
+      ],
+      "correcta": 0,
+      "explicacion": "Los grupos primarios son el círculo más cercano, como la familia y los amigos íntimos, con más interacción y cooperación y sin formalización; los secundarios o formales fijan normas, como un sindicato.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-023",
+      "ley": null,
+      "articulo": "Grupos sociales",
+      "fuente": "https://es.wikipedia.org/wiki/Grupo_social",
+      "enunciado": "Un grupo secundario o formal se distingue porque:",
+      "opciones": [
+        "se forma solo por amistad, sin estructura definida",
+        "está formado exclusivamente por familiares",
+        "carece de objetivos comunes",
+        "establece normas y reglas para la relación entre sus miembros"
+      ],
+      "correcta": 3,
+      "explicacion": "Los grupos secundarios o formales establecen normas y reglas para la relación, como un sindicato o una asociación política; los informales surgen por amistad sin estructura definida.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    },
+    {
+      "id": "pn-t29-024",
+      "ley": null,
+      "articulo": "Grupos sociales",
+      "fuente": "https://es.wikipedia.org/wiki/Grupo_social",
+      "enunciado": "Un grupo de referencia es aquel que una persona utiliza como:",
+      "opciones": [
+        "lugar de residencia que se asigna por ley",
+        "registro oficial de pertenencia a una entidad",
+        "patrón de comparación e imitación de normas y estilos",
+        "fuente principal de ingresos económicos"
+      ],
+      "correcta": 2,
+      "explicacion": "El grupo de referencia sirve como patrón de comparación y de imitación de estilos, normas o formas de comportarse; el de pertenencia es aquel al que la persona se une para mostrar su lugar en la sociedad.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 29
+      }
+    }
+  ]
+}

@@ -137,13 +137,13 @@ export function plantilla(tipo: TipoEmail, datos: DatosCorreo, urls: { origen: s
   }
 
   if (tipo === "tope") {
-    const texto = `Hoy ya has hecho las 10 preguntas gratis. Mañana hay otras 10. Premium son ${mes} al mes o ${ano} al año.\n\n${precios}\n\nDate de baja: ${urls.baja}`;
+    const texto = `Hoy ya has hecho las 20 preguntas gratis. Mañana hay otras 20. Premium son ${mes} al mes o ${ano} al año.\n\n${precios}\n\nDate de baja: ${urls.baja}`;
     return {
-      asunto: "Hoy ya has hecho las 10 gratis",
+      asunto: "Hoy ya has hecho las 20 gratis",
       texto,
       html: marco(
         CLARA_HOLA,
-        `${parrafo("Hoy ya has llegado a las 10 preguntas gratis.")}${parrafo(`Mañana hay otras 10. Si quieres seguir ahora, Premium son ${escaparHtml(mes)} al mes o ${escaparHtml(ano)} al año.`)}<p style="margin:24px 0 0;">${boton(precios, "Ver Premium")}</p>`,
+        `${parrafo("Hoy ya has llegado a las 20 preguntas gratis.")}${parrafo(`Mañana hay otras 20. Si quieres seguir ahora, Premium son ${escaparHtml(mes)} al mes o ${escaparHtml(ano)} al año.`)}<p style="margin:24px 0 0;">${boton(precios, "Ver Premium")}</p>`,
         urls.baja,
       ),
     };

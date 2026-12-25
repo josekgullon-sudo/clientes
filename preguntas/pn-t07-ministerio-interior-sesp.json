@@ -1,0 +1,505 @@
+{
+  "descripcion": "Policía Nacional, tema 7. Real Decreto 207/2024: estructura orgánica básica del Ministerio del Interior y de la Secretaría de Estado de Seguridad. Citas comprobadas por script contra el texto consolidado del BOE (versión 2026-06-15).",
+  "preguntas": [
+    {
+      "id": "pn-t07-001",
+      "ley": "rd-207-2024",
+      "articulo": "1.2",
+      "enunciado": "Según el Real Decreto 207/2024, el mando superior de las Fuerzas y Cuerpos de Seguridad del Estado corresponde a:",
+      "opciones": [
+        "La persona titular de la Subsecretaría del Interior",
+        "La persona titular del Ministerio del Interior",
+        "La persona titular de la Dirección General de la Policía",
+        "La persona titular de la Dirección General de Coordinación y Estudios"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 1.2 atribuye a la persona titular del Ministerio «la dirección de todos los servicios del Departamento, el mando superior de las Fuerzas y Cuerpos de Seguridad del Estado».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-002",
+      "ley": "rd-207-2024",
+      "articulo": "1.3",
+      "enunciado": "El Gabinete, como órgano de asistencia inmediata a la persona titular del Ministerio del Interior, tiene nivel orgánico de:",
+      "opciones": [
+        "Subdirección general",
+        "Subsecretaría",
+        "Secretaría de Estado",
+        "Dirección general"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 1.3 dispone: «Como órgano de asistencia inmediata a la persona titular del Ministerio existe un Gabinete, con nivel orgánico de dirección general».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-003",
+      "ley": "rd-207-2024",
+      "articulo": "1.4",
+      "enunciado": "La Oficina de Comunicación del Ministerio del Interior depende directamente de la persona titular del Ministerio y tiene nivel orgánico de:",
+      "opciones": [
+        "Dirección general",
+        "Subdirección general",
+        "Subsecretaría",
+        "Jefatura de área sin nivel orgánico"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 1.4, «Depende directamente de la persona titular del Ministerio la Oficina de Comunicación, con nivel orgánico de subdirección general».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-004",
+      "ley": "rd-207-2024",
+      "articulo": "1.5.a",
+      "enunciado": "¿Cuál de las siguientes Direcciones Generales depende de la Secretaría de Estado de Seguridad?",
+      "opciones": [
+        "La Dirección General de Política Interior",
+        "La Dirección General de Tráfico",
+        "La Dirección General de Coordinación y Estudios",
+        "La Dirección General de Apoyo a Víctimas del Terrorismo"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 1.5.a) enumera la «Secretaría de Estado de Seguridad, órgano superior del que dependen los siguientes órganos directivos» […] «La Dirección General de Coordinación y Estudios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-005",
+      "ley": "rd-207-2024",
+      "articulo": "1.5.d",
+      "enunciado": "¿De qué órgano superior depende la Dirección General de Tráfico?",
+      "opciones": [
+        "De la Secretaría de Estado de Seguridad",
+        "De la Secretaría General de Instituciones Penitenciarias",
+        "De la Secretaría General de Protección Civil y Emergencias",
+        "De la Subsecretaría del Interior"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 1.5.d) cita «La Subsecretaría del Interior, de la que dependen los siguientes órganos directivos» […] «La Dirección General de Tráfico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-006",
+      "ley": "rd-207-2024",
+      "articulo": "1.5.b",
+      "enunciado": "¿Qué Dirección General depende de la Secretaría General de Instituciones Penitenciarias?",
+      "opciones": [
+        "La Dirección General de Ejecución Penal y Reinserción Social",
+        "La Dirección General de Protección Civil y Emergencias",
+        "La Dirección General de Política Interior",
+        "La Dirección General de Coordinación y Estudios"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1.5.b) señala «La Secretaría General de Instituciones Penitenciarias, de la que depende la Dirección General de Ejecución Penal y Reinserción Social».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-007",
+      "ley": "rd-207-2024",
+      "articulo": "2.1.d",
+      "enunciado": "La Secretaría de Estado de Seguridad dirige y coordina la cooperación policial internacional, especialmente con:",
+      "opciones": [
+        "EUROPOL, INTERPOL, FRONTEX, CEPOL y los Centros de Coordinación Regional",
+        "EUROJUST, INTERPOL, SIRENE, OLAF y los Sistemas de Información de Schengen",
+        "EUROPOL, la OTAN, SIRENE, los Sistemas de Información de Schengen y los Centros de Mando Conjunto",
+        "EUROPOL, INTERPOL, SIRENE, los Sistemas de Información de Schengen y los Centros de Cooperación Policial y Aduanera"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.1.d) incluye «La dirección y coordinación de la cooperación policial internacional, especialmente con EUROPOL, INTERPOL, SIRENE, los Sistemas de Información de Schengen y los Centros de Cooperación Policial y Aduanera».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-008",
+      "ley": "rd-207-2024",
+      "articulo": "2.1.f",
+      "enunciado": "La dirección, impulso y coordinación de las actuaciones del Departamento en materia de crimen organizado, terrorismo y trata de seres humanos corresponde a:",
+      "opciones": [
+        "La Secretaría de Estado de Seguridad",
+        "La Subsecretaría del Interior",
+        "La Dirección General de Coordinación y Estudios",
+        "La Secretaría General de Instituciones Penitenciarias"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.1.f) atribuye a la Secretaría de Estado «La dirección, impulso y coordinación de las actuaciones del Departamento en materia de crimen organizado, terrorismo, trata de seres humanos, tráfico de drogas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-009",
+      "ley": "rd-207-2024",
+      "articulo": "2.1.m",
+      "enunciado": "¿A quién corresponde la dirección del Sistema Nacional de Protección de Infraestructuras Críticas?",
+      "opciones": [
+        "A la Subsecretaría del Interior",
+        "A la Secretaría de Estado de Seguridad",
+        "A la Secretaría General de Protección Civil y Emergencias",
+        "A la Dirección General de la Guardia Civil"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.1.m) incluye entre las funciones de la Secretaría de Estado «La dirección del Sistema Nacional de Protección de Infraestructuras Críticas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-010",
+      "ley": "rd-207-2024",
+      "articulo": "2.1.n",
+      "enunciado": "La dirección y coordinación de las políticas de ciberseguridad en el ámbito de las competencias del Ministerio corresponde a:",
+      "opciones": [
+        "La Secretaría General Técnica",
+        "La Dirección General de Tráfico",
+        "La Secretaría de Estado de Seguridad",
+        "La Dirección General de Política Interior"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.1.n) atribuye a la Secretaría de Estado «La dirección y coordinación de las políticas de ciberseguridad en el ámbito de las competencias del Ministerio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-011",
+      "ley": "rd-207-2024",
+      "articulo": "2.1.o",
+      "enunciado": "¿Quién ejerce la dirección y el impulso de la gestión integrada de las fronteras y el mando de la participación española en la Guardia Europea de Fronteras y Costas?",
+      "opciones": [
+        "La Dirección General de la Policía",
+        "La Dirección General de la Guardia Civil",
+        "La Subsecretaría del Interior",
+        "La Secretaría de Estado de Seguridad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.1.o) recoge «La dirección y el impulso de la gestión integrada de las fronteras, el mando de la participación española de la Guardia Europea de Fronteras y Costas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-012",
+      "ley": "rd-207-2024",
+      "articulo": "2.2",
+      "enunciado": "El titular de la dirección del Gabinete de la Secretaría de Estado de Seguridad ejerce, además, las funciones de:",
+      "opciones": [
+        "Relatoría Nacional contra la Trata de Seres Humanos",
+        "Punto Nacional de Contacto con EUROPOL",
+        "Dirección del Centro de Inteligencia contra el Terrorismo y el Crimen Organizado",
+        "Secretaría del Comité Ejecutivo de Coordinación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.2 dispone: «La persona titular de la dirección del Gabinete ejercerá las funciones de Relatoría Nacional contra la Trata de Seres Humanos conforme a la normativa internacional y europea vigente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-013",
+      "ley": "rd-207-2024",
+      "articulo": "2.3",
+      "enunciado": "El Centro de Inteligencia contra el Terrorismo y el Crimen Organizado (CITCO) depende directamente de:",
+      "opciones": [
+        "La persona titular de la Dirección General de la Policía",
+        "La persona titular de la Dirección General de Coordinación y Estudios",
+        "La persona titular de la Secretaría de Estado de Seguridad",
+        "La persona titular de la Subsecretaría del Interior"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.3 señala: «Depende de la persona titular de la Secretaría de Estado el Centro de Inteligencia contra el Terrorismo y el Crimen Organizado (CITCO), con nivel orgánico de subdirección general».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-014",
+      "ley": "rd-207-2024",
+      "articulo": "2.3",
+      "enunciado": "¿Qué unidad dependiente del CITCO actúa como Unidad de Información sobre Pasajeros (PIU) nacional?",
+      "opciones": [
+        "La Oficina Nacional de Información sobre Pasajeros (ONIP)",
+        "La Unidad Nacional de Retirada de Contenidos Ilícitos en Internet (UNECI)",
+        "La Unidad de Policía Judicial para delitos de terrorismo (TEPOL)",
+        "El Centro Tecnológico de Seguridad (CETSE)"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.3 cita «la Oficina Nacional de Información sobre Pasajeros (ONIP), que actúa como Unidad de Información sobre Pasajeros (PIU) nacional prevista en la normativa europea».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-015",
+      "ley": "rd-207-2024",
+      "articulo": "2.3",
+      "enunciado": "¿De qué órgano depende la Unidad Nacional de Retirada de Contenidos Ilícitos en Internet (UNECI)?",
+      "opciones": [
+        "De la Dirección General de Coordinación y Estudios",
+        "De la Dirección General de la Policía",
+        "Del CITCO",
+        "De la Secretaría General Técnica"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.3 establece: «Del CITCO dependerán la Unidad Nacional de Retirada de Contenidos Ilícitos en Internet (UNECI)».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-016",
+      "ley": "rd-207-2024",
+      "articulo": "2.4",
+      "enunciado": "El Comité Ejecutivo de Coordinación está presidido por:",
+      "opciones": [
+        "La persona titular del Ministerio del Interior",
+        "La persona titular de la Secretaría de Estado de Seguridad",
+        "La persona titular de la Subsecretaría del Interior",
+        "La persona titular de la Dirección General de la Policía"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.4 atribuye «corresponde al titular de ésta la presidencia del Comité Ejecutivo de Coordinación», y «ésta» es la Secretaría de Estado de Seguridad.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-017",
+      "ley": "rd-207-2024",
+      "articulo": "2.4",
+      "enunciado": "¿Qué órgano ejerce las funciones de secretaría del Comité Ejecutivo de Coordinación?",
+      "opciones": [
+        "El Gabinete del Ministro",
+        "La Subsecretaría del Interior",
+        "La Dirección General de Relaciones Internacionales y Extranjería",
+        "La Dirección General de Coordinación y Estudios"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.4 integra el Comité con, entre otros, «de la Dirección General de Coordinación y Estudios, que ejercerá las funciones de secretaría».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-018",
+      "ley": "rd-207-2024",
+      "articulo": "2.5.a",
+      "enunciado": "¿Qué órgano de la Secretaría de Estado de Seguridad planifica las inversiones en infraestructuras de seguridad?",
+      "opciones": [
+        "La Subdirección General de Sistemas de Información y Comunicaciones para la Seguridad",
+        "El Gabinete de la Secretaría de Estado",
+        "La Dirección General de Coordinación y Estudios",
+        "La Subdirección General de Planificación y Gestión de Infraestructuras y Medios para la Seguridad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.5.a).1.º atribuye a dicha Subdirección «Planificar las inversiones en infraestructuras de seguridad, teniendo en cuenta las propuestas de las Direcciones Generales de la Policía y de la Guardia Civil».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-019",
+      "ley": "rd-207-2024",
+      "articulo": "2.5.b",
+      "enunciado": "¿Qué subdirección general dirige el Centro Tecnológico de Seguridad (CETSE)?",
+      "opciones": [
+        "La Subdirección General de Planificación y Gestión de Infraestructuras y Medios para la Seguridad",
+        "La Subdirección General de Sistemas de Información y Comunicaciones para la Seguridad",
+        "La Subdirección General de Cooperación Policial Internacional",
+        "La Subdirección General de Asuntos Europeos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.5.b).9.º le encomienda «Dirigir el Centro Tecnológico de Seguridad (CETSE) como órgano de implementación de las funciones específicas de esta Subdirección».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-020",
+      "ley": "rd-207-2024",
+      "articulo": "2.6",
+      "enunciado": "El organismo autónomo Gerencia de Infraestructuras y Equipamiento de la Seguridad del Estado está adscrito a:",
+      "opciones": [
+        "La Subsecretaría del Interior",
+        "La Dirección General de la Policía",
+        "La Secretaría de Estado de Seguridad",
+        "La Secretaría General de Instituciones Penitenciarias"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.6 señala que «el organismo autónomo Gerencia de Infraestructuras y Equipamiento de la Seguridad del Estado está adscrito a la Secretaría de Estado de Seguridad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-021",
+      "ley": "rd-207-2024",
+      "articulo": "6.1",
+      "enunciado": "¿Qué Dirección General se constituye como Servicio Central de Violencia de Género?",
+      "opciones": [
+        "La Dirección General de la Policía",
+        "La Dirección General de Coordinación y Estudios",
+        "La Dirección General de Relaciones Internacionales y Extranjería",
+        "La Dirección General de Política Interior"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6.1.12.º le encomienda «Constituirse como Servicio Central de Violencia de Género para la dirección, definición y operación del Sistema de Seguimiento Integral de los casos de Violencia de Género».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-022",
+      "ley": "rd-207-2024",
+      "articulo": "6.1",
+      "enunciado": "¿Qué Dirección General dirige el Centro Nacional de Desaparecidos y la Oficina Nacional de lucha contra los delitos de odio?",
+      "opciones": [
+        "La Dirección General de Coordinación y Estudios",
+        "La Dirección General de la Guardia Civil",
+        "La Dirección General de la Policía",
+        "La Dirección General de Protección Internacional"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.1 le atribuye «Dirigir la Oficina Nacional de lucha contra los delitos de odio» y «Dirigir el Centro Nacional de Desaparecidos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-023",
+      "ley": "rd-207-2024",
+      "articulo": "6.2",
+      "enunciado": "¿De qué Dirección General depende la Inspección de Personal y Servicios de Seguridad?",
+      "opciones": [
+        "De la Dirección General de Coordinación y Estudios",
+        "De la Dirección General de la Policía",
+        "De la Subsecretaría del Interior",
+        "De la Dirección General de la Guardia Civil"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.2 dispone: «De la Dirección General de Coordinación y Estudios depende la Inspección de Personal y Servicios de Seguridad, con nivel orgánico de subdirección general».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-024",
+      "ley": "rd-207-2024",
+      "articulo": "9.1",
+      "enunciado": "Corresponde a la Subsecretaría del Interior, bajo la superior autoridad de la persona titular del Ministerio:",
+      "opciones": [
+        "La representación ordinaria del Departamento y la dirección de sus servicios comunes",
+        "El mando directo de la Policía Nacional y de la Guardia Civil",
+        "La dirección y coordinación de la cooperación policial internacional",
+        "La administración y el régimen de las instituciones penitenciarias"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 9.1 atribuye a la Subsecretaría, «bajo la superior autoridad de la persona titular del Ministerio, la representación ordinaria del Departamento y la dirección de sus servicios comunes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    },
+    {
+      "id": "pn-t07-025",
+      "ley": "rd-207-2024",
+      "articulo": "9.2.c",
+      "enunciado": "¿A quién corresponde la gestión de las competencias del Ministerio relativas a los procesos electorales y al registro de los partidos políticos, en el ámbito de las funciones de la Subsecretaría?",
+      "opciones": [
+        "A la Secretaría de Estado de Seguridad",
+        "A la Dirección General de Coordinación y Estudios",
+        "A la Subsecretaría del Interior",
+        "A la Secretaría General de Protección Civil y Emergencias"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 9.2.c) asigna a la Subsecretaría «La gestión de las competencias del Ministerio relativas a los procesos electorales y consultas directas al electorado, al registro de los partidos políticos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 7
+      }
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 16: Código Penal, Libro I y título preliminar (legalidad, infracción penal, grados de ejecución, responsables, penas, edad penal, circunstancias). Lote borrador; citas por script contra el texto consolidado del BOE (versión 2026-12-21).",
+  "preguntas": [
+    {
+      "id": "pn-t16-001",
+      "ley": "lo-10-1995",
+      "articulo": "1.1",
+      "enunciado": "Según el principio de legalidad del Código Penal, no será castigada ninguna acción u omisión que:",
+      "opciones": [
+        "No esté prevista como delito por ley vigente en el momento del juicio",
+        "No esté prevista como delito por ley anterior a su perpetración",
+        "No haya sido objeto de denuncia de la persona perjudicada",
+        "No esté prevista en una norma con rango de ley o de reglamento"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 1.1 dispone: «No será castigada ninguna acción ni omisión que no esté prevista como delito por ley anterior a su perpetración».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-002",
+      "ley": "lo-10-1995",
+      "articulo": "2.2",
+      "enunciado": "Respecto de las leyes penales que favorezcan al reo, el Código Penal establece que:",
+      "opciones": [
+        "Solo tienen efecto retroactivo si aún no ha recaído sentencia firme",
+        "No tienen nunca efecto retroactivo, salvo las medidas de seguridad",
+        "Tienen efecto retroactivo únicamente si el reo lo solicita",
+        "Tienen efecto retroactivo aunque hubiera recaído sentencia firme y se esté cumpliendo condena"
+      ],
+      "correcta": 3,
+      "explicacion": "Según el artículo 2.2, «tendrán efecto retroactivo aquellas leyes penales que favorezcan al reo, aunque al entrar en vigor hubiera recaído sentencia firme y el sujeto estuviese cumpliendo condena».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-003",
+      "ley": "lo-10-1995",
+      "articulo": "2.2",
+      "enunciado": "En caso de duda sobre cuál es la ley penal más favorable al reo, el artículo 2.2 dispone que:",
+      "opciones": [
+        "Será oído el reo",
+        "Decidirá el Ministerio Fiscal",
+        "Se aplicará siempre la ley posterior",
+        "Se aplicará la ley vigente al cometerse el hecho"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.2 señala: «En caso de duda sobre la determinación de la Ley más favorable, será oído el reo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-004",
+      "ley": "lo-10-1995",
+      "articulo": "6.2",
+      "enunciado": "Las medidas de seguridad, según el Código Penal, no pueden resultar:",
+      "opciones": [
+        "Más gravosas que la pena concretamente impuesta, aunque sean de mayor duración",
+        "De duración superior a diez años en ningún caso",
+        "Ni más gravosas ni de mayor duración que la pena abstractamente aplicable al hecho cometido",
+        "Impuestas sin que haya mediado un hecho previsto como delito"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 6.2 indica: «Las medidas de seguridad no pueden resultar ni más gravosas ni de mayor duración que la pena abstractamente aplicable al hecho cometido».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-005",
+      "ley": "lo-10-1995",
+      "articulo": "7",
+      "enunciado": "A efectos de determinar la ley penal aplicable en el tiempo, los delitos se consideran cometidos:",
+      "opciones": [
+        "En el momento en que se produce el resultado de la acción u omisión",
+        "En el momento en que se denuncia el hecho ante la autoridad competente",
+        "En el momento en que el sujeto ejecuta la acción u omite el acto que estaba obligado a realizar",
+        "En el momento en que se dicta la sentencia condenatoria firme"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 7 dice: «los delitos se consideran cometidos en el momento en que el sujeto ejecuta la acción u omite el acto que estaba obligado a realizar».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-006",
+      "ley": "lo-10-1995",
+      "articulo": "8",
+      "enunciado": "Si un hecho puede calificarse con arreglo a dos o más preceptos penales (fuera de los artículos 73 a 77), la primera regla del artículo 8 establece que:",
+      "opciones": [
+        "El precepto especial se aplicará con preferencia al general",
+        "El precepto general se aplicará con preferencia al especial",
+        "El precepto más reciente excluirá siempre al anterior",
+        "El precepto que castigue con pena menor se aplicará con preferencia"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 8 fija como regla 1.ª: «El precepto especial se aplicará con preferencia al general».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-007",
+      "ley": "lo-10-1995",
+      "articulo": "8",
+      "enunciado": "Según el artículo 8 del Código Penal, ¿qué criterio se aplica en defecto de los de especialidad, subsidiariedad y consunción?",
+      "opciones": [
+        "El precepto penal más antiguo excluirá a los posteriores",
+        "El precepto más favorable al reo, a juicio del Juez",
+        "El precepto que elija la acusación",
+        "El precepto penal más grave excluirá los que castiguen el hecho con pena menor"
+      ],
+      "correcta": 3,
+      "explicacion": "La regla 4.ª del artículo 8 señala: «En defecto de los criterios anteriores, el precepto penal más grave excluirá los que castiguen el hecho con pena menor».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-008",
+      "ley": "lo-10-1995",
+      "articulo": "10",
+      "enunciado": "Son delitos, conforme al artículo 10 del Código Penal:",
+      "opciones": [
+        "Las acciones dolosas penadas por la ley, con exclusión de las omisiones",
+        "Las acciones y omisiones dolosas o imprudentes penadas por la ley",
+        "Las acciones y omisiones antijurídicas, aunque no estén penadas por la ley",
+        "Las acciones y omisiones dolosas penadas por la ley o por reglamento"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 10 define: «Son delitos las acciones y omisiones dolosas o imprudentes penadas por la ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-009",
+      "ley": "lo-10-1995",
+      "articulo": "11",
+      "enunciado": "Los delitos de resultado se entenderán cometidos por omisión, equiparándose la omisión a la acción, cuando:",
+      "opciones": [
+        "El omitente haya creado una ocasión de riesgo para el bien jurídico mediante una acción u omisión precedente",
+        "El omitente tenga una obligación moral de socorrer a la víctima",
+        "El omitente sea autoridad o funcionario público",
+        "La víctima haya solicitado expresamente la intervención del omitente"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 11.b) equipara la omisión a la acción «Cuando el omitente haya creado una ocasión de riesgo para el bien jurídicamente protegido mediante una acción u omisión precedente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-010",
+      "ley": "lo-10-1995",
+      "articulo": "14.1",
+      "enunciado": "Quien actúa con error vencible sobre un hecho constitutivo de la infracción penal:",
+      "opciones": [
+        "Queda exento de responsabilidad criminal",
+        "Será castigado con la pena inferior en un grado a la del delito doloso",
+        "Será castigado, en su caso, como autor de una infracción imprudente",
+        "Será castigado como autor de la infracción dolosa"
+      ],
+      "correcta": 2,
+      "explicacion": "Dice el artículo 14.1: «Si el error, atendidas las circunstancias del hecho y las personales del autor, fuera vencible, la infracción será castigada, en su caso, como imprudente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-011",
+      "ley": "lo-10-1995",
+      "articulo": "14.3",
+      "enunciado": "Si el error sobre la ilicitud del hecho constitutivo de la infracción penal fuera vencible, se aplicará:",
+      "opciones": [
+        "La pena inferior en un solo grado, siempre",
+        "La pena inferior en uno o dos grados",
+        "La pena superior en un grado",
+        "La misma pena, con la atenuante analógica"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 14.3 establece: «El error invencible sobre la ilicitud del hecho constitutivo de la infracción penal excluye la responsabilidad criminal. Si el error fuera vencible, se aplicará la pena inferior en uno o dos grados».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-012",
+      "ley": "lo-10-1995",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 del Código Penal, son punibles:",
+      "opciones": [
+        "Únicamente el delito consumado",
+        "El delito consumado, la tentativa y los actos preparatorios en todo caso",
+        "La tentativa solo si el resultado no se produce por causa ajena",
+        "El delito consumado y la tentativa de delito"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15 señala: «Son punibles el delito consumado y la tentativa de delito».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-013",
+      "ley": "lo-10-1995",
+      "articulo": "16.1",
+      "enunciado": "Hay tentativa cuando el sujeto da principio a la ejecución del delito directamente por hechos exteriores y el resultado no se produce:",
+      "opciones": [
+        "Porque el autor ha decidido voluntariamente desistir",
+        "Por no haber practicado el autor ningún acto de ejecución",
+        "Por la intervención de la víctima, en todo caso",
+        "Por causas independientes de la voluntad del autor"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 16.1 exige que el resultado no se produzca «por causas independientes de la voluntad del autor».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-014",
+      "ley": "lo-10-1995",
+      "articulo": "16.2",
+      "enunciado": "Quien evita voluntariamente la consumación del delito, desistiendo de la ejecución ya iniciada:",
+      "opciones": [
+        "Responde por tentativa con la pena inferior en dos grados a la del delito consumado",
+        "Queda exento de responsabilidad por el delito intentado, sin perjuicio de la que pudiera tener por los actos ejecutados si son ya otro delito",
+        "Responde por el delito consumado, con la atenuante de arrepentimiento espontáneo",
+        "Queda exento de toda responsabilidad, incluso por los actos ya constitutivos de otro delito"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 16.2 dispone: «Quedará exento de responsabilidad penal por el delito intentado quien evite voluntariamente la consumación del delito, bien desistiendo de la ejecución ya iniciada […] sin perjuicio de la responsabilidad en que pudiera haber incurrido por los actos ejecutados, si éstos fueren ya constitutivos de otro delito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-015",
+      "ley": "lo-10-1995",
+      "articulo": "17.2",
+      "enunciado": "La proposición para delinquir existe cuando:",
+      "opciones": [
+        "Dos o más personas se conciertan para la ejecución de un delito y resuelven ejecutarlo",
+        "Se incita directamente a cometer un delito ante una concurrencia de personas",
+        "El que ha resuelto cometer un delito invita a otra u otras personas a participar en él",
+        "Alguien ensalza el crimen o a su autor por cualquier medio de difusión"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 17.2 define: «La proposición existe cuando el que ha resuelto cometer un delito invita a otra u otras personas a participar en él».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-016",
+      "ley": "lo-10-1995",
+      "articulo": "18.1",
+      "enunciado": "Según el artículo 18, la provocación existe cuando:",
+      "opciones": [
+        "Se incita directamente a perpetrar un delito por un medio de publicidad o ante una concurrencia de personas",
+        "Dos o más personas se conciertan para ejecutar un delito y resuelven ejecutarlo, sin haber iniciado su ejecución",
+        "Quien ha resuelto cometer un delito invita a otra u otras personas a participar en él, sin que exista concierto",
+        "Se exponen ante una concurrencia de personas ideas que ensalzan el crimen, aunque no incite a cometer delito alguno"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 18.1 señala: «La provocación existe cuando directamente se incita por medio de la imprenta, la radiodifusión o cualquier otro medio de eficacia semejante, que facilite la publicidad, o ante una concurrencia de personas, a la perpetración de un delito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-017",
+      "ley": "lo-10-1995",
+      "articulo": "19",
+      "enunciado": "Respecto de los menores de dieciocho años, el artículo 19 del Código Penal dispone que:",
+      "opciones": [
+        "Lo serán con pena inferior en un grado a partir de los dieciséis años",
+        "No serán responsables criminalmente con arreglo a este Código",
+        "Lo serán a partir de los catorce años en delitos graves",
+        "Lo serán siempre que hayan actuado con discernimiento"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 19 establece: «Los menores de dieciocho años no serán responsables criminalmente con arreglo a este Código».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-018",
+      "ley": "lo-10-1995",
+      "articulo": "20.4",
+      "enunciado": "Entre los requisitos de la legítima defensa del artículo 20.4 se encuentra:",
+      "opciones": [
+        "La proporcionalidad exacta de los daños causados al agresor",
+        "La denuncia previa de la agresión ante la autoridad",
+        "Que el agresor sea mayor de edad",
+        "La falta de provocación suficiente por parte del defensor"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 20.4 exige, junto a la agresión ilegítima y la necesidad racional del medio, «Falta de provocación suficiente por parte del defensor».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-019",
+      "ley": "lo-10-1995",
+      "articulo": "20.5",
+      "enunciado": "¿Cuál es uno de los requisitos del estado de necesidad como eximente?",
+      "opciones": [
+        "Que el mal causado no sea mayor que el que se trate de evitar",
+        "Que el mal causado sea siempre menor que el que se trate de evitar, en una proporción de uno a dos",
+        "Que la situación de necesidad haya sido provocada por el necesitado",
+        "Que el necesitado tenga, por su oficio o cargo, obligación de sacrificarse"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 20.5 exige como primer requisito: «Que el mal causado no sea mayor que el que se trate de evitar».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-020",
+      "ley": "lo-10-1995",
+      "articulo": "21.4",
+      "enunciado": "Es circunstancia atenuante haber procedido el culpable a confesar la infracción a las autoridades:",
+      "opciones": [
+        "En cualquier momento anterior a la sentencia",
+        "Antes de la celebración del juicio oral",
+        "Antes de conocer que el procedimiento judicial se dirige contra él",
+        "Dentro de las setenta y dos horas siguientes al hecho"
+      ],
+      "correcta": 2,
+      "explicacion": "Según el artículo 21.4.ª es atenuante «La de haber procedido el culpable, antes de conocer que el procedimiento judicial se dirige contra él, a confesar la infracción a las autoridades».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-021",
+      "ley": "lo-10-1995",
+      "articulo": "22.1",
+      "enunciado": "Hay alevosía, según el Código Penal, cuando el culpable comete cualquiera de los delitos:",
+      "opciones": [
+        "Contra el patrimonio empleando violencia o intimidación sobre las personas para asegurar el resultado",
+        "Contra las personas aumentando deliberada e inhumanamente el sufrimiento de la víctima con padecimientos innecesarios",
+        "Contra las personas empleando medios, modos o formas que tiendan directa o especialmente a asegurarla, sin el riesgo que proceda de la defensa del ofendido",
+        "Contra las personas prevaliéndose el culpable del carácter público que tenga, en todo caso"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 22.1.ª señala: «Hay alevosía cuando el culpable comete cualquiera de los delitos contra las personas empleando en la ejecución medios, modos o formas que tiendan directa o especialmente a asegurarla, sin el riesgo que para su persona pudiera proceder de la defensa por parte del ofendido».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-022",
+      "ley": "lo-10-1995",
+      "articulo": "22.8",
+      "enunciado": "A efectos de la agravante de reincidencia, no se computarán:",
+      "opciones": [
+        "Los antecedentes penales cancelados o que debieran serlo, ni los que correspondan a delitos leves",
+        "Los antecedentes por delitos de la misma naturaleza",
+        "Las condenas firmes impuestas por jueces de otros Estados de la Unión Europea en cualquier caso",
+        "Los antecedentes por delitos menos graves"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 22.8.ª indica: «no se computarán los antecedentes penales cancelados o que debieran serlo, ni los que correspondan a delitos leves».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-023",
+      "ley": "lo-10-1995",
+      "articulo": "23",
+      "enunciado": "La circunstancia de ser el agraviado cónyuge, o ascendiente o descendiente del ofensor, según el artículo 23, es una circunstancia que:",
+      "opciones": [
+        "Siempre agrava la responsabilidad",
+        "Siempre atenúa la responsabilidad",
+        "Solo agrava la responsabilidad en los delitos contra las personas",
+        "Puede atenuar o agravar la responsabilidad, según la naturaleza, los motivos y los efectos del delito"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23 señala que es circunstancia que «puede atenuar o agravar la responsabilidad, según la naturaleza, los motivos y los efectos del delito».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-024",
+      "ley": "lo-10-1995",
+      "articulo": "28",
+      "enunciado": "Además de quienes realizan el hecho por sí solos, conjuntamente o por medio de otro, serán considerados autores:",
+      "opciones": [
+        "Los que cooperan con actos anteriores o simultáneos no imprescindibles",
+        "Los que cooperan a su ejecución con un acto sin el cual no se habría efectuado",
+        "Los que encubren el delito tras su comisión",
+        "Los que conocen el hecho y no lo denuncian"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 28 considera también autores a «b) Los que cooperan a su ejecución con un acto sin el cual no se habría efectuado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-025",
+      "ley": "lo-10-1995",
+      "articulo": "29",
+      "enunciado": "Son cómplices, según el Código Penal:",
+      "opciones": [
+        "Los que, no siendo autores, cooperan a la ejecución del hecho con actos anteriores o simultáneos",
+        "Los que inducen directamente a otro a ejecutar el hecho",
+        "Los que cooperan con un acto sin el cual no se habría efectuado",
+        "Los que cooperan con actos posteriores a la ejecución"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 29 define: «Son cómplices los que, no hallándose comprendidos en el artículo anterior, cooperan a la ejecución del hecho con actos anteriores o simultáneos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-026",
+      "ley": "lo-10-1995",
+      "articulo": "33.2",
+      "enunciado": "Según el artículo 33.2, es pena grave:",
+      "opciones": [
+        "La prisión de tres meses hasta cinco años",
+        "La multa de más de tres meses",
+        "La prisión superior a cinco años",
+        "La localización permanente de un día a tres meses"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 33.2 enumera entre las penas graves: «b) La prisión superior a cinco años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-027",
+      "ley": "lo-10-1995",
+      "articulo": "40.1",
+      "enunciado": "La pena de inhabilitación absoluta tendrá una duración de:",
+      "opciones": [
+        "Tres meses a veinte años",
+        "Seis a veinte años",
+        "Tres meses a seis años",
+        "Cinco a diez años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 40.1 señala: «La pena de inhabilitación absoluta tendrá una duración de seis a 20 años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-028",
+      "ley": "lo-10-1995",
+      "articulo": "62",
+      "enunciado": "A los autores de tentativa de delito se les impondrá:",
+      "opciones": [
+        "La pena inferior en un solo grado a la del delito consumado",
+        "La misma pena que al delito consumado",
+        "La pena inferior en tres grados como máximo",
+        "La pena inferior en uno o dos grados a la señalada por la Ley para el delito consumado"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 62 indica: «A los autores de tentativa de delito se les impondrá la pena inferior en uno o dos grados a la señalada por la Ley para el delito consumado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-029",
+      "ley": "lo-10-1995",
+      "articulo": "63",
+      "enunciado": "A los cómplices de un delito consumado o intentado se les impondrá:",
+      "opciones": [
+        "La pena inferior en uno o dos grados a la de los autores",
+        "La misma pena que a los autores",
+        "La mitad inferior de la pena de los autores",
+        "La pena inferior en grado a la fijada por la Ley para los autores del mismo delito"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 63 dispone: «A los cómplices de un delito consumado o intentado se les impondrá la pena inferior en grado a la fijada por la Ley para los autores del mismo delito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    },
+    {
+      "id": "pn-t16-030",
+      "ley": "lo-10-1995",
+      "articulo": "131.1",
+      "enunciado": "Según el artículo 131 del Código Penal, los delitos prescriben a los veinte años cuando:",
+      "opciones": [
+        "La pena máxima señalada sea prisión de diez o más años",
+        "La pena máxima señalada al delito sea prisión de quince o más años",
+        "La pena máxima señalada sea inhabilitación por más de diez años",
+        "La pena máxima señalada sea prisión superior a cinco años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 131.1 señala que los delitos prescriben «A los veinte años, cuando la pena máxima señalada al delito sea prisión de quince o más años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 16
+      }
+    }
+  ]
+}

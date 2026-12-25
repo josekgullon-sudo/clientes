@@ -1,0 +1,635 @@
+{
+  "descripcion": "Policía Nacional, tema 36 (Gramática de la lengua española). Fuentes de referencia: Nueva gramática de la lengua española (RAE-ASALE); lote en borrador.",
+  "preguntas": [
+    {
+      "id": "pn-t36-001",
+      "ley": null,
+      "articulo": "Adverbios",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Habló rápidamente», la palabra «rápidamente» es un:",
+      "opciones": [
+        "Adverbio de modo",
+        "Adjetivo calificativo",
+        "Sustantivo abstracto",
+        "Pronombre adverbial"
+      ],
+      "correcta": 0,
+      "explicacion": "«Rápidamente» es un adverbio de modo formado con el sufijo -mente sobre el adjetivo «rápida».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-002",
+      "ley": null,
+      "articulo": "Adverbios en -mente",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "Al formar el adverbio «fácilmente» a partir de «fácil», ¿qué ocurre con la tilde?",
+      "opciones": [
+        "Desaparece siempre",
+        "Se conserva la del adjetivo",
+        "Se traslada a la «e» anterior a -mente",
+        "Se coloca en la sílaba «men»"
+      ],
+      "correcta": 1,
+      "explicacion": "Los adverbios en -mente conservan la tilde del adjetivo base: «fácil» da «fácilmente».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-003",
+      "ley": null,
+      "articulo": "Adjetivos: grados",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Es mejor que su hermano», «mejor» expresa el grado:",
+      "opciones": [
+        "Positivo",
+        "Superlativo absoluto",
+        "Comparativo",
+        "Diminutivo"
+      ],
+      "correcta": 2,
+      "explicacion": "«Mejor» es el comparativo de superioridad de «bueno»; no admite «más mejor».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-004",
+      "ley": null,
+      "articulo": "Verbos: modos",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿En qué modo está el verbo en «Ojalá llueva mañana»?",
+      "opciones": [
+        "Indicativo",
+        "Imperativo",
+        "Infinitivo",
+        "Subjuntivo"
+      ],
+      "correcta": 3,
+      "explicacion": "«Llueva» es presente de subjuntivo, modo propio de los deseos introducidos por «ojalá».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-005",
+      "ley": null,
+      "articulo": "Verbos: conjugación",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "La forma verbal «cantaremos» es:",
+      "opciones": [
+        "Futuro simple de indicativo",
+        "Condicional simple",
+        "Presente de subjuntivo",
+        "Pretérito perfecto simple"
+      ],
+      "correcta": 0,
+      "explicacion": "«Cantaremos» es la primera persona del plural del futuro simple de indicativo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-006",
+      "ley": null,
+      "articulo": "Verbos impersonales",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Cuál de estas oraciones es correcta?",
+      "opciones": [
+        "Hubieron muchas quejas por el retraso.",
+        "Hubo muchas quejas por el retraso.",
+        "Habían muchas quejas por el retraso.",
+        "Hubieran muchas quejas por el retraso."
+      ],
+      "correcta": 1,
+      "explicacion": "«Haber» con sentido de existencia es impersonal y solo se usa en tercera persona del singular: «hubo».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-007",
+      "ley": null,
+      "articulo": "Preposiciones",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Cuál de estas palabras es una preposición?",
+      "opciones": [
+        "Aunque",
+        "Cuyo",
+        "Según",
+        "Apenas"
+      ],
+      "correcta": 2,
+      "explicacion": "«Según» figura entre las preposiciones del español; «aunque» es conjunción, «cuyo» relativo y «apenas» adverbio.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-008",
+      "ley": null,
+      "articulo": "Conjunciones",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Cuál de estas palabras es una conjunción adversativa?",
+      "opciones": [
+        "Porque",
+        "Aunque",
+        "Así que",
+        "Pero"
+      ],
+      "correcta": 3,
+      "explicacion": "«Pero» es la conjunción adversativa por excelencia; «porque» es causal, «aunque» concesiva y «así que» consecutiva.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-009",
+      "ley": null,
+      "articulo": "Pronombres",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Lo compré ayer», el pronombre «lo» desempeña la función de:",
+      "opciones": [
+        "Complemento directo",
+        "Complemento indirecto",
+        "Sujeto",
+        "Complemento circunstancial"
+      ],
+      "correcta": 0,
+      "explicacion": "«Lo» es pronombre átono de tercera persona que funciona como complemento directo de «compré».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-010",
+      "ley": null,
+      "articulo": "La oración: tipos",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "Por la naturaleza de su predicado, «El cielo está nublado» es una oración:",
+      "opciones": [
+        "Transitiva",
+        "Copulativa",
+        "Impersonal",
+        "Pasiva refleja"
+      ],
+      "correcta": 1,
+      "explicacion": "Con el verbo copulativo «estar» el predicado es nominal: la oración es copulativa o atributiva.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-011",
+      "ley": null,
+      "articulo": "Análisis sintáctico",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Los alumnos leyeron el libro», «el libro» es:",
+      "opciones": [
+        "Sujeto",
+        "Complemento indirecto",
+        "Complemento directo",
+        "Atributo"
+      ],
+      "correcta": 2,
+      "explicacion": "«El libro» completa al verbo transitivo «leyeron» y se sustituye por «lo»: complemento directo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-012",
+      "ley": null,
+      "articulo": "Análisis sintáctico",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Entregué la carta a mi vecino», «a mi vecino» es:",
+      "opciones": [
+        "Complemento directo",
+        "Complemento circunstancial",
+        "Complemento de régimen",
+        "Complemento indirecto"
+      ],
+      "correcta": 3,
+      "explicacion": "Se sustituye por «le» («Le entregué la carta»): es complemento indirecto.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-013",
+      "ley": null,
+      "articulo": "La oración: tipos",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Cuál de estas oraciones es impersonal?",
+      "opciones": [
+        "Nieva en la sierra.",
+        "Los niños juegan.",
+        "Nos duele la cabeza.",
+        "Se vende la casa."
+      ],
+      "correcta": 0,
+      "explicacion": "Los verbos meteorológicos como «nevar» carecen de sujeto: la oración es impersonal.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-014",
+      "ley": null,
+      "articulo": "Análisis sintáctico",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Se alquilan pisos», el sujeto es:",
+      "opciones": [
+        "Se",
+        "Pisos",
+        "Alquilan",
+        "No tiene sujeto"
+      ],
+      "correcta": 1,
+      "explicacion": "En la pasiva refleja el verbo concuerda con el sujeto paciente: «pisos» (alquilan, plural).",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-015",
+      "ley": null,
+      "articulo": "Sustantivos",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Cuál de estos sustantivos es colectivo?",
+      "opciones": [
+        "Abeja",
+        "Panal",
+        "Enjambre",
+        "Colmena"
+      ],
+      "correcta": 2,
+      "explicacion": "«Enjambre» designa un conjunto de abejas; «abeja» es individual y los otros nombran lugares.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-016",
+      "ley": null,
+      "articulo": "Sustantivos: género",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Cuál de estas oraciones concuerda correctamente?",
+      "opciones": [
+        "El agua está frío.",
+        "Este agua es fría.",
+        "El agua está fríos.",
+        "El agua está fría."
+      ],
+      "correcta": 3,
+      "explicacion": "«Agua» es femenino; lleva «el» por empezar con /a/ tónica, pero el adjetivo va en femenino.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-017",
+      "ley": null,
+      "articulo": "Pronombres",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «El libro que leí es largo», «que» es un:",
+      "opciones": [
+        "Pronombre relativo",
+        "Pronombre interrogativo",
+        "Conjunción completiva",
+        "Adverbio relativo"
+      ],
+      "correcta": 0,
+      "explicacion": "«Que» sustituye a «libro» y es complemento directo de «leí»: pronombre relativo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-018",
+      "ley": null,
+      "articulo": "Adjetivos: apócope",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Cuál de estas expresiones es correcta?",
+      "opciones": [
+        "Es un grande amigo.",
+        "Es un gran amigo.",
+        "Es un grand amigo.",
+        "Es un grandes amigo."
+      ],
+      "correcta": 1,
+      "explicacion": "«Grande» se apocopa en «gran» ante sustantivo singular.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-019",
+      "ley": null,
+      "articulo": "Adverbios",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Quizá venga mañana», «quizá» es un adverbio de:",
+      "opciones": [
+        "Modo",
+        "Tiempo",
+        "Duda",
+        "Cantidad"
+      ],
+      "correcta": 2,
+      "explicacion": "«Quizá» es adverbio de duda y suele regir subjuntivo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-020",
+      "ley": null,
+      "articulo": "Verbos: perífrasis",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Tengo que estudiar», la perífrasis verbal expresa:",
+      "opciones": [
+        "Duración",
+        "Probabilidad",
+        "Comienzo de acción",
+        "Obligación"
+      ],
+      "correcta": 3,
+      "explicacion": "«Tener que + infinitivo» es una perífrasis modal de obligación.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-021",
+      "ley": null,
+      "articulo": "Verbos: formas no personales",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Cuál de estas formas es una forma no personal del verbo?",
+      "opciones": [
+        "Cantando",
+        "Cantaba",
+        "Cantemos",
+        "Cantó"
+      ],
+      "correcta": 0,
+      "explicacion": "Las formas no personales son infinitivo, gerundio y participio; «cantando» es gerundio.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-022",
+      "ley": null,
+      "articulo": "Verbos irregulares",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Qué forma verbal sirve como pretérito perfecto simple de «ser» y de «ir»?",
+      "opciones": [
+        "Era",
+        "Fui",
+        "Iba",
+        "Sido"
+      ],
+      "correcta": 1,
+      "explicacion": "«Fui» es la primera persona del singular del pretérito perfecto simple de «ser» y de «ir».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-023",
+      "ley": null,
+      "articulo": "Verbos: modos",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "«Cierra la puerta» está en modo:",
+      "opciones": [
+        "Indicativo",
+        "Subjuntivo",
+        "Imperativo",
+        "Infinitivo"
+      ],
+      "correcta": 2,
+      "explicacion": "«Cierra» es imperativo, el modo de la orden y el ruego.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-024",
+      "ley": null,
+      "articulo": "Verbos: tiempos compuestos",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "«He comido» es una forma compuesta formada por:",
+      "opciones": [
+        "El presente de «ser» y un gerundio",
+        "El pretérito de «haber» y un infinitivo",
+        "El presente de «estar» y un participio",
+        "El presente de «haber» y un participio"
+      ],
+      "correcta": 3,
+      "explicacion": "El pretérito perfecto compuesto se forma con el presente de «haber» más el participio.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-025",
+      "ley": null,
+      "articulo": "Análisis sintáctico",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Vive en Madrid», «en Madrid» es:",
+      "opciones": [
+        "Complemento circunstancial de lugar",
+        "Complemento directo",
+        "Atributo",
+        "Complemento indirecto"
+      ],
+      "correcta": 0,
+      "explicacion": "Indica el lugar donde ocurre la acción: complemento circunstancial de lugar.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-026",
+      "ley": null,
+      "articulo": "La oración compuesta",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "«Llegó tarde, pero consiguió entrar» es una oración compuesta:",
+      "opciones": [
+        "Coordinada copulativa",
+        "Coordinada adversativa",
+        "Subordinada sustantiva",
+        "Yuxtapuesta"
+      ],
+      "correcta": 1,
+      "explicacion": "Dos oraciones del mismo nivel unidas por la conjunción adversativa «pero».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-027",
+      "ley": null,
+      "articulo": "La oración compuesta",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «Quiero que vengas», «que vengas» es una oración subordinada:",
+      "opciones": [
+        "Adjetiva",
+        "Adverbial",
+        "Sustantiva",
+        "Coordinada"
+      ],
+      "correcta": 2,
+      "explicacion": "Hace de complemento directo de «quiero» (se sustituye por «eso»): sustantiva.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-028",
+      "ley": null,
+      "articulo": "La oración compuesta",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "En «El hombre que llegó es mi tío», «que llegó» es una subordinada:",
+      "opciones": [
+        "Sustantiva",
+        "Adverbial temporal",
+        "Coordinada copulativa",
+        "Adjetiva o de relativo"
+      ],
+      "correcta": 3,
+      "explicacion": "Modifica al sustantivo «hombre» y va introducida por el relativo «que»: subordinada adjetiva.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-029",
+      "ley": null,
+      "articulo": "Demostrativos",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "¿Qué indica el demostrativo «aquel» en «aquel coche»?",
+      "opciones": [
+        "Lejanía respecto del hablante y el oyente",
+        "Cercanía al hablante",
+        "Cercanía al oyente",
+        "Posesión del hablante"
+      ],
+      "correcta": 0,
+      "explicacion": "Los demostrativos «aquel» y sus variantes expresan lejanía respecto de quien habla y de quien escucha.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    },
+    {
+      "id": "pn-t36-030",
+      "ley": null,
+      "articulo": "Sufijos",
+      "fuente": "https://www.rae.es/gramatica",
+      "enunciado": "El sufijo «-ción» en «construcción» forma sustantivos que designan:",
+      "opciones": [
+        "Cualidad",
+        "Acción y efecto",
+        "Lugar",
+        "Instrumento"
+      ],
+      "correcta": 1,
+      "explicacion": "El sufijo «-ción» deriva de verbos sustantivos de acción y efecto: «construir» da «construcción».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 36
+      }
+    }
+  ]
+}

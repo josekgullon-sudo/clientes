@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 13: Ley 5/2014 de Seguridad Privada. Lote borrador; citas comprobadas por script contra el texto consolidado del BOE (versión 2026-01-26).",
+  "preguntas": [
+    {
+      "id": "pn-t13-001",
+      "ley": "ley-5-2014",
+      "articulo": "5.2",
+      "enunciado": "La investigación privada sobre delitos solo perseguibles a instancia de parte se presta con carácter exclusivo y excluyente por:",
+      "opciones": [
+        "Las empresas de seguridad privada",
+        "Los vigilantes de seguridad integrados en empresas",
+        "Los despachos de detectives privados",
+        "Los jefes de seguridad de las empresas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 5.2 dispone que «Los despachos de detectives podrán prestar, con carácter exclusivo y excluyente, servicios sobre la actividad a la que se refiere el párrafo h) del apartado anterior».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-002",
+      "ley": "ley-5-2014",
+      "articulo": "18.2",
+      "enunciado": "Una empresa puede presentar declaración responsable en lugar de solicitar autorización si se dedica exclusivamente a:",
+      "opciones": [
+        "La instalación y mantenimiento de sistemas conectados a centrales de alarmas",
+        "La vigilancia y protección de bienes, establecimientos y eventos",
+        "El transporte y distribución de dinero y objetos valiosos",
+        "El depósito y custodia de armas, explosivos y cartuchería"
+      ],
+      "correcta": 0,
+      "explicacion": "Según el artículo 18.2, «La autorización administrativa se suplirá por una declaración responsable cuando pretendan dedicarse exclusivamente a la actividad de seguridad privada contemplada en el artículo 5.1.f)», es decir, la instalación y mantenimiento de aparatos y sistemas de seguridad.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-003",
+      "ley": "ley-5-2014",
+      "articulo": "19.1.b",
+      "enunciado": "Entre los requisitos generales para que una empresa de seguridad privada obtenga la autorización figura tener la nacionalidad de:",
+      "opciones": [
+        "España, con exclusión de cualquier otro Estado extranjero",
+        "Cualquier Estado miembro de la Organización del Tratado del Atlántico Norte",
+        "Cualquier Estado iberoamericano que haya suscrito con España un convenio de reciprocidad",
+        "Un Estado de la Unión Europea o parte en el Acuerdo sobre el Espacio Económico Europeo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 19.1.b) exige «Tener la nacionalidad de un Estado miembro de la Unión Europea o de un Estado parte en el Acuerdo sobre el Espacio Económico Europeo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-004",
+      "ley": "ley-5-2014",
+      "articulo": "19.4",
+      "enunciado": "Para contratar servicios de seguridad privada en los sectores estratégicos de la protección de infraestructuras críticas, la empresa debe contar previamente con:",
+      "opciones": [
+        "Un informe favorable del Centro Nacional de Inteligencia",
+        "Una certificación emitida por una entidad de certificación acreditada",
+        "Una autorización específica del Consejo de Ministros",
+        "Un aval adicional depositado en el Banco de España"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 19.4 establece que las empresas «deberán contar, con carácter previo a su prestación, con una certificación emitida por una entidad de certificación acreditada que garantice, como mínimo, el cumplimiento de la normativa administrativa, laboral, de Seguridad Social y tributaria».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-005",
+      "ley": "ley-5-2014",
+      "articulo": "19.1.h",
+      "enunciado": "Para autorizar una empresa de seguridad privada, no haber sido condenada por intromisión ilegítima en el derecho al honor, a la intimidad o a la propia imagen se exige en los últimos:",
+      "opciones": [
+        "Cinco años anteriores a la solicitud",
+        "Dos años anteriores a la solicitud",
+        "Tres años anteriores a la solicitud",
+        "Diez años anteriores a la solicitud"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 19.1.h) exige no haber sido condenadas por esas conductas «en los cinco años anteriores a la solicitud».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-006",
+      "ley": "ley-5-2014",
+      "articulo": "22.2.c",
+      "enunciado": "Los representantes legales de una empresa de seguridad privada no pueden haber sido sancionados por infracción grave o muy grave, respectivamente, en los años anteriores siguientes:",
+      "opciones": [
+        "Cuatro años por infracción grave y dos por muy grave",
+        "Un año por infracción grave y tres por muy grave",
+        "Tres años por infracción grave y cinco por muy grave",
+        "Dos años por infracción grave y cuatro por muy grave"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 22.2.c) exige «No haber sido sancionados en los dos o cuatro años anteriores por infracción grave o muy grave, respectivamente, en materia de seguridad privada».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-007",
+      "ley": "ley-5-2014",
+      "articulo": "22.2.e",
+      "enunciado": "Un representante de empresa de seguridad privada no puede haber sido administrador de hecho o de derecho de una empresa declarada en concurso calificado como culpable en los últimos:",
+      "opciones": [
+        "Dos años",
+        "Diez años",
+        "Cinco años",
+        "Quince años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 22.2.e) exige «No haber sido administrador de hecho o de derecho o apoderado general, en los diez años anteriores, en una empresa que haya sido declarada en concurso calificado como culpable».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-008",
+      "ley": "ley-5-2014",
+      "articulo": "24.1",
+      "enunciado": "Pueden abrir despachos de detectives privados:",
+      "opciones": [
+        "Cualquier persona jurídica cuyo objeto social incluya la investigación privada",
+        "Las empresas de seguridad privada que cuenten con autorización administrativa",
+        "Detectives habilitados, y sociedades constituidas exclusivamente por detectives habilitados",
+        "Los detectives privados junto con los directores de seguridad habilitados"
+      ],
+      "correcta": 2,
+      "explicacion": "Según el artículo 24.1, podrán abrir despachos «las personas físicas habilitadas como tales y las personas jurídicas constituidas exclusivamente por detectives privados habilitados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-009",
+      "ley": "ley-5-2014",
+      "articulo": "25.1.j",
+      "enunciado": "Si un despacho de detectives cierra por cualquier causa, debe depositar su documentación profesional sobre contratos, informes y libros-registros en dependencias:",
+      "opciones": [
+        "Del Registro Mercantil de la provincia donde estaba el despacho",
+        "De la Delegación del Gobierno correspondiente a su domicilio",
+        "De la Guardia Civil de la localidad en que tenía su sede",
+        "Del Cuerpo Nacional de Policía o del cuerpo de policía autonómico competente"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 25.1.j) obliga a «Depositar, en caso de cierre del despacho por cualquier causa, la documentación profesional sobre contratos, informes de investigación y libros-registros en las dependencias del Cuerpo Nacional de Policía o, en su caso, del cuerpo de policía autonómico competente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-010",
+      "ley": "ley-5-2014",
+      "articulo": "25.2",
+      "enunciado": "De las acciones u omisiones de los detectives privados dependientes o asociados de un despacho, durante la ejecución de sus servicios, responden civilmente:",
+      "opciones": [
+        "Exclusivamente los propios detectives que actuaron",
+        "Los titulares del despacho de detectives",
+        "El cliente que encargó la investigación",
+        "El Ministerio del Interior como autoridad habilitante"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 25.2 dice que «Los titulares de despachos de detectives responderán civilmente de las acciones u omisiones en que, durante la ejecución de sus servicios, incurran los detectives privados dependientes o asociados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-011",
+      "ley": "ley-5-2014",
+      "articulo": "26.2",
+      "enunciado": "Una persona quiere habilitarse como vigilante de explosivos. Es requisito previo haber obtenido la habilitación como:",
+      "opciones": [
+        "Escolta privado",
+        "Guarda rural",
+        "Vigilante de seguridad",
+        "Jefe de seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 26.2 establece que «Para habilitarse como vigilante de explosivos será necesario haber obtenido previamente la habilitación como vigilante de seguridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-012",
+      "ley": "ley-5-2014",
+      "articulo": "26.1",
+      "enunciado": "Según la ley, no forma parte del personal de seguridad privada:",
+      "opciones": [
+        "El operador de seguridad",
+        "El director de seguridad",
+        "El guarda rural",
+        "El detective privado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 26.1 integra el personal de seguridad privada por «los vigilantes de seguridad y su especialidad de vigilantes de explosivos, los escoltas privados, los guardas rurales y sus especialidades de guardas de caza y guardapescas marítimos, los jefes de seguridad, los directores de seguridad y los detectives privados»; los operadores de seguridad no figuran entre ellos.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-013",
+      "ley": "ley-5-2014",
+      "articulo": "27.3",
+      "enunciado": "La habilitación de los guardas rurales y sus especialidades corresponde a:",
+      "opciones": [
+        "La Dirección General de la Policía",
+        "La Dirección General de la Guardia Civil",
+        "La Secretaría de Estado de Seguridad",
+        "La Delegación del Gobierno de cada provincia"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 27.3, la habilitación de todo el personal corresponde a la Dirección General de la Policía, «excepto la de los guardas rurales y sus especialidades que corresponderá a la Dirección General de la Guardia Civil».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-014",
+      "ley": "ley-5-2014",
+      "articulo": "27.2",
+      "enunciado": "El documento público que acredita al personal de seguridad privada mientras ejerce sus funciones profesionales es:",
+      "opciones": [
+        "El carné de armas de la categoría correspondiente",
+        "El documento nacional de identidad",
+        "La tarjeta de identidad profesional",
+        "El certificado del centro de formación"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 27.2 señala que «La tarjeta de identidad profesional constituirá el documento público de acreditación del personal de seguridad privada mientras se encuentra en el ejercicio de sus funciones profesionales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-015",
+      "ley": "ley-5-2014",
+      "articulo": "28.1.g",
+      "enunciado": "Para habilitarse como personal de seguridad privada no se puede haber sido separado del servicio en las Fuerzas y Cuerpos de Seguridad o en las Fuerzas Armadas en los últimos:",
+      "opciones": [
+        "Dos años",
+        "Un año",
+        "Cinco años",
+        "Diez años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 28.1.g) exige «No haber sido separado del servicio en las Fuerzas y Cuerpos de Seguridad o en las Fuerzas Armadas españolas o del país de su nacionalidad o procedencia en los dos años anteriores».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-016",
+      "ley": "ley-5-2014",
+      "articulo": "28.4",
+      "enunciado": "Un funcionario público en activo obtiene la habilitación como personal de seguridad privada. ¿Puede ejercer funciones de seguridad privada?",
+      "opciones": [
+        "Sí, siempre que lo haga fuera de su horario de trabajo habitual",
+        "Sí, pero únicamente como vigilante de seguridad uniformado",
+        "No, y tampoco puede obtener la habilitación profesional",
+        "No, salvo que desempeñe la función de director de seguridad en su propio centro"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 28.4 señala que «Podrán habilitarse, pero no podrán ejercer funciones propias del personal de seguridad privada, los funcionarios públicos en activo» y exceptúa a quienes desempeñen «la función de director de seguridad en el propio centro a que pertenezcan».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-017",
+      "ley": "ley-5-2014",
+      "articulo": "31",
+      "enunciado": "Las agresiones y desobediencias contra el personal de seguridad privada se consideran cometidas contra agentes de la autoridad cuando el personal, debidamente identificado:",
+      "opciones": [
+        "Se encuentre de servicio y uniformado, en cualquier lugar y momento del día",
+        "Preste un servicio de seguridad privada portando armas de fuego de cualquier tipo",
+        "Actúe, debidamente identificado, en cooperación y bajo el mando de las Fuerzas y Cuerpos de Seguridad",
+        "Preste sus servicios de seguridad en infraestructuras críticas o servicios esenciales"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 31 las considera agresiones y desobediencias a agentes de la autoridad «cuando desarrolle actividades de seguridad privada en cooperación y bajo el mando de las Fuerzas y Cuerpos de Seguridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-018",
+      "ley": "ley-5-2014",
+      "articulo": "32.1.b",
+      "enunciado": "Un vigilante de seguridad controla el acceso a un inmueble y un visitante se niega a exhibir su identificación. El vigilante puede:",
+      "opciones": [
+        "Impedirle el acceso al inmueble, sin retener su documentación personal",
+        "Retener su documentación hasta que acredite su identidad",
+        "Detenerle y retenerle hasta la llegada de la Policía",
+        "Interrogarle sobre los motivos de su negativa"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 32.1.b) habilita a efectuar controles de identidad «sin que, en ningún caso, puedan retener la documentación personal, pero sí impedir el acceso a dichos inmuebles o propiedades».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-019",
+      "ley": "ley-5-2014",
+      "articulo": "32.1.d",
+      "enunciado": "Un vigilante de seguridad sorprende a un delincuente en el objeto de su protección y lo detiene. Debe:",
+      "opciones": [
+        "Interrogarle brevemente y después entregarlo a la Policía competente de la zona",
+        "Custodiarle en el inmueble hasta que lo reclame el titular de las instalaciones",
+        "Dejarle marchar tras anotar sus datos personales para comunicarlos más tarde",
+        "Ponerlo de inmediato a disposición de las Fuerzas y Cuerpos de Seguridad, sin interrogarle"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 32.1.d) le encomienda «detener y poner inmediatamente a disposición de las Fuerzas y Cuerpos de Seguridad competentes a los delincuentes» y añade: «No podrán proceder al interrogatorio de aquéllos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-020",
+      "ley": "ley-5-2014",
+      "articulo": "33.2",
+      "enunciado": "Un escolta privado puede realizar una detención cuando:",
+      "opciones": [
+        "Cuando considere sospechosa a una persona próxima a la persona protegida",
+        "Cuando sea imprescindible por una agresión o intento manifiesto de agresión al protegido o a los escoltas",
+        "Cuando el protegido se lo solicite por cualquier motivo que él mismo alegue",
+        "Cuando observe cualquier infracción administrativa cometida en la vía pública"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 33.2 prohíbe a los escoltas identificar o detener «salvo que resultare imprescindible como consecuencia de una agresión o de un intento manifiesto de agresión a la persona o personas protegidas o a los propios escoltas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-021",
+      "ley": "ley-5-2014",
+      "articulo": "35.2",
+      "enunciado": "La existencia de jefe de seguridad es obligatoria en las empresas de seguridad privada que se dediquen a:",
+      "opciones": [
+        "Vigilancia y protección de bienes, establecimientos, lugares y eventos",
+        "Instalación y mantenimiento de sistemas conectados a centrales de alarmas",
+        "Explotación de centrales receptoras de alarmas",
+        "Investigación privada"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 35.2 dispone que la existencia del jefe de seguridad «será obligatoria siempre que éstas se dediquen a todas o algunas de las actividades previstas en los párrafos a), b), c), d) y e) del artículo 5.1», entre las que está la vigilancia y protección.",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-022",
+      "ley": "ley-5-2014",
+      "articulo": "37.4",
+      "enunciado": "Un detective privado descubre, durante una investigación, un hecho constitutivo de delito perseguible de oficio. Debe:",
+      "opciones": [
+        "Continuar la investigación hasta reunir pruebas completas para su cliente",
+        "Informar únicamente a su cliente y esperar las instrucciones que éste le dé",
+        "Archivarlo, por tratarse de un asunto ajeno a su competencia profesional y legal",
+        "Denunciarlo de inmediato ante la autoridad competente y poner a su disposición lo obtenido"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 37.4 establece que «Los detectives privados no podrán investigar delitos perseguibles de oficio, debiendo denunciar inmediatamente ante la autoridad competente cualquier hecho de esta naturaleza que llegara a su conocimiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-023",
+      "ley": "ley-5-2014",
+      "articulo": "39.2",
+      "enunciado": "El personal de seguridad privada uniformado presta sus servicios portando los medios de defensa reglamentarios, que:",
+      "opciones": [
+        "Incluirán siempre un arma corta",
+        "No incluirán armas de fuego",
+        "Incluirán armas de fuego solo en servicio nocturno",
+        "Serán elegidos por cada empresa de seguridad"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 39.2 dispone que el personal uniformado prestará sus servicios «portando los medios de defensa reglamentarios, que no incluirán armas de fuego».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-024",
+      "ley": "ley-5-2014",
+      "articulo": "40.1.c",
+      "enunciado": "Uno de los servicios que se prestan con armas de fuego, en los términos que se determinen reglamentariamente, es la vigilancia y protección:",
+      "opciones": [
+        "De acontecimientos deportivos celebrados en vías públicas abiertas",
+        "De urbanizaciones y polígonos industriales que estén delimitados",
+        "En buques mercantes y pesqueros de bandera española, en aguas de grave riesgo",
+        "De los sistemas de videovigilancia instalados en edificios públicos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 40.1.c) recoge entre los servicios con armas de fuego «Los de vigilancia y protección en buques mercantes y buques pesqueros que naveguen bajo bandera española en aguas en las que exista grave riesgo para la seguridad de las personas o de los bienes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-025",
+      "ley": "ley-5-2014",
+      "articulo": "41.2.a",
+      "enunciado": "Requiere autorización previa del órgano competente el servicio de vigilancia y protección en:",
+      "opciones": [
+        "La retirada y reposición de fondos en los cajeros automáticos de la vía pública",
+        "Los servicios de ronda o de vigilancia discontinua programada en varios puestos",
+        "La persecución de quienes sean sorprendidos en flagrante delito sobre lo protegido",
+        "Polígonos industriales y urbanizaciones delimitados, con sus vías de uso común"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 41.2 somete a autorización previa «La vigilancia en polígonos industriales y urbanizaciones delimitados, incluidas sus vías o espacios de uso común»; los demás supuestos del artículo 41.1 pueden prestarse fuera de los edificios sin autorización previa.",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-026",
+      "ley": "ley-5-2014",
+      "articulo": "42.1",
+      "enunciado": "Cuando el servicio de videovigilancia tenga por finalidad prevenir infracciones, evitar daños o impedir accesos no autorizados, será prestado necesariamente por:",
+      "opciones": [
+        "Operadores de seguridad",
+        "Vigilantes de seguridad o, en su caso, guardas rurales",
+        "Directores de seguridad",
+        "Cualquier personal designado por el titular de las instalaciones"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 42.1, en esos casos los servicios «serán prestados necesariamente por vigilantes de seguridad o, en su caso, por guardas rurales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-027",
+      "ley": "ley-5-2014",
+      "articulo": "44.2",
+      "enunciado": "El servicio de depósito de seguridad de explosivos, armas y cartuchería metálica estará a cargo de:",
+      "opciones": [
+        "Vigilantes de seguridad",
+        "Guardas rurales",
+        "Vigilantes de explosivos",
+        "Escoltas privados"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 44.2 señala que los servicios de depósito de seguridad de explosivos, armas y sustancias peligrosas «estarán a cargo de vigilantes de explosivos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-028",
+      "ley": "ley-5-2014",
+      "articulo": "47.1",
+      "enunciado": "La recepción, verificación no personal y, en su caso, transmisión de las señales de alarma a las Fuerzas y Cuerpos de Seguridad corresponde a:",
+      "opciones": [
+        "Los operadores de seguridad",
+        "Los vigilantes de seguridad exclusivamente",
+        "Los técnicos acreditados",
+        "Los jefes de seguridad"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 47.1 establece que «Los servicios de gestión de alarmas, a cargo de operadores de seguridad, consistirán en la recepción, verificación no personal y, en su caso, transmisión de las señales de alarma».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-029",
+      "ley": "ley-5-2014",
+      "articulo": "49.4",
+      "enunciado": "Los informes de investigación privada deben conservarse archivados, al menos, durante:",
+      "opciones": [
+        "Un año",
+        "Tres años",
+        "Cinco años",
+        "Diez años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 49.4 establece que «Los informes de investigación deberán conservarse archivados, al menos, durante tres años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    },
+    {
+      "id": "pn-t13-030",
+      "ley": "ley-5-2014",
+      "articulo": "12.2.a",
+      "enunciado": "El control de las empresas, entidades y servicios privados de seguridad, vigilancia e investigación, de su personal, medios y actuaciones corresponde a:",
+      "opciones": [
+        "La Dirección General de la Guardia Civil",
+        "La Secretaría de Estado de Seguridad en exclusiva",
+        "La Dirección General de la Policía",
+        "Las Delegaciones del Gobierno"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 12.2.a) dispone que «Corresponde a la Dirección General de la Policía el control de las empresas, entidades y servicios privados de seguridad, vigilancia e investigación, de su personal, medios y actuaciones».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-26",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 13
+      }
+    }
+  ]
+}

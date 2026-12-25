@@ -1,0 +1,551 @@
+{
+  "descripcion": "Tema 33 de Policía Nacional (la seguridad y teorías de la delincuencia). Fuentes consultadas: BOE Ley 5/2014 (arts. 1-2) y referencias de criminología (Wikipedia: Criminology, Crime, Broken windows theory).",
+  "preguntas": [
+    {
+      "id": "pn-t33-001",
+      "ley": null,
+      "articulo": "Ley 5/2014, art. 1.1",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "enunciado": "Según la Ley de Seguridad Privada, las actividades de seguridad privada son respecto de la seguridad pública:",
+      "opciones": [
+        "Sustitutivas y autónomas",
+        "Complementarias y coordinadoras",
+        "Complementarias y subordinadas",
+        "Concurrentes e independientes"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 1.1 de la Ley 5/2014 establece que estas actividades «tienen la consideración de complementarias y subordinadas respecto de la seguridad pública».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-002",
+      "ley": null,
+      "articulo": "Ley 5/2014, art. 1.1",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "enunciado": "La Ley 5/2014 regula las actividades de seguridad privada contratadas, voluntaria u obligatoriamente, para:",
+      "opciones": [
+        "La protección de personas y bienes",
+        "El mantenimiento del orden público en la vía pública",
+        "La investigación de delitos de oficio",
+        "La custodia de detenidos en dependencias policiales"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1.1 habla de servicios contratados «para la protección de personas y bienes»; igualmente regula las investigaciones privadas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-003",
+      "ley": null,
+      "articulo": "Ley 5/2014, art. 1.2",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "enunciado": "Según su artículo 1.2, la Ley 5/2014 establece el marco para la coordinación de los servicios de seguridad privada con:",
+      "opciones": [
+        "Los órganos judiciales de instrucción",
+        "Los servicios de protección civil únicamente",
+        "La Administración tributaria",
+        "Las Fuerzas y Cuerpos de Seguridad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 1.2 señala que la ley «establece el marco para la más eficiente coordinación de los servicios de seguridad privada con los de las Fuerzas y Cuerpos de Seguridad».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-004",
+      "ley": null,
+      "articulo": "Ley 5/2014, art. 2.1",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "enunciado": "La seguridad privada la prestan:",
+      "opciones": [
+        "Solo las empresas de seguridad autorizadas",
+        "Empresas de seguridad, despachos de detectives privados y personal de seguridad privada",
+        "Las Fuerzas y Cuerpos de Seguridad y las empresas",
+        "Únicamente los despachos de detectives y los vigilantes"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.1 la define como actividades «realizadas o prestados por empresas de seguridad, despachos de detectives privados y personal de seguridad privada».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-005",
+      "ley": null,
+      "articulo": "Ley 5/2014, art. 2.10",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "enunciado": "Es usuario de seguridad privada quien contrata servicios o adopta medidas de seguridad privada:",
+      "opciones": [
+        "Solo de forma obligatoria",
+        "Solo de forma voluntaria",
+        "De forma voluntaria u obligatoria",
+        "Únicamente si es una persona jurídica pública"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.10 define al usuario como las personas físicas o jurídicas que, «de forma voluntaria u obligatoria, contratan servicios o adoptan medidas de seguridad privada».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-006",
+      "ley": null,
+      "articulo": "Ley 5/2014, art. 2.6",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "enunciado": "Son prestadores de servicios de seguridad privada:",
+      "opciones": [
+        "Las empresas de seguridad privada, los despachos de detectives y el personal habilitado",
+        "Los usuarios y las empresas de seguridad",
+        "Las empresas y el personal acreditado como profesor",
+        "Los despachos de detectives y las Fuerzas y Cuerpos de Seguridad"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.6 los define como «las empresas de seguridad privada, los despachos de detectives y el personal habilitado para el ejercicio de funciones de seguridad privada».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-007",
+      "ley": null,
+      "articulo": "Ley 5/2014, art. 2.5",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "enunciado": "Se denominan «medidas de seguridad privada» a:",
+      "opciones": [
+        "Las acciones que materializan las actividades de seguridad",
+        "Las facultades atribuidas al personal habilitado",
+        "Los ámbitos de actuación material de las empresas",
+        "Las disposiciones adoptadas para cumplir los fines de prevención o protección"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.5 las define como «las disposiciones adoptadas para el cumplimiento de los fines de prevención o protección pretendidos».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-008",
+      "ley": null,
+      "articulo": "Ley 5/2014, art. 2.3",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "enunciado": "Según la Ley 5/2014, los «servicios de seguridad privada» son:",
+      "opciones": [
+        "Las facultades atribuidas al personal de seguridad privada",
+        "Las acciones de los prestadores para materializar las actividades de seguridad privada",
+        "Los ámbitos de actuación material de los prestadores",
+        "Las disposiciones adoptadas para la prevención"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.3 los define como «las acciones llevadas a cabo por los prestadores de servicios de seguridad privada para materializar las actividades de seguridad privada».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-009",
+      "ley": null,
+      "articulo": "Teorías: escuela clásica",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "¿Qué autor es el principal exponente de la escuela clásica con «De los delitos y de las penas»?",
+      "opciones": [
+        "Cesare Lombroso",
+        "Enrico Ferri",
+        "Cesare Beccaria",
+        "Robert Merton"
+      ],
+      "correcta": 2,
+      "explicacion": "Beccaria (1763-64) y Bentham defendieron que la pena debe disuadir y ser «pública, pronta, necesaria» y no más dura de lo preciso.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-010",
+      "ley": null,
+      "articulo": "Teorías: escuela clásica",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "Para la escuela clásica, la pena debe ser sobre todo:",
+      "opciones": [
+        "Disuasoria y no más dura de lo necesario",
+        "Una medida de eliminación del delincuente nato",
+        "Proporcional a la intención y no al daño causado",
+        "Dependiente de rasgos físicos del autor"
+      ],
+      "correcta": 0,
+      "explicacion": "La escuela clásica considera que la pena debe disuadir, ser pública, pronta y necesaria, y no más dura de lo preciso; la gravedad se mide por el daño real.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-011",
+      "ley": null,
+      "articulo": "Teorías: escuela positivista",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "Cesare Lombroso, considerado padre de la criminología, pertenece a la escuela:",
+      "opciones": [
+        "Clásica",
+        "Del etiquetado",
+        "De la asociación diferencial",
+        "Positivista"
+      ],
+      "correcta": 3,
+      "explicacion": "Lombroso, con su discípulo Ferri, fue figura de la escuela positivista, que aplicó el método científico al comportamiento humano.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-012",
+      "ley": null,
+      "articulo": "Teorías: escuela positivista",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "En la escuela positivista, Enrico Ferri destacó frente a Lombroso por dar más peso a los factores:",
+      "opciones": [
+        "Atávicos",
+        "Sociales",
+        "Estrictamente físicos",
+        "Puramente legales"
+      ],
+      "correcta": 1,
+      "explicacion": "Ferri, alumno de Lombroso, otorgó más importancia a los factores sociales en la explicación del delito.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-013",
+      "ley": null,
+      "articulo": "Teorías: tensión o anomia",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "La teoría de la tensión (anomia) aplicada al delito se asocia a:",
+      "opciones": [
+        "Edwin Sutherland",
+        "Howard Becker",
+        "Robert Merton",
+        "James Wilson"
+      ],
+      "correcta": 2,
+      "explicacion": "Merton, partiendo de la anomia de Durkheim, sostuvo que la desigualdad de oportunidades empuja a algunos a medios ilegítimos para alcanzar las metas sociales.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-014",
+      "ley": null,
+      "articulo": "Teorías: aprendizaje",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "La teoría de la asociación diferencial, que explica el delito como conducta aprendida, es de:",
+      "opciones": [
+        "Edwin Sutherland",
+        "Robert Merton",
+        "Cesare Beccaria",
+        "Henry McKay"
+      ],
+      "correcta": 0,
+      "explicacion": "Sutherland sostuvo que la conducta criminal se aprende mediante la interacción: hay delito cuando pesan más las definiciones favorables a violar la ley que las contrarias.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-015",
+      "ley": null,
+      "articulo": "Teorías: desorganización social",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "McKay y Shaw, de la Escuela de Chicago, observaron que la delincuencia juvenil se concentraba en:",
+      "opciones": [
+        "Los barrios residenciales acomodados",
+        "Las zonas rurales alejadas",
+        "Los polígonos de nueva construcción",
+        "La zona de transición de la ciudad"
+      ],
+      "correcta": 3,
+      "explicacion": "McKay y Shaw comprobaron que los jóvenes delincuentes se concentraban en la zona de transición, donde la pobreza y la rotación de población debilitaban el control social.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-016",
+      "ley": null,
+      "articulo": "Teorías: etiquetado",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "La teoría del etiquetado (labeling) tiene como principal teórico a:",
+      "opciones": [
+        "Edwin Sutherland",
+        "Howard Becker",
+        "Robert Merton",
+        "Cesare Lombroso"
+      ],
+      "correcta": 1,
+      "explicacion": "Becker es el principal teórico del etiquetado: ser etiquetado como delincuente puede llevar a asumir la etiqueta y a seguir delinquiendo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-017",
+      "ley": null,
+      "articulo": "Teorías: etiquetado",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "En el etiquetado, la «desviación secundaria» aparece cuando:",
+      "opciones": [
+        "El delito se comete por primera vez sin consecuencias",
+        "La persona es absuelta sin antecedentes",
+        "El estigma se convierte en el estatus principal de la persona",
+        "La conducta se aprende en el grupo de amigos"
+      ],
+      "correcta": 2,
+      "explicacion": "Para el etiquetado, la desviación primaria se convierte en secundaria si el estigma se convierte en estatus principal.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-018",
+      "ley": null,
+      "articulo": "Teorías: ventanas rotas",
+      "fuente": "https://en.wikipedia.org/wiki/Broken_windows_theory",
+      "enunciado": "La teoría de las «ventanas rotas» fue formulada por:",
+      "opciones": [
+        "James Q. Wilson y George L. Kelling",
+        "Robert Park y Ernest Burgess",
+        "Cesare Beccaria y Jeremy Bentham",
+        "Robert Merton y Edwin Sutherland"
+      ],
+      "correcta": 0,
+      "explicacion": "Wilson y Kelling la publicaron en 1982: el desorden visible indica que nadie vigila e invita a más delincuencia.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-019",
+      "ley": null,
+      "articulo": "Teorías: ventanas rotas",
+      "fuente": "https://en.wikipedia.org/wiki/Broken_windows_theory",
+      "enunciado": "Según la teoría de las ventanas rotas, el desorden visible en un barrio:",
+      "opciones": [
+        "Reduce el delito por mayor vigilancia vecinal",
+        "Carece de relación con la delincuencia",
+        "Solo influye en delitos económicos",
+        "Invita a más delincuencia, incluso grave"
+      ],
+      "correcta": 3,
+      "explicacion": "La teoría sostiene que el desorden visible señala que nadie cuida el lugar e invita a más delitos; por eso se propone atender el desorden menor.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-020",
+      "ley": null,
+      "articulo": "Teorías: ventanas rotas",
+      "fuente": "https://en.wikipedia.org/wiki/Broken_windows_theory",
+      "enunciado": "¿En qué año publicaron Wilson y Kelling su artículo sobre las ventanas rotas en The Atlantic Monthly?",
+      "opciones": [
+        "1969",
+        "1982",
+        "1995",
+        "1972"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo se publicó en marzo de 1982 en The Atlantic Monthly.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-021",
+      "ley": null,
+      "articulo": "Clases de delincuencia",
+      "fuente": "https://en.wikipedia.org/wiki/Crime",
+      "enunciado": "Los delitos de homicidio, agresión y robo con violencia se clasifican como delincuencia:",
+      "opciones": [
+        "De cuello blanco",
+        "Contra el orden público sin víctima",
+        "Violenta",
+        "Política"
+      ],
+      "correcta": 2,
+      "explicacion": "El delito violento incluye actos de agresión contra una persona, como el homicidio, la agresión o el robo con violencia.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-022",
+      "ley": null,
+      "articulo": "Clases de delincuencia",
+      "fuente": "https://en.wikipedia.org/wiki/Crime",
+      "enunciado": "Los delitos de fraude, información privilegiada o blanqueo cometidos por profesionales sin violencia son delincuencia:",
+      "opciones": [
+        "De cuello blanco",
+        "De cuello azul",
+        "Violenta",
+        "Inconclusa"
+      ],
+      "correcta": 0,
+      "explicacion": "El delito de cuello blanco es el delito no violento con móvil económico cometido por personas, empresas o profesionales: fraude, uso de información privilegiada o blanqueo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-023",
+      "ley": null,
+      "articulo": "Clases de delincuencia",
+      "fuente": "https://en.wikipedia.org/wiki/Crime",
+      "enunciado": "El hurto, el robo con fuerza en vivienda y el vandalismo son delitos contra:",
+      "opciones": [
+        "La persona",
+        "El orden público sin víctima",
+        "El Estado",
+        "La propiedad"
+      ],
+      "correcta": 3,
+      "explicacion": "La delincuencia contra la propiedad incluye robo en vivienda, hurto y vandalismo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-024",
+      "ley": null,
+      "articulo": "Clases de delincuencia",
+      "fuente": "https://en.wikipedia.org/wiki/Crime",
+      "enunciado": "El terrorismo, la traición y el espionaje se clasifican como delincuencia:",
+      "opciones": [
+        "Contra la propiedad",
+        "Política",
+        "De cuello azul",
+        "Corporativa"
+      ],
+      "correcta": 1,
+      "explicacion": "Los delitos políticos son los que desafían o amenazan al Estado: traición, sedición, espionaje y terrorismo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-025",
+      "ley": null,
+      "articulo": "Inseguridad: cifra negra",
+      "fuente": "https://en.wikipedia.org/wiki/Crime",
+      "enunciado": "La «cifra negra» de la delincuencia designa:",
+      "opciones": [
+        "Los delitos violentos de mayor gravedad",
+        "Los delitos prescritos",
+        "Los delitos no denunciados o no registrados",
+        "Los delitos cometidos por reincidentes"
+      ],
+      "correcta": 2,
+      "explicacion": "La cifra negra o «dark figure of crime» son los delitos no denunciados ni registrados, por lo que las estadísticas oficiales subestiman la delincuencia real.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    },
+    {
+      "id": "pn-t33-026",
+      "ley": null,
+      "articulo": "Concepto de delito",
+      "fuente": "https://en.wikipedia.org/wiki/Crime",
+      "enunciado": "Para que exista delito suele exigirse, junto al acto, la presencia de:",
+      "opciones": [
+        "La intención culpable (mens rea)",
+        "La denuncia de la víctima",
+        "El ánimo de lucro siempre",
+        "La reincidencia"
+      ],
+      "correcta": 0,
+      "explicacion": "Habitualmente un delito requiere un acto (actus reus) y una intención criminal (mens rea).",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 33
+      }
+    }
+  ]
+}

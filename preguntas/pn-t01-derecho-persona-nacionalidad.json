@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 1. Código Civil: fuentes y aplicación de las normas, ley personal, vecindad civil, nacionalidad, personalidad, domicilio y emancipación. Citas comprobadas por script contra el texto consolidado del BOE (versión 2026-09-07).",
+  "preguntas": [
+    {
+      "id": "pn-t01-001",
+      "ley": "codigo-civil",
+      "articulo": "1.1",
+      "enunciado": "Según el Código Civil, las fuentes del ordenamiento jurídico español son:",
+      "opciones": [
+        "La ley, la jurisprudencia y los principios generales del derecho",
+        "La Constitución, la ley y la costumbre",
+        "La ley, los tratados internacionales y la costumbre",
+        "La ley, la costumbre y los principios generales del derecho"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 1.1 dispone: «Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-002",
+      "ley": "codigo-civil",
+      "articulo": "1.3",
+      "enunciado": "Para que la costumbre rija, además de no ser contraria a la moral o al orden público, es necesario que:",
+      "opciones": [
+        "Haya sido recogida en una sentencia del Tribunal Supremo",
+        "Resulte probada y no exista ley aplicable",
+        "Haya sido publicada en el Boletín Oficial del Estado",
+        "Cuente con más de diez años de uso reiterado"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 1.3, «La costumbre sólo regirá en defecto de ley aplicable, siempre que no sea contraria a la moral o al orden público, y que resulte probada».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-003",
+      "ley": "codigo-civil",
+      "articulo": "1.5",
+      "enunciado": "Las normas de un tratado internacional son de aplicación directa en España cuando:",
+      "opciones": [
+        "Han sido firmadas por el Gobierno de España",
+        "Se han publicado íntegramente en el Boletín Oficial del Estado",
+        "Han sido ratificadas por el Jefe del Estado aunque no se publiquen",
+        "Han sido refrendadas por el Tribunal Supremo"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 1.5 establece que las normas de los tratados «no serán de aplicación directa en España en tanto no hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-004",
+      "ley": "codigo-civil",
+      "articulo": "1.6",
+      "enunciado": "¿Qué órgano establece la doctrina que, de modo reiterado, complementa el ordenamiento jurídico como jurisprudencia?",
+      "opciones": [
+        "El Tribunal Supremo",
+        "El Tribunal Constitucional",
+        "El Consejo General del Poder Judicial",
+        "La Audiencia Nacional"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1.6 indica que «La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-005",
+      "ley": "codigo-civil",
+      "articulo": "2.1",
+      "enunciado": "Salvo que en ellas se disponga otra cosa, las leyes entran en vigor:",
+      "opciones": [
+        "Al día siguiente de su publicación en el Boletín Oficial del Estado",
+        "A los quince días de su aprobación por las Cortes",
+        "A los veinte días de su completa publicación en el Boletín Oficial del Estado",
+        "A los treinta días de su sanción por el Rey"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.1 dispone: «Las leyes entrarán en vigor a los veinte días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-006",
+      "ley": "codigo-civil",
+      "articulo": "2.2",
+      "enunciado": "Una ley deroga a otra que, a su vez, había derogado una ley anterior. Esta última:",
+      "opciones": [
+        "Recobra vigencia de forma automática",
+        "Recobra vigencia a los veinte días de la derogación",
+        "Recobra vigencia solo si la ley derogatoria es de rango inferior",
+        "No recobra vigencia por la simple derogación"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.2 prevé que «Por la simple derogación de una ley no recobran vigencia las que ésta hubiere derogado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-007",
+      "ley": "codigo-civil",
+      "articulo": "4.2",
+      "enunciado": "¿Qué leyes no se aplicarán a supuestos ni en momentos distintos de los comprendidos expresamente en ellas?",
+      "opciones": [
+        "Las penales, las excepcionales y las de ámbito temporal",
+        "Las orgánicas, las excepcionales y las de ámbito temporal",
+        "Las penales, las tributarias y las de ámbito temporal",
+        "Las penales, las forales y las excepcionales"
+      ],
+      "correcta": 0,
+      "explicacion": "Según el artículo 4.2, «Las leyes penales, las excepcionales y las de ámbito temporal no se aplicarán a supuestos ni en momentos distintos de los comprendidos expresamente en ellas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-008",
+      "ley": "codigo-civil",
+      "articulo": "5.1",
+      "enunciado": "Un plazo de un mes empieza a contar desde el 31 de enero de un año no bisiesto. Salvo disposición en contra, expira:",
+      "opciones": [
+        "El 1 de marzo",
+        "El 3 de marzo",
+        "El 27 de febrero",
+        "El 28 de febrero"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 5.1 prevé que, en los plazos por meses, «Cuando en el mes del vencimiento no hubiera día equivalente al inicial del cómputo, se entenderá que el plazo expira el último del mes».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-009",
+      "ley": "codigo-civil",
+      "articulo": "6.3",
+      "enunciado": "Salvo que se establezca un efecto distinto, los actos contrarios a las normas imperativas y a las prohibitivas son:",
+      "opciones": [
+        "Anulables a instancia de parte",
+        "Nulos de pleno derecho",
+        "Válidos, pero ineficaces",
+        "Rescindibles por el juez"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6.3 señala que «Los actos contrarios a las normas imperativas y a las prohibitivas son nulos de pleno derecho, salvo que en ellas se establezca un efecto distinto para el caso de contravención».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-010",
+      "ley": "codigo-civil",
+      "articulo": "6.4",
+      "enunciado": "Los actos realizados al amparo del texto de una norma que persigan un resultado prohibido por el ordenamiento jurídico se consideran:",
+      "opciones": [
+        "Ejecutados en fraude de ley",
+        "Constitutivos de abuso del derecho",
+        "Realizados con vicio del consentimiento",
+        "Ejercicio antisocial del derecho"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.4 dispone que dichos actos «se considerarán ejecutados en fraude de ley y no impedirán la debida aplicación de la norma que se hubiere tratado de eludir».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-011",
+      "ley": "codigo-civil",
+      "articulo": "8.1",
+      "enunciado": "Las leyes penales, las de policía y las de seguridad pública obligan:",
+      "opciones": [
+        "Únicamente a los españoles, dondequiera que se encuentren",
+        "Solo a los extranjeros con residencia legal",
+        "A todos los que se hallen en territorio español",
+        "A los españoles y a los extranjeros nacionalizados"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 8.1 establece que «Las leyes penales, las de policía y las de seguridad pública obligan a todos los que se hallen en territorio español».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-012",
+      "ley": "codigo-civil",
+      "articulo": "9.1",
+      "enunciado": "Con carácter general, la ley personal correspondiente a las personas físicas es la determinada por:",
+      "opciones": [
+        "Su nacionalidad",
+        "El lugar de su nacimiento",
+        "El lugar de su residencia habitual",
+        "El lugar donde radiquen sus bienes"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 9.1 señala: «La ley personal correspondiente a las personas físicas es la determinada por su nacionalidad. Dicha ley regirá la capacidad y el estado civil».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-013",
+      "ley": "codigo-civil",
+      "articulo": "14.3",
+      "enunciado": "Al nacer un hijo, sus padres tienen distinta vecindad civil y no ejercen la atribución prevista. Tendrá la vecindad del progenitor:",
+      "opciones": [
+        "De mayor edad",
+        "Respecto del cual la filiación haya sido determinada antes",
+        "Que ejerza la guarda y custodia",
+        "Con el que conviva durante más tiempo"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 14.3, «el hijo tendrá la que corresponda a aquél de los dos respecto del cual la filiación haya sido determinada antes».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-014",
+      "ley": "codigo-civil",
+      "articulo": "14.3",
+      "enunciado": "Los padres pueden atribuir al hijo la vecindad civil de cualquiera de ellos en tanto no transcurran, desde el nacimiento o la adopción:",
+      "opciones": [
+        "Tres meses",
+        "Un año",
+        "Seis meses",
+        "Dos años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14.3 permite a los padres «atribuir al hijo la vecindad civil de cualquiera de ellos en tanto no transcurran los seis meses siguientes al nacimiento o a la adopción».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-015",
+      "ley": "codigo-civil",
+      "articulo": "14.3",
+      "enunciado": "El hijo puede optar por la vecindad civil del lugar de su nacimiento o por la última de cualquiera de sus padres desde que cumpla:",
+      "opciones": [
+        "Catorce años, hasta un año después de su emancipación",
+        "Dieciséis años, hasta que cumpla dieciocho",
+        "Catorce años, hasta que cumpla dieciocho",
+        "Doce años, hasta seis meses después de su emancipación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 14.3 prevé que «el hijo desde que cumpla catorce años y hasta que transcurra un año después de su emancipación podrá optar bien por la vecindad civil del lugar de su nacimiento, bien por la última vecindad de cualquiera de sus padres».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-016",
+      "ley": "codigo-civil",
+      "articulo": "14.5.1.º",
+      "enunciado": "Una persona reside de forma continuada dos años en un territorio de derecho foral y manifiesta que esa es su voluntad. Entonces:",
+      "opciones": [
+        "Debe completar diez años de residencia",
+        "Necesita autorización judicial para ello",
+        "Adquiere la vecindad civil de ese territorio",
+        "Solo la adquiere si contrae matrimonio allí"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14.5 dice que la vecindad civil se adquiere «Por residencia continuada durante dos años, siempre que el interesado manifieste ser esa su voluntad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-017",
+      "ley": "codigo-civil",
+      "articulo": "14.6",
+      "enunciado": "En caso de duda sobre la vecindad civil de una persona, prevalece la que corresponda:",
+      "opciones": [
+        "Al lugar de su residencia actual",
+        "Al domicilio de sus padres",
+        "Al derecho común, siempre",
+        "Al lugar de nacimiento"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 14.6 establece que «En caso de duda prevalecerá la vecindad civil que corresponda al lugar de nacimiento».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-018",
+      "ley": "codigo-civil",
+      "articulo": "17.1.b",
+      "enunciado": "Un niño nace en España de padres extranjeros. Es español de origen si:",
+      "opciones": [
+        "Al menos uno de sus padres hubiera nacido también en España",
+        "Sus padres llevan diez años de residencia legal en España",
+        "Uno de sus padres reside legalmente en España",
+        "Sus padres lo solicitan durante el primer año"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 17.1.b) declara españoles de origen a «Los nacidos en España de padres extranjeros si, al menos, uno de ellos hubiera nacido también en España».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-019",
+      "ley": "codigo-civil",
+      "articulo": "17.1.d",
+      "enunciado": "Son españoles de origen los nacidos en España:",
+      "opciones": [
+        "De padres extranjeros, aunque ninguno haya nacido en España",
+        "Cuyos padres sean nacionales de un Estado de la Unión Europea",
+        "Cuyos padres se encuentren en situación irregular",
+        "Cuya filiación no resulte determinada"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 17.1.d) incluye entre los españoles de origen a «Los nacidos en España cuya filiación no resulte determinada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-020",
+      "ley": "codigo-civil",
+      "articulo": "17.2",
+      "enunciado": "Si la filiación o el nacimiento en España se determinan después de los dieciocho años, el interesado puede optar por la nacionalidad española de origen en el plazo de:",
+      "opciones": [
+        "Un año desde la determinación",
+        "Seis meses desde la mayoría de edad",
+        "Tres años desde la determinación",
+        "Dos años desde la determinación"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 17.2 prevé que «El interesado tiene entonces derecho a optar por la nacionalidad española de origen en el plazo de dos años a contar desde aquella determinación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-021",
+      "ley": "codigo-civil",
+      "articulo": "18",
+      "enunciado": "La posesión y utilización continuada de la nacionalidad española, de buena fe y con título inscrito en el Registro Civil, consolida la nacionalidad tras:",
+      "opciones": [
+        "Cinco años",
+        "Diez años",
+        "Veinte años",
+        "Tres años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 18 dice: «La posesión y utilización continuada de la nacionalidad española durante diez años, con buena fe y basada en un título inscrito en el Registro Civil, es causa de consolidación de la nacionalidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-022",
+      "ley": "codigo-civil",
+      "articulo": "21.2",
+      "enunciado": "La nacionalidad española por residencia se adquiere mediante concesión otorgada por:",
+      "opciones": [
+        "El Consejo de Ministros",
+        "El Ministro del Interior",
+        "El Ministro de Justicia",
+        "El encargado del Registro Civil"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 21.2 señala que se adquiere «mediante la concesión otorgada por el Ministro de Justicia, que podrá denegarla por motivos razonados de orden público o interés nacional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-023",
+      "ley": "codigo-civil",
+      "articulo": "21.4",
+      "enunciado": "Las concesiones de nacionalidad por carta de naturaleza o por residencia caducan si el interesado no comparece ante funcionario competente en los:",
+      "opciones": [
+        "Noventa días siguientes a su notificación",
+        "Seis meses desde la solicitud",
+        "Ciento ochenta días siguientes a su notificación",
+        "Treinta días hábiles desde la resolución"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 21.4 establece que dichas concesiones «caducan a los ciento ochenta días siguientes a su notificación, si en este plazo no comparece el interesado ante funcionario competente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-024",
+      "ley": "codigo-civil",
+      "articulo": "22.1",
+      "enunciado": "Con carácter general, para conceder la nacionalidad española por residencia se requiere que ésta haya durado:",
+      "opciones": [
+        "Diez años",
+        "Cinco años",
+        "Siete años",
+        "Quince años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 22.1 dispone: «Para la concesión de la nacionalidad por residencia se requiere que ésta haya durado diez años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-025",
+      "ley": "codigo-civil",
+      "articulo": "22.2.d",
+      "enunciado": "Una persona extranjera lleva un año casada con un español y no está separada legalmente ni de hecho. Para la nacionalidad por residencia le basta una residencia de:",
+      "opciones": [
+        "Dos años",
+        "Un año",
+        "Cinco años",
+        "Diez años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 22.2.d) establece que bastará el tiempo de residencia de un año para «El que al tiempo de la solicitud llevare un año casado con español o española y no estuviere separado legalmente o de hecho».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-026",
+      "ley": "codigo-civil",
+      "articulo": "23.a",
+      "enunciado": "Entre los requisitos comunes para adquirir la nacionalidad por opción, carta de naturaleza o residencia, el mayor de catorce años y capaz debe:",
+      "opciones": [
+        "Superar una prueba de conocimientos constitucionales",
+        "Jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes",
+        "Acreditar medios económicos suficientes",
+        "Prestar juramento ante el Ministro de Justicia"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 23.a) exige «Que el mayor de catorce años y capaz para prestar una declaración por sí jure o prometa fidelidad al Rey y obediencia a la Constitución y a las leyes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-027",
+      "ley": "codigo-civil",
+      "articulo": "24.1",
+      "enunciado": "Los emancipados que residen habitualmente en el extranjero y adquieren voluntariamente otra nacionalidad pierden la española una vez transcurridos, desde la adquisición:",
+      "opciones": [
+        "Tres años",
+        "Un año",
+        "Cinco años",
+        "Seis meses"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 24.1 prevé que «La pérdida se producirá una vez que transcurran tres años, a contar, respectivamente, desde la adquisición de la nacionalidad extranjera o desde la emancipación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-028",
+      "ley": "codigo-civil",
+      "articulo": "30",
+      "enunciado": "Según el Código Civil, la personalidad se adquiere:",
+      "opciones": [
+        "Desde el momento de la concepción",
+        "En el momento del nacimiento con vida, tras el entero desprendimiento del seno materno",
+        "A las veinticuatro horas del nacimiento",
+        "Con la inscripción del nacimiento en el Registro Civil"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 30 señala: «La personalidad se adquiere en el momento del nacimiento con vida, una vez producido el entero desprendimiento del seno materno».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-029",
+      "ley": "codigo-civil",
+      "articulo": "40",
+      "enunciado": "Para el ejercicio de los derechos y el cumplimiento de las obligaciones civiles, el domicilio de las personas naturales es, con carácter general:",
+      "opciones": [
+        "El lugar de su nacimiento",
+        "El de su vecindad civil",
+        "El de su lugar de trabajo",
+        "El lugar de su residencia habitual"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 40 establece que «el domicilio de las personas naturales es el lugar de su residencia habitual, y, en su caso, el que determine la Ley de Enjuiciamiento Civil».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    },
+    {
+      "id": "pn-t01-030",
+      "ley": "codigo-civil",
+      "articulo": "241",
+      "enunciado": "Para la emancipación por concesión de quienes ejerzan la patria potestad, el menor debe tener:",
+      "opciones": [
+        "Catorce años cumplidos y consentirla",
+        "Dieciocho años cumplidos",
+        "Dieciséis años cumplidos y consentirla",
+        "Dieciséis años cumplidos, sin necesidad de su consentimiento"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 241 dispone: «se requiere que el menor tenga dieciséis años cumplidos y que la consienta».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-07",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 1
+      }
+    }
+  ]
+}

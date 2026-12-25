@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 12: protección internacional (Ley 12/2009): condición de refugiado, protección subsidiaria, procedimiento, acogida, menores y personas vulnerables, apátridas y desplazados. Lote en borrador; citas literales del texto consolidado del BOE.",
+  "preguntas": [
+    {
+      "id": "pn-t12-001",
+      "ley": "ley-12-2009",
+      "articulo": "1",
+      "enunciado": "La Ley 12/2009 regula las condiciones en que gozarán en España de la protección internacional:",
+      "opciones": [
+        "Todas las personas extranjeras, incluidas las nacionales de Estados miembros de la UE",
+        "Solo las personas nacionales de países no comunitarios",
+        "Las personas nacionales de países no comunitarios y las apátridas",
+        "Las personas apátridas y las nacionales de países del Espacio Schengen"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 1 tiene por objeto establecer los términos en que «las personas nacionales de países no comunitarios y las apátridas podrán gozar en España de la protección internacional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-002",
+      "ley": "ley-12-2009",
+      "articulo": "2",
+      "enunciado": "El derecho de asilo se concede a quienes se reconozca la condición de refugiado conforme a la Convención sobre el Estatuto de los Refugiados, hecha en Ginebra el:",
+      "opciones": [
+        "28 de julio de 1951",
+        "31 de enero de 1967",
+        "14 de diciembre de 1950",
+        "4 de noviembre de 1950"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2 alude a la «Convención sobre el Estatuto de los Refugiados, hecha en Ginebra el 28 de julio de 1951, y su Protocolo, suscrito en Nueva York el 31 de enero de 1967».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-003",
+      "ley": "ley-12-2009",
+      "articulo": "3",
+      "enunciado": "Entre los motivos de persecución que dan lugar a la condición de refugiado figura:",
+      "opciones": [
+        "La situación económica",
+        "La profesión",
+        "El nivel educativo",
+        "La orientación sexual"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 3 reconoce la condición de refugiado a quien tiene fundados temores de ser perseguido «por motivos de raza, religión, nacionalidad, opiniones políticas, pertenencia a determinado grupo social, de género, orientación sexual o de identidad sexual».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-004",
+      "ley": "ley-12-2009",
+      "articulo": "3",
+      "enunciado": "¿Puede reconocerse la condición de refugiado a un apátrida?",
+      "opciones": [
+        "No, la condición de refugiado solo se reconoce a quienes tienen una nacionalidad",
+        "Sí, si fuera de su país de residencia habitual no puede o no quiere regresar a él por fundados temores de persecución",
+        "Sí, siempre que haya residido legalmente en España durante cinco años",
+        "No, los apátridas solo pueden obtener la protección subsidiaria prevista"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3 también se aplica «al apátrida que, careciendo de nacionalidad y hallándose fuera del país donde antes tuviera su residencia habitual, por los mismos motivos no puede o, a causa de dichos temores, no quiere regresar a él».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-005",
+      "ley": "ley-12-2009",
+      "articulo": "4",
+      "enunciado": "La protección subsidiaria se dispensa a quienes, sin reunir los requisitos para el asilo, se enfrentarían en su país de origen a:",
+      "opciones": [
+        "Una situación de pobreza extrema",
+        "Una persecución económica por parte de su Estado",
+        "Un riesgo real de sufrir alguno de los daños graves del artículo 10",
+        "Un riesgo hipotético de sufrir daños leves"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4 se refiere a quienes «se enfrentarían a un riesgo real de sufrir alguno de los daños graves previstos en el artículo 10 de esta Ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-006",
+      "ley": "ley-12-2009",
+      "articulo": "5",
+      "enunciado": "La protección concedida con el derecho de asilo y la protección subsidiaria consiste, ante todo, en:",
+      "opciones": [
+        "La no devolución ni expulsión de las personas a quienes se les haya reconocido",
+        "La concesión automática de la nacionalidad española",
+        "La exención de cualquier trámite de extranjería",
+        "El derecho a una vivienda de protección oficial"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5 establece que la protección «consiste en la no devolución ni expulsión de las personas a quienes se les haya reconocido».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-007",
+      "ley": "ley-12-2009",
+      "articulo": "8.2.a",
+      "enunciado": "Quedan excluidas de la condición de refugiado las personas extranjeras sobre las que existan motivos fundados para considerar que:",
+      "opciones": [
+        "Han entrado ilegalmente en territorio español",
+        "Han presentado la solicitud transcurrido un mes desde su entrada",
+        "Han sido condenadas por un delito leve en su país de origen",
+        "Han cometido un delito contra la paz, de guerra o contra la humanidad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 8.2.a) excluye a quienes «han cometido un delito contra la paz, un delito de guerra o un delito contra la humanidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-008",
+      "ley": "ley-12-2009",
+      "articulo": "10.a",
+      "enunciado": "Constituye un daño grave que da lugar a la protección subsidiaria:",
+      "opciones": [
+        "La pérdida de la nacionalidad de origen",
+        "La condena a pena de muerte o el riesgo de su ejecución material",
+        "La detención administrativa por entrada irregular",
+        "La imposibilidad de acceder a un empleo"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 10.a) considera daño grave «la condena a pena de muerte o el riesgo de su ejecución material».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-009",
+      "ley": "ley-12-2009",
+      "articulo": "11.1.d",
+      "enunciado": "Además de los delitos graves y los actos contrarios a la ONU, quedan excluidas de la protección subsidiaria las personas que constituyan un peligro para:",
+      "opciones": [
+        "La seguridad económica y financiera del Estado",
+        "El patrimonio histórico y cultural nacional",
+        "La seguridad interior o exterior de España o para el orden público",
+        "La salud pública de la Unión Europea o de España"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 11.1.d) excluye a quienes «constituyen un peligro para la seguridad interior o exterior de España o para el orden público».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-010",
+      "ley": "ley-12-2009",
+      "articulo": "12.b",
+      "enunciado": "Se deniega la protección subsidiaria a las personas que, habiendo sido objeto de una condena firme por delito grave, constituyan:",
+      "opciones": [
+        "Una amenaza para la comunidad",
+        "Un riesgo de fuga",
+        "Un peligro para la salud pública",
+        "Un perjuicio para las relaciones con otros países"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 12.b) deniega la protección subsidiaria a «las personas que, habiendo sido objeto de una condena firme por delito grave constituyan una amenaza para la comunidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-011",
+      "ley": "ley-12-2009",
+      "articulo": "16.4",
+      "enunciado": "La información relativa al procedimiento de protección internacional, incluido el hecho de la presentación de la solicitud, tendrá carácter:",
+      "opciones": [
+        "Reservado, solo para el solicitante",
+        "Público, tras la admisión a trámite",
+        "Confidencial hasta la resolución, y público después",
+        "Confidencial"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 16.4 dispone: «Toda información relativa al procedimiento, incluido el hecho de la presentación de la solicitud, tendrá carácter confidencial».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-012",
+      "ley": "ley-12-2009",
+      "articulo": "17.2",
+      "enunciado": "La solicitud de protección internacional debe presentarse sin demora y, en todo caso, en el plazo máximo de:",
+      "opciones": [
+        "Quince días desde la entrada en el territorio español",
+        "Un mes desde la entrada en el territorio español",
+        "Tres meses desde la entrada en el territorio español",
+        "Setenta y dos horas desde la entrada en el territorio español"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 17.2 señala que «La comparecencia deberá realizarse sin demora y en todo caso en el plazo máximo de un mes desde la entrada en el territorio español».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-013",
+      "ley": "ley-12-2009",
+      "articulo": "17.2",
+      "enunciado": "Una persona que entra ilegalmente en España y reúne los requisitos para ser beneficiaria de protección internacional:",
+      "opciones": [
+        "Será sancionada con multa, pero no expulsada",
+        "Debe regresar a su país para presentar la solicitud",
+        "No puede ser sancionada por la entrada ilegal",
+        "Solo queda exenta de sanción si solicita asilo en las 24 horas siguientes"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 17.2 dispone que «la entrada ilegal en territorio español no podrá ser sancionada cuando haya sido realizada por persona que reúna los requisitos para ser beneficiaria de la protección internacional prevista en esta Ley».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-014",
+      "ley": "ley-12-2009",
+      "articulo": "18.1.c",
+      "enunciado": "Entre los derechos del solicitante de asilo, una vez presentada la solicitud, figura que se comunique su solicitud:",
+      "opciones": [
+        "Al ACNUR",
+        "A la Cruz Roja Española",
+        "Al Defensor del Pueblo",
+        "Al Ministerio Fiscal"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 18.1.c) reconoce el derecho «a que se comunique su solicitud al ACNUR».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-015",
+      "ley": "ley-12-2009",
+      "articulo": "19.1",
+      "enunciado": "Solicitada la protección internacional, la persona extranjera no podrá ser objeto de retorno, devolución o expulsión:",
+      "opciones": [
+        "Hasta que transcurra un mes desde la solicitud",
+        "Hasta que se notifique la propuesta de la Comisión Interministerial",
+        "Hasta que se admita a trámite y se le conceda una autorización de trabajo",
+        "Hasta que se resuelva sobre su solicitud o ésta no sea admitida"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 19.1 establece que «la persona extranjera no podrá ser objeto de retorno, devolución o expulsión hasta que se resuelva sobre su solicitud o ésta no sea admitida».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-016",
+      "ley": "ley-12-2009",
+      "articulo": "19.4",
+      "enunciado": "Las personas solicitantes de asilo tienen derecho a entrevistarse con un abogado en las dependencias de:",
+      "opciones": [
+        "Los puestos fronterizos, pero no en los centros de internamiento",
+        "Los puestos fronterizos y centros de internamiento de extranjeros",
+        "Los centros de internamiento, pero no en los puestos fronterizos",
+        "Las comisarías, previa autorización judicial"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 19.4 reconoce el derecho «a entrevistarse con un abogado en las dependencias de los puestos fronterizos y centros de internamiento de extranjeros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-017",
+      "ley": "ley-12-2009",
+      "articulo": "21.1",
+      "enunciado": "Cuando la solicitud se presenta en un puesto fronterizo, la resolución de no admisión a trámite debe notificarse a la persona interesada en el plazo máximo de:",
+      "opciones": [
+        "Dos días desde su presentación",
+        "Diez días desde su presentación",
+        "Cuatro días desde su presentación",
+        "Un mes desde su presentación"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 21.1 dispone que «la resolución deberá ser notificada a la persona interesada en el plazo máximo de cuatro días desde su presentación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-018",
+      "ley": "ley-12-2009",
+      "articulo": "21.4",
+      "enunciado": "Contra la resolución de inadmisión a trámite o de denegación en frontera se podrá presentar una petición de reexamen en el plazo de:",
+      "opciones": [
+        "Dos días contados desde su notificación",
+        "Cuatro días contados desde su notificación",
+        "Diez días contados desde su notificación",
+        "Un mes contado desde su notificación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 21.4 establece que se podrá «en el plazo de dos días contados desde su notificación, presentar una petición de reexamen que suspenderá los efectos de aquélla».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-019",
+      "ley": "ley-12-2009",
+      "articulo": "23.1",
+      "enunciado": "El órgano competente para la tramitación de las solicitudes de protección internacional es:",
+      "opciones": [
+        "La Comisaría General de Extranjería y Fronteras",
+        "La Dirección General de Migraciones",
+        "La Oficina de Extranjería de cada provincia",
+        "La Oficina de Asilo y Refugio, dependiente del Ministerio del Interior"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23.1 dice: «La Oficina de Asilo y Refugio, dependiente del Ministerio del Interior, es el órgano competente para la tramitación de las solicitudes de protección internacional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-020",
+      "ley": "ley-12-2009",
+      "articulo": "24.2",
+      "enunciado": "En el procedimiento ordinario, ¿quién dicta la resolución que concede o deniega el asilo o la protección subsidiaria?",
+      "opciones": [
+        "La Comisión Interministerial de Asilo y Refugio, a propuesta de la Oficina de Asilo y Refugio",
+        "El Ministro del Interior, a propuesta de la Comisión Interministerial de Asilo y Refugio",
+        "El Director General de la Policía, a propuesta de la Oficina de Asilo y Refugio",
+        "El Delegado del Gobierno, a propuesta del Subdelegado"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 24.2 indica que la Comisión Interministerial «formulará propuesta al Ministro del Interior, quien será el competente para dictar la correspondiente resolución por la que se conceda o deniegue».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-021",
+      "ley": "ley-12-2009",
+      "articulo": "24.3",
+      "enunciado": "Transcurridos seis meses desde la presentación de la solicitud sin que se haya notificado resolución, esta podrá entenderse:",
+      "opciones": [
+        "Estimada",
+        "Archivada",
+        "Desestimada",
+        "Admitida a trámite"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 24.3 dispone: «Transcurridos seis meses desde la presentación de la solicitud sin que se haya notificado la correspondiente resolución, la misma podrá entenderse desestimada».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-022",
+      "ley": "ley-12-2009",
+      "articulo": "25.4",
+      "enunciado": "En la tramitación de urgencia de las solicitudes de protección internacional, los plazos del procedimiento ordinario:",
+      "opciones": [
+        "Se reducen a la mitad",
+        "Se reducen a una tercera parte",
+        "Se reducen a un mes en todo caso",
+        "Se mantienen, pero se prioriza la solicitud"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 25.4 establece que será de aplicación el procedimiento ordinario «salvo en materia de plazos que se verán reducidos a la mitad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-023",
+      "ley": "ley-12-2009",
+      "articulo": "29.1",
+      "enunciado": "Las resoluciones de la Ley 12/2009 ponen fin a la vía administrativa y son susceptibles de:",
+      "opciones": [
+        "Recurso de alzada obligatorio ante el Consejo de Ministros",
+        "Recurso de reposición obligatorio antes de acudir a la vía judicial",
+        "Recurso extraordinario de revisión, únicamente",
+        "Recurso de reposición con carácter potestativo y de recurso contencioso-administrativo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 29.1 señala que las resoluciones «serán susceptibles de recurso de reposición con carácter potestativo y de recurso ante la jurisdicción contencioso-administrativa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-024",
+      "ley": "ley-12-2009",
+      "articulo": "31.1",
+      "enunciado": "Los servicios de acogida específicamente destinados a quienes soliciten protección internacional se determinarán reglamentariamente por:",
+      "opciones": [
+        "Las Comunidades Autónomas",
+        "El Ministerio competente",
+        "La Oficina de Asilo y Refugio",
+        "El ACNUR"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 31.1 dispone que los servicios de acogida «se determinarán reglamentariamente por el Ministerio competente para atender las necesidades básicas de estas personas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-025",
+      "ley": "ley-12-2009",
+      "articulo": "33.1.a",
+      "enunciado": "El Ministerio competente puede reducir o retirar los servicios de acogida cuando la persona solicitante:",
+      "opciones": [
+        "Presente su solicitud pasado un mes desde su entrada",
+        "Solicite la asistencia de un intérprete",
+        "Abandone el lugar de residencia asignado sin informar a la autoridad competente",
+        "Interponga un recurso contra la resolución denegatoria"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 33.1.a) lo permite «cuando la persona solicitante abandone el lugar de residencia asignado sin informar a la autoridad competente o, en caso de haberlo solicitado, sin permiso».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-026",
+      "ley": "ley-12-2009",
+      "articulo": "35.3",
+      "enunciado": "Si la propuesta de resolución de la Oficina de Asilo y Refugio es desfavorable en el procedimiento de urgencia, se da un plazo al ACNUR para que informe de:",
+      "opciones": [
+        "Diez días",
+        "Cuarenta y ocho horas",
+        "Quince días",
+        "Un mes"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 35.3 establece que, en ese caso, «se dará un plazo de diez días al ACNUR para que, en su caso, informe».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-027",
+      "ley": "ley-12-2009",
+      "articulo": "46.1",
+      "enunciado": "Entre las personas en situación de vulnerabilidad cuya situación específica se tiene en cuenta en la Ley 12/2009 figuran:",
+      "opciones": [
+        "Las personas desempleadas",
+        "Las personas sin domicilio fijo",
+        "Los trabajadores temporeros",
+        "Las familias monoparentales con menores de edad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 46.1 menciona a «menores, menores no acompañados, personas con discapacidad, personas de edad avanzada, mujeres embarazadas, familias monoparentales con menores de edad» y otras personas vulnerables.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-028",
+      "ley": "ley-12-2009",
+      "articulo": "48.1",
+      "enunciado": "Los menores no acompañados solicitantes de protección internacional serán remitidos a los servicios competentes en materia de protección de menores y el hecho se pondrá en conocimiento:",
+      "opciones": [
+        "De la Oficina de Asilo y Refugio, únicamente",
+        "Del Ministerio Fiscal",
+        "Del Defensor del Pueblo",
+        "Del Juez de Instrucción de guardia"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 48.1 dispone que serán remitidos a esos servicios «y el hecho se pondrá en conocimiento del Ministerio Fiscal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-029",
+      "ley": "ley-12-2009",
+      "articulo": "48.2",
+      "enunciado": "Si la minoría de edad de quien solicita protección internacional no puede establecerse con seguridad, la negativa a someterse a las pruebas médicas de determinación de la edad:",
+      "opciones": [
+        "Obliga a archivar la solicitud",
+        "Determina la mayoría de edad a todos los efectos",
+        "No impide que se dicte resolución sobre la solicitud de protección internacional",
+        "Suspende el procedimiento hasta que se realicen las pruebas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 48.2 establece que «La negativa a someterse a tal reconocimiento médico no impedirá que se dicte resolución sobre la solicitud de protección internacional».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    },
+    {
+      "id": "pn-t12-030",
+      "ley": "ley-12-2009",
+      "articulo": "DA 2ª",
+      "enunciado": "La protección temporal en caso de afluencia masiva de personas desplazadas es la prevista, según la Ley 12/2009, en el Reglamento aprobado por:",
+      "opciones": [
+        "El Real Decreto 1325/2003, de 24 de octubre",
+        "El Real Decreto 203/1995, de 10 de febrero",
+        "El Real Decreto 865/2001, de 20 de julio",
+        "El Real Decreto 557/2011, de 20 de abril"
+      ],
+      "correcta": 0,
+      "explicacion": "La disposición adicional segunda indica que la protección temporal «será la prevista en el Reglamento sobre régimen de protección temporal en caso de afluencia masiva de personas desplazadas, aprobado por el Real Decreto 1325/2003, de 24 de octubre».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 12
+      }
+    }
+  ]
+}

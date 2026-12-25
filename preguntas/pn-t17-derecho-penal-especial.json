@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 17: Código Penal, Libro II (homicidio y sus formas, aborto, lesiones, libertad, torturas e integridad moral, libertad sexual). Lote borrador; citas por script contra el texto consolidado del BOE (versión 2026-12-21).",
+  "preguntas": [
+    {
+      "id": "pn-t17-001",
+      "ley": "lo-10-1995",
+      "articulo": "138.1",
+      "enunciado": "El que matare a otro será castigado, como reo de homicidio, con la pena de prisión de:",
+      "opciones": [
+        "Cinco a diez años",
+        "Diez a quince años",
+        "Quince a veinticinco años",
+        "Doce a veinte años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 138.1 dispone: «El que matare a otro será castigado, como reo de homicidio, con la pena de prisión de diez a quince años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-002",
+      "ley": "lo-10-1995",
+      "articulo": "139.1",
+      "enunciado": "Será castigado con la pena de prisión de quince a veinticinco años, como reo de asesinato, el que matare a otro:",
+      "opciones": [
+        "Con ocasión de una riña tumultuaria",
+        "Por imprudencia grave, utilizando un vehículo a motor",
+        "Mediando petición expresa, seria e inequívoca de la víctima",
+        "Para facilitar la comisión de otro delito o para evitar que se descubra"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 139.1 castiga como asesinato al que matare a otro concurriendo la circunstancia «4.ª Para facilitar la comisión de otro delito o para evitar que se descubra».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-003",
+      "ley": "lo-10-1995",
+      "articulo": "139.1",
+      "enunciado": "Entre las circunstancias que convierten el homicidio en asesinato se encuentra el ensañamiento, que consiste en:",
+      "opciones": [
+        "Aumentar deliberada e inhumanamente el dolor del ofendido",
+        "Ejecutar el hecho mediante disfraz o con abuso de superioridad",
+        "Prevalerse del carácter público que tenga el culpable",
+        "Matar tras provocación suficiente por parte de la víctima"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 139.1.3.ª recoge el asesinato cometido «Con ensañamiento, aumentando deliberada e inhumanamente el dolor del ofendido».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-004",
+      "ley": "lo-10-1995",
+      "articulo": "139.2",
+      "enunciado": "Cuando en un asesinato concurra más de una de las circunstancias del artículo 139.1, se impondrá la pena:",
+      "opciones": [
+        "Superior en un grado",
+        "En su mitad inferior",
+        "En su mitad superior",
+        "Superior en dos grados"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 139.2 señala: «Cuando en un asesinato concurran más de una de las circunstancias previstas en el apartado anterior, se impondrá la pena en su mitad superior».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-005",
+      "ley": "lo-10-1995",
+      "articulo": "140.1",
+      "enunciado": "El asesinato será castigado con prisión permanente revisable cuando la víctima sea:",
+      "opciones": [
+        "Menor de dieciocho años de edad, o persona especialmente vulnerable por razón de su profesión",
+        "Mayor de setenta años de edad, o persona especialmente vulnerable por razón de su situación económica",
+        "Menor de dieciséis años de edad, o persona especialmente vulnerable por razón de su edad, enfermedad o discapacidad",
+        "Funcionario público en el ejercicio de sus funciones, o miembro de las Fuerzas y Cuerpos de Seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 140.1.1.ª exige «Que la víctima sea menor de dieciséis años de edad, o se trate de una persona especialmente vulnerable por razón de su edad, enfermedad o discapacidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-006",
+      "ley": "lo-10-1995",
+      "articulo": "140.1",
+      "enunciado": "El asesinato será castigado con prisión permanente revisable cuando el hecho fuera subsiguiente a:",
+      "opciones": [
+        "Un delito contra la libertad sexual que el autor hubiera cometido sobre la víctima",
+        "Un delito de amenazas cometido por el autor sobre la víctima",
+        "Un delito de lesiones cometido por el autor sobre la víctima",
+        "Una detención ilegal cometida por el autor sobre la víctima"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 140.1.2.ª se refiere a «Que el hecho fuera subsiguiente a un delito contra la libertad sexual que el autor hubiera cometido sobre la víctima».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-007",
+      "ley": "lo-10-1995",
+      "articulo": "142.1",
+      "enunciado": "El que por imprudencia grave causare la muerte de otro será castigado, como reo de homicidio imprudente, con la pena de prisión de:",
+      "opciones": [
+        "Seis meses a dos años",
+        "Dos a cinco años",
+        "Tres meses a un año",
+        "Uno a cuatro años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 142.1 dispone: «El que por imprudencia grave causare la muerte de otro, será castigado, como reo de homicidio imprudente, con la pena de prisión de uno a cuatro años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-008",
+      "ley": "lo-10-1995",
+      "articulo": "142.2",
+      "enunciado": "El que por imprudencia menos grave causare la muerte de otro será castigado con:",
+      "opciones": [
+        "Pena de prisión de seis meses a un año",
+        "Pena de multa de tres meses a dieciocho meses",
+        "Pena de multa de uno a tres meses",
+        "Pena de prisión de uno a cuatro años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 142.2 señala: «El que por imprudencia menos grave causare la muerte de otro, será castigado con la pena de multa de tres meses a dieciocho meses».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-009",
+      "ley": "lo-10-1995",
+      "articulo": "143.1",
+      "enunciado": "El que induzca al suicidio de otro será castigado con la pena de prisión de:",
+      "opciones": [
+        "Cuatro a ocho años",
+        "Dos a cinco años",
+        "Seis a diez años",
+        "Uno a tres años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 143.1 establece: «El que induzca al suicidio de otro será castigado con la pena de prisión de cuatro a ocho años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-010",
+      "ley": "lo-10-1995",
+      "articulo": "143.2",
+      "enunciado": "El que coopere con actos necesarios al suicidio de una persona será castigado con la pena de prisión de:",
+      "opciones": [
+        "Cuatro a ocho años",
+        "Seis a diez años",
+        "Dos a cinco años",
+        "Uno a cuatro años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 143.2 dispone: «Se impondrá la pena de prisión de dos a cinco años al que coopere con actos necesarios al suicidio de una persona».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-011",
+      "ley": "lo-10-1995",
+      "articulo": "144",
+      "enunciado": "El que produzca el aborto de una mujer sin su consentimiento será castigado con la pena de prisión de:",
+      "opciones": [
+        "Uno a tres años e inhabilitación especial de uno a seis años",
+        "Cuatro a ocho años e inhabilitación especial de tres a diez años",
+        "Seis a doce años e inhabilitación absoluta",
+        "Tres a cinco meses o multa de seis a diez meses"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 144 dispone: «El que produzca el aborto de una mujer, sin su consentimiento, será castigado con la pena de prisión de cuatro a ocho años e inhabilitación especial».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-012",
+      "ley": "lo-10-1995",
+      "articulo": "145.2",
+      "enunciado": "La mujer que produjere su aborto o consintiere que otra persona se lo cause, fuera de los casos permitidos por la ley, será castigada con:",
+      "opciones": [
+        "Pena de prisión de uno a tres años",
+        "Pena de prisión de seis meses a un año",
+        "No será castigada en ningún caso",
+        "Pena de multa de seis a veinticuatro meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 145.2 dispone: «La mujer que produjere su aborto o consintiere que otra persona se lo cause, fuera de los casos permitidos por la ley, será castigada con la pena de multa de seis a veinticuatro meses».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-013",
+      "ley": "lo-10-1995",
+      "articulo": "146",
+      "enunciado": "El que por imprudencia grave ocasionare un aborto será castigado con la pena de:",
+      "opciones": [
+        "Prisión de uno a tres años e inhabilitación especial de uno a seis años",
+        "Multa de seis a veinticuatro meses, sin inhabilitación alguna para la profesión",
+        "Prisión de cuatro a ocho años e inhabilitación especial de tres a diez años",
+        "Prisión de tres a cinco meses o multa de seis a diez meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 146 señala: «El que por imprudencia grave ocasionare un aborto será castigado con la pena de prisión de tres a cinco meses o multa de seis a 10 meses».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-014",
+      "ley": "lo-10-1995",
+      "articulo": "147.1",
+      "enunciado": "Para que una lesión sea constitutiva de delito del artículo 147.1, debe requerir objetivamente para su sanidad, además de una primera asistencia facultativa:",
+      "opciones": [
+        "Simple vigilancia o seguimiento facultativo del curso de la lesión",
+        "Tratamiento médico o quirúrgico",
+        "Un periodo mínimo de hospitalización",
+        "Una baja laboral de al menos treinta días"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 147.1 exige que «la lesión requiera objetivamente para su sanidad, además de una primera asistencia facultativa, tratamiento médico o quirúrgico. La simple vigilancia o seguimiento facultativo del curso de la lesión no se considerará tratamiento médico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-015",
+      "ley": "lo-10-1995",
+      "articulo": "147.1",
+      "enunciado": "La pena del delito de lesiones del artículo 147.1 es:",
+      "opciones": [
+        "Prisión de dos a cinco años, atendiendo al resultado causado o riesgo producido",
+        "Multa de uno a tres meses, siempre que la lesión no requiera tratamiento médico",
+        "Prisión de tres meses a tres años o multa de seis a doce meses",
+        "Prisión de seis a doce años, por la pérdida o inutilidad de un órgano o miembro principal"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 147.1 castiga la lesión «con la pena de prisión de tres meses a tres años o multa de seis a doce meses».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-016",
+      "ley": "lo-10-1995",
+      "articulo": "148",
+      "enunciado": "Las lesiones del artículo 147.1 podrán ser castigadas con prisión de dos a cinco años si la víctima fuere:",
+      "opciones": [
+        "Menor de catorce años o persona con discapacidad necesitada de especial protección",
+        "Menor de dieciséis años o mayor de sesenta y cinco años de edad",
+        "Mayor de setenta años de edad o persona que conviva con el autor",
+        "Menor de dieciocho años de edad o estudiante en el centro del autor"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 148.3.º recoge el supuesto: «Si la víctima fuere menor de catorce años o persona con discapacidad necesitada de especial protección».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-017",
+      "ley": "lo-10-1995",
+      "articulo": "149.1",
+      "enunciado": "El que causara a otro la pérdida o inutilidad de un órgano o miembro principal será castigado con la pena de prisión de:",
+      "opciones": [
+        "Tres a seis años",
+        "Seis a doce años",
+        "Dos a cinco años",
+        "Doce a quince años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 149.1 señala: «El que causara a otro, por cualquier medio o procedimiento, la pérdida o la inutilidad de un órgano o miembro principal […] será castigado con la pena de prisión de seis a 12 años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-018",
+      "ley": "lo-10-1995",
+      "articulo": "163.1",
+      "enunciado": "El particular que encerrare o detuviere a otro, privándole de su libertad, será castigado con la pena de prisión de:",
+      "opciones": [
+        "Cinco a ocho años",
+        "Seis a diez años",
+        "Dos a cuatro años",
+        "Cuatro a seis años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 163.1 señala: «El particular que encerrare o detuviere a otro, privándole de su libertad, será castigado con la pena de prisión de cuatro a seis años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-019",
+      "ley": "lo-10-1995",
+      "articulo": "164",
+      "enunciado": "El secuestro de una persona exigiendo alguna condición para ponerla en libertad será castigado con la pena de prisión de:",
+      "opciones": [
+        "Seis a diez años",
+        "Cuatro a seis años",
+        "Diez a quince años",
+        "Cinco a ocho años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 164 señala: «El secuestro de una persona exigiendo alguna condición para ponerla en libertad, será castigado con la pena de prisión de seis a diez años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-020",
+      "ley": "lo-10-1995",
+      "articulo": "166.1",
+      "enunciado": "El reo de detención ilegal que no dé razón del paradero de la persona detenida será castigado con prisión de:",
+      "opciones": [
+        "Cuatro a seis años",
+        "Quince a veinte años",
+        "Diez a quince años",
+        "Cinco a ocho años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 166.1 dispone: «El reo de detención ilegal o secuestro que no dé razón del paradero de la persona detenida será castigado con una pena de prisión de diez a quince años, en el caso de la detención ilegal».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-021",
+      "ley": "lo-10-1995",
+      "articulo": "167.3",
+      "enunciado": "Cuando los delitos de detención ilegal o secuestro hubieran sido cometidos por autoridad o funcionario público, se les impondrá, además, la pena de:",
+      "opciones": [
+        "Inhabilitación especial para empleo o cargo público por tiempo de dos a cuatro años",
+        "Suspensión de empleo o cargo público por tiempo de seis meses a dos años",
+        "Inhabilitación absoluta por tiempo de ocho a doce años",
+        "Inhabilitación absoluta por tiempo de seis a doce años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 167.3 señala que se les impondrá, además, «la pena de inhabilitación absoluta por tiempo de ocho a doce años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-022",
+      "ley": "lo-10-1995",
+      "articulo": "172 ter.1",
+      "enunciado": "El delito de acoso (stalking) del artículo 172 ter exige llevar a cabo las conductas descritas de forma:",
+      "opciones": [
+        "Insistente y reiterada, alterando el normal desarrollo de la vida cotidiana de la víctima",
+        "Ocasional, siempre que exista denuncia previa de la persona agraviada o de su representante",
+        "Pública, mediante medios de comunicación social o de difusión masiva",
+        "Violenta, mediando intimidación grave o violencia física sobre la víctima"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 172 ter.1 castiga «el que acose a una persona llevando a cabo de forma insistente y reiterada, y sin estar legítimamente autorizado, alguna de las conductas siguientes y, de esta forma, altere el normal desarrollo de su vida cotidiana».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-023",
+      "ley": "lo-10-1995",
+      "articulo": "173.1",
+      "enunciado": "El que infligiera a otra persona un trato degradante, menoscabando gravemente su integridad moral, será castigado con prisión de:",
+      "opciones": [
+        "Dos a cuatro años",
+        "Tres meses a un año",
+        "Uno a tres años",
+        "Seis meses a dos años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 173.1 señala: «El que infligiera a otra persona un trato degradante, menoscabando gravemente su integridad moral, será castigado con la pena de prisión de seis meses a dos años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-024",
+      "ley": "lo-10-1995",
+      "articulo": "174.1",
+      "enunciado": "Comete tortura, según el Código Penal, la autoridad o funcionario público que, abusando de su cargo, y con el fin de obtener una confesión o información o de castigar a la persona, la sometiere a condiciones o procedimientos que:",
+      "opciones": [
+        "Impliquen siempre lesiones que requieran tratamiento médico o quirúrgico para su sanidad",
+        "Por su naturaleza, duración u otras circunstancias, le supongan sufrimientos físicos o mentales o atenten contra su integridad moral",
+        "Se practiquen únicamente durante la detención policial o el ingreso en prisión",
+        "Consistan exclusivamente en violencia física de especial gravedad sobre la persona"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 174.1 define a quien «la sometiere a condiciones o procedimientos que por su naturaleza, duración u otras circunstancias, le supongan sufrimientos físicos o mentales, la supresión o disminución de sus facultades de conocimiento, discernimiento o decisión o que, de cualquier otro modo, atenten contra su integridad moral».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-025",
+      "ley": "lo-10-1995",
+      "articulo": "174.1",
+      "enunciado": "Además de la pena de prisión, al culpable de tortura se le impondrá, en todo caso, la pena de:",
+      "opciones": [
+        "Inhabilitación absoluta de ocho a doce años",
+        "Inhabilitación especial para empleo o cargo público de dos a cuatro años",
+        "Suspensión de empleo o cargo público de seis meses a seis años",
+        "Inhabilitación absoluta de seis a veinte años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 174.1 concluye: «Además de las penas señaladas se impondrá, en todo caso, la pena de inhabilitación absoluta de ocho a 12 años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-026",
+      "ley": "lo-10-1995",
+      "articulo": "177 bis.1",
+      "enunciado": "El que, empleando violencia, intimidación o engaño, capte, transporte o acoja a una persona con fines de explotación será castigado como reo de trata de seres humanos con prisión de:",
+      "opciones": [
+        "Cuatro a seis años",
+        "Seis a diez años",
+        "Cinco a ocho años",
+        "Dos a cinco años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 177 bis.1 establece: «Será castigado con la pena de cinco a ocho años de prisión como reo de trata de seres humanos el que […] empleando violencia, intimidación o engaño […] la captare, transportare, trasladare, acogiere, o recibiere».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-027",
+      "ley": "lo-10-1995",
+      "articulo": "178.1",
+      "enunciado": "Según el artículo 178.1, solo se entenderá que hay consentimiento en materia de libertad sexual cuando:",
+      "opciones": [
+        "La víctima no haya manifestado oposición expresa ni resistencia física al acto",
+        "Se haya manifestado libremente mediante actos que expresen de manera clara la voluntad de la persona",
+        "La persona sea mayor de dieciséis años y no esté en situación de dependencia",
+        "Se haya prestado por escrito ante testigos o ante la autoridad competente"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 178.1 dispone: «Sólo se entenderá que hay consentimiento cuando se haya manifestado libremente mediante actos que, en atención a las circunstancias del caso, expresen de manera clara la voluntad de la persona».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-028",
+      "ley": "lo-10-1995",
+      "articulo": "178.1",
+      "enunciado": "El que realice cualquier acto que atente contra la libertad sexual de otra persona sin su consentimiento será castigado como responsable de agresión sexual con prisión de:",
+      "opciones": [
+        "Cuatro a doce años",
+        "Dos a seis años",
+        "Seis meses a dos años",
+        "Uno a cuatro años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 178.1 señala: «Será castigado con la pena de prisión de uno a cuatro años, como responsable de agresión sexual, el que realice cualquier acto que atente contra la libertad sexual de otra persona sin su consentimiento».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-029",
+      "ley": "lo-10-1995",
+      "articulo": "179.1",
+      "enunciado": "Cuando la agresión sexual consista en acceso carnal por vía vaginal, anal o bucal, el responsable será castigado como reo de violación con prisión de:",
+      "opciones": [
+        "Seis a doce años",
+        "Uno a cuatro años",
+        "Ocho a doce años",
+        "Cuatro a doce años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 179.1 establece que el responsable «será castigado como reo de violación con la pena de prisión de cuatro a doce años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    },
+    {
+      "id": "pn-t17-030",
+      "ley": "lo-10-1995",
+      "articulo": "181.1",
+      "enunciado": "El que realizare actos de carácter sexual con un menor de dieciséis años será castigado con la pena de prisión de:",
+      "opciones": [
+        "Uno a cuatro años",
+        "Dos a seis años",
+        "Cinco a diez años",
+        "Seis meses a dos años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 181.1 dispone: «El que realizare actos de carácter sexual con un menor de dieciséis años, será castigado con la pena de prisión de dos a seis años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 17
+      }
+    }
+  ]
+}

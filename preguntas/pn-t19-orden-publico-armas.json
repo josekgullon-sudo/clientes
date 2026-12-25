@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 19: delitos contra el orden público (atentados, resistencia y desobediencia, desórdenes públicos, armas, municiones y explosivos). Código Penal, versión BOE 2026-12-21.",
+  "preguntas": [
+    {
+      "id": "pn-t19-001",
+      "ley": "lo-10-1995",
+      "articulo": "550.1",
+      "enunciado": "Son reos de atentado quienes agredan, o con intimidación grave o violencia opongan resistencia grave, a la autoridad, sus agentes o funcionarios públicos:",
+      "opciones": [
+        "Únicamente cuando estén uniformados y de servicio",
+        "Cuando se hallen en el ejercicio de sus funciones o con ocasión de ellas",
+        "Solo si el funcionario resulta lesionado",
+        "Solo cuando la agresión se produzca en la vía pública"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 550.1 define el atentado contra quienes se hallen «en el ejercicio de las funciones de sus cargos o con ocasión de ellas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-002",
+      "ley": "lo-10-1995",
+      "articulo": "550.1",
+      "enunciado": "Según el artículo 550.1, se consideran en todo caso actos de atentado los cometidos contra los funcionarios:",
+      "opciones": [
+        "Municipales de cualquier servicio, aunque no estén de servicio",
+        "De prisiones, solo dentro del centro penitenciario",
+        "Judiciales, exclusivamente durante las vistas",
+        "Docentes o sanitarios en el ejercicio de las funciones propias de su cargo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 550.1 añade: «En todo caso, se considerarán actos de atentado los cometidos contra los funcionarios docentes o sanitarios que se hallen en el ejercicio de las funciones propias de su cargo, o con ocasión de ellas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-003",
+      "ley": "lo-10-1995",
+      "articulo": "550.2",
+      "enunciado": "El atentado contra la autoridad se castiga con prisión de uno a cuatro años y multa de:",
+      "opciones": [
+        "Tres a seis meses",
+        "Seis a doce meses",
+        "Uno a tres meses",
+        "Doce a veinticuatro meses"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 550.2 castiga los atentados «con las penas de prisión de uno a cuatro años y multa de tres a seis meses si el atentado fuera contra autoridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-004",
+      "ley": "lo-10-1995",
+      "articulo": "550.2",
+      "enunciado": "El atentado contra agentes de la autoridad o funcionarios públicos (no autoridad) se castiga con:",
+      "opciones": [
+        "Prisión de uno a cuatro años y multa",
+        "Prisión de tres meses a un año",
+        "Prisión de seis meses a tres años",
+        "Multa de seis a dieciocho meses"
+      ],
+      "correcta": 2,
+      "explicacion": "Conforme al artículo 550.2, los atentados se castigan con «prisión de seis meses a tres años en los demás casos», es decir, cuando no son contra autoridad.",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-005",
+      "ley": "lo-10-1995",
+      "articulo": "550.3",
+      "enunciado": "El atentado contra un juez, magistrado o miembro del Ministerio Fiscal se castiga con prisión de:",
+      "opciones": [
+        "Uno a cuatro años y multa de tres a seis meses",
+        "Seis meses a tres años",
+        "Uno a seis años y multa de seis a doce meses",
+        "Dos a cinco años sin multa"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 550.3 establece, si la autoridad fuera «juez, magistrado o miembro del Ministerio Fiscal», «la pena de prisión de uno a seis años y multa de seis a doce meses».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-006",
+      "ley": "lo-10-1995",
+      "articulo": "551.1",
+      "enunciado": "Se imponen las penas superiores en grado a las del atentado cuando este se comete:",
+      "opciones": [
+        "Haciendo uso de armas u otros objetos peligrosos",
+        "Contra un agente fuera de servicio",
+        "En grupo de dos o más personas",
+        "De noche y en lugar despoblado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 551 impone las penas superiores en grado siempre que el atentado se cometa «Haciendo uso de armas u otros objetos peligrosos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-007",
+      "ley": "lo-10-1995",
+      "articulo": "551.3",
+      "enunciado": "Es circunstancia que eleva la pena del atentado a la superior en grado acometer a la autoridad o a sus agentes:",
+      "opciones": [
+        "Con el rostro cubierto",
+        "Tras haber sido requerido para identificarse",
+        "Con insultos graves previos",
+        "Haciendo uso de un vehículo de motor"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 551 incluye «3.º Acometiendo a la autoridad, a su agente o al funcionario público haciendo uso de un vehículo de motor».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-008",
+      "ley": "lo-10-1995",
+      "articulo": "551.4",
+      "enunciado": "También se aplica la pena superior en grado si los hechos de atentado se llevan a cabo con ocasión de:",
+      "opciones": [
+        "Una manifestación comunicada previamente a la autoridad",
+        "Un motín, plante o incidente colectivo en un centro penitenciario",
+        "Un espectáculo deportivo con presencia de público numeroso",
+        "Una huelga de funcionarios con servicios mínimos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 551 recoge: «4.º Cuando los hechos se lleven a cabo con ocasión de un motín, plante o incidente colectivo en el interior de un centro penitenciario».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-009",
+      "ley": "lo-10-1995",
+      "articulo": "553",
+      "enunciado": "La provocación, la conspiración y la proposición para los delitos de atentado se castigan con la pena:",
+      "opciones": [
+        "Inferior en uno o dos grados a la del delito correspondiente",
+        "Superior en un grado a la del delito correspondiente",
+        "Igual a la del delito correspondiente una vez consumado",
+        "De multa de seis a doce meses, sin pena de prisión"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 553 dispone que serán castigadas «con la pena inferior en uno o dos grados a la del delito correspondiente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-010",
+      "ley": "lo-10-1995",
+      "articulo": "554.2",
+      "enunciado": "Las penas del atentado se imponen también a quienes acometan, empleen violencia o intimiden a las personas que:",
+      "opciones": [
+        "Presencien la detención de un sospechoso",
+        "Graben la actuación policial",
+        "Acudan en auxilio de la autoridad, sus agentes o funcionarios",
+        "Presenten una denuncia en comisaría"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 554.2 establece: «Las mismas penas se impondrán a quienes acometan, empleen violencia o intimiden a las personas que acudan en auxilio de la autoridad, sus agentes o funcionarios».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-011",
+      "ley": "lo-10-1995",
+      "articulo": "554.3.a",
+      "enunciado": "Las penas del atentado alcanzan a quienes acometan o intimiden gravemente a bomberos o personal sanitario que intervengan en un siniestro:",
+      "opciones": [
+        "Aunque no estén interviniendo en emergencia alguna",
+        "Con la finalidad de impedirles el ejercicio de sus funciones",
+        "Solo si resultan lesionados",
+        "Solo si lo hacen en grupo"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 554.3.a) alcanza a quienes acometan, empleen violencia o intimiden gravemente «A los bomberos o miembros del personal sanitario o equipos de socorro que estuvieran interviniendo con ocasión de un siniestro, calamidad pública o situación de emergencia, con la finalidad de impedirles el ejercicio de sus funciones».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-012",
+      "ley": "lo-10-1995",
+      "articulo": "554.3.b",
+      "enunciado": "Se aplican las penas del atentado a quienes acometan o intimiden gravemente al personal de seguridad privada, debidamente identificado, que actúe:",
+      "opciones": [
+        "En cualquier servicio de vigilancia de un establecimiento",
+        "Como escolta de personas particulares",
+        "En la custodia de fondos de entidades bancarias",
+        "En cooperación y bajo el mando de las Fuerzas y Cuerpos de Seguridad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 554.3.b) se refiere al personal de seguridad privada «que desarrolle actividades de seguridad privada en cooperación y bajo el mando de las Fuerzas y Cuerpos de Seguridad».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-013",
+      "ley": "lo-10-1995",
+      "articulo": "556.1",
+      "enunciado": "Quienes, sin estar comprendidos en el artículo 550, resistan o desobedezcan gravemente a la autoridad o sus agentes en el ejercicio de sus funciones, son castigados con:",
+      "opciones": [
+        "Prisión de seis meses a tres años",
+        "Multa de uno a tres meses",
+        "Prisión de uno a dos años y multa de tres a seis meses",
+        "Prisión de tres meses a un año o multa de seis a dieciocho meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 556.1 castiga con «la pena de prisión de tres meses a un año o multa de seis a dieciocho meses» a quienes «resistieren o desobedecieren gravemente a la autoridad o sus agentes en el ejercicio de sus funciones».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-014",
+      "ley": "lo-10-1995",
+      "articulo": "556.2",
+      "enunciado": "Quienes faltan al respeto y consideración debida a la autoridad, en el ejercicio de sus funciones, son castigados con:",
+      "opciones": [
+        "Multa de seis a dieciocho meses",
+        "Multa de uno a tres meses",
+        "Prisión de tres meses a un año",
+        "Trabajos en beneficio de la comunidad de uno a tres meses"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 556.2 dispone: «Los que faltaren al respeto y consideración debida a la autoridad, en el ejercicio de sus funciones, serán castigados con la pena de multa de uno a tres meses».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-015",
+      "ley": "lo-10-1995",
+      "articulo": "557.1",
+      "enunciado": "Se castiga con prisión de seis meses a tres años a quienes, actuando en grupo y con el fin de atentar contra la paz pública, ejecuten actos de violencia o intimidación:",
+      "opciones": [
+        "Solo sobre las personas",
+        "Solo sobre agentes de la autoridad",
+        "Sobre las personas o las cosas",
+        "Solo sobre bienes de titularidad pública"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 557.1 castiga a quienes, «actuando en grupo y con el fin de atentar contra la paz pública, ejecuten actos de violencia o intimidación: a) Sobre las personas o las cosas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-016",
+      "ley": "lo-10-1995",
+      "articulo": "557.2",
+      "enunciado": "Los desórdenes públicos del artículo 557.1 cometidos por una multitud idónea para afectar gravemente el orden público se castigan con prisión de:",
+      "opciones": [
+        "Tres a cinco años e inhabilitación especial para empleo o cargo público",
+        "Seis meses a tres años",
+        "Uno a cuatro años y multa de tres a seis meses",
+        "Cinco a ocho años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 557.2 impone «la pena de prisión de tres a cinco años e inhabilitación especial para empleo o cargo público por el mismo tiempo» cuando se cometan «por una multitud cuyo número, organización y propósito sean idóneos para afectar gravemente el orden público».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-017",
+      "ley": "lo-10-1995",
+      "articulo": "557.3",
+      "enunciado": "Las penas de los desórdenes públicos se imponen en su mitad superior a los intervinientes que:",
+      "opciones": [
+        "Hubieran participado con el rostro cubierto",
+        "Fueran reincidentes en delitos contra el orden público",
+        "Portaran instrumentos peligrosos o llevaran a cabo actos de pillaje",
+        "Hubieran incitado previamente al grupo"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 557.3 establece que se impondrán en su mitad superior «a los intervinientes que portaran instrumentos peligrosos o a los que llevaran a cabo actos de pillaje».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-018",
+      "ley": "lo-10-1995",
+      "articulo": "557.3",
+      "enunciado": "Las penas de los desórdenes públicos se aplican en un grado superior cuando los intervinientes porten:",
+      "opciones": [
+        "Armas de fuego",
+        "Armas blancas",
+        "Cualquier instrumento contundente",
+        "Artefactos pirotécnicos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 557.3 dispone: «Estas penas se aplicarán en un grado superior cuando se portaran armas de fuego».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-019",
+      "ley": "lo-10-1995",
+      "articulo": "557.5",
+      "enunciado": "Quien en lugar concurrido provoca una avalancha o estampida que ponga en peligro la vida o salud de las personas es castigado con prisión de:",
+      "opciones": [
+        "Tres meses a un año",
+        "Seis meses a dos años",
+        "Uno a tres años",
+        "Dos a cinco años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 557.5 castiga con «pena de prisión de seis meses a dos años quien en lugar concurrido provocara avalancha, estampida u otra reacción análoga en el público que pongan en situación de peligro la vida o la salud de las personas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-020",
+      "ley": "lo-10-1995",
+      "articulo": "557 bis",
+      "enunciado": "Quienes, actuando en grupo, invadan u ocupen contra la voluntad de su titular un despacho, oficina o local y causen una perturbación relevante de la paz pública, son castigados con prisión de:",
+      "opciones": [
+        "Prisión de seis meses a tres años",
+        "Prisión de uno a dos años",
+        "Multa de uno a tres meses, sin prisión",
+        "Prisión de tres a seis meses o multa de seis a doce meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 557 bis castiga estos hechos con «una pena de prisión de tres a seis meses o multa de seis a doce meses, salvo que los hechos ya estuvieran castigados con una pena más grave».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-021",
+      "ley": "lo-10-1995",
+      "articulo": "558",
+      "enunciado": "Perturbar gravemente el orden en la audiencia de un tribunal, en un centro docente o con motivo de espectáculos deportivos o culturales se castiga con:",
+      "opciones": [
+        "Prisión de tres a seis meses o multa de seis a doce meses",
+        "Prisión de seis meses a un año y multa de tres meses",
+        "Multa de uno a tres meses o trabajos comunitarios",
+        "Prisión de uno a tres años, sin posibilidad de multa"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 558 castiga con «la pena de prisión de tres a seis meses o multa de seis a 12 meses, los que perturben gravemente el orden en la audiencia de un tribunal o juzgado» y otros lugares como el centro docente.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-022",
+      "ley": "lo-10-1995",
+      "articulo": "561",
+      "enunciado": "Quien afirma falsamente o simula una situación de peligro para la comunidad y provoca la movilización de los servicios de policía, asistencia o salvamento es castigado con:",
+      "opciones": [
+        "Prisión de seis meses a dos años o multa de tres meses",
+        "Multa de uno a tres meses o trabajos comunitarios",
+        "Prisión de uno a tres años y multa de seis meses",
+        "Prisión de tres meses y un día a un año o multa de tres a dieciocho meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 561 castiga al que «afirme falsamente o simule una situación de peligro para la comunidad» con «prisión de tres meses y un día a un año o multa de tres a dieciocho meses».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-023",
+      "ley": "lo-10-1995",
+      "articulo": "562",
+      "enunciado": "Si el autor de un delito contra el orden público está constituido en autoridad, la inhabilitación prevista se sustituye por inhabilitación absoluta de:",
+      "opciones": [
+        "Seis a ocho años",
+        "Tres a cinco años",
+        "Diez a quince años",
+        "Quince a veinte años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 562 sustituye la inhabilitación «por la inhabilitación absoluta por tiempo de diez a quince años» en caso de hallarse constituido en autoridad el autor.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-024",
+      "ley": "lo-10-1995",
+      "articulo": "563",
+      "enunciado": "La tenencia de armas prohibidas se castiga con la pena de:",
+      "opciones": [
+        "Prisión de seis meses a un año",
+        "Prisión de uno a tres años",
+        "Prisión de dos a cuatro años",
+        "Multa de doce a veinticuatro meses"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 563 establece: «La tenencia de armas prohibidas […] será castigada con la pena de prisión de uno a tres años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-025",
+      "ley": "lo-10-1995",
+      "articulo": "564.1",
+      "enunciado": "La tenencia de armas de fuego cortas reglamentadas, sin licencias o permisos necesarios, se castiga con prisión de:",
+      "opciones": [
+        "Seis meses a un año",
+        "Uno a dos años",
+        "Dos a tres años",
+        "Tres a cinco años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 564.1.1.º castiga la tenencia de armas de fuego reglamentadas sin licencia «Con la pena de prisión de uno a dos años, si se trata de armas cortas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-026",
+      "ley": "lo-10-1995",
+      "articulo": "564.1",
+      "enunciado": "La tenencia sin licencia de armas de fuego largas reglamentadas se castiga con prisión de:",
+      "opciones": [
+        "Uno a dos años",
+        "Tres a seis meses",
+        "Seis meses a un año",
+        "Dos a tres años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 564.1.2.º impone «la pena de prisión de seis meses a un año, si se trata de armas largas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-027",
+      "ley": "lo-10-1995",
+      "articulo": "564.2",
+      "enunciado": "La pena por tenencia ilícita de armas de fuego reglamentadas se agrava si estas:",
+      "opciones": [
+        "Son armas de colección y están debidamente registradas",
+        "Se encuentran guardadas en el domicilio del poseedor",
+        "Pertenecen a un familiar que tiene licencia de armas",
+        "Carecen de marcas de fábrica o de número, o las tienen alteradas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 564.2 aplica penas mayores cuando «Las armas carezcan de marcas de fábrica o de número, o los tengan alterados o borrados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-028",
+      "ley": "lo-10-1995",
+      "articulo": "567.3",
+      "enunciado": "Se considera depósito de armas de fuego reglamentadas la fabricación, comercialización o reunión de:",
+      "opciones": [
+        "Cinco o más de dichas armas",
+        "Dos o más de dichas armas",
+        "Tres o más de dichas armas",
+        "Diez o más de dichas armas"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 567.3 dispone: «Se considera depósito de armas de fuego reglamentadas la fabricación, comercialización o reunión de cinco o más de dichas armas, aun cuando se hallen en piezas desmontadas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-029",
+      "ley": "lo-10-1995",
+      "articulo": "568.1",
+      "enunciado": "La tenencia o depósito no autorizado de sustancias o aparatos explosivos, inflamables o incendiarios se castiga a los promotores y organizadores con prisión de:",
+      "opciones": [
+        "Cuatro a ocho años",
+        "Tres a cinco años",
+        "Dos a cuatro años",
+        "Cinco a diez años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 568.1 castiga estos hechos «con la pena de prisión de cuatro a ocho años, si se trata de sus promotores y organizadores».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    },
+    {
+      "id": "pn-t19-030",
+      "ley": "lo-10-1995",
+      "articulo": "570.1",
+      "enunciado": "En los delitos de tenencia, tráfico y depósito de armas se puede imponer la privación del derecho a la tenencia y porte de armas por tiempo superior a la pena de prisión impuesta en:",
+      "opciones": [
+        "Un año",
+        "Tres años",
+        "Cinco años",
+        "Dos años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 570.1 permite «la pena de privación del derecho a la tenencia y porte de armas por tiempo superior en tres años a la pena de prisión impuesta».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 19
+      }
+    }
+  ]
+}

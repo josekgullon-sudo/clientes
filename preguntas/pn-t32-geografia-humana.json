@@ -1,0 +1,530 @@
+{
+  "descripcion": "Tema 32 de Policía Nacional (geografía humana, demografía y medio ambiente). Fuentes consultadas: Wikipedia (Human geography, Population density, Crecimiento vegetativo, Demographic transition, Mass society, Criminology) y ficha de la OMS sobre calidad del aire.",
+  "preguntas": [
+    {
+      "id": "pn-t32-001",
+      "ley": null,
+      "articulo": "Concepto de geografía humana",
+      "fuente": "https://en.wikipedia.org/wiki/Human_geography",
+      "enunciado": "La geografía humana estudia principalmente:",
+      "opciones": [
+        "La formación del relieve, el clima y la hidrografía de la superficie terrestre",
+        "Únicamente la distribución de los recursos minerales y energéticos",
+        "Las relaciones espaciales entre las comunidades humanas, sus economías, culturas y el medio",
+        "Solo los fenómenos meteorológicos y su incidencia en la población"
+      ],
+      "correcta": 2,
+      "explicacion": "La geografía humana analiza cómo las personas interactúan con su hábitat: las relaciones espaciales entre comunidades, culturas, economías y entorno. El relieve y el clima corresponden a la geografía física.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-002",
+      "ley": null,
+      "articulo": "Concepto de geografía humana: ramas",
+      "fuente": "https://en.wikipedia.org/wiki/Human_geography",
+      "enunciado": "La rama de la geografía humana que estudia la distribución, composición, migración y crecimiento de las poblaciones es la geografía:",
+      "opciones": [
+        "De la población",
+        "De la política internacional",
+        "De los cambios históricos",
+        "De la actividad económica"
+      ],
+      "correcta": 0,
+      "explicacion": "La geografía de la población estudia la distribución, composición, migración y crecimiento de las poblaciones; las otras ramas atienden a procesos políticos, históricos o económicos.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-003",
+      "ley": null,
+      "articulo": "La ciudad",
+      "fuente": "https://en.wikipedia.org/wiki/Human_geography",
+      "enunciado": "La rama de la geografía humana que estudia las ciudades y su organización interna es la geografía:",
+      "opciones": [
+        "Rural",
+        "Cultural",
+        "De la salud",
+        "Urbana"
+      ],
+      "correcta": 3,
+      "explicacion": "La geografía urbana estudia ciudades y pueblos: su emplazamiento, su situación y su organización interna.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-004",
+      "ley": null,
+      "articulo": "La ciudad: corrientes de estudio",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "¿Qué autores de la Escuela de Chicago describieron la ciudad en crecimiento como una serie de zonas concéntricas?",
+      "opciones": [
+        "Merton y Durkheim",
+        "Park y Burgess",
+        "Lombroso y Ferri",
+        "Beccaria y Bentham"
+      ],
+      "correcta": 1,
+      "explicacion": "Robert Park y Ernest Burgess identificaron cinco zonas concéntricas en las ciudades en crecimiento, con la «zona de transición» como la más inestable.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-005",
+      "ley": null,
+      "articulo": "La ciudad: corrientes de estudio",
+      "fuente": "https://en.wikipedia.org/wiki/Criminology",
+      "enunciado": "En el modelo de zonas concéntricas de la Escuela de Chicago, la zona más inestable y con más delincuencia juvenil era:",
+      "opciones": [
+        "El centro de negocios exclusivamente",
+        "La zona residencial de las afueras",
+        "La zona de transición",
+        "La zona de los trabajadores acomodados"
+      ],
+      "correcta": 2,
+      "explicacion": "Park y Burgess señalaron la «zona de transición» como la más volátil; McKay y Shaw comprobaron que allí se concentraba la delincuencia juvenil.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-006",
+      "ley": null,
+      "articulo": "Demografía: densidad",
+      "fuente": "https://en.wikipedia.org/wiki/Population_density",
+      "enunciado": "La densidad de población se calcula dividiendo:",
+      "opciones": [
+        "La población entre la superficie del territorio",
+        "La superficie entre el número de habitantes",
+        "El número de nacimientos entre la población",
+        "La población entre el número de municipios"
+      ],
+      "correcta": 0,
+      "explicacion": "La densidad de población mide el tamaño de la población por unidad de superficie: población dividida por superficie, normalmente en habitantes por km².",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-007",
+      "ley": null,
+      "articulo": "Demografía: densidad",
+      "fuente": "https://en.wikipedia.org/wiki/Population_density",
+      "enunciado": "Una provincia de 500.000 habitantes y 250 km² de superficie tiene una densidad de población de:",
+      "opciones": [
+        "200 hab/km²",
+        "1.250 hab/km²",
+        "20.000 hab/km²",
+        "2.000 hab/km²"
+      ],
+      "correcta": 3,
+      "explicacion": "Densidad = población / superficie = 500.000 / 250 = 2.000 habitantes por km².",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-008",
+      "ley": null,
+      "articulo": "Demografía: densidad",
+      "fuente": "https://en.wikipedia.org/wiki/Population_density",
+      "enunciado": "¿Qué mide la densidad fisiológica?",
+      "opciones": [
+        "La población rural por superficie total",
+        "La población por unidad de tierra cultivable",
+        "El número de viviendas por kilómetro cuadrado",
+        "La población por kilómetro de costa"
+      ],
+      "correcta": 1,
+      "explicacion": "La densidad fisiológica relaciona la población con la superficie de tierra cultivable; la densidad agrícola usa solo la población rural.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-009",
+      "ley": null,
+      "articulo": "Demografía: crecimiento vegetativo",
+      "fuente": "https://es.wikipedia.org/wiki/Crecimiento_vegetativo",
+      "enunciado": "El crecimiento vegetativo de una población es:",
+      "opciones": [
+        "La suma de nacimientos e inmigrantes",
+        "La diferencia entre inmigrantes y emigrantes",
+        "La diferencia entre nacimientos y defunciones",
+        "La diferencia entre población final y densidad inicial"
+      ],
+      "correcta": 2,
+      "explicacion": "El crecimiento natural o vegetativo es la diferencia entre nacimientos y defunciones en un periodo, normalmente un año; no incluye las migraciones.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-010",
+      "ley": null,
+      "articulo": "Demografía: crecimiento vegetativo",
+      "fuente": "https://es.wikipedia.org/wiki/Crecimiento_vegetativo",
+      "enunciado": "Si en un año las defunciones superan a los nacimientos, el crecimiento vegetativo es:",
+      "opciones": [
+        "Negativo",
+        "Positivo",
+        "Nulo siempre",
+        "Igual al saldo migratorio"
+      ],
+      "correcta": 0,
+      "explicacion": "Si nacen menos personas de las que mueren, la diferencia entre nacimientos y defunciones es negativa, es decir, el crecimiento vegetativo es negativo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-011",
+      "ley": null,
+      "articulo": "Demografía: crecimiento vegetativo",
+      "fuente": "https://es.wikipedia.org/wiki/Crecimiento_vegetativo",
+      "enunciado": "El crecimiento vegetativo se diferencia del saldo migratorio en que:",
+      "opciones": [
+        "Solo cuenta la población extranjera",
+        "Incluye las altas y bajas por traslado de domicilio",
+        "Se mide únicamente en población activa",
+        "No tiene en cuenta la inmigración ni la emigración"
+      ],
+      "correcta": 3,
+      "explicacion": "El crecimiento natural se distingue del saldo migratorio: depende solo de nacimientos y defunciones, sin contar los movimientos migratorios.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-012",
+      "ley": null,
+      "articulo": "Demografía: tasa de natalidad",
+      "fuente": "https://es.wikipedia.org/wiki/Crecimiento_vegetativo",
+      "enunciado": "Un municipio de 400.000 habitantes registra 6.000 nacimientos en un año. Su tasa bruta de natalidad es de:",
+      "opciones": [
+        "6 por mil",
+        "15 por mil",
+        "24 por mil",
+        "1,5 por mil"
+      ],
+      "correcta": 1,
+      "explicacion": "Tasa bruta de natalidad = nacimientos / población x 1.000 = 6.000 / 400.000 x 1.000 = 15 por mil.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-013",
+      "ley": null,
+      "articulo": "Demografía: tasa de mortalidad",
+      "fuente": "https://es.wikipedia.org/wiki/Crecimiento_vegetativo",
+      "enunciado": "Un municipio de 250.000 habitantes registra 4.000 defunciones en un año. Su tasa bruta de mortalidad es de:",
+      "opciones": [
+        "4 por mil",
+        "25 por mil",
+        "16 por mil",
+        "62,5 por mil"
+      ],
+      "correcta": 2,
+      "explicacion": "Tasa bruta de mortalidad = defunciones / población x 1.000 = 4.000 / 250.000 x 1.000 = 16 por mil.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-014",
+      "ley": null,
+      "articulo": "Demografía: crecimiento vegetativo",
+      "fuente": "https://es.wikipedia.org/wiki/Crecimiento_vegetativo",
+      "enunciado": "Una ciudad de 300.000 habitantes tiene 12.000 nacimientos y 9.000 defunciones en un año. Su tasa de crecimiento vegetativo es de:",
+      "opciones": [
+        "10 por mil",
+        "3 por mil",
+        "40 por mil",
+        "30 por mil"
+      ],
+      "correcta": 0,
+      "explicacion": "Crecimiento vegetativo = 12.000 - 9.000 = 3.000 personas; tasa = 3.000 / 300.000 x 1.000 = 10 por mil.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-015",
+      "ley": null,
+      "articulo": "Demografía: crecimiento vegetativo",
+      "fuente": "https://es.wikipedia.org/wiki/Crecimiento_vegetativo",
+      "enunciado": "Si la tasa de natalidad es del 12 por mil y la de mortalidad del 9 por mil, la tasa de crecimiento natural es del:",
+      "opciones": [
+        "21 por mil",
+        "0,75 por mil",
+        "1,33 por mil",
+        "3 por mil"
+      ],
+      "correcta": 3,
+      "explicacion": "El crecimiento natural es la tasa de natalidad menos la de mortalidad: 12 - 9 = 3 por mil.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-016",
+      "ley": null,
+      "articulo": "Demografía: transición demográfica",
+      "fuente": "https://en.wikipedia.org/wiki/Demographic_transition",
+      "enunciado": "En la primera etapa de la transición demográfica, las tasas de natalidad y mortalidad son:",
+      "opciones": [
+        "Alta la natalidad y baja la mortalidad",
+        "Ambas altas, con crecimiento muy lento",
+        "Ambas bajas, con población estable",
+        "Baja la natalidad y alta la mortalidad"
+      ],
+      "correcta": 1,
+      "explicacion": "En la etapa preindustrial natalidad y mortalidad son altas y casi se compensan, por lo que la población crece muy despacio.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-017",
+      "ley": null,
+      "articulo": "Demografía: transición demográfica",
+      "fuente": "https://en.wikipedia.org/wiki/Demographic_transition",
+      "enunciado": "En la segunda etapa de la transición demográfica la población crece deprisa porque:",
+      "opciones": [
+        "Aumenta la mortalidad y la natalidad se mantiene",
+        "Baja la natalidad y sube la mortalidad",
+        "Baja la mortalidad mientras la natalidad sigue alta",
+        "Ambas tasas descienden a la vez al mínimo"
+      ],
+      "correcta": 2,
+      "explicacion": "En la etapa 2 la mortalidad cae por mejor alimentación y sanidad, mientras la natalidad sigue alta: la brecha entre ambas se ensancha y la población crece rápido.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-018",
+      "ley": null,
+      "articulo": "La sociedad de masas",
+      "fuente": "https://en.wikipedia.org/wiki/Mass_society",
+      "enunciado": "La sociedad de masas se caracteriza por:",
+      "opciones": [
+        "Burocracias e instituciones impersonales que desplazan a la sociedad tradicional",
+        "Comunidades pequeñas con control local",
+        "Ausencia de grandes burocracias",
+        "Decisión local de todos los asuntos"
+      ],
+      "correcta": 0,
+      "explicacion": "La sociedad de masas es aquella en que burocracias e instituciones impersonales sustituyen a la sociedad tradicional, con riesgo de alienación social.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-019",
+      "ley": null,
+      "articulo": "La sociedad de masas",
+      "fuente": "https://en.wikipedia.org/wiki/Mass_society",
+      "enunciado": "¿Qué obra de José Ortega y Gasset trata el fenómeno de las masas?",
+      "opciones": [
+        "El tema de nuestro tiempo",
+        "España invertebrada",
+        "Meditaciones del Quijote",
+        "La rebelión de las masas"
+      ],
+      "correcta": 3,
+      "explicacion": "Ortega y Gasset lamentó el declive de la alta cultura en La rebelión de las masas, obra clave sobre la sociedad de masas.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-020",
+      "ley": null,
+      "articulo": "La sociedad de masas",
+      "fuente": "https://en.wikipedia.org/wiki/Mass_society",
+      "enunciado": "C. Wright Mills distinguió entre «público» y «masa». En la masa:",
+      "opciones": [
+        "Todos los miembros opinan y reciben opiniones por igual",
+        "La mayoría solo recibe comunicaciones y le resulta difícil responder",
+        "Se debate cara a cara en grupos reducidos",
+        "No existen medios de comunicación"
+      ],
+      "correcta": 1,
+      "explicacion": "Para Mills, en el «público» las personas dan y reciben opiniones y pueden responder; en la «masa» la mayoría solo recibe comunicaciones difíciles de contestar.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-021",
+      "ley": null,
+      "articulo": "Contaminación y medio ambiente",
+      "fuente": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+      "enunciado": "Según la OMS, la principal causa de muertes por contaminación del aire exterior son las partículas:",
+      "opciones": [
+        "Gruesas de polvo mineral únicamente",
+        "Radiactivas de origen natural",
+        "Finas en suspensión (PM)",
+        "Procedentes solo de incendios forestales"
+      ],
+      "correcta": 2,
+      "explicacion": "La OMS indica que las partículas finas (PM) son el principal motor de las muertes por contaminación del aire exterior, con enfermedades cardiovasculares y respiratorias.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-022",
+      "ley": null,
+      "articulo": "Contaminación y medio ambiente",
+      "fuente": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+      "enunciado": "El monóxido de carbono (CO) se origina:",
+      "opciones": [
+        "Por combustión incompleta de combustibles",
+        "Por la reacción del ozono con el agua",
+        "Solo en la fundición de minerales con azufre",
+        "Por la evaporación del agua marina"
+      ],
+      "correcta": 0,
+      "explicacion": "Según la OMS, el CO es un gas incoloro, inodoro y tóxico procedente de la combustión incompleta de leña, gasolina, carbón o gas natural.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-023",
+      "ley": null,
+      "articulo": "Contaminación y medio ambiente",
+      "fuente": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+      "enunciado": "El ozono troposférico (a nivel del suelo) es un componente principal del:",
+      "opciones": [
+        "Lluvia ácida",
+        "Marea negra",
+        "Eutrofización de los ríos",
+        "Smog fotoquímico"
+      ],
+      "correcta": 3,
+      "explicacion": "Según la OMS, el ozono a nivel del suelo, distinto de la capa protectora, se forma por reacción de gases con la luz solar y es un componente principal del smog fotoquímico.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-024",
+      "ley": null,
+      "articulo": "Contaminación y medio ambiente",
+      "fuente": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+      "enunciado": "El dióxido de nitrógeno (NO2) procede sobre todo de:",
+      "opciones": [
+        "La descomposición de residuos orgánicos en vertederos",
+        "La combustión de carburantes en el transporte y la industria",
+        "La erosión del suelo y el polvo mineral",
+        "Los aerosoles marinos únicamente"
+      ],
+      "correcta": 1,
+      "explicacion": "El NO2 se emite principalmente por la combustión de combustibles en el transporte y la industria.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    },
+    {
+      "id": "pn-t32-025",
+      "ley": null,
+      "articulo": "Contaminación y medio ambiente",
+      "fuente": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+      "enunciado": "El dióxido de azufre (SO2) se produce principalmente al:",
+      "opciones": [
+        "Quemar madera en chimeneas únicamente",
+        "Evaporar agua en zonas húmedas",
+        "Quemar carbón y petróleo y fundir minerales con azufre",
+        "Emitir gases refrigerantes en neveras"
+      ],
+      "correcta": 2,
+      "explicacion": "Según la OMS, el SO2 se genera al quemar carbón y petróleo y en la fundición de menas minerales con azufre.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 32
+      }
+    }
+  ]
+}

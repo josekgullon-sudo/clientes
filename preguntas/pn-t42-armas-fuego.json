@@ -1,0 +1,672 @@
+{
+  "descripcion": "Policía Nacional, tema 42: armas de fuego, Reglamento de Armas (RD 137/1993, versión 2026-12-18) y balística/origen con fuente de referencia (Wikipedia).",
+  "preguntas": [
+    {
+      "id": "pn-t42-001",
+      "ley": "rd-137-1993",
+      "articulo": "2.12",
+      "enunciado": "Según el Reglamento de Armas, arma de fuego es toda arma portátil que:",
+      "opciones": [
+        "Tenga cañón y lance únicamente balas metálicas mediante la expansión de un gas comprimido",
+        "Tenga cañón rayado y lance una bala por la acción de un combustible propulsor, sin posibilidad de transformación",
+        "Lance un proyectil por un combustible propulsor, aunque carezca de cañón, siempre que sea portátil",
+        "Tenga cañón y lance, esté concebida para lanzar o pueda transformarse fácilmente para lanzar un perdigón, una bala o un proyectil por un combustible propulsor"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.12 define el arma de fuego como «Toda arma portátil que tenga cañón y que lance, esté concebida para lanzar o pueda transformarse fácilmente para lanzar un perdigón, una bala o un proyectil por la acción de un combustible propulsor».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-002",
+      "ley": "rd-137-1993",
+      "articulo": "2.13",
+      "enunciado": "Es arma de fuego corta aquella cuyo cañón no exceda de 30 cm o cuya longitud total no exceda de:",
+      "opciones": [
+        "50 cm",
+        "60 cm",
+        "70 cm",
+        "80 cm"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 2.13, es «Arma de fuego cuyo cañón no exceda de 30 cm o cuya longitud total no exceda de 60 cm».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-003",
+      "ley": "rd-137-1993",
+      "articulo": "2.2",
+      "enunciado": "Se considera arma antigua el arma de fuego cuyo modelo o año de fabricación es anterior al:",
+      "opciones": [
+        "1 de enero de 1900",
+        "1 de enero de 1850",
+        "1 de enero de 1914",
+        "1 de enero de 1890"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.2 la define como «Arma de fuego cuyo modelo o cuyo año de fabricación es anterior al 1 de enero de 1890».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-004",
+      "ley": "rd-137-1993",
+      "articulo": "2.21",
+      "enunciado": "El arma que se recarga automáticamente tras cada disparo y solo permite un disparo cada vez que se acciona el disparador es:",
+      "opciones": [
+        "Semiautomática",
+        "Automática",
+        "De repetición",
+        "Basculante"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.21 define el arma semiautomática como «Arma de fuego que después de cada disparo se recarga automáticamente y con la que solo es posible efectuar un disparo al accionar el disparador cada vez».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-005",
+      "ley": "rd-137-1993",
+      "articulo": "2.29",
+      "enunciado": "Según el Reglamento de Armas, la munición es el cartucho completo o sus componentes, incluidos:",
+      "opciones": [
+        "Solo las balas y los proyectiles, sin las vainas ni los cebos",
+        "El cañón, el cierre y los cebos de las armas de fuego",
+        "Las vainas, los cebos, la carga propulsora, las balas o los proyectiles",
+        "Las vainas y las balas, pero no los cebos ni la carga propulsora"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.29 la define como «Cartucho completo o sus componentes, incluidas las vainas, los cebos, la carga propulsora, las balas o los proyectiles utilizados en un arma de fuego».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-006",
+      "ley": "rd-137-1993",
+      "articulo": "3",
+      "enunciado": "Las pistolas y revólveres, armas de fuego cortas, integran la categoría:",
+      "opciones": [
+        "1.ª",
+        "2.ª",
+        "3.ª",
+        "4.ª"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 3 establece: «1.ª categoría: Armas de fuego cortas: Comprende las pistolas y revólveres».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-007",
+      "ley": "rd-137-1993",
+      "articulo": "3",
+      "enunciado": "Las armas accionadas por aire u otro gas comprimido pertenecen a la 3.ª categoría cuando la energía cinética del proyectil en boca exceda de:",
+      "opciones": [
+        "24,2 julios",
+        "14 julios",
+        "100 julios",
+        "12,4 julios"
+      ],
+      "correcta": 0,
+      "explicacion": "La 3.ª categoría incluye las «Armas accionadas por aire u otro gas comprimido, sean lisas o rayadas, siempre que la energía cinética del proyectil en boca exceda de 24,2 julios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-008",
+      "ley": "rd-137-1993",
+      "articulo": "3",
+      "enunciado": "Las armas largas rayadas de tipo deportivo de la 3.ª categoría son de calibre y percusión:",
+      "opciones": [
+        "5,6 milímetros (.22 americano), de percusión central",
+        "7,62 milímetros, de percusión anular",
+        "9 milímetros, de percusión central",
+        "5,6 milímetros (.22 americano), de percusión anular"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 3 incluye en la 3.ª categoría las «Armas de fuego largas rayadas para tipo deportivo, de calibre 5,6 milímetros (.22 americano), de percusión anular».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-009",
+      "ley": "rd-137-1993",
+      "articulo": "4.1.f",
+      "enunciado": "A efectos del Reglamento de Armas, se consideran puñales las armas blancas de hoja menor de 11 centímetros que además sean:",
+      "opciones": [
+        "De un solo filo y puntiagudas",
+        "De dos filos y de punta roma",
+        "De dos filos y puntiagudas",
+        "De hoja plegable y puntiagudas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4.1.f) dispone: «Se considerarán puñales a estos efectos las armas blancas de hoja menor de 11 centímetros, de dos filos y puntiaguda».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-010",
+      "ley": "rd-137-1993",
+      "articulo": "5.1.a",
+      "enunciado": "Salvo funcionarios habilitados, está prohibida la tenencia de armas cortas semiautomáticas de percusión central con capacidad superior a:",
+      "opciones": [
+        "Quince cartuchos, incluido el alojado en la recámara",
+        "Once cartuchos, incluido el alojado en la recámara",
+        "Veintiún cartuchos, incluido el alojado en la recámara",
+        "Treinta cartuchos, sin contar el de la recámara"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 5.1.a) prohíbe «Las armas de fuego cortas semiautomáticas de percusión central cuya capacidad de carga sea superior a veintiún cartuchos, incluido el alojado en la recámara».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-011",
+      "ley": "rd-137-1993",
+      "articulo": "5.1.e",
+      "enunciado": "Están prohibidos los cargadores aptos para armas de percusión central semiautomáticas que en armas largas puedan contener más de:",
+      "opciones": [
+        "5 cartuchos",
+        "11 cartuchos",
+        "20 cartuchos",
+        "10 cartuchos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 5.1.e) prohíbe los cargadores «que en el caso de armas cortas puedan contener más de 20 cartuchos, o en el de armas largas más de 10 cartuchos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-012",
+      "ley": "rd-137-1993",
+      "articulo": "5.1.k",
+      "enunciado": "¿Cuál de estos objetos tiene prohibida su tenencia y uso, salvo por funcionarios especialmente habilitados?",
+      "opciones": [
+        "Las ballestas",
+        "Los arcos para fines deportivos",
+        "Los silenciadores adaptables a armas de fuego",
+        "Las armas blancas no prohibidas de la 5.ª categoría"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 5.1 prohíbe, salvo por funcionarios especialmente habilitados, «Los silenciadores adaptables a armas de fuego».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-013",
+      "ley": "rd-137-1993",
+      "articulo": "5.1.l",
+      "enunciado": "¿Qué tipo de municiones prohíbe el artículo 5 salvo para funcionarios especialmente habilitados?",
+      "opciones": [
+        "Las de perdigones para escopetas de caza",
+        "Las de balas perforantes, explosivas o incendiarias",
+        "Las de plomo para armas de la 3.ª categoría",
+        "Las de percusión anular de calibre 5,6 milímetros"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5.1.l) prohíbe «Las municiones con balas perforantes, explosivas o incendiarias, así como los proyectiles correspondientes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-014",
+      "ley": "rd-137-1993",
+      "articulo": "5.3",
+      "enunciado": "Se prohíbe comercializar las navajas no automáticas cuya hoja exceda de determinada longitud, medida desde el reborde o tope del mango. ¿Cuál?",
+      "opciones": [
+        "8 centímetros",
+        "11 centímetros",
+        "15 centímetros",
+        "20 centímetros"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5.3 prohíbe «las navajas no automáticas cuya hoja exceda de 11 centímetros, medidos desde el reborde o tope del mango hasta el extremo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-015",
+      "ley": "rd-137-1993",
+      "articulo": "6.1.a",
+      "enunciado": "Son armas de guerra, y prohibidas a particulares, las armas de fuego de calibre igual o superior a:",
+      "opciones": [
+        "20 milímetros",
+        "12 milímetros",
+        "9 milímetros",
+        "30 milímetros"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.1.a) considera armas de guerra las «Armas de fuego o sistemas de armas de fuego de calibre igual o superior a 20 milímetros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-016",
+      "ley": "rd-137-1993",
+      "articulo": "6.1.c",
+      "enunciado": "¿Cuál de estas armas se considera arma de guerra, con adquisición, tenencia y uso prohibidos a particulares?",
+      "opciones": [
+        "Las armas de fuego semiautomáticas de la 1.ª categoría",
+        "Las armas de avancarga de la 6.ª categoría",
+        "Las armas de fuego automáticas",
+        "Las armas de caza mayor de la 2.ª categoría"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 6.1.c) incluye entre las armas de guerra las «Armas de fuego automáticas», quedando prohibidos su adquisición, tenencia y uso por particulares.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-017",
+      "ley": "rd-137-1993",
+      "articulo": "7.a",
+      "enunciado": "Dentro del Ministerio del Interior, ¿en qué materia interviene la Dirección General de la Policía según el Reglamento de Armas?",
+      "opciones": [
+        "En la fabricación y reparación de armas",
+        "En la tenencia y uso de armas",
+        "En el comercio y almacenamiento de armas",
+        "En la autorización de fábricas de armas de guerra"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 7.a) señala que el Ministerio del Interior interviene «a través de la Dirección General de la Policía, en la tenencia y uso de armas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-018",
+      "ley": "rd-137-1993",
+      "articulo": "90.1",
+      "enunciado": "Las armas que precisan guía de pertenencia pasan revista cada:",
+      "opciones": [
+        "Cinco años",
+        "Tres años",
+        "Dos años",
+        "Diez años"
+      ],
+      "correcta": 0,
+      "explicacion": "Dice el artículo 90.1: «Las armas que precisen guía de pertenencia, pasarán revista cada cinco años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-019",
+      "ley": "rd-137-1993",
+      "articulo": "96.6",
+      "enunciado": "Para llevar y usar armas de la 4.ª categoría se necesita obtener:",
+      "opciones": [
+        "Licencia de armas B",
+        "Licencia de armas E",
+        "Guía de pertenencia especial",
+        "Tarjeta de armas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 96.6 establece: «Para llevar y usar armas de la categoría 4.ª se necesita obtener tarjeta de armas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-020",
+      "ley": "rd-137-1993",
+      "articulo": "99.6",
+      "enunciado": "¿Qué validez tiene la licencia de armas B?",
+      "opciones": [
+        "Tres años",
+        "Cinco años",
+        "Dos años",
+        "Diez años"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 99.6, «Estas licencias tendrán cinco años de validez» y «cada licencia no amparará más de un arma».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-021",
+      "ley": "rd-137-1993",
+      "articulo": "101.1",
+      "enunciado": "La licencia E no podrá amparar más de un determinado número total de armas. ¿Cuál?",
+      "opciones": [
+        "Seis armas",
+        "Diez armas",
+        "Doce armas",
+        "Ocho armas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 101.1 dispone: «Su número no excederá de seis escopetas o de seis armas largas rayadas para tiro deportivo, ni de doce armas en total».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-022",
+      "ley": "rd-137-1993",
+      "articulo": "114.1.c",
+      "enunciado": "Al funcionario del Cuerpo Nacional de Policía en servicio activo o disponible, su carné profesional le es considerado:",
+      "opciones": [
+        "Licencia B",
+        "Licencia F",
+        "Licencia A",
+        "Tarjeta de armas A"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 114.1 dice que a los funcionarios del Cuerpo Nacional de Policía «le será considerada como licencia A su tarjeta de identidad militar o carné profesional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-023",
+      "ley": "rd-137-1993",
+      "articulo": "118.2",
+      "enunciado": "Con licencia A, los integrantes de la Escala Básica del Cuerpo Nacional de Policía pueden poseer, además de la dotación reglamentaria:",
+      "opciones": [
+        "Dos armas cortas",
+        "Un arma corta",
+        "Tres armas cortas",
+        "Una arma corta y una larga rayada"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 118.2 establece que los integrantes de la Escala Básica del Cuerpo Nacional de Policía «sólo podrán poseer un arma corta, aparte de las que reciban como dotación reglamentaria para el ejercicio de sus funciones».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-024",
+      "ley": "rd-137-1993",
+      "articulo": "144.1.c",
+      "enunciado": "Quien posea armas de fuego debe declarar la pérdida, destrucción, robo o sustracción de las armas en la Intervención de Armas:",
+      "opciones": [
+        "En el plazo de 24 horas",
+        "Inmediatamente",
+        "En el plazo de tres días",
+        "En el plazo de un mes"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 144.1.c) obliga «A declarar, inmediatamente, en la Intervención de Armas correspondiente, la pérdida, destrucción, robo o sustracción de las armas o de su documentación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-025",
+      "ley": "rd-137-1993",
+      "articulo": "149.1",
+      "enunciado": "Por las vías y lugares públicos urbanos solo se pueden llevar armas reglamentadas:",
+      "opciones": [
+        "Cargadas y con la guía de pertenencia, siempre que el titular tenga licencia",
+        "Descargadas y a la vista, si el titular acredita su licencia",
+        "Con la munición en la misma funda, siempre que sea una arma corta",
+        "Desmontadas o dentro de sus cajas o fundas, desde su lugar de guarda hasta el de uso autorizado"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 149.1 dispone: «Solamente se podrán llevar armas reglamentadas por las vías y lugares públicos urbanos, y desmontadas o dentro de sus cajas o fundas, durante el trayecto desde los lugares en que habitualmente están guardadas o depositadas hasta los lugares donde se realicen las actividades de utilización debidamente autorizadas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-026",
+      "ley": "rd-137-1993",
+      "articulo": "28.3",
+      "enunciado": "En la numeración de fábrica de las armas de fuego, ¿cuál es la última parte que la compone?",
+      "opciones": [
+        "El número de serie correlativo de cada arma",
+        "El código de dos cifras del tipo de arma",
+        "Las dos últimas cifras del año de fabricación",
+        "El número asignado a cada fábrica o taller"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 28.3 enumera las partes de la numeración de fábrica y la última es «d) las dos últimas cifras del año de fabricación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-027",
+      "ley": null,
+      "articulo": "Tipos de balística (interna)",
+      "fuente": "https://es.wikipedia.org/wiki/Bal%C3%ADstica_forense",
+      "enunciado": "En balística, ¿cómo se denomina la rama que estudia los fenómenos desde que se inicia la carga de lanzamiento hasta que el proyectil sale del cañón?",
+      "opciones": [
+        "Balística interna",
+        "Balística externa",
+        "Balística terminal",
+        "Balística de identificación"
+      ],
+      "correcta": 0,
+      "explicacion": "La balística interna estudia los fenómenos físicos y químicos desde el inicio de la carga de lanzamiento hasta que el proyectil abandona el cañón; la externa se ocupa de la trayectoria posterior.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-028",
+      "ley": null,
+      "articulo": "Tipos de balística (externa)",
+      "fuente": "https://es.wikipedia.org/wiki/Bal%C3%ADstica_forense",
+      "enunciado": "La rama de la balística que estudia la trayectoria del proyectil desde que sale del cañón hasta que alcanza el objetivo es la:",
+      "opciones": [
+        "Balística externa",
+        "Balística interna",
+        "Balística de identificación",
+        "Balística de la pólvora"
+      ],
+      "correcta": 0,
+      "explicacion": "La balística externa estudia la trayectoria del proyectil desde que sale del cañón hasta que alcanza el objetivo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-029",
+      "ley": null,
+      "articulo": "Balística forense (identificación)",
+      "fuente": "https://es.wikipedia.org/wiki/Bal%C3%ADstica_forense",
+      "enunciado": "En balística forense, las marcas que las estrías del ánima dejan en el proyectil permiten:",
+      "opciones": [
+        "Identificar el arma que lo disparó o, al menos, su tipo",
+        "Conocer la identidad de la persona que disparó",
+        "Determinar la hora exacta del disparo",
+        "Establecer la antigüedad del cartucho"
+      ],
+      "correcta": 0,
+      "explicacion": "Las estrías del ánima imprimen al proyectil marcas distintivas que permiten identificar el arma utilizada o, al menos, su tipo; las vainas y proyectiles hallados pueden relacionarse con un arma concreta.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-030",
+      "ley": null,
+      "articulo": "Funcionamiento (ánima y estrías)",
+      "fuente": "https://es.wikipedia.org/wiki/Arma_de_fuego",
+      "enunciado": "Las estrías en espiral del ánima de un cañón rayado sirven para:",
+      "opciones": [
+        "Imprimir al proyectil un giro que lo estabiliza",
+        "Aumentar la presión de los gases en la recámara",
+        "Facilitar la extracción de la vaina tras el disparo",
+        "Reducir el calibre del proyectil al salir"
+      ],
+      "correcta": 0,
+      "explicacion": "En un arma rayada, las ranuras en espiral del ánima (el interior del cañón) imparten al proyectil un giro estabilizador.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-031",
+      "ley": null,
+      "articulo": "Funcionamiento (propelente)",
+      "fuente": "https://es.wikipedia.org/wiki/Arma_de_fuego",
+      "enunciado": "Hoy, el propelente de las armas de fuego es normalmente:",
+      "opciones": [
+        "Pólvora negra",
+        "Nitrato de plata",
+        "Mezcla de salitre y azufre sin carbón",
+        "Pólvora sin humo"
+      ],
+      "correcta": 3,
+      "explicacion": "El arma de fuego lanza proyectiles impulsados por el gas de alta presión que produce la combustión de un propelente; antes era pólvora negra y hoy es pólvora sin humo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-032",
+      "ley": null,
+      "articulo": "Origen histórico",
+      "fuente": "https://es.wikipedia.org/wiki/Arma_de_fuego",
+      "enunciado": "Las mezclas pirotécnicas de salitre, carbón y azufre, origen de la pólvora, ya se conocían en el siglo IX en:",
+      "opciones": [
+        "Egipto",
+        "China",
+        "Grecia",
+        "Persia"
+      ],
+      "correcta": 1,
+      "explicacion": "Según la reseña histórica, en el siglo IX ya se conocían en China mezclas pirotécnicas de salitre, carbón y azufre, que en el siglo XIII se usaron como propelente en armas rudimentarias.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    },
+    {
+      "id": "pn-t42-033",
+      "ley": null,
+      "articulo": "Origen histórico (cartuchería metálica)",
+      "fuente": "https://es.wikipedia.org/wiki/Arma_de_fuego",
+      "enunciado": "Los sistemas de cartuchería metálica hicieron posibles las armas de retrocarga seguras y eficientes a mediados del siglo:",
+      "opciones": [
+        "XV",
+        "XVII",
+        "XX",
+        "XIX"
+      ],
+      "correcta": 3,
+      "explicacion": "La historia de las armas de fuego sitúa a mediados del siglo XIX la aparición de los sistemas de cartuchería metálica, que permitieron armas de retrocarga seguras y eficientes.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 42
+      }
+    }
+  ]
+}

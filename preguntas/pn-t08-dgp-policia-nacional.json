@@ -1,0 +1,585 @@
+{
+  "descripcion": "Policía Nacional, tema 8. Dirección General de la Policía (RD 207/2024), régimen de personal (LO 9/2015) y régimen disciplinario (LO 4/2010). Citas comprobadas por script contra los textos consolidados del BOE.",
+  "preguntas": [
+    {
+      "id": "pn-t08-001",
+      "ley": "rd-207-2024",
+      "articulo": "3.1.h",
+      "enunciado": "¿Cuál de las siguientes es una función de la Dirección General de la Policía?",
+      "opciones": [
+        "Dirigir la Oficina Nacional de lucha contra los delitos de odio",
+        "Vigilar e investigar las conductas de los funcionarios contrarias a la ética profesional",
+        "Coordinar la acción exterior del Ministerio del Interior",
+        "Dirigir el Centro Nacional de Desaparecidos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.1.h) incluye entre sus funciones «Vigilar e investigar las conductas de los funcionarios contrarias a la ética profesional».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-002",
+      "ley": "rd-207-2024",
+      "articulo": "3.2.a",
+      "enunciado": "¿Qué órgano colabora con la persona titular de la Dirección General de la Policía en la dirección de las funciones de mantenimiento del orden público y la seguridad ciudadana?",
+      "opciones": [
+        "El Gabinete Técnico",
+        "La Dirección Adjunta Operativa",
+        "La Subdirección General de Logística e Innovación",
+        "La División de Cooperación Internacional"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.2.a) describe la Dirección Adjunta Operativa como «encargada de la colaboración con la persona titular de la Dirección General en la dirección de las funciones de mantenimiento del orden público y la seguridad ciudadana».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-003",
+      "ley": "rd-207-2024",
+      "articulo": "3.2.e",
+      "enunciado": "¿Qué órgano de la Dirección General de la Policía gestiona la Oficina Central Nacional de INTERPOL, la Unidad Nacional de EUROPOL y la Oficina SIRENE?",
+      "opciones": [
+        "La Comisaría General de Información",
+        "La División de Cooperación Internacional",
+        "La Dirección Adjunta Operativa",
+        "La División de Operaciones y Transformación Digital"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.2.e) atribuye a la División de Cooperación Internacional «la gestión de la Oficina Central Nacional de INTERPOL, la Unidad Nacional de EUROPOL y la Oficina SIRENE».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-004",
+      "ley": "rd-207-2024",
+      "articulo": "3.3.e",
+      "enunciado": "¿Qué Comisaría General presta los servicios de criminalística, identificación, analítica e investigación técnica?",
+      "opciones": [
+        "La Comisaría General de Policía Judicial",
+        "La Comisaría General de Información",
+        "La Comisaría General de Policía Científica",
+        "La Comisaría General de Seguridad Ciudadana"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3.3.e) asigna a la Comisaría General de Policía Científica «la prestación de los servicios de criminalística, identificación, analítica e investigación técnica».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-005",
+      "ley": "rd-207-2024",
+      "articulo": "3.3.c",
+      "enunciado": "¿A qué Comisaría General corresponde la protección de altas personalidades, edificios e instalaciones que por su interés lo requieran?",
+      "opciones": [
+        "A la Comisaría General de Información",
+        "A la Comisaría General de Policía Judicial",
+        "A la Comisaría General de Seguridad Ciudadana",
+        "A la Comisaría General de Extranjería y Fronteras"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3.3.c) incluye en la Comisaría General de Seguridad Ciudadana «la protección de altas personalidades, edificios e instalaciones que por su interés lo requieran».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-006",
+      "ley": "rd-207-2024",
+      "articulo": "3.3.b",
+      "enunciado": "¿Qué Comisaría General dirige los servicios encargados de investigar delitos monetarios y los relacionados con la moneda, en colaboración con el Banco de España?",
+      "opciones": [
+        "La Comisaría General de Policía Científica",
+        "La Comisaría General de Policía Judicial",
+        "La Comisaría General de Seguridad Ciudadana",
+        "La Comisaría General de Extranjería y Fronteras"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.3.b) señala que a la Comisaría General de Policía Judicial le corresponde «la dirección de los servicios encargados de la investigación de delitos monetarios y los relacionados con la moneda».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-007",
+      "ley": "rd-207-2024",
+      "articulo": "3.6",
+      "enunciado": "En el nivel central, la Dirección General de la Policía cuenta con:",
+      "opciones": [
+        "El Consejo de Policía y la Junta de Seguridad",
+        "La Junta de Gobierno y el Consejo Asesor",
+        "La Comisión de Mandos y el Consejo Asesor",
+        "La Junta de Gobierno y el Consejo Superior"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.6 dispone: «En el nivel central, la Dirección General cuenta con la Junta de Gobierno y el Consejo Asesor».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-06-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-008",
+      "ley": "lo-9-2015",
+      "articulo": "2.1",
+      "enunciado": "Según la Ley Orgánica 9/2015, la Policía Nacional es:",
+      "opciones": [
+        "Un instituto armado de naturaleza militar, con estructura jerarquizada",
+        "Un cuerpo civil no armado, con estructura jerarquizada",
+        "Un instituto armado de naturaleza mixta, civil y militar",
+        "Un instituto armado de naturaleza civil, con estructura jerarquizada"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.1 define a la Policía Nacional como «un instituto armado de naturaleza civil, con estructura jerarquizada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-009",
+      "ley": "lo-9-2015",
+      "articulo": "2.4",
+      "enunciado": "El mando superior de la Policía Nacional es ejercido por:",
+      "opciones": [
+        "El Director General de la Policía, a través del Director Adjunto Operativo",
+        "El Secretario de Estado de Seguridad, a través del Subsecretario del Interior",
+        "El Ministro del Interior, a través del Secretario de Estado de Seguridad",
+        "El Presidente del Gobierno, a través del Ministro del Interior"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.4 establece: «El mando superior de la Policía Nacional será ejercido por el Ministro del Interior, a través del Secretario de Estado de Seguridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-010",
+      "ley": "lo-9-2015",
+      "articulo": "5.1",
+      "enunciado": "Es causa de pérdida de la condición de funcionario de carrera de la Policía Nacional:",
+      "opciones": [
+        "La pérdida de la nacionalidad española",
+        "El pase a la situación de segunda actividad",
+        "La excedencia voluntaria por interés particular",
+        "La suspensión provisional de funciones"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5.1 enumera entre las causas de pérdida: «La pérdida de la nacionalidad española».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-011",
+      "ley": "lo-9-2015",
+      "articulo": "5.2.b",
+      "enunciado": "La jubilación forzosa de los funcionarios de la Policía Nacional se declara de oficio al cumplir:",
+      "opciones": [
+        "Sesenta años de edad",
+        "Sesenta y cinco años de edad",
+        "Sesenta y tres años de edad",
+        "Sesenta y siete años de edad"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5.2.b) señala que la jubilación forzosa «se declarará de oficio al cumplir el funcionario los sesenta y cinco años de edad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-012",
+      "ley": "lo-9-2015",
+      "articulo": "17.1",
+      "enunciado": "La Escala Básica de la Policía Nacional se divide en las categorías de:",
+      "opciones": [
+        "Oficial de Policía y Policía",
+        "Subinspector y Policía",
+        "Inspector y Oficial de Policía",
+        "Oficial de Policía y Agente"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 17.1.d) establece: «Escala Básica, con dos Categorías: Primera: Oficial de Policía. Segunda: Policía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-013",
+      "ley": "lo-9-2015",
+      "articulo": "18.1.b",
+      "enunciado": "Según la Ley Orgánica 9/2015, a la Escala Ejecutiva le corresponde:",
+      "opciones": [
+        "La dirección de los servicios policiales",
+        "La supervisión de los servicios policiales",
+        "El mando de los servicios policiales",
+        "La ejecución material de las funciones encomendadas a la Policía Nacional"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 18.1.b) atribuye «A la Escala Ejecutiva, el mando de los servicios policiales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-014",
+      "ley": "lo-9-2015",
+      "articulo": "26.2.b",
+      "enunciado": "Para el acceso a la categoría de Policía se requiere la siguiente titulación:",
+      "opciones": [
+        "Título de bachiller o equivalente",
+        "Título universitario oficial de grado",
+        "Título de técnico superior de formación profesional",
+        "Título de graduado en Educación Secundaria Obligatoria"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 26.2.b) dispone: «Para el acceso a la categoría de Policía, se requerirá el título de bachiller o equivalente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-015",
+      "ley": "lo-9-2015",
+      "articulo": "42.1",
+      "enunciado": "Para concurrir a las pruebas de ascenso por concurso-oposición, los aspirantes deben reunir al menos:",
+      "opciones": [
+        "Un año de servicios efectivos en la categoría que ostenten",
+        "Tres años de servicios efectivos en la categoría que ostenten",
+        "Cinco años de servicios efectivos en la Policía Nacional",
+        "Dos años de servicios efectivos en la categoría que ostenten"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 42.1 exige «al menos dos años de servicios efectivos en la categoría que ostenten».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-016",
+      "ley": "lo-9-2015",
+      "articulo": "43.3",
+      "enunciado": "El número máximo de convocatorias en las que se puede participar por la modalidad de antigüedad selectiva es de:",
+      "opciones": [
+        "Tres",
+        "Dos",
+        "Cuatro",
+        "Cinco"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 43.3 establece: «El número máximo de convocatorias en las que se podrá participar por esta modalidad será de tres».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-017",
+      "ley": "lo-9-2015",
+      "articulo": "58.1",
+      "enunciado": "Para obtener la excedencia voluntaria por interés particular, los Policías Nacionales deben haber estado en servicio activo o servicios especiales durante un período mínimo, inmediatamente anterior a la petición, de:",
+      "opciones": [
+        "Cinco años",
+        "Un año",
+        "Tres años",
+        "Diez años"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 58.1 exige haber estado en servicio activo o servicios especiales «durante un período mínimo de cinco años, inmediatamente anteriores a la petición».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-018",
+      "ley": "lo-9-2015",
+      "articulo": "69.1.d",
+      "enunciado": "Un policía de la Escala Básica puede pasar a segunda actividad por petición propia a partir de los:",
+      "opciones": [
+        "Cincuenta y cinco años",
+        "Sesenta años",
+        "Cincuenta y ocho años",
+        "Sesenta y dos años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 69.1 fija, por escalas, las edades para la segunda actividad por petición propia: «d) Escala Básica: 58 años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-30",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-019",
+      "ley": "lo-4-2010",
+      "articulo": "4",
+      "enunciado": "Los miembros del Cuerpo Nacional de Policía tienen la obligación de comunicar por escrito a su superior jerárquico los hechos que consideren constitutivos de:",
+      "opciones": [
+        "Faltas graves y muy graves",
+        "Faltas leves, graves y muy graves",
+        "Solo faltas muy graves",
+        "Solo faltas leves y graves"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 4 dispone que tendrán «la obligación de comunicar por escrito a su superior jerárquico los hechos de los que tengan conocimiento que consideren constitutivos de faltas graves y muy graves».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-020",
+      "ley": "lo-4-2010",
+      "articulo": "7.l",
+      "enunciado": "Es falta muy grave:",
+      "opciones": [
+        "No ir provisto en los actos de servicio del uniforme reglamentario",
+        "La omisión intencionada de saludo a un superior",
+        "Embriagarse durante el servicio o realizarlo en estado de embriaguez",
+        "La incorrección con los ciudadanos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 7.l) tipifica como muy grave «Embriagarse o consumir drogas tóxicas, estupefacientes o sustancias psicotrópicas durante el servicio o realizarlo en estado de embriaguez».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-021",
+      "ley": "lo-4-2010",
+      "articulo": "8.p",
+      "enunciado": "Constituye falta grave embriagarse o consumir drogas fuera del servicio cuando sea habitual. Existe habitualidad con:",
+      "opciones": [
+        "Dos o más episodios en un período de seis meses",
+        "Cuatro o más episodios en un período de dos años",
+        "Un episodio con sanción firme en el último año",
+        "Tres o más episodios acreditados en un período de un año"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 8.p) añade: «Se entenderá que existe habitualidad cuando estuvieren acreditados tres o más episodios de embriaguez o consumo de las sustancias referidas en un periodo de un año».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-022",
+      "ley": "lo-4-2010",
+      "articulo": "10.2",
+      "enunciado": "La sanción que puede imponerse por la comisión de faltas graves es:",
+      "opciones": [
+        "La suspensión de funciones desde cinco días a tres meses",
+        "La suspensión de funciones desde un día a cuatro días",
+        "La suspensión de funciones desde tres meses y un día a seis años",
+        "El traslado forzoso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 10.2 dispone: «Por faltas graves podrá imponerse la sanción de suspensión de funciones desde cinco días a tres meses».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-023",
+      "ley": "lo-4-2010",
+      "articulo": "11.1",
+      "enunciado": "Los funcionarios sancionados con traslado forzoso no podrán obtener un nuevo destino en el centro, unidad o plantilla de la que fueron trasladados durante un período de:",
+      "opciones": [
+        "Seis meses a un año",
+        "Tres a cinco años",
+        "Cinco a diez años",
+        "Uno a tres años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 11.1 establece que no podrán obtener nuevo destino «en el período de uno a tres años determinado en la resolución sancionadora».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-024",
+      "ley": "lo-4-2010",
+      "articulo": "13.a",
+      "enunciado": "¿Quién es competente para imponer la sanción de separación del servicio por faltas muy graves?",
+      "opciones": [
+        "El Secretario de Estado de Seguridad",
+        "El Director General de la Policía",
+        "El Delegado del Gobierno en la Comunidad Autónoma",
+        "El Ministro del Interior"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 13.a) atribuye «Para la imposición de la sanción de separación del servicio por faltas muy graves, el Ministro del Interior».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-025",
+      "ley": "lo-4-2010",
+      "articulo": "15.1",
+      "enunciado": "Las faltas disciplinarias muy graves, graves y leves prescriben, respectivamente, a los:",
+      "opciones": [
+        "Seis años, tres años y seis meses",
+        "Dos años, un año y un mes",
+        "Tres años, un año y quince días",
+        "Tres años, dos años y un mes"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15.1 dispone: «Las faltas muy graves prescribirán a los tres años; las graves, a los dos años, y las leves, al mes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-026",
+      "ley": "lo-4-2010",
+      "articulo": "19.1",
+      "enunciado": "El procedimiento disciplinario de los miembros del Cuerpo Nacional de Policía se inicia:",
+      "opciones": [
+        "Siempre de oficio, por acuerdo del órgano competente",
+        "Siempre a instancia del interesado",
+        "Siempre mediante denuncia del superior jerárquico",
+        "De oficio o a instancia de cualquier ciudadano afectado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 19.1 establece: «El procedimiento se iniciará siempre de oficio, por acuerdo del órgano competente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-027",
+      "ley": "lo-4-2010",
+      "articulo": "20.2",
+      "enunciado": "El instructor de un expediente disciplinario debe ser un funcionario del Cuerpo Nacional de Policía con categoría:",
+      "opciones": [
+        "Superior a la del expedientado, en todo caso",
+        "Igual o superior a la del expedientado y, si es igual, con un número anterior en el escalafón",
+        "Igual o superior a la del expedientado, sin más requisitos",
+        "Igual a la del expedientado y con mayor antigüedad en el destino"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 20.2 señala que el instructor «deberá tener, en todo caso, igual o superior categoría a la del funcionario sometido al expediente y, en el caso de que fuera igual, deberá ocupar un número anterior en el escalafón».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-028",
+      "ley": "lo-4-2010",
+      "articulo": "36.2",
+      "enunciado": "En el procedimiento por faltas graves y muy graves, el expedientado dispone para contestar el pliego de cargos de un plazo de:",
+      "opciones": [
+        "Cinco días",
+        "Quince días",
+        "Diez días",
+        "Un mes"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 36.2 concede al expedientado «un plazo de 10 días para que pueda contestarlo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    },
+    {
+      "id": "pn-t08-029",
+      "ley": "lo-4-2010",
+      "articulo": "46.1",
+      "enunciado": "La resolución que ponga fin al procedimiento disciplinario y su notificación deben producirse en un plazo máximo, desde el acuerdo de incoación, de:",
+      "opciones": [
+        "Tres meses",
+        "Nueve meses",
+        "Un año",
+        "Seis meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 46.1 dispone: «La resolución que ponga fin al procedimiento disciplinario y su notificación al interesado deberá producirse en un plazo que no podrá exceder de seis meses desde la fecha del acuerdo de incoación del expediente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 8
+      }
+    }
+  ]
+}

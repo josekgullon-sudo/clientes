@@ -1,0 +1,530 @@
+{
+  "descripcion": "Tema 40 Policía Nacional. Inteligencia: ciclo, disciplinas de recopilación, OSINT, CTI, Surface/Deep/Dark Web. Fuentes: intelligence.gov, NIST CSRC, MITRE ATT&CK y Wikipedia (Deep web) para la distinción de capas de la web. Sin definición oficial consultada de dato-información-inteligencia ni de tipologías de inteligencia.",
+  "preguntas": [
+    {
+      "id": "pn-t40-001",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: planificación",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "En el ciclo de inteligencia descrito por intelligence.gov, la primera fase es:",
+      "opciones": [
+        "Colección",
+        "Planificación",
+        "Análisis",
+        "Difusión"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial enumera seis pasos en orden: planificación, recopilación, procesamiento, análisis, difusión y evaluación; la planificación fija las prioridades y necesidades de información.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-002",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: planificación",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "En la fase de planificación del ciclo de inteligencia, quienes fijan las prioridades y necesidades de información son:",
+      "opciones": [
+        "Los analistas tras la difusión",
+        "Los sistemas de procesamiento automático",
+        "Los proveedores de fuentes abiertas",
+        "Los responsables políticos (policymakers)"
+      ],
+      "correcta": 3,
+      "explicacion": "Según intelligence.gov, en la planificación los responsables políticos establecen las prioridades y necesidades de información que guían la recopilación.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-003",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: recopilación",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "En el ciclo de inteligencia, la información obtenida en la fase de recopilación (collection) es:",
+      "opciones": [
+        "Datos en bruto, todavía sin evaluar",
+        "Inteligencia final lista para el decisor",
+        "Una evaluación de sesgos y precisión",
+        "Un informe ya difundido"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente indica que en la recopilación se reúne información por medios lícitos y que los datos en bruto aún no han sido evaluados.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-004",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: procesamiento",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "La fase que, tras la recopilación, organiza grandes volúmenes de datos y los convierte en formas utilizables, por ejemplo traduciendo mensajes, es:",
+      "opciones": [
+        "Planificación",
+        "Difusión",
+        "Procesamiento",
+        "Evaluación"
+      ],
+      "correcta": 2,
+      "explicacion": "Según intelligence.gov, en el procesamiento se organiza y transforma lo recopilado en formatos utilizables, como traducir mensajes o procesar imágenes.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-005",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: análisis",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "En el ciclo de inteligencia, la fase en la que los analistas evalúan la información, la sitúan en contexto y elaboran inteligencia final con valoraciones es:",
+      "opciones": [
+        "Recopilación",
+        "Procesamiento",
+        "Análisis",
+        "Planificación"
+      ],
+      "correcta": 2,
+      "explicacion": "En la fase de análisis se evalúa la información, se añade contexto y se produce la inteligencia final (finished intelligence) con valoraciones y juicios.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-006",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: difusión",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "La entrega de la inteligencia elaborada a los decisores, que pueden pedir más información y reiniciar el ciclo, corresponde a la fase de:",
+      "opciones": [
+        "Difusión",
+        "Procesamiento",
+        "Evaluación",
+        "Planificación"
+      ],
+      "correcta": 0,
+      "explicacion": "Según intelligence.gov, en la difusión la inteligencia final llega a los responsables políticos y mandos, quienes pueden solicitar más información, lo que reinicia el ciclo.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-007",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: evaluación",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "La fase del ciclo de inteligencia que valora, a lo largo de todo el ciclo, la relevancia, el sesgo, la exactitud y la oportunidad de productos y procesos es:",
+      "opciones": [
+        "Análisis",
+        "Difusión",
+        "Recopilación",
+        "Evaluación"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente describe la evaluación como la valoración continua de productos y procesos (relevancia, sesgo, exactitud, oportunidad y eficiencia) con la retroalimentación del cliente.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-008",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: orden de las fases",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "En el ciclo de inteligencia, el análisis se realiza inmediatamente después de:",
+      "opciones": [
+        "La difusión",
+        "El procesamiento",
+        "La planificación",
+        "La evaluación"
+      ],
+      "correcta": 1,
+      "explicacion": "El orden de intelligence.gov es planificación, recopilación, procesamiento, análisis, difusión y evaluación; el análisis sigue al procesamiento.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-009",
+      "ley": null,
+      "articulo": "El ciclo de inteligencia: orden de las fases",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "En el ciclo de inteligencia, la difusión se realiza inmediatamente después de:",
+      "opciones": [
+        "La recopilación",
+        "El procesamiento",
+        "La planificación",
+        "El análisis"
+      ],
+      "correcta": 3,
+      "explicacion": "En el orden descrito por intelligence.gov, la difusión de la inteligencia final sigue al análisis y precede a la evaluación.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-010",
+      "ley": null,
+      "articulo": "Disciplinas de recopilación: HUMINT",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "La inteligencia obtenida de fuentes humanas, el método de recopilación más antiguo, se denomina:",
+      "opciones": [
+        "SIGINT",
+        "GEOINT",
+        "HUMINT",
+        "MASINT"
+      ],
+      "correcta": 2,
+      "explicacion": "intelligence.gov define HUMINT (Human-Source Intelligence) como la información obtenida de fuentes humanas, el método de recopilación más antiguo.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-011",
+      "ley": null,
+      "articulo": "Disciplinas de recopilación: SIGINT",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "La interceptación de señales entre personas, entre máquinas o entre ambas es la disciplina denominada:",
+      "opciones": [
+        "SIGINT",
+        "HUMINT",
+        "OSINT",
+        "GEOINT"
+      ],
+      "correcta": 0,
+      "explicacion": "Según intelligence.gov, SIGINT (Signals Intelligence) es la interceptación de señales entre personas, entre máquinas o entre ambas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-012",
+      "ley": null,
+      "articulo": "Disciplinas de recopilación: GEOINT",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "La inteligencia que combina imágenes, inteligencia de imágenes e información geográfica se denomina:",
+      "opciones": [
+        "MASINT",
+        "GEOINT",
+        "HUMINT",
+        "SIGINT"
+      ],
+      "correcta": 1,
+      "explicacion": "intelligence.gov describe GEOINT (Geospatial Intelligence) como imágenes y datos geoespaciales que combinan imágenes, inteligencia de imágenes e información geográfica.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-013",
+      "ley": null,
+      "articulo": "Disciplinas de recopilación: MASINT",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "Los datos científicos y técnicos usados para localizar, identificar o describir objetivos concretos son propios de:",
+      "opciones": [
+        "MASINT",
+        "OSINT",
+        "HUMINT",
+        "SIGINT"
+      ],
+      "correcta": 0,
+      "explicacion": "Según intelligence.gov, MASINT (Measurement and Signature Intelligence) son datos científicos y técnicos para localizar, identificar o describir objetivos específicos.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-014",
+      "ley": null,
+      "articulo": "Disciplinas de recopilación: OSINT",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "La inteligencia de fuentes abiertas (OSINT) se basa en información:",
+      "opciones": [
+        "Obtenida exclusivamente por interceptación de comunicaciones",
+        "Reservada a los servicios de inteligencia",
+        "Disponible públicamente, impresa o electrónica, como noticias, revistas y fuentes en línea",
+        "Procedente de agentes infiltrados"
+      ],
+      "correcta": 2,
+      "explicacion": "intelligence.gov define OSINT como información públicamente disponible, en papel o electrónica, como noticias, publicaciones y fuentes en línea.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-015",
+      "ley": null,
+      "articulo": "Disciplinas de recopilación: OSINT",
+      "fuente": "https://www.intelligence.gov/how-the-ic-works",
+      "enunciado": "Un periódico, una revista especializada o un perfil público en línea son fuentes típicas de:",
+      "opciones": [
+        "HUMINT",
+        "OSINT",
+        "MASINT",
+        "SIGINT"
+      ],
+      "correcta": 1,
+      "explicacion": "Las noticias, publicaciones y fuentes en línea son información pública, la base de la inteligencia de fuentes abiertas (OSINT) según intelligence.gov.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-016",
+      "ley": null,
+      "articulo": "Inteligencia de amenazas cibernéticas (NIST)",
+      "fuente": "https://csrc.nist.gov/glossary/term/cyber_threat_intelligence",
+      "enunciado": "Según el glosario del NIST, la inteligencia de amenazas cibernéticas (CTI) es información sobre amenazas que ha sido:",
+      "opciones": [
+        "Solo almacenada sin tratamiento",
+        "Obtenida únicamente en la Dark Web",
+        "Cifrada y destruida tras su uso",
+        "Recopilada, procesada, analizada o enriquecida para dar contexto a quien decide"
+      ],
+      "correcta": 3,
+      "explicacion": "El NIST define la CTI como información sobre amenazas «collected, processed, analyzed, explained, or enriched» cuyo fin es proporcionar el contexto necesario para la toma de decisiones.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-017",
+      "ley": null,
+      "articulo": "Inteligencia de amenazas cibernéticas (NIST)",
+      "fuente": "https://csrc.nist.gov/glossary/term/cyber_threat_intelligence",
+      "enunciado": "La finalidad de la inteligencia de amenazas cibernéticas (CTI), según NIST, es:",
+      "opciones": [
+        "Sustituir a los cortafuegos de la red",
+        "Proporcionar el contexto necesario para los procesos de toma de decisiones",
+        "Bloquear todo el tráfico entrante",
+        "Cifrar las comunicaciones de los usuarios"
+      ],
+      "correcta": 1,
+      "explicacion": "El NIST (SP 800-61r3) indica que la CTI tiene por objeto «to provide the necessary context for decision-making processes».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-018",
+      "ley": null,
+      "articulo": "MITRE ATT&CK",
+      "fuente": "https://attack.mitre.org/resources/",
+      "enunciado": "MITRE ATT&CK es:",
+      "opciones": [
+        "Un cortafuegos comercial de MITRE",
+        "Un protocolo de red de capa de transporte",
+        "Una norma ISO de gestión documental",
+        "Una base de conocimiento de técnicas de adversarios basada en observaciones del mundo real"
+      ],
+      "correcta": 3,
+      "explicacion": "La documentación de MITRE lo describe como una base de conocimiento de técnicas de adversarios construida a partir de observaciones reales.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-019",
+      "ley": null,
+      "articulo": "MITRE ATT&CK",
+      "fuente": "https://attack.mitre.org/resources/",
+      "enunciado": "En MITRE ATT&CK, las tácticas explican:",
+      "opciones": [
+        "El porqué: el objetivo del adversario con su acción",
+        "El cómo se logra un objetivo táctico",
+        "El nombre del grupo atacante",
+        "El sistema operativo de la víctima"
+      ],
+      "correcta": 0,
+      "explicacion": "MITRE define las tácticas como el «why» (el propósito de la acción del adversario), mientras que las técnicas son el «how».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-020",
+      "ley": null,
+      "articulo": "MITRE ATT&CK",
+      "fuente": "https://attack.mitre.org/resources/",
+      "enunciado": "En MITRE ATT&CK, las técnicas describen:",
+      "opciones": [
+        "El porqué de la acción del adversario",
+        "El país de origen del atacante",
+        "El cómo: la forma en que los adversarios alcanzan un objetivo táctico",
+        "El coste económico del ataque"
+      ],
+      "correcta": 2,
+      "explicacion": "MITRE explica que las técnicas son el «how», la manera en que los adversarios logran un objetivo táctico.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-021",
+      "ley": null,
+      "articulo": "Surface Web, Deep Web, Dark Web y Darknet",
+      "fuente": "https://en.wikipedia.org/wiki/Deep_web",
+      "enunciado": "La Surface Web (web superficial) es la parte de la web:",
+      "opciones": [
+        "Oculta intencionadamente y solo accesible con software especial",
+        "Protegida con contraseña, como la banca en línea",
+        "Accesible para cualquier usuario de Internet",
+        "Formada por redes como I2P"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente la presenta como la parte de la web «accessible to anyone using the Internet», frente a la deep web.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-022",
+      "ley": null,
+      "articulo": "Surface Web, Deep Web, Dark Web y Darknet",
+      "fuente": "https://en.wikipedia.org/wiki/Deep_web",
+      "enunciado": "La Deep Web (web profunda) está formada por contenido:",
+      "opciones": [
+        "Que los buscadores estándar no indexan, como el correo web o la banca en línea",
+        "Accesible solo con Tor y sin contraseña",
+        "Indexado siempre por los buscadores",
+        "Alojado únicamente en redes I2P"
+      ],
+      "correcta": 0,
+      "explicacion": "La Deep Web comprende partes de la web cuyo contenido no indexan los buscadores estándar, incluidas páginas con contraseña como correo web, banca en línea o servicios de pago.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-023",
+      "ley": null,
+      "articulo": "Surface Web, Deep Web, Dark Web y Darknet",
+      "fuente": "https://en.wikipedia.org/wiki/Deep_web",
+      "enunciado": "El correo web con contraseña y la banca en línea forman parte de:",
+      "opciones": [
+        "La Surface Web",
+        "La Darknet exclusivamente",
+        "La Dark Web exclusivamente",
+        "La Deep Web"
+      ],
+      "correcta": 3,
+      "explicacion": "Son ejemplos de contenido no indexado por buscadores estándar y protegido por contraseña, es decir, Deep Web.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-024",
+      "ley": null,
+      "articulo": "Surface Web, Deep Web, Dark Web y Darknet",
+      "fuente": "https://en.wikipedia.org/wiki/Deep_web",
+      "enunciado": "La Dark Web es:",
+      "opciones": [
+        "Toda la Deep Web, sin excepción",
+        "La porción de la Deep Web oculta intencionadamente, a la que no se llega con navegadores y métodos habituales",
+        "La parte de la web que indexan los buscadores",
+        "Una red de fibra óptica reservada a la Policía"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente la define como una parte de la Deep Web «hidden intentionally» que no se alcanza con navegadores y métodos estándar; Tor es una de las vías de acceso.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    },
+    {
+      "id": "pn-t40-025",
+      "ley": null,
+      "articulo": "Surface Web, Deep Web, Dark Web y Darknet",
+      "fuente": "https://en.wikipedia.org/wiki/Deep_web",
+      "enunciado": "Se llaman Darknets a:",
+      "opciones": [
+        "Los sitios que indexa cualquier buscador",
+        "Las intranets de las empresas sin conexión externa",
+        "Las páginas web con certificado caducado",
+        "Redes ocultas a las que se accede con software especial, como I2P"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente describe las darknets como redes ocultas accesibles con software especial, como I2P.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "descripcion": "Policía Nacional, tema 14: LO 4/2015 de protección de la seguridad ciudadana. Lote borrador; citas comprobadas por script contra el texto consolidado del BOE (versión 2026-12-18).",
+  "preguntas": [
+    {
+      "id": "pn-t14-001",
+      "ley": "lo-4-2015",
+      "articulo": "4.1",
+      "enunciado": "Entre los principios rectores de la acción de los poderes públicos en relación con la seguridad ciudadana se encuentra el de:",
+      "opciones": [
+        "Subsidiariedad",
+        "Jerarquía",
+        "Oportunidad",
+        "Celeridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4.1 enumera los principios de «legalidad, igualdad de trato y no discriminación, oportunidad, proporcionalidad, eficacia, eficiencia y responsabilidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-002",
+      "ley": "lo-4-2015",
+      "articulo": "7.1",
+      "enunciado": "Un funcionario público conoce, por razón de su cargo, hechos que perturban gravemente la seguridad ciudadana. Está obligado a:",
+      "opciones": [
+        "Ponerlo inmediatamente en conocimiento de la autoridad competente",
+        "Comunicarlo en el plazo de setenta y dos horas a su superior jerárquico",
+        "Comunicarlo solo si la autoridad se lo requiere",
+        "Abrir una investigación interna antes de comunicarlo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 7.1 dice que, cuando tengan conocimiento de tales hechos, las autoridades y funcionarios públicos «estarán obligados a ponerlo inmediatamente en conocimiento de la autoridad competente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-003",
+      "ley": "lo-4-2015",
+      "articulo": "8.1",
+      "enunciado": "El único documento con suficiente valor por sí solo para acreditar a todos los efectos la identidad y los datos personales de su titular es:",
+      "opciones": [
+        "El pasaporte",
+        "El permiso de conducción",
+        "La tarjeta sanitaria individual",
+        "El Documento Nacional de Identidad"
+      ],
+      "correcta": 3,
+      "explicacion": "Según el artículo 8.1, el Documento Nacional de Identidad «Es el único documento con suficiente valor por sí solo para la acreditación, a todos los efectos, de la identidad y los datos personales de su titular».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-004",
+      "ley": "lo-4-2015",
+      "articulo": "9.1",
+      "enunciado": "El Documento Nacional de Identidad es obligatorio a partir de los:",
+      "opciones": [
+        "Dieciséis años",
+        "Catorce años",
+        "Doce años",
+        "Dieciocho años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 9.1 establece que «El Documento Nacional de Identidad es obligatorio a partir de los catorce años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-005",
+      "ley": "lo-4-2015",
+      "articulo": "9.2",
+      "enunciado": "En caso de sustracción o extravío del DNI, su titular debe dar cuenta:",
+      "opciones": [
+        "Tan pronto como sea posible, a la comisaría o puesto policial más próximo",
+        "En el plazo de quince días, a la Dirección General de la Policía",
+        "Únicamente si el titular va a solicitar un duplicado del documento",
+        "Dentro de las veinticuatro horas siguientes, ante el juzgado de guardia"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 9.2 señala: «De su sustracción o extravío deberá darse cuenta tan pronto como sea posible a la comisaría de Policía o puesto de las Fuerzas y Cuerpos de Seguridad más próximo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-006",
+      "ley": "lo-4-2015",
+      "articulo": "11.2.a",
+      "enunciado": "El derecho de los españoles a que se les expida el pasaporte puede exceptuarse, entre otras circunstancias, por:",
+      "opciones": [
+        "Tener multas administrativas pendientes de pago con la Administración",
+        "No tener residencia habitual en el territorio español durante un año",
+        "Haber sido sancionado por una infracción grave de esta misma ley",
+        "Haber sido condenado a pena privativa de libertad aún no extinguida, salvo autorización judicial"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 11.2.a) menciona «Haber sido condenado a penas o medidas de seguridad privativas de libertad, mientras no se hayan extinguido, salvo que obtenga autorización del órgano judicial competente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-007",
+      "ley": "lo-4-2015",
+      "articulo": "13.2",
+      "enunciado": "Respecto a la documentación de origen de un extranjero, la ley establece que:",
+      "opciones": [
+        "Podrá ser privado de ella por cualquier agente de la autoridad",
+        "No podrá ser privado de ella, salvo en el curso de investigaciones judiciales penales",
+        "Solo puede retenerse durante seis horas para su comprobación",
+        "Debe depositarla en la comisaría mientras permanezca aquí"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 13.2 dispone que «Los extranjeros no podrán ser privados de su documentación de origen, salvo en el curso de investigaciones judiciales de carácter penal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-008",
+      "ley": "lo-4-2015",
+      "articulo": "16.1.a",
+      "enunciado": "Los agentes de las Fuerzas y Cuerpos de Seguridad pueden requerir la identificación de las personas cuando:",
+      "opciones": [
+        "Exista una orden judicial previa que autorice expresamente el requerimiento",
+        "Se trate de personas que porten armas con licencia en la vía pública",
+        "Existan indicios de que han podido participar en la comisión de una infracción",
+        "Se trate de personas que circulen por la vía pública durante la noche"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 16.1.a) lo permite «Cuando existan indicios de que han podido participar en la comisión de una infracción».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-009",
+      "ley": "lo-4-2015",
+      "articulo": "16.2",
+      "enunciado": "Si no es posible la identificación en el lugar, los agentes pueden requerir a la persona que les acompañe a dependencias policiales, durante un tiempo que en ningún caso podrá superar:",
+      "opciones": [
+        "Tres horas",
+        "Doce horas",
+        "Veinticuatro horas",
+        "Seis horas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 16.2 dice que será «por el tiempo estrictamente necesario, que en ningún caso podrá superar las seis horas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-010",
+      "ley": "lo-4-2015",
+      "articulo": "16.3",
+      "enunciado": "El órgano competente remite mensualmente un extracto de las diligencias de identificación, con expresión del tiempo utilizado en cada una, a:",
+      "opciones": [
+        "La autoridad judicial de guardia",
+        "El Ministerio Fiscal",
+        "La Delegación del Gobierno",
+        "El Defensor del Pueblo"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 16.3, «El órgano competente de la Administración remitirá mensualmente al Ministerio Fiscal extracto de las diligencias de identificación con expresión del tiempo utilizado en cada una».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-011",
+      "ley": "lo-4-2015",
+      "articulo": "16.3",
+      "enunciado": "Los asientos del libro-registro de las diligencias de identificación se cancelan de oficio a los:",
+      "opciones": [
+        "Seis meses",
+        "Un año",
+        "Tres años",
+        "Cinco años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 16.3 establece que «Los asientos de este libro-registro se cancelarán de oficio a los tres años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-012",
+      "ley": "lo-4-2015",
+      "articulo": "16.4",
+      "enunciado": "A la persona desplazada a dependencias policiales a efectos de identificación se le debe expedir, a su salida:",
+      "opciones": [
+        "Un volante acreditativo del tiempo de permanencia, la causa y la identidad de los agentes",
+        "Una copia del acta de detención en la que consten sus derechos",
+        "Un justificante de su identidad válido para sucesivos controles",
+        "Una citación para comparecer posteriormente ante el Ministerio Fiscal"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 16.4 indica que «se les deberá expedir a su salida un volante acreditativo del tiempo de permanencia en ellas, la causa y la identidad de los agentes actuantes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-013",
+      "ley": "lo-4-2015",
+      "articulo": "18.2",
+      "enunciado": "Un agente de la autoridad estima necesario, para prevenir un delito, ocupar temporalmente un arma que su titular porta con licencia. ¿Puede hacerlo?",
+      "opciones": [
+        "No, el arma con licencia nunca puede ocuparse",
+        "Sí, la ley permite ocupar temporalmente incluso las armas que se porten con licencia",
+        "Solo con autorización judicial previa",
+        "Solo si el titular consiente la ocupación"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 18.2 permite «la ocupación temporal de cualesquiera objetos, instrumentos o medios de agresión, incluso de las armas que se porten con licencia, permiso o autorización si se estima necesario, con objeto de prevenir la comisión de cualquier delito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-014",
+      "ley": "lo-4-2015",
+      "articulo": "54.3",
+      "enunciado": "El pago voluntario de la multa por infracción grave o leve dentro del plazo previsto en el procedimiento abreviado supone:",
+      "opciones": [
+        "La reducción del 25 por ciento del importe de la sanción",
+        "La reducción del 75 por ciento del importe de la sanción",
+        "La reducción del 50 por ciento del importe de la sanción",
+        "La condonación total de la multa"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 54.3 dice que el pago voluntario dentro del plazo de quince días conlleva «La reducción del 50 por ciento del importe de la sanción de multa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-015",
+      "ley": "lo-4-2015",
+      "articulo": "20.2.a",
+      "enunciado": "Salvo urgencia por riesgo grave e inminente para los agentes, el registro corporal externo se realizará por:",
+      "opciones": [
+        "Un agente del mismo sexo que la persona registrada",
+        "Un agente de cualquier sexo, en presencia de testigos",
+        "Un médico, a requerimiento de los agentes",
+        "Dos agentes, uno de cada sexo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 20.2.a) establece que «El registro se realizará por un agente del mismo sexo que la persona sobre la que se practique esta diligencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-016",
+      "ley": "lo-4-2015",
+      "articulo": "21",
+      "enunciado": "Las medidas de seguridad extraordinarias, como el cierre o desalojo de locales en situaciones de emergencia, pueden ser adoptadas por los agentes de la autoridad:",
+      "opciones": [
+        "Nunca, por ser competencia exclusiva de la autoridad gubernativa",
+        "Solo con orden escrita previa del Delegado del Gobierno competente",
+        "Únicamente tras comunicarlo previamente al Ministerio Fiscal",
+        "Si la urgencia lo hiciera imprescindible, incluso mediante órdenes verbales"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 21 señala que «Dichas medidas podrán adoptarse por los agentes de la autoridad si la urgencia de la situación lo hiciera imprescindible, incluso mediante órdenes verbales».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-017",
+      "ley": "lo-4-2015",
+      "articulo": "23.3",
+      "enunciado": "En una manifestación se produce una alteración de la seguridad ciudadana con armas o artefactos explosivos. Las Fuerzas y Cuerpos de Seguridad pueden disolverla:",
+      "opciones": [
+        "Solo tras avisar verbalmente a los asistentes",
+        "Solo con orden de la autoridad judicial",
+        "Sin necesidad de previo aviso",
+        "Únicamente tras agotar medidas graduales durante una hora"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 23.3 prevé que, en tal caso, «las Fuerzas y Cuerpos de Seguridad podrán disolver la reunión o manifestación o retirar los vehículos y obstáculos sin necesidad de previo aviso».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-018",
+      "ley": "lo-4-2015",
+      "articulo": "25.1",
+      "enunciado": "Está sujeta a las obligaciones de registro documental la actividad de:",
+      "opciones": [
+        "Alquiler o desguace de vehículos de motor",
+        "Venta de prensa y publicaciones",
+        "Peluquería y estética",
+        "Gestión de gimnasios y centros deportivos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 25.1 incluye entre las actividades relevantes para la seguridad ciudadana el «alquiler o desguace de vehículos de motor».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-019",
+      "ley": "lo-4-2015",
+      "articulo": "28.2",
+      "enunciado": "La intervención de armas, explosivos, cartuchería y artículos pirotécnicos corresponde al Ministerio del Interior, que la ejerce a través de:",
+      "opciones": [
+        "La Dirección General de la Policía",
+        "La Secretaría de Estado de Seguridad",
+        "Las Delegaciones del Gobierno",
+        "La Dirección General de la Guardia Civil"
+      ],
+      "correcta": 3,
+      "explicacion": "Según el artículo 28.2, «La intervención de armas, explosivos, cartuchería y artículos pirotécnicos corresponde al Ministerio del Interior, que la ejerce a través de la Dirección General de la Guardia Civil».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-020",
+      "ley": "lo-4-2015",
+      "articulo": "30.2",
+      "enunciado": "Si una infracción administrativa de esta ley es cometida por un menor de catorce años, la autoridad competente:",
+      "opciones": [
+        "Impondrá la sanción a sus padres, tutores o guardadores legales",
+        "Lo pondrá en conocimiento del Ministerio Fiscal, al estar exentos de responsabilidad",
+        "Impondrá la sanción que corresponda reducida a la mitad de su cuantía",
+        "Archivará las actuaciones sin realizar ninguna comunicación adicional"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 30.2 establece que «Estarán exentos de responsabilidad por las infracciones cometidas los menores de catorce años» y que la autoridad «lo pondrá en conocimiento del Ministerio Fiscal para que inicie, en su caso, las actuaciones oportunas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-021",
+      "ley": "lo-4-2015",
+      "articulo": "32.1.c",
+      "enunciado": "En el ámbito de la Administración General del Estado, la sanción de las infracciones graves y leves corresponde a:",
+      "opciones": [
+        "Los Delegados del Gobierno en las comunidades autónomas y en Ceuta y Melilla",
+        "El Ministro del Interior, en todo caso y sin delegación",
+        "El Secretario de Estado de Seguridad, por delegación del Ministro",
+        "El Director General de la Policía, a través de las Jefaturas"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 32.1.c) atribuye a «Los Delegados del Gobierno en las comunidades autónomas y en las Ciudades de Ceuta y Melilla, para la sanción de las infracciones graves y leves».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-022",
+      "ley": "lo-4-2015",
+      "articulo": "32.1.b",
+      "enunciado": "La sanción de las infracciones muy graves en grado medio y en grado mínimo corresponde al:",
+      "opciones": [
+        "Ministro del Interior",
+        "Delegado del Gobierno",
+        "Director General de la Guardia Civil",
+        "Secretario de Estado de Seguridad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 32.1.b) dispone que es órgano competente «El Secretario de Estado de Seguridad, para la sanción de infracciones muy graves en grado medio y en grado mínimo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-023",
+      "ley": "lo-4-2015",
+      "articulo": "35.4",
+      "enunciado": "Es infracción muy grave:",
+      "opciones": [
+        "Proyectar haces de luz sobre miembros de las Fuerzas y Cuerpos de Seguridad para dificultar sus funciones",
+        "Proyectar haces de luz sobre pilotos o conductores de transporte, deslumbrándoles y provocando accidentes",
+        "Consumir bebidas alcohólicas en la vía pública cuando se perturbe gravemente la tranquilidad ciudadana",
+        "Ocupar un inmueble o vivienda ajenos contra la voluntad de su propietario o titular"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 35.4 tipifica como muy grave «La proyección de haces de luz, mediante cualquier tipo de dispositivo, sobre los pilotos o conductores de medios de transporte que puedan deslumbrarles o distraer su atención y provocar accidentes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-024",
+      "ley": "lo-4-2015",
+      "articulo": "36.6",
+      "enunciado": "Una persona se niega a identificarse ante el requerimiento de un agente de la autoridad, sin que la conducta sea delito. ¿Qué infracción comete?",
+      "opciones": [
+        "Una infracción leve",
+        "Una infracción muy grave",
+        "Una infracción grave",
+        "No comete infracción administrativa alguna"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 36.6 tipifica como grave «la negativa a identificarse a requerimiento de la autoridad o de sus agentes o la alegación de datos falsos o inexactos en los procesos de identificación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-025",
+      "ley": "lo-4-2015",
+      "articulo": "36.16",
+      "enunciado": "Es infracción grave:",
+      "opciones": [
+        "Las faltas de respeto y consideración hacia un miembro de las Fuerzas y Cuerpos de Seguridad",
+        "La ocupación de la vía pública para la venta ambulante que no esté autorizada",
+        "Los daños en bienes muebles o inmuebles de uso o servicio público, sin infracción penal",
+        "El consumo ilícito de drogas tóxicas o estupefacientes en vías o establecimientos públicos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 36.16 califica como grave «El consumo o la tenencia ilícitos de drogas tóxicas, estupefacientes o sustancias psicotrópicas, aunque no estuvieran destinadas al tráfico, en lugares, vías, establecimientos públicos o transportes colectivos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-026",
+      "ley": "lo-4-2015",
+      "articulo": "37.11",
+      "enunciado": "Respecto a la custodia de la documentación personal, se considera negligencia, constitutiva de infracción leve:",
+      "opciones": [
+        "La segunda y posteriores pérdidas o extravíos en el plazo de un año",
+        "La tercera y posteriores pérdidas o extravíos en el plazo de un año",
+        "La tercera y posteriores pérdidas o extravíos en el plazo de dos años",
+        "Cualquier pérdida no denunciada en veinticuatro horas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 37.11 tipifica «La negligencia en la custodia y conservación de la documentación personal legalmente exigida, considerándose como tal la tercera y posteriores pérdidas o extravíos en el plazo de un año».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-027",
+      "ley": "lo-4-2015",
+      "articulo": "38.1",
+      "enunciado": "Las infracciones graves tipificadas en la ley prescriben:",
+      "opciones": [
+        "A los seis meses",
+        "A los dos años",
+        "Al año",
+        "A los tres años"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 38.1 dice que prescribirán «a los seis meses, al año o a los dos años de haberse cometido, según sean leves, graves o muy graves, respectivamente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-028",
+      "ley": "lo-4-2015",
+      "articulo": "39.1",
+      "enunciado": "Las infracciones graves se sancionan con multa de:",
+      "opciones": [
+        "601 a 30.000 euros",
+        "100 a 600 euros",
+        "30.001 a 600.000 euros",
+        "601 a 10.400 euros"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 39.1 establece que «Las infracciones muy graves se sancionarán con multa de 30.001 a 600.000 euros; las graves, con multa de 601 a 30.000 euros, y las leves, con multa de 100 a 600 euros».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    },
+    {
+      "id": "pn-t14-029",
+      "ley": "lo-4-2015",
+      "articulo": "40.1",
+      "enunciado": "Las sanciones impuestas por infracciones muy graves prescriben a los:",
+      "opciones": [
+        "Un año",
+        "Tres años",
+        "Dos años",
+        "Cuatro años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 40.1 señala: «Las sanciones impuestas por infracciones muy graves prescribirán a los tres años, las impuestas por infracciones graves, a los dos años, y las impuestas por infracciones leves al año».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 14
+      }
+    }
+  ]
+}

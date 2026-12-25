@@ -1,0 +1,605 @@
+{
+  "descripcion": "Ley Orgánica 7/2021: protección de datos personales tratados con fines penales (la LO 3/2018 ya está cubierta en otros lotes). Policía Nacional, tema 26. Citas comprobadas por script contra el texto consolidado del BOE.",
+  "preguntas": [
+    {
+      "id": "pn-t26-001",
+      "ley": "lo-7-2021",
+      "articulo": "1",
+      "enunciado": "La Ley Orgánica 7/2021 regula el tratamiento de datos personales por las autoridades competentes con fines de:",
+      "opciones": [
+        "Gestión de los registros civiles, mercantiles y de la propiedad",
+        "Investigación científica, histórica o estadística de interés público",
+        "Prevención, detección, investigación y enjuiciamiento de delitos o ejecución de penas",
+        "Prestación de servicios sanitarios y asistenciales a la ciudadanía"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 1 fija su objeto: el tratamiento de datos por las autoridades competentes «con fines de prevención, detección, investigación y enjuiciamiento de infracciones penales o de ejecución de sanciones penales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-002",
+      "ley": "lo-7-2021",
+      "articulo": "4.1",
+      "enunciado": "¿Cuál de los siguientes es, en particular, autoridad competente a los efectos de la LO 7/2021?",
+      "opciones": [
+        "Las Fuerzas y Cuerpos de Seguridad",
+        "Los Colegios profesionales de abogados",
+        "Las Corporaciones locales en general",
+        "La Agencia Española de Protección de Datos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 4.1.a) incluye entre las autoridades competentes a «Las Fuerzas y Cuerpos de Seguridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-003",
+      "ley": "lo-7-2021",
+      "articulo": "4.1",
+      "enunciado": "¿Cuál de los siguientes órganos tiene la consideración de autoridad competente según el artículo 4.1 de la LO 7/2021?",
+      "opciones": [
+        "El Consejo General del Poder Judicial en su conjunto",
+        "El Defensor del Pueblo y sus adjuntos",
+        "El Tribunal de Cuentas del Estado",
+        "Servicio Ejecutivo de la Comisión de Prevención del Blanqueo de Capitales"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4.1.d) cita al «Servicio Ejecutivo de la Comisión de Prevención del Blanqueo de Capitales e Infracciones Monetarias».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-004",
+      "ley": "lo-7-2021",
+      "articulo": "5.d",
+      "enunciado": "La LO 7/2021 define la «elaboración de perfiles» como:",
+      "opciones": [
+        "El marcado de los datos personales conservados para limitar su tratamiento futuro",
+        "Todo tratamiento automatizado de datos personales para evaluar determinados aspectos personales de una persona física",
+        "El tratamiento de datos de manera que no puedan atribuirse a un interesado sin información adicional",
+        "Todo conjunto estructurado de datos personales accesibles con arreglo a criterios determinados"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5.d) la define como «toda forma de tratamiento automatizado de datos personales consistente en utilizar datos personales para evaluar determinados aspectos personales de una persona física».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-005",
+      "ley": "lo-7-2021",
+      "articulo": "5.e",
+      "enunciado": "El tratamiento de datos personales de manera tal que ya no puedan atribuirse a un interesado sin utilizar información adicional, que se mantiene por separado, se denomina:",
+      "opciones": [
+        "Seudonimización",
+        "Limitación del tratamiento",
+        "Elaboración de perfiles",
+        "Anonimización irreversible"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5.e) define la «seudonimización» como «el tratamiento de datos personales de manera tal que ya no puedan atribuirse a un interesado sin utilizar información adicional».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-006",
+      "ley": "lo-7-2021",
+      "articulo": "5.j",
+      "enunciado": "Según la LO 7/2021, una «violación de la seguridad de los datos personales» es:",
+      "opciones": [
+        "Cualquier tratamiento de datos realizado por una autoridad sin el consentimiento expreso del interesado",
+        "La negativa del responsable del tratamiento a atender el derecho de acceso del interesado",
+        "La transmisión de datos personales a la autoridad de otro Estado miembro de la Unión Europea",
+        "Toda violación de la seguridad que ocasione la destrucción, pérdida o alteración de datos personales, o el acceso no autorizado a ellos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 5.j) la define como «toda violación de la seguridad que ocasione la destrucción, pérdida o alteración accidental o ilícita, o la comunicación o acceso no autorizados a datos personales transmitidos, conservados o tratados de otra forma».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-007",
+      "ley": "lo-7-2021",
+      "articulo": "6.1.e",
+      "enunciado": "Según los principios de la LO 7/2021, los datos personales serán conservados de forma que permitan identificar al interesado:",
+      "opciones": [
+        "Durante un período mínimo de diez años desde su recogida",
+        "Durante un período no superior al necesario para los fines para los que son tratados",
+        "Durante todo el tiempo en que el interesado resida en España",
+        "Mientras no lo solicite el propio interesado"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6.1.e) exige que sean «Conservados de forma que permitan identificar al interesado durante un período no superior al necesario para los fines para los que son tratados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-008",
+      "ley": "lo-7-2021",
+      "articulo": "6.1.c",
+      "enunciado": "Conforme al artículo 6.1 de la LO 7/2021, los datos personales serán:",
+      "opciones": [
+        "Los máximos posibles, para garantizar futuras investigaciones",
+        "Recogidos con fines genéricos que se concretarán más adelante",
+        "Adecuados, pertinentes y no excesivos en relación con los fines para los que son tratados",
+        "Conservados indefinidamente mientras exista una autoridad competente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 6.1.c) establece que serán «Adecuados, pertinentes y no excesivos en relación con los fines para los que son tratados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-009",
+      "ley": "lo-7-2021",
+      "articulo": "8.2",
+      "enunciado": "El responsable del tratamiento deberá revisar la necesidad de conservar, limitar o suprimir los datos personales de cada actividad de tratamiento, como máximo:",
+      "opciones": [
+        "Cada año",
+        "Cada seis meses",
+        "Cada cinco años",
+        "Cada tres años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 8.2 impone revisarla «como máximo cada tres años, atendiendo especialmente en cada revisión a la edad del afectado, el carácter de los datos y a la conclusión de una investigación o procedimiento penal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-010",
+      "ley": "lo-7-2021",
+      "articulo": "8.3",
+      "enunciado": "Con carácter general, el plazo máximo para la supresión de los datos personales tratados con fines penales será de:",
+      "opciones": [
+        "Cinco años",
+        "Veinte años",
+        "Diez años",
+        "Treinta años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 8.3 dispone que «Con carácter general, el plazo máximo para la supresión de los datos será de veinte años», salvo investigaciones abiertas u otras circunstancias motivadas.",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-011",
+      "ley": "lo-7-2021",
+      "articulo": "9.c",
+      "enunciado": "El responsable del tratamiento establecerá, en la medida de lo posible, distinciones entre categorías de interesados. ¿Cuál de las siguientes figura en el artículo 9?",
+      "opciones": [
+        "Funcionarios de las Fuerzas y Cuerpos de Seguridad del Estado",
+        "Menores de edad escolarizados",
+        "Víctimas o afectados por una infracción penal o que puedan serlo",
+        "Personas jurídicas con ánimo de lucro"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 9.c) incluye entre las categorías a las «Víctimas o afectados por una infracción penal o que puedan serlo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-012",
+      "ley": "lo-7-2021",
+      "articulo": "13.1",
+      "enunciado": "El tratamiento de las categorías especiales de datos personales (origen étnico, opiniones políticas, salud, etc.) solo se permitirá cuando sea:",
+      "opciones": [
+        "Estrictamente necesario, con garantías adecuadas, y concurra alguna de las condiciones previstas",
+        "Autorizado por el propio responsable del tratamiento sin más requisitos",
+        "Solicitado por cualquier ciudadano interesado",
+        "Aconsejable para la eficacia de la investigación, aunque no sea necesario"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 13.1 permite este tratamiento «sólo [...] cuando sea estrictamente necesario, con sujeción a las garantías adecuadas para los derechos y libertades del interesado», y si se da alguna de las condiciones que enumera.",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-013",
+      "ley": "lo-7-2021",
+      "articulo": "16.5",
+      "enunciado": "Respecto de las videocámaras fijas instaladas por las Fuerzas y Cuerpos de Seguridad en vías o lugares públicos, los ciudadanos serán informados de manera clara y permanente:",
+      "opciones": [
+        "De su existencia y de su emplazamiento exacto",
+        "De su existencia, sin especificar su emplazamiento, y de la autoridad responsable del tratamiento",
+        "Solo mediante comunicación individual por escrito",
+        "Únicamente cuando lo soliciten ante la Delegación del Gobierno"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 16.5 establece que «Los ciudadanos serán informados de manera clara y permanente de la existencia de estas videocámaras fijas, sin especificar su emplazamiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-014",
+      "ley": "lo-7-2021",
+      "articulo": "17.2",
+      "enunciado": "Las autorizaciones para el uso de dispositivos móviles de toma de imagen y sonido por las Fuerzas y Cuerpos de Seguridad se otorgarán por un periodo máximo de:",
+      "opciones": [
+        "Quince días, sin posibilidad de prórroga",
+        "Tres meses, prorrogables por otros tres",
+        "Un mes, prorrogable por otro",
+        "Un año, prorrogable indefinidamente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 17.2 señala que no podrán concederse con carácter indefinido o permanente, «por un periodo máximo de un mes prorrogable por otro».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-015",
+      "ley": "lo-7-2021",
+      "articulo": "17.3",
+      "enunciado": "En casos de urgencia o necesidad inaplazable en que el responsable operativo determine el uso de dispositivos móviles, la actuación será comunicada al Delegado o Subdelegado del Gobierno en el plazo de:",
+      "opciones": [
+        "24 horas",
+        "12 horas",
+        "48 horas",
+        "72 horas"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 17.3 exige que sea comunicada «con la mayor brevedad posible, y siempre en el plazo de 24 horas, al Delegado o Subdelegado del Gobierno».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-016",
+      "ley": "lo-7-2021",
+      "articulo": "18.1",
+      "enunciado": "Si una grabación captara hechos que pudieran constituir infracciones penales, las Fuerzas y Cuerpos de Seguridad pondrán el soporte original de las imágenes y sonidos a disposición judicial en el plazo máximo de:",
+      "opciones": [
+        "Veinticuatro horas desde su grabación",
+        "Cinco días desde su grabación",
+        "Un mes desde su grabación",
+        "Setenta y dos horas desde su grabación"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 18.1 dispone que se pondrá a disposición judicial «en todo caso, en el plazo máximo de setenta y dos horas desde su grabación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-017",
+      "ley": "lo-7-2021",
+      "articulo": "18.3",
+      "enunciado": "Las grabaciones de videovigilancia de las Fuerzas y Cuerpos de Seguridad serán destruidas, con carácter general, en el plazo máximo de:",
+      "opciones": [
+        "Un mes desde su captación",
+        "Seis meses desde su captación",
+        "Tres meses desde su captación",
+        "Un año desde su captación"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 18.3 establece que «Las grabaciones serán destruidas en el plazo máximo de tres meses desde su captación», salvo investigación o procedimiento abierto.",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-018",
+      "ley": "lo-7-2021",
+      "articulo": "20.4",
+      "enunciado": "Según la LO 7/2021, la solicitud de ejercicio de derechos del interesado se entenderá desestimada si transcurrido un plazo de ... desde su presentación no ha sido resuelta expresamente y notificada:",
+      "opciones": [
+        "Un mes",
+        "Quince días",
+        "Dos meses",
+        "Tres meses"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 20.4 prevé que «La solicitud se entenderá desestimada si transcurrido un mes desde su presentación no ha sido resuelta expresamente y notificada al interesado».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-019",
+      "ley": "lo-7-2021",
+      "articulo": "20.5",
+      "enunciado": "Se considerará, en todo caso, que una solicitud de ejercicio de derechos es repetitiva cuando se realicen:",
+      "opciones": [
+        "Dos solicitudes sobre el mismo supuesto durante el plazo de un mes",
+        "Cinco solicitudes sobre el mismo supuesto durante el plazo de un año",
+        "Tres solicitudes sobre el mismo supuesto durante el plazo de dos años",
+        "Tres solicitudes sobre el mismo supuesto durante el plazo de seis meses, salvo causa legítima"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 20.5 dice que «se considerará que la solicitud es repetitiva cuando se realicen tres solicitudes sobre el mismo supuesto durante el plazo de seis meses, salvo que exista causa legítima para ello».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-020",
+      "ley": "lo-7-2021",
+      "articulo": "21.1",
+      "enunciado": "¿Cuál de las siguientes informaciones debe poner a disposición del interesado, como mínimo, el responsable del tratamiento?",
+      "opciones": [
+        "La identidad de los agentes que han recogido los datos",
+        "El derecho a presentar una reclamación ante la autoridad de protección de datos competente y sus datos de contacto",
+        "El plazo exacto de duración de la investigación penal",
+        "La lista de las demás personas cuyos datos se tratan en el mismo expediente"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 21.1.d) exige informar de «El derecho a presentar una reclamación ante la autoridad de protección de datos competente y los datos de contacto de la misma».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-021",
+      "ley": "lo-7-2021",
+      "articulo": "23.2",
+      "enunciado": "El responsable suprimirá los datos personales cuando el tratamiento infrinja los artículos 6, 11 o 13, sin dilación indebida y, en todo caso, en el plazo máximo de:",
+      "opciones": [
+        "Un mes a contar desde que tenga conocimiento",
+        "Diez días desde la solicitud",
+        "Tres meses desde la solicitud",
+        "Seis meses desde que tenga conocimiento"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 23.2 impone suprimirlos «sin dilación indebida y, en todo caso, en el plazo máximo de un mes a contar desde que tenga conocimiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-022",
+      "ley": "lo-7-2021",
+      "articulo": "24.1",
+      "enunciado": "El responsable puede aplazar, limitar u omitir la información al interesado o denegar el ejercicio de sus derechos, siempre que sea necesario y proporcional, para:",
+      "opciones": [
+        "Reducir la carga de trabajo de la unidad responsable del tratamiento",
+        "Evitar el coste económico de atender cada solicitud recibida",
+        "Proteger la imagen institucional del responsable del tratamiento",
+        "Impedir que se obstaculicen indagaciones o procedimientos judiciales"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 24.1.a) autoriza la restricción para «Impedir que se obstaculicen indagaciones, investigaciones o procedimientos judiciales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-023",
+      "ley": "lo-7-2021",
+      "articulo": "25.1",
+      "enunciado": "Cuando se restrinjan los derechos del interesado en los términos del artículo 24, este podrá ejercer sus derechos:",
+      "opciones": [
+        "Únicamente ante el Ministerio del Interior",
+        "A través de la autoridad de protección de datos competente",
+        "A través del Defensor del Pueblo, con carácter exclusivo",
+        "Solo por vía judicial, previo pago de tasas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 25.1 prevé que «el interesado podrá ejercer sus derechos a través de la autoridad de protección de datos competente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-024",
+      "ley": "lo-7-2021",
+      "articulo": "35.1",
+      "enunciado": "El responsable del tratamiento realizará, con carácter previo, una evaluación de impacto relativa a la protección de datos cuando sea probable que un tratamiento suponga:",
+      "opciones": [
+        "Un coste económico elevado para el responsable",
+        "Un volumen de datos superior a un millón de registros",
+        "Un alto riesgo para los derechos y libertades de las personas físicas",
+        "La participación de varios encargados del tratamiento"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 35.1 la exige «Cuando sea probable que un tipo de tratamiento [...] suponga por su naturaleza, alcance, contexto o fines, un alto riesgo para los derechos y libertades de las personas físicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-025",
+      "ley": "lo-7-2021",
+      "articulo": "36.4",
+      "enunciado": "Tras la solicitud de consulta previa, la autoridad de protección de datos que considere que el tratamiento pudiera infringir la ley deberá asesorar por escrito en un plazo de:",
+      "opciones": [
+        "Diez días hábiles",
+        "Un mes, sin prórroga posible",
+        "Tres meses",
+        "Seis semanas desde la solicitud"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 36.4 señala que deberá hacerlo «en un plazo de seis semanas desde la solicitud de la consulta», prorrogable un mes en función de la complejidad.",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-026",
+      "ley": "lo-7-2021",
+      "articulo": "38.1",
+      "enunciado": "El responsable del tratamiento notificará a la autoridad de protección de datos una violación de la seguridad de los datos personales, salvo que sea improbable que suponga un peligro para los derechos y libertades, en el plazo de:",
+      "opciones": [
+        "Veinticuatro horas desde que se produjo la violación",
+        "Setenta y dos horas desde que se tuvo constancia",
+        "Cinco días hábiles desde que se produjo la violación",
+        "Un mes desde que se tuvo constancia de ella"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 38.1 establece que «La notificación deberá realizarse en el plazo de las setenta y dos horas siguientes al momento en que se haya tenido constancia de ella».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-027",
+      "ley": "lo-7-2021",
+      "articulo": "39.1",
+      "enunciado": "El responsable comunicará al interesado, sin dilación indebida, una violación de la seguridad de los datos personales cuando existan indicios de que supondría:",
+      "opciones": [
+        "Cualquier riesgo, incluso mínimo, para el responsable",
+        "La pérdida de la reputación de la autoridad competente",
+        "Un alto riesgo para los derechos y libertades de las personas físicas",
+        "La imposición de una sanción al encargado del tratamiento"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 39.1 dispone que cuando existan indicios de que supondría «un alto riesgo para los derechos y libertades de las personas físicas, el responsable del tratamiento comunicará al interesado, sin dilación indebida».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-028",
+      "ley": "lo-7-2021",
+      "articulo": "40.1",
+      "enunciado": "Respecto de la designación del delegado de protección de datos en la LO 7/2021:",
+      "opciones": [
+        "Se designará en todo caso, salvo los órganos jurisdiccionales o el Ministerio Fiscal en sus funciones jurisdiccionales",
+        "Solo será obligatorio en autoridades competentes con más de 250 empleados",
+        "Será siempre voluntario para las Fuerzas y Cuerpos de Seguridad del Estado",
+        "Lo designará la Agencia Española de Protección de Datos de oficio"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 40.1 dispone: «Los responsables del tratamiento designarán, en todo caso, un delegado de protección de datos. No estarán obligados a designarlo los órganos jurisdiccionales o el Ministerio Fiscal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-029",
+      "ley": "lo-7-2021",
+      "articulo": "48",
+      "enunciado": "¿Cuál de las siguientes es autoridad de protección de datos independiente a los efectos de la LO 7/2021?",
+      "opciones": [
+        "La Secretaría de Estado de Seguridad",
+        "La Agencia Española de Protección de Datos",
+        "El Consejo de Transparencia y Buen Gobierno",
+        "La Audiencia Nacional"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 48 declara autoridades de protección de datos independientes a «La Agencia Española de Protección de Datos» y a las autoridades autonómicas en su ámbito.",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    },
+    {
+      "id": "pn-t26-030",
+      "ley": "lo-7-2021",
+      "articulo": "63.1",
+      "enunciado": "Las infracciones administrativas tipificadas en la LO 7/2021 prescriben, según sean leves, graves o muy graves, a los:",
+      "opciones": [
+        "Un año, tres años o cinco años, respectivamente",
+        "Tres meses, un año o dos años, respectivamente",
+        "Seis meses, dos años o tres años",
+        "Seis meses, tres años o cinco años, respectivamente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 63.1 establece que prescribirán «a los seis meses, a los dos o a los tres años de haberse cometido, según sean leves, graves o muy graves, respectivamente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 26
+      }
+    }
+  ]
+}

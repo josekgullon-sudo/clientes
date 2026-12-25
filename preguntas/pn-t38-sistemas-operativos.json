@@ -1,0 +1,593 @@
+{
+  "descripcion": "Tema 38 Policía Nacional. Sistemas operativos: funciones, Linux, Android, macOS, Windows, sistemas de archivos. Fuentes consultadas: NIST CSRC, kernel.org, Android Developers, Apple Developer, Microsoft Learn. Sin cobertura de MS-DOS, UNIX ni iOS (sin fuente oficial consultada).",
+  "preguntas": [
+    {
+      "id": "pn-t38-001",
+      "ley": null,
+      "articulo": "Definición de sistema operativo (NIST CSRC)",
+      "fuente": "https://csrc.nist.gov/glossary/term/operating_system",
+      "enunciado": "Según el glosario del NIST, el sistema operativo es el software que:",
+      "opciones": [
+        "Solo gestiona la conexión del equipo a Internet",
+        "Actúa como «aplicación maestra de control» que ejecuta el ordenador",
+        "Se carga siempre después de las aplicaciones de usuario",
+        "Sustituye al hardware cuando este se queda sin memoria"
+      ],
+      "correcta": 1,
+      "explicacion": "El NIST lo describe como el software «master control application» que ejecuta el ordenador: es el primer programa que se carga al arrancar y fija las normas que siguen las aplicaciones.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-002",
+      "ley": null,
+      "articulo": "Definición de sistema operativo (NIST CSRC)",
+      "fuente": "https://csrc.nist.gov/glossary/term/operating_system",
+      "enunciado": "Respecto al arranque, el sistema operativo es:",
+      "opciones": [
+        "El último programa que se carga tras las aplicaciones",
+        "Un programa que solo se carga si el usuario lo pide",
+        "Un programa que se ejecuta únicamente desde la BIOS",
+        "El primer programa que se carga al iniciar el equipo"
+      ],
+      "correcta": 3,
+      "explicacion": "El glosario del NIST indica que el sistema operativo es el primer programa cargado al arrancar y que su núcleo (kernel) permanece en memoria.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-003",
+      "ley": null,
+      "articulo": "Definición de sistema operativo (NIST CSRC, SP 800-152)",
+      "fuente": "https://csrc.nist.gov/glossary/term/operating_system",
+      "enunciado": "Una de las funciones básicas de un sistema operativo es:",
+      "opciones": [
+        "Gestionar los recursos hardware y ofrecer servicios comunes a los programas",
+        "Diseñar las páginas web que visita el usuario",
+        "Cifrar siempre todos los archivos del disco",
+        "Fabricar los controladores físicos de cada dispositivo"
+      ],
+      "correcta": 0,
+      "explicacion": "NIST SP 800-152 lo define como un conjunto de software que gestiona los recursos hardware y ofrece servicios comunes a los programas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-004",
+      "ley": null,
+      "articulo": "Definición de sistema operativo (NIST CSRC)",
+      "fuente": "https://csrc.nist.gov/glossary/term/operating_system",
+      "enunciado": "Una aplicación usa el sistema operativo sobre todo para tareas de:",
+      "opciones": [
+        "Fabricación de circuitos y firmware de placa",
+        "Asignación de direcciones IP públicas",
+        "Interfaz de usuario y gestión de archivos",
+        "Emisión de certificados digitales"
+      ],
+      "correcta": 2,
+      "explicacion": "El glosario del NIST señala que las aplicaciones recurren al sistema operativo para la mayoría de las tareas de interfaz de usuario y gestión de archivos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-005",
+      "ley": null,
+      "articulo": "README del kernel de Linux",
+      "fuente": "https://www.kernel.org/doc/html/latest/admin-guide/README.html",
+      "enunciado": "¿Quién creó desde cero el núcleo de Linux, con la ayuda de programadores voluntarios?",
+      "opciones": [
+        "Dennis Ritchie",
+        "Richard Stallman",
+        "Linus Torvalds",
+        "Bill Gates"
+      ],
+      "correcta": 2,
+      "explicacion": "La documentación oficial del kernel indica que Linux es un núcleo «Unix-like» construido desde cero por Linus Torvalds con ayuda de programadores voluntarios.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-006",
+      "ley": null,
+      "articulo": "README del kernel de Linux",
+      "fuente": "https://www.kernel.org/doc/html/latest/admin-guide/README.html",
+      "enunciado": "La licencia con la que se distribuye el núcleo de Linux es:",
+      "opciones": [
+        "GNU GPL versión 2",
+        "Licencia propietaria de Microsoft",
+        "Licencia MIT exclusivamente",
+        "Licencia Apache 1.0"
+      ],
+      "correcta": 0,
+      "explicacion": "El README oficial del kernel establece que Linux se distribuye bajo la licencia GPL versión 2.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-007",
+      "ley": null,
+      "articulo": "README del kernel de Linux",
+      "fuente": "https://www.kernel.org/doc/html/latest/admin-guide/README.html",
+      "enunciado": "El núcleo de Linux es un sistema:",
+      "opciones": [
+        "Propietario diseñado solo para procesadores x86",
+        "Monotarea sin memoria virtual",
+        "Exclusivo para dispositivos móviles",
+        "De tipo Unix que busca cumplir POSIX y la Single UNIX Specification"
+      ],
+      "correcta": 3,
+      "explicacion": "La documentación del kernel lo describe como un sistema de tipo Unix que apunta al cumplimiento de POSIX y Single UNIX Specification, con multitarea y memoria virtual.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-008",
+      "ley": null,
+      "articulo": "README del kernel de Linux",
+      "fuente": "https://www.kernel.org/doc/html/latest/admin-guide/README.html",
+      "enunciado": "El núcleo de Linux, según su documentación oficial, ofrece:",
+      "opciones": [
+        "Solo una tarea simultánea y memoria física",
+        "Multitarea, memoria virtual y bibliotecas compartidas",
+        "Únicamente interfaz gráfica de usuario",
+        "Cifrado obligatorio de todo el disco"
+      ],
+      "correcta": 1,
+      "explicacion": "El README del kernel enumera entre sus características la multitarea, la memoria virtual, las bibliotecas compartidas y la red IPv4/IPv6.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-009",
+      "ley": null,
+      "articulo": "Plataforma Android",
+      "fuente": "https://developer.android.com/guide/platform",
+      "enunciado": "La base de la plataforma Android es:",
+      "opciones": [
+        "El núcleo Mach 3.0",
+        "El núcleo de Windows NT",
+        "El núcleo de MS-DOS",
+        "El núcleo de Linux"
+      ],
+      "correcta": 3,
+      "explicacion": "La documentación para desarrolladores indica que «the foundation of the Android platform is the Linux kernel».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-010",
+      "ley": null,
+      "articulo": "Plataforma Android: HAL",
+      "fuente": "https://developer.android.com/guide/platform",
+      "enunciado": "En Android, la capa de abstracción de hardware (HAL) sirve para:",
+      "opciones": [
+        "Compilar el código Java de cada aplicación",
+        "Gestionar el ciclo de vida de las aplicaciones",
+        "Exponer las capacidades del hardware al framework de Java mediante interfaces estándar",
+        "Almacenar las notificaciones del usuario"
+      ],
+      "correcta": 2,
+      "explicacion": "La HAL proporciona interfaces estándar que exponen las capacidades del hardware (cámara, Bluetooth…) al framework de la API de Java.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-011",
+      "ley": null,
+      "articulo": "Plataforma Android: ART",
+      "fuente": "https://developer.android.com/guide/platform",
+      "enunciado": "Desde Android 5.0, cada aplicación se ejecuta:",
+      "opciones": [
+        "En su propio proceso y con su propia instancia de ART",
+        "Dentro de un único proceso compartido por todas",
+        "Directamente sobre el hardware sin runtime",
+        "En una máquina virtual Dalvik común"
+      ],
+      "correcta": 0,
+      "explicacion": "La documentación señala que desde Android 5.0 (API 21) cada app se ejecuta en su propio proceso con su propia instancia de Android Runtime (ART).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-012",
+      "ley": null,
+      "articulo": "Plataforma Android: ART",
+      "fuente": "https://developer.android.com/guide/platform",
+      "enunciado": "Antes de Android 5.0 el entorno de ejecución de las aplicaciones era:",
+      "opciones": [
+        "ART",
+        "Dalvik",
+        "La JVM de escritorio",
+        "Mach"
+      ],
+      "correcta": 1,
+      "explicacion": "Según la documentación oficial, antes de Android 5.0 (API 21) el entorno de ejecución era Dalvik; después pasó a ser ART.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-013",
+      "ley": null,
+      "articulo": "Plataforma Android: ART",
+      "fuente": "https://developer.android.com/guide/platform",
+      "enunciado": "El formato de bytecode que ejecuta ART, optimizado para poca memoria, es:",
+      "opciones": [
+        "DEX (Dalvik Executable)",
+        "EXE",
+        "ELF",
+        "APFS"
+      ],
+      "correcta": 0,
+      "explicacion": "La documentación explica que ART ejecuta archivos DEX (Dalvik Executable), un bytecode diseñado para Android con una huella de memoria mínima.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-014",
+      "ley": null,
+      "articulo": "Plataforma Android: Java API framework",
+      "fuente": "https://developer.android.com/guide/platform",
+      "enunciado": "En el framework de Android, el gestor de actividades (activity manager):",
+      "opciones": [
+        "Muestra las alertas en la barra de estado",
+        "Da acceso a cadenas y gráficos no código",
+        "Gestiona el ciclo de vida de las aplicaciones y la pila de navegación",
+        "Comparte datos entre aplicaciones"
+      ],
+      "correcta": 2,
+      "explicacion": "El activity manager «manages the lifecycle of apps and provides a common navigation back stack»; las alertas son del notification manager y el intercambio de datos de los content providers.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-015",
+      "ley": null,
+      "articulo": "Plataforma Android: Java API framework",
+      "fuente": "https://developer.android.com/guide/platform",
+      "enunciado": "En Android, los proveedores de contenido (content providers) permiten:",
+      "opciones": [
+        "Mostrar notificaciones en la barra de estado",
+        "A una aplicación acceder a datos de otras, como Contactos, o compartir los suyos",
+        "Compilar bytecode DEX en código máquina",
+        "Cargar módulos de hardware de la cámara"
+      ],
+      "correcta": 1,
+      "explicacion": "La documentación indica que los content providers permiten a las apps acceder a datos de otras apps, como la de Contactos, o compartir los propios.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-016",
+      "ley": null,
+      "articulo": "Kernel y capa BSD de macOS",
+      "fuente": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemTechnology/SystemTechnology.html",
+      "enunciado": "El entorno de núcleo de macOS está construido sobre:",
+      "opciones": [
+        "El núcleo de Linux",
+        "El núcleo de Windows NT",
+        "MS-DOS",
+        "Mach 3.0, dentro de Darwin"
+      ],
+      "correcta": 3,
+      "explicacion": "Apple documenta que el entorno del kernel está «built on top of Mach 3.0» y forma parte de Darwin, la base de código abierto del sistema.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-017",
+      "ley": null,
+      "articulo": "Kernel y capa BSD de macOS",
+      "fuente": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemTechnology/SystemTechnology.html",
+      "enunciado": "En macOS, la capa BSD proporciona, entre otros elementos:",
+      "opciones": [
+        "Solo el sistema de ventanas",
+        "El modelo de procesos, los permisos de archivo y los sockets BSD",
+        "Únicamente los controladores gráficos",
+        "El motor de ejecución DEX"
+      ],
+      "correcta": 1,
+      "explicacion": "La documentación de Apple indica que la capa BSD ofrece el modelo de procesos (IDs, señales), permisos de archivo, hilos POSIX y sockets BSD.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-018",
+      "ley": null,
+      "articulo": "Kernel y capa BSD de macOS",
+      "fuente": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemTechnology/SystemTechnology.html",
+      "enunciado": "En macOS, los controladores de dispositivo se desarrollan con:",
+      "opciones": [
+        "El Registro de Windows",
+        "La HAL de Android",
+        "Un framework en Visual Basic",
+        "I/O Kit, un framework escrito en un subconjunto restringido de C++"
+      ],
+      "correcta": 3,
+      "explicacion": "Según la documentación de Apple, los controladores usan I/O Kit, escrito en un subconjunto restringido de C++, con plug and play, conexión en caliente y gestión de energía.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-019",
+      "ley": null,
+      "articulo": "Kernel y capa BSD de macOS",
+      "fuente": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/OSX_Technology_Overview/SystemTechnology/SystemTechnology.html",
+      "enunciado": "Una ventaja de Mach en macOS es la memoria protegida, que implica que:",
+      "opciones": [
+        "Una aplicación no puede escribir en la memoria de otra ni del sistema",
+        "Todas las aplicaciones comparten el mismo espacio de memoria",
+        "El sistema nunca usa memoria virtual",
+        "Solo se ejecuta una aplicación a la vez"
+      ],
+      "correcta": 0,
+      "explicacion": "Apple explica que la memoria protegida impide que una aplicación escriba en la memoria de otra o del sistema; además hay multitarea expulsiva y memoria virtual.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-020",
+      "ley": null,
+      "articulo": "Registro de Windows",
+      "fuente": "https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry",
+      "enunciado": "El Registro de Windows es:",
+      "opciones": [
+        "Un servidor que asigna direcciones IP",
+        "Un antivirus integrado de Windows",
+        "Una base de datos definida por el sistema donde se guarda la configuración",
+        "Un formato de archivo de imagen de disco"
+      ],
+      "correcta": 2,
+      "explicacion": "Microsoft define el registro como «a system-defined database in which applications and system components store and retrieve configuration data».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-021",
+      "ley": null,
+      "articulo": "Sistemas de archivos de Windows",
+      "fuente": "https://learn.microsoft.com/en-us/windows/win32/fileio/file-systems",
+      "enunciado": "Un sistema de archivos permite a las aplicaciones:",
+      "opciones": [
+        "Asignar direcciones IP a los dispositivos",
+        "Traducir nombres de dominio",
+        "Almacenar y recuperar archivos en dispositivos de almacenamiento",
+        "Compilar código en lenguaje máquina"
+      ],
+      "correcta": 2,
+      "explicacion": "Microsoft define el sistema de archivos como lo que «enables applications to store and retrieve files on storage devices», organizados de forma jerárquica.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-022",
+      "ley": null,
+      "articulo": "Sistemas de archivos de Windows",
+      "fuente": "https://learn.microsoft.com/en-us/windows/win32/fileio/file-systems",
+      "enunciado": "Los componentes de almacenamiento comunes a todos los sistemas de archivos de Windows son:",
+      "opciones": [
+        "Volúmenes, directorios y archivos",
+        "Sectores, pistas y cilindros solamente",
+        "Particiones, clústeres y registros",
+        "Núcleo, shell y controladores"
+      ],
+      "correcta": 0,
+      "explicacion": "La documentación de Microsoft indica que todos los sistemas de archivos soportados tienen volúmenes, directorios (colección jerárquica) y archivos (agrupación lógica de datos).",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-023",
+      "ley": null,
+      "articulo": "Comparativa de sistemas de archivos (Microsoft)",
+      "fuente": "https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison",
+      "enunciado": "El tamaño máximo de un archivo en FAT32 es de:",
+      "opciones": [
+        "2 GiB",
+        "16 TiB",
+        "256 MiB",
+        "4 GiB"
+      ],
+      "correcta": 3,
+      "explicacion": "La tabla de Microsoft sobre sistemas de archivos fija el tamaño máximo de archivo de FAT32 en 4 GiB, frente a 2^64–1 bytes de NTFS o exFAT.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-024",
+      "ley": null,
+      "articulo": "Comparativa de sistemas de archivos (Microsoft)",
+      "fuente": "https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison",
+      "enunciado": "De los siguientes sistemas de archivos de Windows, ofrece listas de control de acceso (ACL) y cifrado a nivel de sistema de archivos:",
+      "opciones": [
+        "FAT32",
+        "NTFS",
+        "exFAT",
+        "UDF"
+      ],
+      "correcta": 1,
+      "explicacion": "En la comparativa de Microsoft solo NTFS marca «Yes» en las listas de control de acceso y en el cifrado a nivel de sistema de archivos; FAT32, exFAT y UDF no.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-025",
+      "ley": null,
+      "articulo": "Comparativa de sistemas de archivos (Microsoft)",
+      "fuente": "https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison",
+      "enunciado": "De los siguientes sistemas de archivos, el que cuenta con registro por diario (journaling) de metadatos es:",
+      "opciones": [
+        "FAT32",
+        "exFAT",
+        "UDF",
+        "NTFS"
+      ],
+      "correcta": 3,
+      "explicacion": "La tabla de Microsoft indica «Metadata-only journaling: Yes» únicamente para NTFS.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-026",
+      "ley": null,
+      "articulo": "ReFS: ventajas",
+      "fuente": "https://learn.microsoft.com/en-us/windows-server/storage/refs/refs-overview",
+      "enunciado": "ReFS (Resilient File System) detecta corrupciones mediante:",
+      "opciones": [
+        "Copias de seguridad en la nube obligatorias",
+        "Un diario de transacciones exclusivo de FAT32",
+        "Sumas de verificación (checksums) de metadatos y, opcionalmente, de datos",
+        "Cuotas de disco por usuario"
+      ],
+      "correcta": 2,
+      "explicacion": "Microsoft explica que ReFS usa «checksums for metadata and optionally for file data» (integrity streams) para detectar corrupciones de forma fiable.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-027",
+      "ley": null,
+      "articulo": "Particiones GPT en UEFI",
+      "fuente": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/configure-uefigpt-based-hard-drive-partitions",
+      "enunciado": "Una unidad GPT en Windows admite hasta:",
+      "opciones": [
+        "128 particiones",
+        "4 particiones",
+        "16 particiones",
+        "1024 particiones"
+      ],
+      "correcta": 0,
+      "explicacion": "La documentación de Microsoft sobre UEFI/GPT dice: «A GPT drive may have up to 128 partitions».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    },
+    {
+      "id": "pn-t38-028",
+      "ley": null,
+      "articulo": "Particiones GPT en UEFI",
+      "fuente": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/configure-uefigpt-based-hard-drive-partitions",
+      "enunciado": "La partición del sistema EFI (ESP) debe formatearse con el sistema de archivos:",
+      "opciones": [
+        "NTFS",
+        "FAT32",
+        "ReFS",
+        "exFAT"
+      ],
+      "correcta": 1,
+      "explicacion": "Microsoft establece que «the EFI System Partition must be formatted using the FAT32 file format», mientras que la partición de Windows debe ser NTFS.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 38
+      }
+    }
+  ]
+}

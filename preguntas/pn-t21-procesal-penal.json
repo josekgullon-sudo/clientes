@@ -1,0 +1,585 @@
+{
+  "descripcion": "Policía Nacional, tema 21 (Derecho Procesal Penal: competencia, denuncia, detención, Ministerio Fiscal y Policía Judicial). LECrim, Ley 50/1981 y LO 2/1986. Lote en borrador; citas comprobadas por script contra el texto consolidado del BOE.",
+  "preguntas": [
+    {
+      "id": "pn-t21-001",
+      "ley": "lecrim",
+      "articulo": "8",
+      "enunciado": "La jurisdicción criminal es siempre:",
+      "opciones": [
+        "Improrrogable",
+        "Prorrogable por acuerdo de las partes",
+        "Prorrogable a instancia del Ministerio Fiscal",
+        "Renunciable por el investigado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 8 dispone que «La jurisdicción criminal es siempre improrrogable».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-002",
+      "ley": "lecrim",
+      "articulo": "15",
+      "enunciado": "Si no consta el lugar del delito, es competente en primer lugar el órgano del lugar en que:",
+      "opciones": [
+        "El presunto reo haya sido aprehendido",
+        "Se hayan descubierto pruebas materiales del delito",
+        "Resida el presunto reo",
+        "Se haya tenido noticia del delito"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 15, es competente en primer término «El del término municipal, partido o circunscripción en que se hayan descubierto pruebas materiales del delito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-003",
+      "ley": "lecrim",
+      "articulo": "13",
+      "enunciado": "¿Cuál de estas diligencias se considera primera diligencia según la LECrim?",
+      "opciones": [
+        "La de dictar sentencia de conformidad",
+        "La de abrir el juicio oral",
+        "La de decretar la prisión provisional sin audiencia",
+        "La de detener, en su caso, a los presuntos responsables del delito"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 13 considera primeras diligencias, entre otras, «la de detener, en su caso, a los presuntos responsables del delito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-004",
+      "ley": "lecrim",
+      "articulo": "14.1",
+      "enunciado": "Salvo atribución a órganos especiales, ¿qué órgano conoce y falla los juicios por delito leve?",
+      "opciones": [
+        "La Sala de lo Penal de la Audiencia Provincial",
+        "La Sección de Instrucción del Tribunal de Instancia",
+        "La Sala de lo Penal de la Audiencia Nacional",
+        "El Juez Central de Instrucción de la Audiencia Nacional"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 14.1 atribuye «Para el conocimiento y fallo de los juicios por delito leve, la Sección de Instrucción de los Tribunales de Instancia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-005",
+      "ley": "lecrim",
+      "articulo": "259",
+      "enunciado": "Quien presencia la perpetración de un delito público está obligado a ponerlo en conocimiento del Juez de instrucción o del funcionario fiscal más próximo:",
+      "opciones": [
+        "Inmediatamente",
+        "En el plazo de tres días",
+        "Dentro de las setenta y dos horas",
+        "Solo si se lo pide la víctima"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 259 obliga a quien presenciare un delito público «a ponerlo inmediatamente en conocimiento del Juez de instrucción, de paz, comarcal o municipal o funcionario fiscal más próximo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-006",
+      "ley": "lecrim",
+      "articulo": "261",
+      "enunciado": "Según el artículo 261 LECrim, tampoco están obligados a denunciar:",
+      "opciones": [
+        "Los ascendientes y descendientes del delincuente y sus parientes colaterales hasta el cuarto grado inclusive",
+        "Los ascendientes y descendientes del delincuente y sus parientes colaterales hasta el tercer grado inclusive",
+        "Los ascendientes del delincuente y sus parientes colaterales hasta el primer grado inclusive",
+        "Los ascendientes y descendientes del delincuente y sus parientes colaterales hasta el segundo grado inclusive"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 261 exime a «Quienes sean ascendientes y descendientes del delincuente y sus parientes colaterales hasta el segundo grado inclusive».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-007",
+      "ley": "lecrim",
+      "articulo": "262",
+      "enunciado": "Si el empleado público incumple su obligación de denunciar un delito del que tuvo noticia por su cargo, además de la multa:",
+      "opciones": [
+        "Será suspendido de empleo y sueldo durante un año por la autoridad judicial",
+        "Se pondrá en conocimiento de su superior inmediato para los efectos administrativos",
+        "Se dará cuenta únicamente al Juez de instrucción más próximo",
+        "Quedará exento de multa por su condición de empleado público"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 262 establece que «Si el que hubiese incurrido en la omisión fuere empleado público, se pondrá además en conocimiento de su superior inmediato para los efectos a que hubiere lugar en el orden administrativo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-008",
+      "ley": "lecrim",
+      "articulo": "265.1",
+      "enunciado": "Las denuncias podrán hacerse:",
+      "opciones": [
+        "Solo por escrito y personalmente ante la autoridad judicial competente",
+        "Únicamente de palabra, y siempre ante la Policía de su domicilio",
+        "Solo por escrito firmado ante notario, y nunca por medio de mandatario",
+        "Por escrito o de palabra, personalmente o por medio de mandatario con poder especial"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 265.1 dispone: «Las denuncias podrán hacerse por escrito o de palabra, personalmente o por medio de mandatario con poder especial».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-009",
+      "ley": "lecrim",
+      "articulo": "266",
+      "enunciado": "No se podrán denunciar por vía telemática los hechos:",
+      "opciones": [
+        "De autor desconocido",
+        "Sin testigos presenciales",
+        "Producidos con violencia o intimidación",
+        "Denunciados por una persona mayor de edad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 266 señala: «No se podrán denunciar por vía telemática aquellos hechos que se hayan producido con violencia o intimidación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-010",
+      "ley": "lecrim",
+      "articulo": "269",
+      "enunciado": "Formalizada la denuncia, el Juez o funcionario procederá inmediatamente a comprobar el hecho, salvo que:",
+      "opciones": [
+        "El denunciante no sea la víctima",
+        "No revista carácter de delito o la denuncia sea manifiestamente falsa",
+        "Hayan pasado más de veinticuatro horas desde los hechos",
+        "El denunciado sea desconocido"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 269, se procederá a la comprobación «salvo que éste no revistiere carácter de delito, o que la denuncia fuere manifiestamente falsa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-011",
+      "ley": "lecrim",
+      "articulo": "491",
+      "enunciado": "El particular que detiene a otro debe justificar, si éste lo exige, que obró:",
+      "opciones": [
+        "Con autorización previa del Ministerio Fiscal o del Juez de instrucción",
+        "Por orden verbal de un agente de la Policía Judicial presente",
+        "Por motivos racionalmente suficientes para creer que se daba un caso del artículo 490",
+        "Tras comunicar su intención a la autoridad judicial más próxima"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 491 dice que el particular «justificará, si éste lo exigiere, haber obrado en virtud de motivos racionalmente suficientes para creer que el detenido se hallaba comprendido en alguno de los casos del artículo anterior».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-012",
+      "ley": "lecrim",
+      "articulo": "495",
+      "enunciado": "La detención por la presunta comisión de delitos leves solo es posible si el presunto reo:",
+      "opciones": [
+        "Fuese reincidente en cualquier delito anterior",
+        "Se negase a declarar ante la Policía",
+        "Careciese de abogado de su elección en ese momento",
+        "No tuviese domicilio conocido ni diese fianza bastante"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 495 prohíbe detener por delitos leves «a no ser que el presunto reo no tuviese domicilio conocido ni diese fianza bastante, a juicio de la autoridad o agente que intente detenerle».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-013",
+      "ley": "lecrim",
+      "articulo": "496",
+      "enunciado": "El agente de Policía judicial que detiene a una persona debe ponerla en libertad o entregarla al Juez más próximo dentro de las:",
+      "opciones": [
+        "Doce horas siguientes al acto de la detención",
+        "Cuarenta y ocho horas siguientes al acto de la detención",
+        "Veinticuatro horas siguientes al acto de la detención",
+        "Noventa y seis horas siguientes al acto de la detención"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 496 obliga a «ponerla en libertad o entregarla al Juez más próximo al lugar en que hubiere hecho la detención dentro de las veinticuatro horas siguientes al acto de la misma».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-014",
+      "ley": "lecrim",
+      "articulo": "520.1",
+      "enunciado": "¿Cuál es el plazo máximo, en todo caso, para poner al detenido en libertad o a disposición judicial (art. 520 LECrim)?",
+      "opciones": [
+        "Veinticuatro horas",
+        "Cuarenta y ocho horas",
+        "Setenta y dos horas",
+        "Noventa y seis horas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 520.1 dispone que «en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-015",
+      "ley": "lecrim",
+      "articulo": "520.1",
+      "enunciado": "El atestado debe reflejar, respecto de la detención:",
+      "opciones": [
+        "Lugar y hora de la detención y de la puesta a disposición judicial o en libertad",
+        "Solo la hora de la detención y el motivo que la justificó",
+        "Únicamente el lugar de custodia final y el nombre del instructor",
+        "La hora de la detención y el nombre del abogado designado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 520.1 establece: «En el atestado deberá reflejarse el lugar y la hora de la detención y de la puesta a disposición de la autoridad judicial o en su caso, de la puesta en libertad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-016",
+      "ley": "lecrim",
+      "articulo": "520.2",
+      "enunciado": "La información de sus derechos al detenido debe darse:",
+      "opciones": [
+        "Verbalmente, una vez que el detenido se haya entrevistado con su abogado",
+        "Por escrito, en el momento de ser puesto a disposición de la autoridad judicial",
+        "Por escrito, en lenguaje sencillo y accesible, en una lengua que comprenda y de forma inmediata",
+        "Verbalmente y solo si el detenido la solicita expresamente al agente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 520.2 exige informar al detenido «por escrito, en un lenguaje sencillo y accesible, en una lengua que comprenda y de forma inmediata».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-017",
+      "ley": "lecrim",
+      "articulo": "520.2.f",
+      "enunciado": "La comunicación telefónica del detenido con un tercero de su elección se celebrará:",
+      "opciones": [
+        "De forma reservada y sin presencia de funcionarios",
+        "En presencia de un funcionario de policía o del que designen el juez o el fiscal",
+        "Solo ante el Letrado de la Administración de Justicia",
+        "Exclusivamente con su abogado y en su presencia"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 520.2.f) indica que «Esta comunicación se celebrará en presencia de un funcionario de policía o, en su caso, del funcionario que designen el juez o el fiscal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-018",
+      "ley": "lecrim",
+      "articulo": "520.4",
+      "enunciado": "El detenido menor de edad será puesto a disposición de:",
+      "opciones": [
+        "Las Secciones de Menores de la Fiscalía",
+        "El Juzgado de Guardia ordinario",
+        "Los servicios sociales municipales",
+        "La Audiencia Provincial"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 520.4 prevé que «Si se tratare de un menor, será puesto a disposición de las Secciones de Menores de la Fiscalía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-019",
+      "ley": "lecrim",
+      "articulo": "520.5",
+      "enunciado": "El abogado designado acudirá al centro de detención con la máxima premura, siempre dentro del plazo máximo de:",
+      "opciones": [
+        "Tres horas desde la recepción del encargo",
+        "Una hora desde la recepción del encargo",
+        "Seis horas desde la recepción del encargo",
+        "Doce horas desde la recepción del encargo"
+      ],
+      "correcta": 0,
+      "explicacion": "Según el artículo 520.5, el abogado acudirá «siempre dentro del plazo máximo de tres horas desde la recepción del encargo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-020",
+      "ley": "lecrim",
+      "articulo": "520.8",
+      "enunciado": "El detenido puede renunciar a la asistencia de abogado si lo es por hechos susceptibles de ser tipificados exclusivamente como delitos contra:",
+      "opciones": [
+        "El patrimonio",
+        "La salud pública",
+        "La seguridad del tráfico",
+        "La Administración Pública"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 520.8 permite renunciar «si su detención lo fuere por hechos susceptibles de ser tipificados exclusivamente como delitos contra la seguridad del tráfico».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-021",
+      "ley": "ley-50-1981",
+      "articulo": "5.2",
+      "enunciado": "En sus diligencias de investigación, el Fiscal no puede adoptar medidas cautelares o limitativas de derechos, pero sí ordenar:",
+      "opciones": [
+        "La detención preventiva",
+        "La prisión provisional",
+        "La entrada y registro en domicilio",
+        "La intervención de las comunicaciones"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5.Dos dispone que las diligencias no podrán suponer medidas cautelares o limitativas de derechos. «No obstante, podrá ordenar el Fiscal la detención preventiva».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-07-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-022",
+      "ley": "ley-50-1981",
+      "articulo": "5.2",
+      "enunciado": "La duración de las diligencias de investigación del Fiscal no podrá exceder, salvo prórroga por decreto motivado del Fiscal General del Estado, de:",
+      "opciones": [
+        "Tres meses",
+        "Nueve meses",
+        "Dieciocho meses",
+        "Seis meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 5.Dos señala que su duración «sin que pueda exceder de seis meses, salvo prórroga acordada mediante decreto motivado del Fiscal General del Estado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-07-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-023",
+      "ley": "ley-50-1981",
+      "articulo": "4.2",
+      "enunciado": "Para el ejercicio de sus funciones, el Ministerio Fiscal puede:",
+      "opciones": [
+        "Visitar en cualquier momento los centros o establecimientos de detención de su territorio",
+        "Dictar sentencia de conformidad en los delitos leves",
+        "Acordar la prisión provisional de los detenidos que visite",
+        "Imponer sanciones disciplinarias a los Jueces de instrucción"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 4 faculta al Fiscal a «Visitar en cualquier momento los centros o establecimientos de detención, penitenciarios o de internamiento de cualquier clase de su respectivo territorio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-07-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-024",
+      "ley": "lecrim",
+      "articulo": "282",
+      "enunciado": "Según la LECrim, la Policía Judicial tiene por objeto y obligación, en su territorio o demarcación:",
+      "opciones": [
+        "Dictar las medidas cautelares personales en el sumario",
+        "Averiguar los delitos públicos que se cometieren",
+        "Dirigir la instrucción de las causas penales por delitos graves",
+        "Decidir el archivo de las denuncias recibidas por delitos públicos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 282 señala que su objeto es «averiguar los delitos públicos que se cometieren en su territorio o demarcación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-025",
+      "ley": "lecrim",
+      "articulo": "295",
+      "enunciado": "Salvo fuerza mayor, la Policía judicial no puede dejar pasar más de cierto tiempo sin informar a la autoridad judicial o al Fiscal de las diligencias practicadas. ¿Cuánto?",
+      "opciones": [
+        "Doce horas",
+        "Veinticuatro horas",
+        "Cuarenta y ocho horas",
+        "Setenta y dos horas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 295 dice que no podrán «dejar transcurrir más de veinticuatro horas sin dar conocimiento a la autoridad judicial o al Ministerio Fiscal de las diligencias que hubieran practicado».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-026",
+      "ley": "lecrim",
+      "articulo": "297.1",
+      "enunciado": "Los atestados que redacten los funcionarios de Policía judicial se considerarán, a los efectos legales:",
+      "opciones": [
+        "Denuncias",
+        "Querellas",
+        "Sentencias de conformidad",
+        "Diligencias de ordenación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 297 establece que los atestados «se considerarán denuncias para los efectos legales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-027",
+      "ley": "lo-2-1986",
+      "articulo": "35",
+      "enunciado": "Respecto de las Unidades de Policía Judicial que les estén adscritas, los Jueces, Tribunales y el Ministerio Fiscal tienen la facultad de:",
+      "opciones": [
+        "Imponer directamente sanciones disciplinarias a sus funcionarios",
+        "Modificar el régimen funcionarial del personal adscrito a la Unidad",
+        "Nombrar y cesar a los jefes de las Unidades de Policía Judicial",
+        "Controlar la ejecución de las actuaciones encomendadas, en cuanto a su forma y resultados"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 35.c) establece que Jueces y Fiscales «Controlarán la ejecución de tales actuaciones, en cuanto a la forma y los resultados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-028",
+      "ley": "lo-2-1986",
+      "articulo": "34.1",
+      "enunciado": "Los funcionarios de las Unidades de Policía Judicial no podrán ser apartados de la investigación concreta encomendada hasta que finalice, salvo decisión o autorización de:",
+      "opciones": [
+        "El Ministro del Interior",
+        "El Director General de la Policía",
+        "El Juez o Fiscal competente",
+        "El Consejo General del Poder Judicial"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 34.1 dispone que no podrán ser removidos o apartados de la investigación «si no es por decisión o con la autorización del Juez o Fiscal competente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    },
+    {
+      "id": "pn-t21-029",
+      "ley": "lo-2-1986",
+      "articulo": "30.2",
+      "enunciado": "Las Unidades orgánicas de Policía Judicial pueden adscribirse a determinados Juzgados y Tribunales por:",
+      "opciones": [
+        "El Ministerio de Justicia, oído el Fiscal General del Estado",
+        "El Consejo General del Poder Judicial, oído el Ministerio del Interior",
+        "El Fiscal General del Estado, oído el Ministerio del Interior",
+        "El Ministerio del Interior, oído el Consejo General del Poder Judicial"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 30.2 señala que podrán adscribirse «por el Ministerio del Interior, oído el Consejo General del Poder Judicial, a determinados Juzgados y Tribunales».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 21
+      }
+    }
+  ]
+}

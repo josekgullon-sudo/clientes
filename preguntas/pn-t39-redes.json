@@ -1,0 +1,635 @@
+{
+  "descripcion": "Tema 39 Policía Nacional. Redes: TCP/IP, IPv4/IPv6, DHCP, DNS, cortafuegos, proxy, router. Fuentes: RFC 791, 1034, 1122, 1918, 2131, 8200, 9293 (IETF), Microsoft Learn y glosario NIST CSRC. Sin cobertura de OSI completo, hubs ni switches (sin fuente oficial consultada).",
+  "preguntas": [
+    {
+      "id": "pn-t39-001",
+      "ley": null,
+      "articulo": "RFC 1122, 1.1.3 Arquitectura de Internet",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc1122",
+      "enunciado": "Según el RFC 1122, la arquitectura TCP/IP se organiza en estas cuatro capas:",
+      "opciones": [
+        "Aplicación, presentación, sesión y transporte",
+        "Aplicación, transporte, internet y enlace",
+        "Física, enlace, red y transporte",
+        "Aplicación, transporte, red y física"
+      ],
+      "correcta": 1,
+      "explicacion": "El RFC 1122 (sección 1.1.3) describe cuatro capas: aplicación, transporte, internet y enlace (link layer).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-002",
+      "ley": null,
+      "articulo": "RFC 1122, 1.1.3 Arquitectura de Internet",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc1122",
+      "enunciado": "En el modelo TCP/IP del RFC 1122, el protocolo IP pertenece a la capa:",
+      "opciones": [
+        "Transporte",
+        "Aplicación",
+        "Enlace",
+        "Internet"
+      ],
+      "correcta": 3,
+      "explicacion": "El RFC 1122 sitúa IP, junto con ICMP e IGMP, en la capa de internet.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-003",
+      "ley": null,
+      "articulo": "RFC 1122, 1.1.3 Arquitectura de Internet",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc1122",
+      "enunciado": "TCP y UDP son, según el RFC 1122, protocolos de la capa de:",
+      "opciones": [
+        "Transporte",
+        "Internet",
+        "Enlace",
+        "Aplicación"
+      ],
+      "correcta": 0,
+      "explicacion": "El RFC 1122 describe la capa de transporte con TCP (fiable, orientado a conexión) y UDP (servicio de datagramas sin conexión).",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-004",
+      "ley": null,
+      "articulo": "RFC 1122, 1.1.3 Arquitectura de Internet",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc1122",
+      "enunciado": "Telnet, FTP y SMTP son protocolos de usuario típicos de la capa:",
+      "opciones": [
+        "Transporte",
+        "Internet",
+        "Aplicación",
+        "Enlace"
+      ],
+      "correcta": 2,
+      "explicacion": "El RFC 1122 cita Telnet, FTP y SMTP como los protocolos de usuario más habituales de la capa de aplicación.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-005",
+      "ley": null,
+      "articulo": "RFC 9293, TCP",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc9293",
+      "enunciado": "El establecimiento de una conexión TCP se realiza mediante:",
+      "opciones": [
+        "Un envío único de FIN",
+        "Un intercambio DISCOVER, OFFER y ACK",
+        "Un acuerdo en tres pasos: SYN, SYN+ACK y ACK",
+        "Cuatro mensajes: SYN, FIN, RST y PSH"
+      ],
+      "correcta": 2,
+      "explicacion": "El RFC 9293 describe el «three-way handshake»: A envía SYN, B responde SYN y ACK, y A contesta con ACK.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-006",
+      "ley": null,
+      "articulo": "RFC 9293, TCP",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc9293",
+      "enunciado": "En TCP, los campos de puerto de origen y de destino tienen un tamaño de:",
+      "opciones": [
+        "16 bits cada uno",
+        "8 bits cada uno",
+        "32 bits cada uno",
+        "128 bits cada uno"
+      ],
+      "correcta": 0,
+      "explicacion": "El RFC 9293 especifica que los campos Source Port y Destination Port ocupan 16 bits cada uno.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-007",
+      "ley": null,
+      "articulo": "RFC 9293, TCP",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc9293",
+      "enunciado": "La fiabilidad de TCP se logra detectando pérdidas y errores mediante:",
+      "opciones": [
+        "Direcciones MAC y retransmisión por difusión",
+        "Solo sumas de verificación sin retransmisión",
+        "Encaminamiento redundante en routers",
+        "Números de secuencia y sumas de verificación por segmento, corrigiendo con retransmisión"
+      ],
+      "correcta": 3,
+      "explicacion": "El RFC 9293 indica que TCP detecta pérdidas con números de secuencia y errores con checksums por segmento, y los corrige retransmitiendo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-008",
+      "ley": null,
+      "articulo": "RFC 791, direcciones IPv4",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc791",
+      "enunciado": "Una dirección IPv4 tiene una longitud de:",
+      "opciones": [
+        "16 bits",
+        "32 bits (cuatro octetos)",
+        "48 bits",
+        "128 bits"
+      ],
+      "correcta": 1,
+      "explicacion": "El RFC 791 establece que las direcciones tienen «fixed length of four octets (32 bits)».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-009",
+      "ley": null,
+      "articulo": "RFC 8200, direcciones IPv6",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc8200",
+      "enunciado": "Una dirección IPv6 tiene una longitud de:",
+      "opciones": [
+        "32 bits",
+        "64 bits",
+        "256 bits",
+        "128 bits"
+      ],
+      "correcta": 3,
+      "explicacion": "El RFC 8200 dice que «IPv6 increases the IP address size from 32 bits to 128 bits».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-010",
+      "ley": null,
+      "articulo": "RFC 791, clases de direcciones",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc791",
+      "enunciado": "Una dirección IPv4 de clase A comienza con el bit de mayor peso:",
+      "opciones": [
+        "10, seguido de 14 bits de red y 16 de host",
+        "110, seguido de 21 bits de red y 8 de host",
+        "0, seguido de 7 bits de red y 24 de host local",
+        "0, seguido de 24 bits de red y 7 de host"
+      ],
+      "correcta": 2,
+      "explicacion": "El RFC 791 define la clase A con bit inicial 0, campo de red de 7 bits y dirección local de 24 bits.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-011",
+      "ley": null,
+      "articulo": "RFC 791, clases de direcciones",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc791",
+      "enunciado": "En una dirección IPv4 de clase B, los bits iniciales son:",
+      "opciones": [
+        "10, con 14 bits de red y 16 bits de dirección local",
+        "0, con 7 bits de red y 24 de dirección local",
+        "110, con 21 bits de red y 8 de dirección local",
+        "11, con 16 bits de red y 14 de dirección local"
+      ],
+      "correcta": 0,
+      "explicacion": "Según el RFC 791, la clase B empieza por 10 y tiene un campo de red de 14 bits y una dirección local de 16 bits.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-012",
+      "ley": null,
+      "articulo": "RFC 791, clases de direcciones",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc791",
+      "enunciado": "En una dirección IPv4 de clase C, los bits iniciales son:",
+      "opciones": [
+        "10, con 14 bits de red y 16 de dirección local",
+        "110, con 21 bits de red y 8 bits de dirección local",
+        "0, con 7 bits de red y 24 de dirección local",
+        "111, con 24 bits de red y 5 de dirección local"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el RFC 791, la clase C empieza por 110 y tiene un campo de red de 21 bits y una dirección local de 8 bits.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-013",
+      "ley": null,
+      "articulo": "RFC 791, TTL",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc791",
+      "enunciado": "El campo TTL (Time to Live) de la cabecera IPv4 sirve para:",
+      "opciones": [
+        "Fijar un límite superior a la vida del datagrama; se destruye al llegar a cero",
+        "Indicar la clase de la red de destino",
+        "Identificar a qué datagrama pertenece un fragmento",
+        "Impedir que el datagrama se fragmente"
+      ],
+      "correcta": 0,
+      "explicacion": "El RFC 791 explica que el TTL (8 bits) es un límite superior al tiempo de vida: cada módulo lo reduce al menos en uno y, si llega a cero, el datagrama se destruye.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-014",
+      "ley": null,
+      "articulo": "RFC 791, fragmentación",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc791",
+      "enunciado": "En IPv4, el indicador DF (Don't Fragment) cuando está activo:",
+      "opciones": [
+        "Indica que es el último fragmento",
+        "Obliga a los routers a fragmentar siempre",
+        "Prohíbe fragmentar; si hiciera falta, el datagrama se descarta",
+        "Reduce el TTL a cero"
+      ],
+      "correcta": 2,
+      "explicacion": "El RFC 791 señala que el bit DF prohíbe la fragmentación y que un datagrama con DF que no pueda entregarse sin fragmentar se descarta; el último fragmento lo marca MF a 0.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-015",
+      "ley": null,
+      "articulo": "RFC 791, fragmentación",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc791",
+      "enunciado": "El campo Fragment Offset de la cabecera IPv4 expresa la posición del fragmento en unidades de:",
+      "opciones": [
+        "1 octeto",
+        "8 octetos",
+        "4 octetos",
+        "16 octetos"
+      ],
+      "correcta": 1,
+      "explicacion": "El RFC 791 indica que el Fragment Offset (13 bits) da la posición del fragmento en el datagrama original en unidades de 8 octetos.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-016",
+      "ley": null,
+      "articulo": "RFC 8200, fragmentación en IPv6",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc8200",
+      "enunciado": "En IPv6, la fragmentación de paquetes la realiza:",
+      "opciones": [
+        "Cualquier router del camino",
+        "Únicamente el destino",
+        "Siempre el servidor DHCP",
+        "Solo el nodo origen, no los routers intermedios"
+      ],
+      "correcta": 3,
+      "explicacion": "El RFC 8200 establece que «fragmentation in IPv6 is performed only by source nodes, not by routers along a packet's delivery path».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-017",
+      "ley": null,
+      "articulo": "RFC 8200, cabecera IPv6",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc8200",
+      "enunciado": "El campo TTL de IPv4 se corresponde en la cabecera IPv6 con:",
+      "opciones": [
+        "Flow Label",
+        "Hop Limit",
+        "Next Header",
+        "Traffic Class"
+      ],
+      "correcta": 1,
+      "explicacion": "El RFC 8200 explica que el campo Time-to-Live de IPv4 pasa a llamarse Hop Limit en IPv6.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-018",
+      "ley": null,
+      "articulo": "RFC 8200, cabecera IPv6",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc8200",
+      "enunciado": "La cabecera IPv6, a diferencia de la IPv4:",
+      "opciones": [
+        "Incluye dos sumas de verificación",
+        "Tiene longitud variable por defecto",
+        "Solo admite direcciones de 32 bits",
+        "No incluye suma de verificación de la cabecera en la capa de internet"
+      ],
+      "correcta": 3,
+      "explicacion": "El RFC 8200 señala que la cabecera IPv6 tiene formato fijo y no está cubierta por una suma de verificación de la capa de internet, a diferencia de IPv4.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-019",
+      "ley": null,
+      "articulo": "RFC 8200, cabeceras de extensión",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc8200",
+      "enunciado": "En IPv6, la información opcional se coloca en:",
+      "opciones": [
+        "Cabeceras de extensión entre la cabecera IPv6 y la de capa superior",
+        "Un campo de opciones dentro de la cabecera principal",
+        "El pie del paquete, tras los datos",
+        "Un paquete ICMP independiente"
+      ],
+      "correcta": 0,
+      "explicacion": "El RFC 8200 explica que la información opcional va en cabeceras de extensión situadas entre la cabecera IPv6 y la de capa superior, identificadas por el valor Next Header.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-020",
+      "ley": null,
+      "articulo": "RFC 1918, direcciones privadas",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc1918",
+      "enunciado": "¿Cuál de estas direcciones pertenece a un bloque reservado para redes privadas según el RFC 1918?",
+      "opciones": [
+        "172.32.0.1",
+        "192.169.1.1",
+        "172.20.5.9",
+        "11.0.0.1"
+      ],
+      "correcta": 2,
+      "explicacion": "El RFC 1918 reserva 10.0.0.0/8, 172.16.0.0/12 (172.16.0.0–172.31.255.255) y 192.168.0.0/16; 172.20.5.9 cae en el segundo bloque.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-021",
+      "ley": null,
+      "articulo": "RFC 2131, DHCP",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc2131",
+      "enunciado": "DHCP (RFC 2131) sirve para:",
+      "opciones": [
+        "Traducir nombres de dominio a direcciones IP",
+        "Filtrar tráfico entre redes con distinta seguridad",
+        "Entregar parámetros de configuración a hosts IP y asignar direcciones de red",
+        "Cifrar las comunicaciones de extremo a extremo"
+      ],
+      "correcta": 2,
+      "explicacion": "El RFC 2131 describe DHCP como un mecanismo para entregar a los hosts parámetros de configuración y para asignar direcciones de red.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-022",
+      "ley": null,
+      "articulo": "RFC 2131, DHCP",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc2131",
+      "enunciado": "DHCP usa el protocolo de transporte UDP y los puertos:",
+      "opciones": [
+        "67 para el servidor y 68 para el cliente",
+        "53 para el servidor y 67 para el cliente",
+        "80 para el servidor y 443 para el cliente",
+        "25 para el servidor y 110 para el cliente"
+      ],
+      "correcta": 0,
+      "explicacion": "El RFC 2131 indica que los mensajes del cliente van al puerto 67 («DHCP server» port) y los del servidor al puerto 68.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-023",
+      "ley": null,
+      "articulo": "RFC 2131, DHCP",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc2131",
+      "enunciado": "La secuencia inicial de mensajes DHCP para obtener una dirección es:",
+      "opciones": [
+        "DHCPREQUEST, DHCPDISCOVER, DHCPACK y DHCPOFFER",
+        "DHCPOFFER, DHCPDISCOVER, DHCPNAK y DHCPACK",
+        "DHCPDISCOVER, DHCPACK, DHCPOFFER y DHCPRELEASE",
+        "DHCPDISCOVER, DHCPOFFER, DHCPREQUEST y DHCPACK"
+      ],
+      "correcta": 3,
+      "explicacion": "En el RFC 2131 el cliente difunde DHCPDISCOVER, el servidor responde con DHCPOFFER, el cliente pide con DHCPREQUEST y el servidor confirma con DHCPACK.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-024",
+      "ley": null,
+      "articulo": "RFC 2131, DHCP",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc2131",
+      "enunciado": "En DHCP, un arrendamiento (lease) es:",
+      "opciones": [
+        "La tabla de rutas del router",
+        "El periodo durante el cual se asigna una dirección a un cliente",
+        "El nombre de dominio del servidor",
+        "El mensaje con que el cliente rechaza una oferta"
+      ],
+      "correcta": 1,
+      "explicacion": "El RFC 2131 define el lease como el periodo para el que se asigna una dirección a un cliente, que puede ampliarlo, liberarlo o pedir uno infinito.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-025",
+      "ley": null,
+      "articulo": "Windows Server: DHCP (Microsoft Learn)",
+      "fuente": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top",
+      "enunciado": "Un cliente DHCP que acepta una oferta de arrendamiento recibe:",
+      "opciones": [
+        "Un certificado digital y una clave de cifrado",
+        "Solo el nombre de dominio del servidor",
+        "Una dirección MAC nueva",
+        "Una dirección IP válida para su subred y las opciones solicitadas, como puerta de enlace y servidores DNS"
+      ],
+      "correcta": 3,
+      "explicacion": "Microsoft indica que el cliente recibe una dirección IP válida para la subred y opciones DHCP, como router (puerta de enlace), servidores DNS y dominio DNS.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-026",
+      "ley": null,
+      "articulo": "RFC 1034, DNS",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc1034",
+      "enunciado": "El sistema DNS (RFC 1034) sirve esencialmente para:",
+      "opciones": [
+        "Asignar direcciones IP de forma dinámica",
+        "Filtrar paquetes según una política de seguridad",
+        "Asociar nombres de dominio con información, como direcciones de host",
+        "Encaminar paquetes entre redes distintas"
+      ],
+      "correcta": 2,
+      "explicacion": "El RFC 1034 describe el DNS como un sistema que relaciona nombres de dominio con información sobre ellos, como direcciones de host.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-027",
+      "ley": null,
+      "articulo": "RFC 1034, DNS",
+      "fuente": "https://www.rfc-editor.org/rfc/rfc1034",
+      "enunciado": "En el DNS, los servidores de nombres (name servers):",
+      "opciones": [
+        "Almacenan los datos de sus zonas y son autoridad sobre ellas",
+        "Obtienen respuestas para los programas cliente",
+        "Asignan direcciones IP a los clientes",
+        "Bloquean el tráfico no autorizado"
+      ],
+      "correcta": 0,
+      "explicacion": "Según el RFC 1034, cada servidor de nombres guarda información completa de parte del árbol (sus zonas) y es autoridad sobre ellas; los resolvers extraen la información para los clientes.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-028",
+      "ley": null,
+      "articulo": "NIST CSRC: cortafuegos",
+      "fuente": "https://csrc.nist.gov/glossary/term/firewall",
+      "enunciado": "Un cortafuegos (firewall) es, según NIST, una pasarela que:",
+      "opciones": [
+        "Asigna direcciones IP a los equipos",
+        "Limita el acceso entre redes de acuerdo con la política de seguridad local",
+        "Traduce nombres de dominio a direcciones",
+        "Difunde el tráfico a todos los puertos por igual"
+      ],
+      "correcta": 1,
+      "explicacion": "El glosario del NIST define el firewall como «a gateway that limits access between networks in accordance with local security policy».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-029",
+      "ley": null,
+      "articulo": "NIST CSRC: servidor proxy",
+      "fuente": "https://csrc.nist.gov/glossary/term/proxy_server",
+      "enunciado": "Un servidor proxy es, según NIST:",
+      "opciones": [
+        "Un servidor que atiende las peticiones de sus clientes reenviándolas a otros servidores",
+        "Un dispositivo que repite la señal eléctrica a todos los puertos",
+        "Un servidor que asigna direcciones IP",
+        "Un servidor que resuelve nombres de dominio autoritativos"
+      ],
+      "correcta": 0,
+      "explicacion": "El glosario del NIST (CNSSI 4009) define el proxy server como «a server that services the requests of its clients by forwarding those requests to other servers».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    },
+    {
+      "id": "pn-t39-030",
+      "ley": null,
+      "articulo": "NIST CSRC: router",
+      "fuente": "https://csrc.nist.gov/glossary/term/router",
+      "enunciado": "Un router (encaminador) actúa como pasarela entre dos redes en la capa OSI número:",
+      "opciones": [
+        "1 (física)",
+        "2 (enlace de datos)",
+        "3 (red)",
+        "4 (transporte)"
+      ],
+      "correcta": 2,
+      "explicacion": "El glosario del NIST describe el router como un ordenador que funciona como pasarela entre dos redes en la capa 3 de OSI y reenvía paquetes IP.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 39
+      }
+    }
+  ]
+}

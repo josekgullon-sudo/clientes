@@ -1,0 +1,593 @@
+{
+  "descripcion": "Policía Nacional, tema 31: inmigración y migraciones (OIM y fuentes de referencia).",
+  "preguntas": [
+    {
+      "id": "pn-t31-001",
+      "ley": null,
+      "articulo": "Migración",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "Según la OIM, la migración es el movimiento de personas:",
+      "opciones": [
+        "que dejan su residencia habitual, crucen o no una frontera internacional",
+        "únicamente a través de fronteras internacionales reconocidas",
+        "solo por motivos laborales o de estudios superiores",
+        "que regresan siempre a su lugar de origen en un año"
+      ],
+      "correcta": 0,
+      "explicacion": "La OIM define la migración como «El movimiento de personas lejos de su lugar de residencia habitual, ya sea a través de una frontera internacional o dentro de un Estado».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-002",
+      "ley": null,
+      "articulo": "Migración interna",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "La migración interna es el movimiento de personas:",
+      "opciones": [
+        "a través de una frontera internacional reconocida",
+        "de un Estado a otro por motivos exclusivamente políticos",
+        "de regreso a su país tras haber emigrado antes",
+        "dentro de un mismo Estado, con nueva residencia temporal o permanente"
+      ],
+      "correcta": 3,
+      "explicacion": "La migración interna es el movimiento dentro de un Estado que implica establecer una nueva residencia, temporal o permanente, y abarca tanto a nacionales como a no nacionales.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-003",
+      "ley": null,
+      "articulo": "Migración internacional",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "La migración internacional es el movimiento de personas que:",
+      "opciones": [
+        "se desplazan dentro de su propia región natal",
+        "cambian de ciudad dentro del mismo país",
+        "cruzan una frontera hacia un país del que no son nacionales",
+        "viajan temporalmente por turismo o negocios"
+      ],
+      "correcta": 2,
+      "explicacion": "La migración internacional es el movimiento de personas que se alejan de su residencia habitual y cruzan una frontera internacional hacia un país del que no son nacionales.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-004",
+      "ley": null,
+      "articulo": "Emigración",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "Desde la perspectiva del país de salida, el hecho de abandonar el país de nacionalidad o residencia habitual para establecerse en otro es:",
+      "opciones": [
+        "inmigración",
+        "emigración",
+        "repatriación",
+        "retorno"
+      ],
+      "correcta": 1,
+      "explicacion": "La emigración es, desde la perspectiva del país de partida, el acto de salir del país de nacionalidad o residencia habitual para asentarse en otro.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-005",
+      "ley": null,
+      "articulo": "Inmigración",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "Desde la perspectiva del país de llegada, entrar en un país distinto del propio donde se fija la nueva residencia habitual es:",
+      "opciones": [
+        "emigración",
+        "inmigración",
+        "tránsito",
+        "exilio"
+      ],
+      "correcta": 1,
+      "explicacion": "La inmigración es, desde la perspectiva del país de llegada, el hecho de entrar en un país distinto del propio, que pasa a ser la nueva residencia habitual.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-006",
+      "ley": null,
+      "articulo": "Migrante",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "El término «migrante» es, según la OIM:",
+      "opciones": [
+        "un término general no definido en el derecho internacional",
+        "sinónimo exacto de refugiado",
+        "un estatuto jurídico regulado por la ONU",
+        "aplicable solo a quien cruza una frontera"
+      ],
+      "correcta": 0,
+      "explicacion": "«Migrante» es un término paraguas, no definido en el derecho internacional, que designa a quien se traslada de su residencia habitual, dentro de un país o a través de una frontera, temporal o permanentemente.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-007",
+      "ley": null,
+      "articulo": "Refugiado",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "Según la Convención de 1951, es refugiada la persona que, fuera de su país, tiene fundados temores de persecución por motivos de:",
+      "opciones": [
+        "razones exclusivamente económicas o de empleo",
+        "motivos laborales o de reagrupación familiar",
+        "catástrofes naturales o cambio climático únicamente",
+        "raza, religión, nacionalidad, grupo social u opiniones políticas"
+      ],
+      "correcta": 3,
+      "explicacion": "Según la Convención de 1951, el refugiado tiene un temor fundado de persecución por raza, religión, nacionalidad, pertenencia a un grupo social u opiniones políticas, y no puede o no quiere acogerse a la protección de su país.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-008",
+      "ley": null,
+      "articulo": "Migración irregular",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "La migración irregular es la que se produce:",
+      "opciones": [
+        "siempre que se cruza una frontera internacional",
+        "solo entre países de una misma región geográfica",
+        "al margen de las leyes y acuerdos que regulan la entrada y la salida",
+        "únicamente por motivos de estudio o de trabajo"
+      ],
+      "correcta": 2,
+      "explicacion": "La migración irregular es el movimiento que tiene lugar «fuera de las leyes, regulaciones o acuerdos internacionales» que rigen la entrada o salida del Estado de origen, tránsito o destino.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-009",
+      "ley": null,
+      "articulo": "Tipos",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "Por su duración, la migración que tiene lugar cuando la persona regresa a su lugar de origen tras un periodo, como en los trabajos de temporada, es:",
+      "opciones": [
+        "permanente",
+        "forzada",
+        "temporal",
+        "interna"
+      ],
+      "correcta": 2,
+      "explicacion": "Por su duración, la migración puede ser temporal, cuando la persona regresa tras un periodo (por ejemplo, trabajos de temporada), o permanente, cuando se establece definitivamente en el destino.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-010",
+      "ley": null,
+      "articulo": "Tipos",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "La migración forzada es aquella en la que la persona:",
+      "opciones": [
+        "busca voluntariamente mejorar su calidad de vida",
+        "huye de conflictos armados, desastres naturales u otras amenazas",
+        "se desplaza dentro de su misma región por turismo",
+        "regresa a su país por decisión propia"
+      ],
+      "correcta": 1,
+      "explicacion": "Por voluntad, la migración puede ser voluntaria, cuando se busca mejorar la calidad de vida, o forzada, cuando se huye de conflictos armados, desastres naturales u otras amenazas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-011",
+      "ley": null,
+      "articulo": "Causas",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "Es un factor de expulsión de la migración:",
+      "opciones": [
+        "la guerra o la persecución",
+        "los mejores salarios del destino",
+        "el acceso a servicios en el país receptor",
+        "la democracia y la paz del destino"
+      ],
+      "correcta": 0,
+      "explicacion": "Los factores de expulsión son, por ejemplo, las guerras, la pobreza, la persecución y los desastres; los de atracción son los mejores salarios, la paz, la democracia o el acceso a servicios.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-012",
+      "ley": null,
+      "articulo": "Causas",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "Es un factor de atracción de la migración:",
+      "opciones": [
+        "la pobreza persistente en el país de origen",
+        "las guerras y conflictos en el país de origen",
+        "la persecución política en el país de origen",
+        "los mejores salarios y el acceso a servicios en el destino"
+      ],
+      "correcta": 3,
+      "explicacion": "Entre los factores de atracción se citan los mejores salarios, la paz, la democracia y el acceso a servicios; la guerra, la pobreza y la persecución son factores de expulsión.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-013",
+      "ley": null,
+      "articulo": "Causas",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "La desertificación y la degradación de los suelos son causas de migración de tipo:",
+      "opciones": [
+        "político",
+        "demográfico",
+        "cultural",
+        "ambiental"
+      ],
+      "correcta": 3,
+      "explicacion": "Entre las causas ambientales, a corto plazo figuran desastres como inundaciones o terremotos y, a largo plazo, la desertificación, la degradación de suelos y los conflictos por recursos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-014",
+      "ley": null,
+      "articulo": "Causas",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "La inestabilidad, los conflictos y la persecución son causas de migración de tipo:",
+      "opciones": [
+        "económico",
+        "ambiental",
+        "político",
+        "demográfico"
+      ],
+      "correcta": 2,
+      "explicacion": "Las causas políticas de la migración incluyen la inestabilidad, los conflictos, la persecución y los cambios de fronteras, mientras que las económicas se relacionan con la búsqueda de empleo e ingresos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-015",
+      "ley": null,
+      "articulo": "Efectos",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "Un efecto de la emigración en los países de origen es la recepción de:",
+      "opciones": [
+        "fuerza laboral en edad de trabajar",
+        "remesas enviadas por los emigrantes, fuente importante de divisas",
+        "mayor presión sobre el sistema de seguridad social",
+        "aumento de la población cualificada"
+      ],
+      "correcta": 1,
+      "explicacion": "Las remesas enviadas por los emigrantes pueden ser una fuente importante de divisas para el país de origen, y el retorno de migrantes puede aportar experiencia.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-016",
+      "ley": null,
+      "articulo": "Efectos",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "Un posible efecto negativo de la emigración en el país de origen es:",
+      "opciones": [
+        "la pérdida de personal cualificado y la desestructuración familiar",
+        "el aumento de las remesas y de las divisas",
+        "la llegada de fuerza laboral joven y cualificada",
+        "el refuerzo del sistema de seguridad social"
+      ],
+      "correcta": 0,
+      "explicacion": "La emigración puede desestructurar familias, alterar los equilibrios por sexo y edad y provocar la pérdida de personal cualificado en el país de origen.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-017",
+      "ley": null,
+      "articulo": "Efectos",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "Entre los aportes positivos de la inmigración en los países de destino se citan:",
+      "opciones": [
+        "fuerza laboral en edad de trabajar y apoyo a la seguridad social",
+        "la desaparición total del envejecimiento poblacional",
+        "la reducción obligatoria de los salarios medios",
+        "la pérdida de población activa en el país receptor"
+      ],
+      "correcta": 0,
+      "explicacion": "Se mencionan como aportes positivos la fuerza laboral que llega en edad de trabajar, el apoyo a los sistemas de seguridad social en sociedades envejecidas y el efecto amortiguador en los ciclos económicos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-018",
+      "ley": null,
+      "articulo": "Migraciones históricas",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "Una de las primeras grandes migraciones de la historia humana fue:",
+      "opciones": [
+        "la crisis migratoria europea de 2015",
+        "el éxodo rural de la Revolución industrial",
+        "la Gran Emigración europea del siglo XIX",
+        "la expansión de la humanidad desde África"
+      ],
+      "correcta": 3,
+      "explicacion": "El recorrido histórico de las migraciones comienza con la expansión humana desde África y el poblamiento de América; después llegan los imperios antiguos, la colonización, la Revolución industrial y la Gran Emigración europea.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-019",
+      "ley": null,
+      "articulo": "Migraciones históricas",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "La trata de esclavos africanos fue una migración forzada vinculada a:",
+      "opciones": [
+        "la Revolución industrial del siglo XX",
+        "la crisis migratoria europea de 2015",
+        "la era de los descubrimientos y la colonización de América",
+        "la revolución neolítica"
+      ],
+      "correcta": 2,
+      "explicacion": "Entre las grandes migraciones históricas se recogen la era de los descubrimientos, la colonización de América y la trata de esclavos africanos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-020",
+      "ley": null,
+      "articulo": "Migraciones históricas",
+      "fuente": "https://es.wikipedia.org/wiki/Migraci%C3%B3n_humana",
+      "enunciado": "El éxodo rural, el desplazamiento del campo a la ciudad, se relaciona históricamente con:",
+      "opciones": [
+        "la revolución neolítica",
+        "la Revolución industrial",
+        "la Edad Media",
+        "la trata atlántica de esclavos"
+      ],
+      "correcta": 1,
+      "explicacion": "Tras la Revolución industrial se produjo el éxodo rural, seguido por la Gran Emigración europea (1800-1950), una de las grandes migraciones de la historia.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-021",
+      "ley": null,
+      "articulo": "Integración",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "Según la OIM, la integración es:",
+      "opciones": [
+        "la absorción total de la cultura del migrante por la sociedad de acogida",
+        "un proceso bidireccional de adaptación mutua entre los migrantes y las sociedades en las que viven",
+        "la separación de las comunidades migrantes en barrios propios",
+        "una obligación que recae solo en los migrantes"
+      ],
+      "correcta": 1,
+      "explicacion": "La OIM define la integración como «el proceso bidireccional de adaptación mutua entre los migrantes y las sociedades en las que viven», con responsabilidades compartidas entre migrantes y comunidades.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-022",
+      "ley": null,
+      "articulo": "Integración social",
+      "fuente": "https://es.wikipedia.org/wiki/Integraci%C3%B3n_social",
+      "enunciado": "La integración social es el proceso por el que los recién llegados o las minorías:",
+      "opciones": [
+        "se incorporan a la estructura social de la sociedad de acogida",
+        "se aíslan de la sociedad de acogida por completo",
+        "abandonan toda su identidad cultural de origen",
+        "reciben un trato desigual respecto a los nacionales"
+      ],
+      "correcta": 0,
+      "explicacion": "La integración social es el proceso mediante el cual «los recién llegados o las minorías se incorporan a la estructura social de la sociedad de acogida», con el fin de favorecer relaciones pacíficas de convivencia y cohesión.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-023",
+      "ley": null,
+      "articulo": "Asimilación",
+      "fuente": "https://es.wikipedia.org/wiki/Integraci%C3%B3n_social",
+      "enunciado": "Park y Burgess (1921) describieron la asimilación como un proceso de:",
+      "opciones": [
+        "segregación de las minorías en espacios propios y separados",
+        "conservación estricta e inalterada de las identidades étnicas",
+        "rechazo mutuo entre la sociedad de acogida y la minoría",
+        "interpenetración y fusión en que se adquieren las actitudes de otros grupos"
+      ],
+      "correcta": 3,
+      "explicacion": "Park y Burgess (1921) describieron la asimilación como «un proceso de interpenetración y fusión en el que personas y grupos adquieren las memorias» y actitudes de otros grupos, compartiendo una vida cultural común.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-024",
+      "ley": null,
+      "articulo": "Multiculturalismo",
+      "fuente": "https://es.wikipedia.org/wiki/Integraci%C3%B3n_social",
+      "enunciado": "Frente a la asimilación, el enfoque multicultural sostiene que los inmigrantes pueden:",
+      "opciones": [
+        "abandonar obligatoriamente su lengua y sus costumbres",
+        "vivir sin relación alguna con la sociedad de acogida",
+        "conservar sus identidades étnicas y aportar un patrimonio cultural diverso",
+        "regresar siempre a su país de origen en pocos años"
+      ],
+      "correcta": 2,
+      "explicacion": "Frente a la asimilación, otros investigadores plantearon que los inmigrantes podrían conservar sus identidades étnicas durante la integración y contribuir a una sociedad con un patrimonio cultural diverso.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-025",
+      "ley": null,
+      "articulo": "Tráfico y trata",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "La trata de personas se diferencia del tráfico ilícito de migrantes en que la trata implica:",
+      "opciones": [
+        "el cruce de una frontera con consentimiento y sin explotación",
+        "únicamente el traslado dentro de un mismo barrio o ciudad",
+        "captación o traslado con coacción o engaño para explotar, siendo irrelevante el consentimiento",
+        "la entrada regular en el país con visado en vigor"
+      ],
+      "correcta": 2,
+      "explicacion": "La trata consiste en captar, trasladar o acoger personas mediante coacción, engaño o abuso de poder con fines de explotación, y el consentimiento es irrelevante; el tráfico de migrantes facilita la entrada irregular a cambio de un beneficio.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-026",
+      "ley": null,
+      "articulo": "Apatridia",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "Una persona apátrida es aquella a la que:",
+      "opciones": [
+        "se le ha denegado la solicitud de asilo en un país",
+        "ningún Estado la considera nacional conforme a su legislación",
+        "un Estado la ha expulsado de su territorio",
+        "carece de residencia habitual en el extranjero"
+      ],
+      "correcta": 1,
+      "explicacion": "Persona apátrida es aquella a quien ningún Estado considera nacional según su legislación; a menudo se vincula con la migración, aunque puede darse sin cruzar fronteras.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-027",
+      "ley": null,
+      "articulo": "Xenofobia",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "Según el glosario de la OIM, la xenofobia son actitudes, prejuicios y comportamientos que:",
+      "opciones": [
+        "rechazan o excluyen a las personas percibidas como ajenas o extranjeras",
+        "promueven la integración de los extranjeros",
+        "defienden la igualdad de derechos de los migrantes",
+        "valoran la diversidad cultural"
+      ],
+      "correcta": 0,
+      "explicacion": "La OIM describe la xenofobia como actitudes, prejuicios y comportamientos que rechazan o excluyen a personas consideradas ajenas o extranjeras; no existe una definición internacional universalmente aceptada.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    },
+    {
+      "id": "pn-t31-028",
+      "ley": null,
+      "articulo": "Menores no acompañados",
+      "fuente": "https://www.iom.int/key-migration-terms",
+      "enunciado": "Los menores no acompañados son aquellos que:",
+      "opciones": [
+        "viajan con ambos progenitores",
+        "están separados de sus padres pero acompañados por otros familiares adultos",
+        "residen con un tutor legal en el país de destino",
+        "están separados de ambos progenitores y de otros familiares y no los cuida un adulto responsable por ley o costumbre"
+      ],
+      "correcta": 3,
+      "explicacion": "Según la OIM, los niños no acompañados están separados de ambos progenitores y de otros familiares y no están al cuidado de un adulto legal o consuetudinariamente responsable; los separados pueden estar con otros familiares.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 31
+      }
+    }
+  ]
+}

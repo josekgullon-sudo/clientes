@@ -1,0 +1,605 @@
+{
+  "descripcion": "Marco normativo de prevención: Ley 31/1995, RD 39/1997, RD 2/2006 (Policía Nacional) y RD 67/2010 (AGE). Policía Nacional, tema 25. Citas comprobadas por script contra el texto consolidado del BOE.",
+  "preguntas": [
+    {
+      "id": "pn-t25-001",
+      "ley": "ley-31-1995",
+      "articulo": "3.2",
+      "enunciado": "La Ley 31/1995 no es de aplicación, cuando sus particularidades lo impidan, en las funciones públicas de:",
+      "opciones": [
+        "Inspección de Trabajo y Seguridad Social",
+        "Sanidad pública y atención hospitalaria",
+        "Policía, seguridad y resguardo aduanero",
+        "Administración penitenciaria y gestión de prisiones"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3.2 excluye las actividades cuyas particularidades lo impidan en las funciones públicas de «Policía, seguridad y resguardo aduanero», entre otras.",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-002",
+      "ley": "ley-31-1995",
+      "articulo": "21.2",
+      "enunciado": "¿Qué derecho reconoce el artículo 21.2 de la Ley 31/1995 al trabajador ante un riesgo grave e inminente?",
+      "opciones": [
+        "Interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario",
+        "Percibir un plus de peligrosidad durante el tiempo que dure el riesgo",
+        "Exigir el traslado definitivo a otro centro de trabajo",
+        "Solicitar la clausura del centro de trabajo a la Inspección"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 21.2 dispone que el trabajador «tendrá derecho a interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario, cuando considere que dicha actividad entraña un riesgo grave e inminente para su vida o su salud».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-003",
+      "ley": "ley-31-1995",
+      "articulo": "21.3",
+      "enunciado": "Si el empresario no adopta las medidas necesarias ante un riesgo grave e inminente, la paralización de actividad acordada por los representantes legales de los trabajadores será comunicada a la autoridad laboral, que en el plazo de ... la anulará o ratificará:",
+      "opciones": [
+        "Doce horas",
+        "Cuarenta y ocho horas",
+        "Setenta y dos horas",
+        "Veinticuatro horas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 21.3 indica que el acuerdo se comunicará a la empresa y a la autoridad laboral, «la cual, en el plazo de veinticuatro horas, anulará o ratificará la paralización acordada».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-004",
+      "ley": "ley-31-1995",
+      "articulo": "21.4",
+      "enunciado": "Los trabajadores que adopten medidas ante un riesgo grave e inminente no podrán sufrir perjuicio alguno, a menos que hubieran obrado:",
+      "opciones": [
+        "Sin comunicarlo previamente por escrito a la empresa",
+        "De mala fe o cometido negligencia grave",
+        "Fuera de su jornada ordinaria de trabajo",
+        "Sin la autorización del delegado de prevención"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 21.4 prevé que no podrán sufrir perjuicio alguno «a menos que hubieran obrado de mala fe o cometido negligencia grave».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-005",
+      "ley": "ley-31-1995",
+      "articulo": "22.1",
+      "enunciado": "La vigilancia periódica del estado de salud de los trabajadores, como regla general, solo podrá llevarse a cabo cuando:",
+      "opciones": [
+        "El trabajador preste su consentimiento",
+        "Lo acuerde el comité de empresa por mayoría",
+        "Lo solicite el delegado de prevención",
+        "Lo ordene la autoridad sanitaria en cada caso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 22.1 establece que «Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento», con las excepciones que prevé.",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-006",
+      "ley": "ley-31-1995",
+      "articulo": "23.1.e",
+      "enunciado": "El empresario debe elaborar y conservar a disposición de la autoridad laboral la relación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador una incapacidad laboral superior a:",
+      "opciones": [
+        "Tres días de trabajo",
+        "Siete días de trabajo",
+        "Quince días de trabajo",
+        "Un día de trabajo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23.1.e) exige la «Relación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador una incapacidad laboral superior a un día de trabajo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-007",
+      "ley": "ley-31-1995",
+      "articulo": "29.2.4.º",
+      "enunciado": "Entre las obligaciones de los trabajadores en prevención de riesgos está informar de inmediato, ante cualquier situación que entrañe por motivos razonables un riesgo, a:",
+      "opciones": [
+        "La Inspección de Trabajo y Seguridad Social exclusivamente",
+        "Su superior jerárquico directo y a los trabajadores designados, o al servicio de prevención",
+        "El comité de empresa, que decidirá si lo comunica al empresario",
+        "La autoridad laboral, en el plazo de veinticuatro horas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 29.2.4.º obliga a «Informar de inmediato a su superior jerárquico directo, y a los trabajadores designados para realizar actividades de protección y de prevención o, en su caso, al servicio de prevención».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-008",
+      "ley": "ley-31-1995",
+      "articulo": "29.3",
+      "enunciado": "El incumplimiento por los trabajadores de sus obligaciones en materia de prevención de riesgos tendrá la consideración de:",
+      "opciones": [
+        "Infracción administrativa muy grave, sancionable por la Inspección de Trabajo y Seguridad Social",
+        "Delito contra los derechos de los trabajadores en todo caso y sin excepción",
+        "Incumplimiento laboral o, en su caso, falta disciplinaria de los funcionarios o del personal estatutario",
+        "Mera irregularidad formal sin consecuencia alguna de carácter disciplinario"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 29.3 dispone que tendrá «la consideración de incumplimiento laboral [...] o de falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos o del personal estatutario».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-009",
+      "ley": "ley-31-1995",
+      "articulo": "31.2",
+      "enunciado": "Según la Ley 31/1995, se entiende por servicio de prevención:",
+      "opciones": [
+        "El órgano paritario de participación en materia de prevención",
+        "El conjunto de delegados designados por el personal para vigilar la prevención",
+        "El departamento de la Inspección de Trabajo que audita a las empresas",
+        "El conjunto de medios humanos y materiales necesarios para realizar las actividades preventivas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 31.2 lo define como «el conjunto de medios humanos y materiales necesarios para realizar las actividades preventivas a fin de garantizar la adecuada protección de la seguridad y la salud de los trabajadores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-010",
+      "ley": "ley-31-1995",
+      "articulo": "35.2",
+      "enunciado": "Los Delegados de Prevención son designados:",
+      "opciones": [
+        "Por el empresario, previa consulta a los trabajadores",
+        "Por y entre los representantes del personal",
+        "Por la autoridad laboral entre los trabajadores con mayor antigüedad",
+        "Por el servicio de prevención entre sus técnicos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 35.2 establece que «Los Delegados de Prevención serán designados por y entre los representantes del personal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-011",
+      "ley": "ley-31-1995",
+      "articulo": "35.2",
+      "enunciado": "En una empresa con 300 trabajadores, ¿cuántos Delegados de Prevención corresponden según la escala del artículo 35.2?",
+      "opciones": [
+        "Dos",
+        "Cuatro",
+        "Tres",
+        "Cinco"
+      ],
+      "correcta": 2,
+      "explicacion": "La escala del artículo 35.2 prevé: «De 101 a 500 trabajadores: 3 Delegados de Prevención».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-012",
+      "ley": "ley-31-1995",
+      "articulo": "38.2",
+      "enunciado": "Se constituirá un Comité de Seguridad y Salud en todas las empresas o centros de trabajo que cuenten con:",
+      "opciones": [
+        "50 o más trabajadores",
+        "6 o más trabajadores",
+        "25 o más trabajadores",
+        "100 o más trabajadores"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 38.2 dispone que «Se constituirá un Comité de Seguridad y Salud en todas las empresas o centros de trabajo que cuenten con 50 o más trabajadores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-013",
+      "ley": "ley-31-1995",
+      "articulo": "38.3",
+      "enunciado": "El Comité de Seguridad y Salud se reunirá, según la Ley 31/1995:",
+      "opciones": [
+        "Mensualmente y siempre que lo decida el empresario",
+        "Trimestralmente y siempre que lo solicite alguna de las representaciones en el mismo",
+        "Semestralmente y siempre que lo ordene la autoridad laboral",
+        "Anualmente y siempre que lo solicite la mayoría de los trabajadores"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 38.3 prevé que «El Comité de Seguridad y Salud se reunirá trimestralmente y siempre que lo solicite alguna de las representaciones en el mismo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-014",
+      "ley": "rd-39-1997",
+      "articulo": "2.1",
+      "enunciado": "Según el Reglamento de los Servicios de Prevención, el Plan de prevención de riesgos laborales es:",
+      "opciones": [
+        "El informe anual que la empresa remite a la autoridad laboral sobre accidentes",
+        "El documento que acredita a las entidades especializadas como servicios ajenos",
+        "La herramienta a través de la cual se integra la actividad preventiva de la empresa en su sistema general de gestión",
+        "La lista de trabajadores designados para las actividades de prevención"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.1 dice que es «la herramienta a través de la cual se integra la actividad preventiva de la empresa en su sistema general de gestión y se establece su política de prevención de riesgos laborales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-015",
+      "ley": "rd-39-1997",
+      "articulo": "3.1",
+      "enunciado": "El Reglamento de los Servicios de Prevención define la evaluación de los riesgos laborales como:",
+      "opciones": [
+        "El proceso dirigido a estimar la magnitud de aquellos riesgos que no hayan podido evitarse",
+        "El conjunto de actividades dirigidas a eliminar todos los riesgos del puesto",
+        "El registro de los accidentes de trabajo producidos en la empresa",
+        "El control periódico del estado de salud de los trabajadores"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 3.1 la define como «el proceso dirigido a estimar la magnitud de aquellos riesgos que no hayan podido evitarse».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-016",
+      "ley": "rd-39-1997",
+      "articulo": "10.1",
+      "enunciado": "¿Cuál de las siguientes es una modalidad de organización de la actividad preventiva prevista en el artículo 10 del Reglamento de los Servicios de Prevención?",
+      "opciones": [
+        "Suscribiendo una póliza de seguro de accidentes de trabajo",
+        "Delegando la actividad en el comité de seguridad y salud",
+        "Encomendándola a la autoridad laboral",
+        "Constituyendo un servicio de prevención propio"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 10.1 enumera, entre las modalidades, la letra c) «Constituyendo un servicio de prevención propio», junto con asumirla personalmente, designar trabajadores o recurrir a un servicio ajeno.",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-017",
+      "ley": "rd-39-1997",
+      "articulo": "34",
+      "enunciado": "El Reglamento de los Servicios de Prevención clasifica las funciones de prevención, a efectos de capacidades y aptitudes, en los siguientes niveles:",
+      "opciones": [
+        "Inicial, medio y avanzado",
+        "Operativo, técnico y directivo",
+        "Básico, intermedio y superior",
+        "Básico y superior únicamente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 34 clasifica las funciones en «a) Funciones de nivel básico. b) Funciones de nivel intermedio. c) Funciones de nivel superior».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-018",
+      "ley": "rd-39-1997",
+      "articulo": "36.2",
+      "enunciado": "Para desempeñar las funciones de nivel intermedio es preciso poseer una formación mínima cuya duración no sea inferior a:",
+      "opciones": [
+        "300 horas",
+        "50 horas",
+        "150 horas",
+        "600 horas"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 36.2 exige una formación mínima «cuyo desarrollo tendrá una duración no inferior a 300 horas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-019",
+      "ley": "rd-2-2006",
+      "articulo": "2",
+      "enunciado": "El Real Decreto 2/2006 es de aplicación a la actividad de los funcionarios del Cuerpo Nacional de Policía que presten servicios:",
+      "opciones": [
+        "Únicamente en los órganos centrales de la Dirección General de la Policía",
+        "Solo en las Jefaturas Superiores de Policía",
+        "Exclusivamente en las unidades de seguridad ciudadana",
+        "Tanto en los órganos centrales como periféricos dependientes de la Dirección General de la Policía"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2 dispone que será de aplicación «tanto en los órganos centrales como periféricos dependientes de la Dirección General de la Policía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-020",
+      "ley": "rd-2-2006",
+      "articulo": "5.2",
+      "enunciado": "Según el RD 2/2006, la evaluación inicial de riesgos se revisará y actualizará, en todo caso:",
+      "opciones": [
+        "Cada año",
+        "Cada cuatro años",
+        "Cada dos años",
+        "Cada diez años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 5.2 establece que «Cada cuatro años y, en todo caso, cuando se produzcan situaciones de daños para la salud» se procederá a la revisión y actualización de la evaluación.",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-021",
+      "ley": "rd-2-2006",
+      "articulo": "14.2",
+      "enunciado": "Los Delegados de prevención del Cuerpo Nacional de Policía son designados por:",
+      "opciones": [
+        "Las organizaciones sindicales con representación en el Consejo de Policía",
+        "El Director General de la Policía",
+        "Los Jefes Superiores de Policía",
+        "El Servicio de Prevención de la Dirección General"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 14.2 indica que serán designados «por las organizaciones sindicales con representación en el Consejo de Policía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-022",
+      "ley": "rd-2-2006",
+      "articulo": "15.1",
+      "enunciado": "La Comisión de seguridad y salud laboral policial es un órgano:",
+      "opciones": [
+        "Territorial y unipersonal, integrado por el Director General de la Policía",
+        "Consultivo del Consejo de Estado en materia de riesgos laborales",
+        "Técnico de la Inspección de Trabajo y Seguridad Social",
+        "Nacional, paritario y colegiado de participación de los funcionarios del Cuerpo Nacional de Policía"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15.1 la constituye «como órgano nacional paritario y colegiado de participación de los funcionarios del Cuerpo Nacional de Policía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-023",
+      "ley": "rd-2-2006",
+      "articulo": "17.1",
+      "enunciado": "La Comisión de seguridad y salud laboral policial se reunirá al menos una vez cada ..., y los Comités de seguridad y salud cada ...:",
+      "opciones": [
+        "Trimestre; semestre",
+        "Semestre; trimestre",
+        "Año; semestre",
+        "Mes; trimestre"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 17.1 establece que se reunirán «al menos una vez cada semestre la primera y cada trimestre los segundos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-024",
+      "ley": "rd-2-2006",
+      "articulo": "18.1",
+      "enunciado": "El Servicio de prevención de la Dirección General de la Policía es:",
+      "opciones": [
+        "Un servicio de prevención ajeno, contratado con una mutua de accidentes de trabajo",
+        "Un servicio mancomunado con la Guardia Civil y otros cuerpos",
+        "Un servicio de prevención propio, de ámbito nacional, en la Subdirección General de Gestión y Recursos Humanos",
+        "Un servicio provincial en cada una de las Jefaturas Superiores de Policía"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 18.1 dispone que se constituirá «un Servicio de prevención propio, de ámbito nacional» en la Subdirección General de Gestión y Recursos Humanos de la Dirección General de la Policía.",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-025",
+      "ley": "rd-2-2006",
+      "articulo": "19",
+      "enunciado": "El sistema de prevención de riesgos regulado en el RD 2/2006 se someterá a control periódico mediante auditorías y evaluaciones realizadas:",
+      "opciones": [
+        "Cada año por la Inspección de Trabajo y Seguridad Social del Estado",
+        "Cada dos años por el Consejo de Policía y los sindicatos",
+        "Cada diez años por la propia Dirección General de la Policía",
+        "Cada cinco años por la Inspección de Personal y Servicios de Seguridad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 19 indica que serán «realizadas cada cinco años por la Inspección de Personal y Servicios de Seguridad de la Secretaría de Estado de Seguridad».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-026",
+      "ley": "rd-2-2006",
+      "articulo": "12.2",
+      "enunciado": "Entre las obligaciones de los funcionarios policiales en materia de riesgos laborales está:",
+      "opciones": [
+        "Costear con su sueldo los equipos de protección individual que no facilite la Administración",
+        "No poner fuera de funcionamiento los dispositivos de seguridad existentes en los medios relacionados con su actividad",
+        "Elegir libremente los equipos de protección que prefieran usar en cada servicio",
+        "Comunicar los riesgos exclusivamente a los delegados de prevención sindicales"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 12.2 recoge el deber de «No poner fuera de funcionamiento y utilizar correctamente los dispositivos de seguridad existentes o que se instalen en los medios relacionados con su actividad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-027",
+      "ley": "rd-67-2010",
+      "articulo": "6.1",
+      "enunciado": "El Comité de Seguridad y Salud de la Administración General del Estado está formado por los Delegados de Prevención y por representantes de la Administración en número:",
+      "opciones": [
+        "Igual al doble del de delegados",
+        "Siempre superior al de delegados",
+        "No superior al de delegados",
+        "Fijado libremente por cada Departamento"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 6.1 señala que estará formado por los Delegados de Prevención y «por representantes de la Administración en número no superior al de delegados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-028",
+      "ley": "rd-67-2010",
+      "articulo": "6.2",
+      "enunciado": "Con carácter general, en la Administración General del Estado se constituye un único Comité de Seguridad y Salud en cada centro de trabajo que cuente con:",
+      "opciones": [
+        "50 o más empleados públicos",
+        "10 o más empleados públicos",
+        "25 o más empleados públicos",
+        "250 o más empleados públicos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.2 prevé un único Comité «siempre que dichos centros de trabajo cuenten con 50 o más empleados públicos, según establece el artículo 38.2 de la Ley 31/1995».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-029",
+      "ley": "rd-67-2010",
+      "articulo": "7.3.a",
+      "enunciado": "En los servicios centrales de los Departamentos ministeriales y organismos públicos se deberá crear un servicio de prevención propio cuando cuenten con más de:",
+      "opciones": [
+        "100 empleados públicos",
+        "500 empleados públicos",
+        "250 empleados públicos, en todo caso",
+        "1.000 empleados públicos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 7.3.a) exige crearlo «en los servicios centrales de los Departamentos ministeriales y de los Organismos públicos que cuenten con más de 500 empleados públicos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    },
+    {
+      "id": "pn-t25-030",
+      "ley": "rd-67-2010",
+      "articulo": "10.1",
+      "enunciado": "En la Administración General del Estado, el control periódico externo de cada sistema de prevención corresponde al:",
+      "opciones": [
+        "Consejo de Seguridad Nuclear en todos los casos",
+        "Ministerio de Sanidad",
+        "Instituto Nacional de Seguridad e Higiene en el Trabajo",
+        "Tribunal de Cuentas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 10.1 establece que cada sistema «deberá someterse a un control periódico externo cuya realización corresponderá al Instituto Nacional de Seguridad e Higiene en el Trabajo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 25
+      }
+    }
+  ]
+}

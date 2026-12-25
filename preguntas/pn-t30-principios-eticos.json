@@ -1,0 +1,564 @@
+{
+  "descripcion": "Policía Nacional, tema 30: principios éticos, contravalores y delitos de odio (UNESCO, fuentes de referencia y art. 22.4, 510 y 515 del Código Penal).",
+  "preguntas": [
+    {
+      "id": "pn-t30-001",
+      "ley": null,
+      "articulo": "Socialización",
+      "fuente": "https://es.wikipedia.org/wiki/Socializaci%C3%B3n",
+      "enunciado": "La socialización es el proceso por el que una persona:",
+      "opciones": [
+        "aprende los elementos socioculturales de su entorno",
+        "hereda genéticamente la cultura de sus padres",
+        "se aísla de su entorno para formar su identidad",
+        "adquiere únicamente conocimientos académicos"
+      ],
+      "correcta": 0,
+      "explicacion": "La socialización es el proceso por el que la persona aprende, a lo largo de su vida, los elementos socioculturales de su entorno y los integra en su personalidad, bajo la influencia de experiencias y agentes sociales.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-002",
+      "ley": null,
+      "articulo": "Socialización primaria",
+      "fuente": "https://es.wikipedia.org/wiki/Socializaci%C3%B3n",
+      "enunciado": "La socialización primaria se desarrolla sobre todo en:",
+      "opciones": [
+        "el ámbito laboral",
+        "las instituciones militares",
+        "los medios de comunicación en la edad adulta",
+        "el seno familiar, extendiéndose hasta la escuela"
+      ],
+      "correcta": 3,
+      "explicacion": "La socialización primaria ocurre en el seno familiar y se extiende hasta la escuela; en ella se adquieren las primeras capacidades intelectuales y sociales y es decisiva para la identidad.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-003",
+      "ley": null,
+      "articulo": "Socialización secundaria",
+      "fuente": "https://es.wikipedia.org/wiki/Socializaci%C3%B3n",
+      "enunciado": "La socialización secundaria se produce cuando una persona ya socializada:",
+      "opciones": [
+        "nace en el seno de una familia concreta",
+        "aprende a hablar en sus primeros años",
+        "se incorpora a nuevos ámbitos mediante instituciones",
+        "aún no ha iniciado la escolarización"
+      ],
+      "correcta": 2,
+      "explicacion": "La socialización secundaria tiene lugar cuando una persona ya socializada se incorpora a nuevos ámbitos mediante instituciones específicas (escuela, ejército) y proporciona competencias más concretas.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-004",
+      "ley": null,
+      "articulo": "Agentes de socialización",
+      "fuente": "https://es.wikipedia.org/wiki/Socializaci%C3%B3n",
+      "enunciado": "Entre los agentes de socialización se encuentran, como primer nivel social al que accedemos, la:",
+      "opciones": [
+        "escuela",
+        "familia",
+        "empresa",
+        "administración pública"
+      ],
+      "correcta": 1,
+      "explicacion": "Entre los agentes de socialización están la familia (el primer nivel social al que accedemos), la escuela, los medios de comunicación y otras instituciones que transmiten la cultura considerada apropiada.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-005",
+      "ley": null,
+      "articulo": "Art. 1.1",
+      "fuente": "https://www.unesco.org/es/legal-affairs/declaration-principles-tolerance",
+      "enunciado": "Según la Declaración de Principios sobre la Tolerancia de la UNESCO, la tolerancia consiste en:",
+      "opciones": [
+        "la indiferencia absoluta ante las ideas de los demás",
+        "el respeto, la aceptación y el aprecio de la diversidad cultural",
+        "la concesión de privilegios a las minorías",
+        "la renuncia a las propias convicciones personales"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 1.1 establece que «La tolerancia consiste en el respeto, la aceptación y el aprecio de la rica diversidad de las culturas de nuestro mundo».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-006",
+      "ley": null,
+      "articulo": "Art. 1.2",
+      "fuente": "https://www.unesco.org/es/legal-affairs/declaration-principles-tolerance",
+      "enunciado": "Según la Declaración de la UNESCO, la tolerancia no es:",
+      "opciones": [
+        "concesión, condescendencia ni complacencia",
+        "una actitud activa de reconocimiento de los derechos humanos",
+        "un deber moral",
+        "una exigencia política y jurídica"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1.2 señala que la tolerancia no es concesión, condescendencia ni complacencia, sino «una actitud activa de reconocimiento de los derechos humanos universales».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-007",
+      "ley": null,
+      "articulo": "Art. 1.4",
+      "fuente": "https://www.unesco.org/es/legal-affairs/declaration-principles-tolerance",
+      "enunciado": "Según la Declaración de la UNESCO, la tolerancia no significa:",
+      "opciones": [
+        "respetar la libertad de creencias ajena",
+        "aceptar que otros mantengan las suyas",
+        "rechazar la imposición de opiniones a los demás",
+        "aceptar la injusticia social ni renunciar a las propias convicciones"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 1.4 aclara que la tolerancia no significa aceptar la injusticia social ni renunciar a las propias convicciones: cada uno es libre de mantener las suyas y de aceptar que otros mantengan las suyas.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-008",
+      "ley": null,
+      "articulo": "Art. 1.3",
+      "fuente": "https://www.unesco.org/es/legal-affairs/declaration-principles-tolerance",
+      "enunciado": "Según la Declaración de la UNESCO, la tolerancia sustenta los derechos humanos, el pluralismo y el Estado de derecho, y rechaza:",
+      "opciones": [
+        "el pluralismo y la democracia",
+        "la diversidad cultural",
+        "el dogmatismo y el absolutismo",
+        "la igualdad de trato"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 1.3 vincula la tolerancia con los derechos humanos, el pluralismo, la democracia y el Estado de derecho, y afirma que rechaza el dogmatismo y el absolutismo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-009",
+      "ley": null,
+      "articulo": "Art. 2.3",
+      "fuente": "https://www.unesco.org/es/legal-affairs/declaration-principles-tolerance",
+      "enunciado": "Según la Declaración de la UNESCO, sin tolerancia no puede haber:",
+      "opciones": [
+        "libertad de prensa",
+        "comercio internacional",
+        "paz",
+        "crecimiento demográfico"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 2.3 afirma: «Sin tolerancia no puede haber paz, y sin paz no puede haber desarrollo ni democracia».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-010",
+      "ley": null,
+      "articulo": "Art. 2.1",
+      "fuente": "https://www.unesco.org/es/legal-affairs/declaration-principles-tolerance",
+      "enunciado": "Según la Declaración de la UNESCO, la exclusión de oportunidades económicas y sociales puede dar lugar a frustración, hostilidad y:",
+      "opciones": [
+        "tolerancia",
+        "fanatismo",
+        "solidaridad",
+        "pluralismo"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.1 señala que la falta de oportunidades económicas y sociales sin discriminación puede engendrar frustración, hostilidad y fanatismo.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-011",
+      "ley": null,
+      "articulo": "Racismo",
+      "fuente": "https://es.wikipedia.org/wiki/Racismo",
+      "enunciado": "El racismo es una ideología o prejuicio que sostiene:",
+      "opciones": [
+        "la superioridad o inferioridad de un grupo étnico frente a los demás",
+        "la igualdad entre todos los grupos étnicos",
+        "el rechazo exclusivo al extranjero por su nacionalidad",
+        "la defensa de una creencia religiosa concreta"
+      ],
+      "correcta": 0,
+      "explicacion": "El racismo es «una ideología o prejuicio que sostiene la superioridad o inferioridad de un grupo étnico frente a los demás» y promueve mecanismos de deshumanización, discriminación, persecución y exclusión.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-012",
+      "ley": null,
+      "articulo": "Fanatismo",
+      "fuente": "https://es.wikipedia.org/wiki/Fanatismo",
+      "enunciado": "El fanatismo se define como una pasión o actividad manifestada de forma:",
+      "opciones": [
+        "moderada y reflexiva",
+        "crítica y razonada",
+        "puntual y sin convicción",
+        "desmedida e irracional"
+      ],
+      "correcta": 3,
+      "explicacion": "El fanatismo es «la pasión o actividad manifiesta de manera desmedida, irracional» y persistente, a menudo ligada a una ideología.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-013",
+      "ley": null,
+      "articulo": "Fanatismo",
+      "fuente": "https://es.wikipedia.org/wiki/Fanatismo",
+      "enunciado": "Es un rasgo del fanatismo:",
+      "opciones": [
+        "la revisión crítica de las propias ideas",
+        "la aceptación de la diversidad de opiniones",
+        "el diálogo con quien discrepa",
+        "el pensamiento en blanco y negro, sin término medio"
+      ],
+      "correcta": 3,
+      "explicacion": "Entre los rasgos del fanatismo figuran el dogmatismo no examinado, la intransigencia, el pensamiento en blanco y negro sin término medio, la simplificación, la intolerancia y el autoritarismo.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-014",
+      "ley": null,
+      "articulo": "Fundamentalismo",
+      "fuente": "https://es.wikipedia.org/wiki/Fundamentalismo",
+      "enunciado": "El fundamentalismo es una corriente que:",
+      "opciones": [
+        "interpreta los textos sagrados según su contexto histórico",
+        "separa radicalmente religión y política",
+        "lee de forma literal sus textos sagrados o fundacionales y aplica estrictamente una doctrina",
+        "renuncia a toda doctrina"
+      ],
+      "correcta": 2,
+      "explicacion": "El fundamentalismo es una corriente religiosa o ideológica que lee literalmente, y no contextualmente, sus textos sagrados o fundacionales, o aplica estrictamente una doctrina o práctica.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-015",
+      "ley": null,
+      "articulo": "Fundamentalismo",
+      "fuente": "https://es.wikipedia.org/wiki/Fundamentalismo",
+      "enunciado": "El término «fundamentalismo» nació a principios del siglo XX en Estados Unidos para describir movimientos:",
+      "opciones": [
+        "católicos favorables al Concilio Vaticano II",
+        "protestantes que defendían la infalibilidad de la Biblia",
+        "políticos socialistas",
+        "ateos y racionalistas"
+      ],
+      "correcta": 1,
+      "explicacion": "El término «nació a principios del siglo XX en los EE. UU.» para describir movimientos protestantes que defendían la infalibilidad de la Biblia, a partir de los «Cinco Fundamentos» declarados en 1910.",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-016",
+      "ley": null,
+      "articulo": "Secta",
+      "fuente": "https://es.wikipedia.org/wiki/Secta",
+      "enunciado": "Una secta es, en su sentido general:",
+      "opciones": [
+        "el conjunto de seguidores de una doctrina ideológica o religiosa concreta",
+        "una religión mayoritaria reconocida por el Estado",
+        "una asociación deportiva de aficionados",
+        "una institución educativa privada"
+      ],
+      "correcta": 0,
+      "explicacion": "Una secta es «el conjunto de seguidores de una doctrina ideológica o religiosa concreta»; el término implica separación de un grupo mayor, en torno a un maestro que da origen a la división.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-017",
+      "ley": null,
+      "articulo": "Hooliganismo",
+      "fuente": "https://es.wikipedia.org/wiki/Hooligan",
+      "enunciado": "La RAE define «hooligan» como:",
+      "opciones": [
+        "un hincha británico violento y agresivo",
+        "un aficionado deportivo de conducta pacífica",
+        "un jugador profesional sancionado por el club",
+        "un árbitro de fútbol de categoría nacional"
+      ],
+      "correcta": 0,
+      "explicacion": "La RAE define hooligan como «hincha británico de comportamiento violento y agresivo»; el término se extendió después a cualquier grupo conocido por su agresividad y violencia.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-018",
+      "ley": null,
+      "articulo": "Hooliganismo",
+      "fuente": "https://es.wikipedia.org/wiki/Hooligan",
+      "enunciado": "El fenómeno del hooliganismo se originó entre aficionados de:",
+      "opciones": [
+        "Italia",
+        "Argentina",
+        "Francia",
+        "Gran Bretaña"
+      ],
+      "correcta": 3,
+      "explicacion": "El término describió originalmente a hinchas británicos que causaban disturbios o actos vandálicos; después se extendió a Europa y se asimiló a los ultras europeos y a las barras bravas sudamericanas.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-019",
+      "ley": null,
+      "articulo": "Delitos de odio",
+      "fuente": "https://es.wikipedia.org/wiki/Delito_de_odio",
+      "enunciado": "Un delito de odio se compone de:",
+      "opciones": [
+        "cualquier delito cometido entre personas conocidas",
+        "únicamente las amenazas verbales a una persona",
+        "un delito base y una motivación discriminatoria",
+        "solo los delitos cometidos por grupos organizados"
+      ],
+      "correcta": 2,
+      "explicacion": "En un delito de odio concurren dos elementos: una infracción penal de base y un motivo discriminatorio, es decir, que el hecho se comete por pertenecer la víctima, o percibirse que pertenece, a un grupo protegido.",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-020",
+      "ley": "lo-10-1995",
+      "articulo": "22.4",
+      "enunciado": "Cometer el delito por motivos racistas, antisemitas o antigitanos es, según el Código Penal, una circunstancia:",
+      "opciones": [
+        "atenuante",
+        "agravante",
+        "eximente",
+        "mixta de parentesco"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 22 enumera las agravantes, entre ellas la 4.ª: «Cometer el delito por motivos racistas, antisemitas, antigitanos u otra clase de discriminación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-021",
+      "ley": "lo-10-1995",
+      "articulo": "510.1",
+      "enunciado": "Las conductas del artículo 510.1 del Código Penal (fomentar o incitar al odio, la hostilidad, la discriminación o la violencia) se castigan con:",
+      "opciones": [
+        "prisión de seis meses a dos años y multa de seis a doce meses",
+        "prisión de uno a cuatro años y multa de seis a doce meses",
+        "prisión de dos a cuatro años y multa de doce a veinticuatro meses",
+        "solo multa de seis a doce meses"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 510.1 dispone: «Serán castigados con una pena de prisión de uno a cuatro años y multa de seis a doce meses».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-022",
+      "ley": "lo-10-1995",
+      "articulo": "510.2.a",
+      "enunciado": "Según el artículo 510.2.a del Código Penal, se castiga a quienes:",
+      "opciones": [
+        "lesionen la dignidad de las personas con acciones de humillación, menosprecio o descrédito",
+        "nieguen cualquier hecho histórico, aunque no sea delito",
+        "critiquen a una institución pública o a un cargo político",
+        "expresen una opinión política contraria a la mayoritaria"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 510.2.a castiga a «Quienes lesionen la dignidad de las personas mediante acciones que entrañen humillación, menosprecio o descrédito» de alguno de los grupos del apartado anterior.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-023",
+      "ley": "lo-10-1995",
+      "articulo": "510.3",
+      "enunciado": "Las penas del artículo 510 se imponen en su mitad superior cuando los hechos se llevan a cabo:",
+      "opciones": [
+        "en un domicilio privado, ante familiares y allegados",
+        "de forma anónima en una conversación estrictamente privada",
+        "únicamente cuando el autor sea una persona jurídica",
+        "a través de un medio de comunicación social o internet, accesible a muchas personas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 510.3 prevé que las penas «se impondrán en su mitad superior cuando los hechos se hubieran llevado a cabo a través de un medio de comunicación social, por medio de internet o mediante el uso de tecnologías de la información».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-024",
+      "ley": "lo-10-1995",
+      "articulo": "510.1.c",
+      "enunciado": "Conforme al artículo 510.1.c del Código Penal, es delito, por motivos discriminatorios, negar públicamente o enaltecer:",
+      "opciones": [
+        "los delitos contra la propiedad intelectual e industrial y el mercado",
+        "las infracciones administrativas de tráfico y seguridad vial",
+        "los delitos de genocidio, de lesa humanidad o contra bienes protegidos en conflicto armado",
+        "los delitos contra la Hacienda Pública y la Seguridad Social"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 510.1.c castiga a «Quienes públicamente nieguen, trivialicen gravemente o enaltezcan los delitos de genocidio», de lesa humanidad o contra las personas y bienes protegidos en conflicto armado.",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-025",
+      "ley": "lo-10-1995",
+      "articulo": "515.4",
+      "enunciado": "Según el artículo 515 del Código Penal, son asociaciones ilícitas las que:",
+      "opciones": [
+        "persigan fines lícitos y empleen únicamente medios pacíficos",
+        "se constituyan para realizar actividades culturales o deportivas",
+        "fomenten o inciten directa o indirectamente al odio, la hostilidad, la discriminación o la violencia",
+        "carezcan de inscripción en el registro correspondiente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 515.4.º considera ilícitas «Las que fomenten, promuevan o inciten directa o indirectamente al odio, hostilidad, discriminación o violencia contra personas, grupos o asociaciones» por motivos discriminatorios.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-026",
+      "ley": "lo-10-1995",
+      "articulo": "510.5",
+      "enunciado": "En todos los casos del artículo 510 del Código Penal se impone además la inhabilitación especial para:",
+      "opciones": [
+        "cargo público electivo durante el tiempo de la condena",
+        "profesión u oficio educativos, ámbito docente, deportivo y de tiempo libre",
+        "la conducción de vehículos a motor y ciclomotores",
+        "el ejercicio de la abogacía y de la procura"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 510.5 dispone que en todos los casos se impondrá además «inhabilitación especial para profesión u oficio educativos, en el ámbito docente, deportivo y de tiempo libre».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    },
+    {
+      "id": "pn-t30-027",
+      "ley": "lo-10-1995",
+      "articulo": "510.1.a",
+      "enunciado": "Entre los motivos discriminatorios que enumera el artículo 510.1.a del Código Penal figura:",
+      "opciones": [
+        "la aporofobia",
+        "la afición deportiva",
+        "la profesión",
+        "el lugar de residencia"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 510.1.a incluye entre los motivos «por razones de género, aporofobia, enfermedad o discapacidad», junto a los racistas, antisemitas, antigitanos, ideológicos o religiosos.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 30
+      }
+    }
+  ]
+}

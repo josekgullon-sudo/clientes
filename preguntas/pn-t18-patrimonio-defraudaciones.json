@@ -1,0 +1,605 @@
+{
+  "descripcion": "Policía Nacional, tema 18: delitos contra el patrimonio y el orden socioeconómico (hurto, robo, extorsión, vehículos, usurpación, estafa, apropiación indebida, defraudaciones de fluido). Código Penal, versión BOE 2026-12-21.",
+  "preguntas": [
+    {
+      "id": "pn-t18-001",
+      "ley": "lo-10-1995",
+      "articulo": "234.1",
+      "enunciado": "El hurto cometido con ánimo de lucro sobre cosas muebles ajenas por valor superior a 400 euros se castiga con:",
+      "opciones": [
+        "Prisión de uno a tres años",
+        "Prisión de seis a dieciocho meses",
+        "Multa de uno a tres meses",
+        "Prisión de tres a seis meses"
+      ],
+      "correcta": 1,
+      "explicacion": "Según el artículo 234.1, se castiga con «la pena de prisión de seis a dieciocho meses si la cuantía de lo sustraído excediese de 400 euros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-002",
+      "ley": "lo-10-1995",
+      "articulo": "234.2",
+      "enunciado": "Si lo sustraído en un hurto no excede de 400 euros y no concurre ninguna circunstancia del artículo 235, la pena es:",
+      "opciones": [
+        "Prisión de tres a seis meses",
+        "Multa de tres a seis meses",
+        "Trabajos en beneficio de la comunidad de un mes",
+        "Multa de uno a tres meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 234.2 dispone: «Se impondrá la pena de multa de uno a tres meses si la cuantía de lo sustraído no excediese de 400 euros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-003",
+      "ley": "lo-10-1995",
+      "articulo": "234.3",
+      "enunciado": "Las penas del hurto se imponen en su mitad superior cuando en la comisión del hecho:",
+      "opciones": [
+        "Se hayan inutilizado los dispositivos de alarma o seguridad de las cosas sustraídas",
+        "Se haya sustraído una cosa de valor superior a 1.000 euros",
+        "Se haya cometido el hecho de noche",
+        "Se haya actuado en compañía de otra persona"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 234.3 impone la mitad superior «cuando en la comisión del hecho se hubieran neutralizado, eliminado o inutilizado, por cualquier medio, los dispositivos de alarma o seguridad instalados en las cosas sustraídas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-004",
+      "ley": "lo-10-1995",
+      "articulo": "235.1.10",
+      "enunciado": "Entre las circunstancias que agravan el hurto a prisión de uno a tres años está que los objetos sustraídos sean:",
+      "opciones": [
+        "Bicicletas, patinetes eléctricos u otros vehículos ligeros",
+        "Joyas, relojes u otros objetos de oro o plata",
+        "Teléfonos móviles u otros dispositivos móviles de comunicación",
+        "Tarjetas bancarias de crédito, débito o de fidelización"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 235.1.10.º se refiere al caso «Cuando los objetos sustraídos fueran teléfonos móviles».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-005",
+      "ley": "lo-10-1995",
+      "articulo": "235.1.7",
+      "enunciado": "El hurto se agrava si, al delinquir, el culpable hubiera sido condenado ejecutoriamente por al menos:",
+      "opciones": [
+        "Dos delitos de cualquier naturaleza",
+        "Cuatro delitos leves del mismo título",
+        "Tres delitos menos graves o graves del mismo título y naturaleza",
+        "Tres delitos leves o menos graves de cualquier título"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 235.1.7.º se aplica «cuando al delinquir el culpable hubiera sido condenado ejecutoriamente por al menos tres delitos menos graves o graves comprendidos en este título, siempre que sean de la misma naturaleza».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-006",
+      "ley": "lo-10-1995",
+      "articulo": "236.1",
+      "enunciado": "El dueño de una cosa mueble que la sustrae de quien la tiene legítimamente en su poder, con perjuicio de este, comete:",
+      "opciones": [
+        "Hurto de cosa propia, castigado con multa de tres a doce meses",
+        "Apropiación indebida, castigada con prisión de seis meses a tres años",
+        "Robo con fuerza, castigado con prisión de uno a tres años",
+        "No comete delito si la cosa es suya"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 236.1 castiga con «multa de tres a doce meses el que, siendo dueño de una cosa mueble o actuando con el consentimiento de éste, la sustrajere de quien la tenga legítimamente en su poder».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-007",
+      "ley": "lo-10-1995",
+      "articulo": "237",
+      "enunciado": "Es elemento del delito de robo que el apoderamiento de la cosa mueble ajena se realice:",
+      "opciones": [
+        "Con engaño bastante para producir error en otro",
+        "Sin la voluntad del dueño, sin más requisitos",
+        "Abusando de una relación de confianza con el propietario",
+        "Empleando fuerza en las cosas o violencia o intimidación en las personas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 237 define a los reos de robo como quienes «se apoderaren de las cosas muebles ajenas empleando fuerza en las cosas para acceder o abandonar el lugar donde éstas se encuentran o violencia o intimidación en las personas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-008",
+      "ley": "lo-10-1995",
+      "articulo": "238",
+      "enunciado": "Constituye robo con fuerza en las cosas, entre otras circunstancias, el hecho de ejecutarlo mediante:",
+      "opciones": [
+        "Intimidación leve",
+        "Escalamiento",
+        "Engaño al guardián",
+        "Amenaza con arma"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 238 enumera como circunstancias del robo con fuerza: «1.º Escalamiento» y otras como la fractura de puerta o ventana y el uso de llaves falsas.",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-009",
+      "ley": "lo-10-1995",
+      "articulo": "238.4",
+      "enunciado": "Entre las circunstancias del robo con fuerza en las cosas del artículo 238 figura el uso de:",
+      "opciones": [
+        "Llaves falsas",
+        "Un vehículo de motor",
+        "Un disfraz",
+        "Un animal adiestrado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 238 incluye «4.º Uso de llaves falsas» entre las circunstancias del robo con fuerza en las cosas.",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-010",
+      "ley": "lo-10-1995",
+      "articulo": "239",
+      "enunciado": "A efectos del robo con fuerza, el artículo 239 considera llaves:",
+      "opciones": [
+        "Solo las llaves metálicas destinadas a abrir cerraduras",
+        "Solo las llaves legítimas del propietario",
+        "Las tarjetas magnéticas o perforadas y los mandos de apertura a distancia",
+        "Las herramientas de fractura como palancas o cizallas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 239 aclara que «se consideran llaves las tarjetas, magnéticas o perforadas, los mandos o instrumentos de apertura a distancia y cualquier otro instrumento tecnológico de eficacia similar».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-011",
+      "ley": "lo-10-1995",
+      "articulo": "240.1",
+      "enunciado": "La pena del culpable de robo con fuerza en las cosas (artículo 240.1), sin otras circunstancias, es:",
+      "opciones": [
+        "Prisión de seis meses a dos años",
+        "Prisión de uno a tres años",
+        "Prisión de dos a cinco años",
+        "Prisión de tres a seis años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 240.1 establece: «El culpable de robo con fuerza en las cosas será castigado con la pena de prisión de uno a tres años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-012",
+      "ley": "lo-10-1995",
+      "articulo": "241.1",
+      "enunciado": "El robo con fuerza cometido en casa habitada, edificio o local abiertos al público se castiga con prisión de:",
+      "opciones": [
+        "Uno a tres años",
+        "Tres a seis años",
+        "Seis meses a dos años",
+        "Dos a cinco años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 241.1 dispone: «El robo cometido en casa habitada, edificio o local abiertos al público, o en cualquiera de sus dependencias, se castigará con una pena de prisión de dos a cinco años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-013",
+      "ley": "lo-10-1995",
+      "articulo": "241.2",
+      "enunciado": "Según el artículo 241.2, se considera casa habitada todo albergue que constituya morada de una o más personas:",
+      "opciones": [
+        "Solo si sus moradores están presentes durante el robo",
+        "Siempre que sea la residencia habitual y esté inscrita en el padrón",
+        "Solo si se trata de una vivienda de propiedad de sus moradores",
+        "Aunque accidentalmente se encuentren ausentes de ella cuando el robo tenga lugar"
+      ],
+      "correcta": 3,
+      "explicacion": "Para el artículo 241.2, casa habitada es «todo albergue que constituya morada de una o más personas, aunque accidentalmente se encuentren ausentes de ella cuando el robo tenga lugar».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-014",
+      "ley": "lo-10-1995",
+      "articulo": "242.1",
+      "enunciado": "El robo con violencia o intimidación en las personas (artículo 242.1) se castiga con prisión de:",
+      "opciones": [
+        "Uno a tres años",
+        "Dos a cinco años",
+        "Tres a seis años",
+        "Cuatro a ocho años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 242.1 castiga al culpable de robo con violencia o intimidación «con la pena de prisión de dos a cinco años, sin perjuicio de la que pudiera corresponder a los actos de violencia física que realizase».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-015",
+      "ley": "lo-10-1995",
+      "articulo": "242.3",
+      "enunciado": "En el robo con violencia o intimidación, las penas se imponen en su mitad superior cuando el delincuente:",
+      "opciones": [
+        "Actuare en compañía de otra persona",
+        "Se llevare cosas de valor superior a 400 euros",
+        "Hiciere uso de armas u otros medios igualmente peligrosos",
+        "Actuare con el rostro cubierto"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 242.3 impone la mitad superior «cuando el delincuente hiciere uso de armas u otros medios igualmente peligrosos, sea al cometer el delito o para proteger la huida».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-016",
+      "ley": "lo-10-1995",
+      "articulo": "243",
+      "enunciado": "El que, con ánimo de lucro, obliga a otro con violencia o intimidación a realizar un acto en perjuicio de su patrimonio comete:",
+      "opciones": [
+        "Extorsión, castigada con prisión de uno a cinco años",
+        "Robo con intimidación, castigado con prisión de dos a cinco años",
+        "Estafa, castigada con prisión de seis meses a tres años",
+        "Coacciones, castigadas con multa de seis a dieciocho meses"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 243 castiga a quien «con ánimo de lucro, obligare a otro, con violencia o intimidación, a realizar u omitir un acto o negocio jurídico en perjuicio de su patrimonio o del de un tercero» con «prisión de uno a cinco años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-017",
+      "ley": "lo-10-1995",
+      "articulo": "244.1",
+      "enunciado": "Quien utiliza sin autorización un vehículo a motor ajeno sin ánimo de apropiárselo y lo restituye, queda sujeto a esta pena si lo devuelve en un plazo no superior a:",
+      "opciones": [
+        "Veinticuatro horas",
+        "Setenta y dos horas",
+        "Cuarenta y ocho horas",
+        "Siete días"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 244.1 aplica la pena menor «si lo restituyera, directa o indirectamente, en un plazo no superior a cuarenta y ocho horas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-018",
+      "ley": "lo-10-1995",
+      "articulo": "244.3",
+      "enunciado": "Si en el robo o hurto de uso de un vehículo no se efectúa la restitución en el plazo señalado, el hecho se castiga:",
+      "opciones": [
+        "Como hurto o robo, en sus respectivos casos",
+        "Como apropiación indebida",
+        "Como daños, con pena de multa",
+        "Con la misma pena, aumentada en un tercio"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 244.3 establece: «De no efectuarse la restitución en el plazo señalado, se castigará el hecho como hurto o robo en sus respectivos casos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-019",
+      "ley": "lo-10-1995",
+      "articulo": "244.4",
+      "enunciado": "Si la sustracción de uso de un vehículo a motor se comete con violencia o intimidación en las personas, se imponen:",
+      "opciones": [
+        "Las penas del artículo 244.1 en su mitad superior",
+        "En todo caso, las penas del artículo 242",
+        "Las penas de la extorsión del artículo 243",
+        "Las penas del hurto del artículo 234"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 244.4 dispone: «Si el hecho se cometiere con violencia o intimidación en las personas, se impondrán, en todo caso, las penas del artículo 242».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-020",
+      "ley": "lo-10-1995",
+      "articulo": "245.2",
+      "enunciado": "El que ocupa sin autorización un inmueble ajeno que no constituya morada, o se mantiene en él contra la voluntad de su titular, es castigado con:",
+      "opciones": [
+        "Prisión de seis meses a dos años",
+        "Multa de uno a tres meses",
+        "Trabajos en beneficio de la comunidad de treinta a sesenta días",
+        "Multa de tres a seis meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 245.2 castiga a quien «ocupare, sin autorización debida, un inmueble, vivienda o edificio ajenos que no constituyan morada, o se mantuviere en ellos contra la voluntad de su titular» con «multa de tres a seis meses».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-021",
+      "ley": "lo-10-1995",
+      "articulo": "248",
+      "enunciado": "Según el artículo 248, cometen estafa los que, con ánimo de lucro, utilizan engaño:",
+      "opciones": [
+        "Bastante para producir error en otro, induciéndolo a un acto de disposición en perjuicio propio o ajeno",
+        "Que haya causado un perjuicio superior a 400 euros al patrimonio de otra persona",
+        "Mediante cualquier mentira, aunque no consiga alterar la voluntad de la víctima",
+        "Sobre las cualidades de la cosa, siempre que medie contrato escrito"
+      ],
+      "correcta": 0,
+      "explicacion": "Para el artículo 248, «Cometen estafa los que, con ánimo de lucro, utilizaren engaño bastante para producir error en otro, induciéndolo a realizar un acto de disposición en perjuicio propio o ajeno».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-022",
+      "ley": "lo-10-1995",
+      "articulo": "248",
+      "enunciado": "Los reos de estafa (artículo 248, párrafo segundo) son castigados con la pena de:",
+      "opciones": [
+        "Prisión de uno a tres años",
+        "Prisión de seis meses a dos años",
+        "Prisión de uno a cuatro años",
+        "Prisión de seis meses a tres años"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 248 señala: «Los reos de estafa serán castigados con la pena de prisión de seis meses a tres años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-023",
+      "ley": "lo-10-1995",
+      "articulo": "249.1.a",
+      "enunciado": "Se consideran también reos de estafa quienes, con ánimo de lucro, manipulando un sistema informático, consigan:",
+      "opciones": [
+        "La mera lectura de datos personales de otra persona",
+        "El bloqueo temporal de la página web de una empresa",
+        "Una transferencia no consentida de cualquier activo patrimonial en perjuicio de otro",
+        "La copia de un programa sin licencia para uso doméstico"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 249.1.a) castiga a quienes, con ánimo de lucro y mediante manipulación informática, «consigan una transferencia no consentida de cualquier activo patrimonial en perjuicio de otro».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-024",
+      "ley": "lo-10-1995",
+      "articulo": "249.1.b",
+      "enunciado": "Quien utiliza de forma fraudulenta tarjetas de crédito o débito y realiza operaciones en perjuicio de su titular o de un tercero comete:",
+      "opciones": [
+        "Hurto, castigado con prisión de seis a dieciocho meses",
+        "Estafa, castigada con prisión de seis meses a tres años",
+        "Apropiación indebida, castigada con multa de tres a seis meses",
+        "Falsedad documental, castigada con prisión de uno a tres años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 249.1.b) considera reos de estafa a «los que, utilizando de forma fraudulenta tarjetas de crédito o débito, cheques de viaje o cualquier otro instrumento de pago material o inmaterial distinto del efectivo […], realicen operaciones de cualquier clase en perjuicio de su titular o de un tercero».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-025",
+      "ley": "lo-10-1995",
+      "articulo": "250.1.1",
+      "enunciado": "La estafa se castiga con prisión de uno a seis años y multa de seis a doce meses cuando recae sobre:",
+      "opciones": [
+        "Cualquier bien mueble, cuando su valor supere los 400 euros",
+        "Cosas de primera necesidad, viviendas u otros bienes de utilidad social",
+        "Dinero en efectivo, si la cantidad defraudada supera los 1.000 euros",
+        "Bienes pertenecientes a una persona jurídica o a una entidad pública"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 250.1.1.º agrava la estafa cuando «Recaiga sobre cosas de primera necesidad, viviendas u otros bienes de reconocida utilidad social».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-026",
+      "ley": "lo-10-1995",
+      "articulo": "250.1.5",
+      "enunciado": "Entre los supuestos de estafa agravada del artículo 250.1 está que el valor de la defraudación supere los:",
+      "opciones": [
+        "30.000 euros, o afecte a más de diez personas",
+        "100.000 euros, sin otro requisito",
+        "50.000 euros, o afecte a un elevado número de personas",
+        "10.000 euros, o afecte a una persona vulnerable"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 250.1.5.º se aplica cuando «El valor de la defraudación supere los 50.000 euros, o afecte a un elevado número de personas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-027",
+      "ley": "lo-10-1995",
+      "articulo": "251.1",
+      "enunciado": "Se castiga con prisión de uno a cuatro años a quien, atribuyéndose falsamente facultad de disposición sobre una cosa, la:",
+      "opciones": [
+        "Ocultare a su legítimo dueño para evitar su devolución",
+        "Destruyere para cobrar un seguro",
+        "Cediere gratuitamente a un familiar",
+        "Enajenare, gravare o arrendare a otro en perjuicio de este o de tercero"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 251, 1.º, castiga a quien, «atribuyéndose falsamente sobre una cosa mueble o inmueble facultad de disposición de la que carece […], la enajenare, gravare o arrendare a otro, en perjuicio de éste o de tercero».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-028",
+      "ley": "lo-10-1995",
+      "articulo": "251.3",
+      "enunciado": "Con prisión de uno a cuatro años se castiga también a quien otorgue en perjuicio de otro:",
+      "opciones": [
+        "Un contrato simulado",
+        "Un testamento ológrafo falso",
+        "Un poder notarial sin facultades",
+        "Un documento mercantil sin fecha"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 251 incluye en su número 3.º a «El que otorgare en perjuicio de otro un contrato simulado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-029",
+      "ley": "lo-10-1995",
+      "articulo": "253.1",
+      "enunciado": "Comete apropiación indebida quien, en perjuicio de otro, se apropia de dinero, efectos o cosas muebles recibidos:",
+      "opciones": [
+        "En depósito, comisión o custodia, o con obligación de entregarlos o devolverlos",
+        "Por error del transmitente, sin título alguno",
+        "Mediante engaño que vició el consentimiento del dueño",
+        "Tras sustraerlos sin la voluntad de su dueño"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 253.1 se refiere a quienes se apropiaren de cosas «que hubieran recibido en depósito, comisión, o custodia, o que les hubieran sido confiados en virtud de cualquier otro título que produzca la obligación de entregarlos o devolverlos, o negaren haberlos recibido».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    },
+    {
+      "id": "pn-t18-030",
+      "ley": "lo-10-1995",
+      "articulo": "255.1",
+      "enunciado": "La defraudación de fluido eléctrico, gas, agua o telecomunicaciones ajenos mediante mecanismos instalados al efecto se castiga con:",
+      "opciones": [
+        "Prisión de seis meses a dos años",
+        "Multa de tres a doce meses",
+        "Multa de uno a tres meses",
+        "Prisión de uno a tres años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 255.1 castiga con «multa de tres a doce meses» a quien defraude energía eléctrica, gas, agua o telecomunicaciones «valiéndose de mecanismos instalados para realizar la defraudación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 18
+      }
+    }
+  ]
+}

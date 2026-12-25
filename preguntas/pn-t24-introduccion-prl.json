@@ -1,0 +1,505 @@
+{
+  "descripcion": "Ley 31/1995 (arts. 4, 14, 15, 16 y 17): conceptos, derechos y principios de la acción preventiva. Policía Nacional, tema 24. Citas comprobadas por script contra el texto consolidado del BOE.",
+  "preguntas": [
+    {
+      "id": "pn-t24-001",
+      "ley": "ley-31-1995",
+      "articulo": "4.1.º",
+      "enunciado": "Según la Ley 31/1995, se entiende por «prevención»:",
+      "opciones": [
+        "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo",
+        "Cualquier equipo destinado a ser llevado por el trabajador para protegerse de los riesgos del puesto",
+        "Las medidas adoptadas o previstas en todas las fases de actividad de la empresa para evitar o disminuir riesgos",
+        "El conjunto de medios humanos y materiales necesarios para asesorar al empresario y a los trabajadores"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4.1.º define la prevención como «el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-002",
+      "ley": "ley-31-1995",
+      "articulo": "4.2.º",
+      "enunciado": "La Ley 31/1995 define el «riesgo laboral» como:",
+      "opciones": [
+        "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo",
+        "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo",
+        "El daño grave para la salud que se materializa de forma inmediata en el puesto",
+        "Cualquier característica del trabajo que influya en la generación de peligros"
+      ],
+      "correcta": 0,
+      "explicacion": "Según el artículo 4.2.º, se entenderá como riesgo laboral «la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-003",
+      "ley": "ley-31-1995",
+      "articulo": "4.2.º",
+      "enunciado": "Para calificar un riesgo laboral desde el punto de vista de su gravedad, se valoran conjuntamente:",
+      "opciones": [
+        "La severidad del daño y el número de trabajadores expuestos",
+        "La probabilidad del daño y el coste de las medidas preventivas",
+        "El número de trabajadores expuestos y la duración de la exposición",
+        "La probabilidad de que se produzca el daño y la severidad del mismo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4.2.º establece que, para calificar un riesgo por su gravedad, «se valorarán conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-004",
+      "ley": "ley-31-1995",
+      "articulo": "4.3.º",
+      "enunciado": "¿Qué son los «daños derivados del trabajo» según la Ley de Prevención de Riesgos Laborales?",
+      "opciones": [
+        "Únicamente los accidentes que causen baja laboral superior a un día",
+        "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo",
+        "Las lesiones sufridas exclusivamente durante la jornada de trabajo efectiva",
+        "Las enfermedades profesionales reconocidas por la Seguridad Social"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 4.3.º considera «daños derivados del trabajo» a «las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-005",
+      "ley": "ley-31-1995",
+      "articulo": "4.4.º",
+      "enunciado": "Se entiende por «riesgo laboral grave e inminente» aquel que:",
+      "opciones": [
+        "Resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud",
+        "Ya se ha materializado y ha causado una baja laboral superior a un mes al trabajador",
+        "Se haya producido en alguna ocasión anterior en el mismo centro de trabajo de la empresa",
+        "Pueda causar cualquier daño, aunque sea leve, en un plazo no superior a un año desde la evaluación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 4.4.º lo define como «aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-006",
+      "ley": "ley-31-1995",
+      "articulo": "4.4.º",
+      "enunciado": "En la exposición a agentes susceptibles de causar daños graves a la salud, existe riesgo grave e inminente cuando sea probable que se materialice en un futuro inmediato una exposición de la que puedan derivarse daños graves:",
+      "opciones": [
+        "Solo si los daños se manifiestan de forma inmediata",
+        "Solo si ya hay trabajadores con síntomas de enfermedad",
+        "Únicamente si lo declara la autoridad laboral",
+        "Aun cuando estos no se manifiesten de forma inmediata"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4.4.º extiende el concepto a la exposición a agentes dañinos «aun cuando éstos no se manifiesten de forma inmediata».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-007",
+      "ley": "ley-31-1995",
+      "articulo": "4.5.º",
+      "enunciado": "Según el artículo 4 de la Ley 31/1995, son procesos, actividades, operaciones, equipos o productos «potencialmente peligrosos» aquellos que:",
+      "opciones": [
+        "Hayan causado al menos un accidente mortal en la empresa en los últimos cinco años",
+        "Sin medidas preventivas específicas, originen riesgos para la seguridad y la salud de quienes los desarrollan o utilizan",
+        "Estén incluidos expresamente en el anexo I del Reglamento de los Servicios de Prevención",
+        "Exijan que el trabajador utilice siempre un equipo de protección individual homologado"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 4.5.º señala que son potencialmente peligrosos los que, «en ausencia de medidas preventivas específicas, originen riesgos para la seguridad y la salud de los trabajadores que los desarrollan o utilizan».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-008",
+      "ley": "ley-31-1995",
+      "articulo": "4.6.º",
+      "enunciado": "Según la Ley 31/1995, «equipo de trabajo» es:",
+      "opciones": [
+        "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para su protección",
+        "El conjunto de trabajadores designados para las actividades de prevención",
+        "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo",
+        "Solo la maquinaria que pueda causar un riesgo específico para el trabajador"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4.6.º dice que se entenderá como equipo de trabajo «cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-009",
+      "ley": "ley-31-1995",
+      "articulo": "4.7.º.b",
+      "enunciado": "¿Cuál de estas características queda específicamente incluida en la definición de «condición de trabajo» del artículo 4 de la Ley 31/1995?",
+      "opciones": [
+        "La cuantía de la retribución mensual del trabajador",
+        "La modalidad de contrato suscrita por el trabajador",
+        "La antigüedad acumulada del trabajador en la empresa",
+        "Los agentes físicos, químicos y biológicos presentes en el ambiente de trabajo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4.7.º incluye expresamente «La naturaleza de los agentes físicos, químicos y biológicos presentes en el ambiente de trabajo y sus correspondientes intensidades, concentraciones o niveles de presencia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-010",
+      "ley": "ley-31-1995",
+      "articulo": "4.8.º",
+      "enunciado": "¿Qué es un «equipo de protección individual» según la Ley 31/1995?",
+      "opciones": [
+        "Cualquier máquina o instalación utilizada en el trabajo que reduzca de forma notable el riesgo",
+        "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos",
+        "El sistema de señalización y protección colectiva instalado de forma fija en el centro",
+        "El conjunto de medidas organizativas que sustituyen a la protección colectiva en el centro"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 4.8.º lo define como «cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-011",
+      "ley": "ley-31-1995",
+      "articulo": "14.1",
+      "enunciado": "Entre los derechos que forman parte del derecho de los trabajadores a una protección eficaz en materia de seguridad y salud está:",
+      "opciones": [
+        "La percepción de un plus por trabajos peligrosos",
+        "La elección libre del servicio de prevención de la empresa",
+        "La paralización de la actividad en caso de riesgo grave e inminente",
+        "La participación en los beneficios de la empresa"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14.1 incluye entre ellos «paralización de la actividad en caso de riesgo grave e inminente» junto con información, consulta, formación y vigilancia de la salud.",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-012",
+      "ley": "ley-31-1995",
+      "articulo": "14.1",
+      "enunciado": "El deber de protección de los trabajadores frente a los riesgos laborales es también un deber de:",
+      "opciones": [
+        "Las Administraciones públicas respecto del personal a su servicio",
+        "Los sindicatos más representativos respecto de sus afiliados",
+        "El Instituto Nacional de Seguridad e Higiene en el Trabajo en todo caso",
+        "Los trabajadores respecto de sus compañeros, con carácter exclusivo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 14.1 establece que este deber de protección «constituye, igualmente, un deber de las Administraciones públicas respecto del personal a su servicio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-013",
+      "ley": "ley-31-1995",
+      "articulo": "14.4",
+      "enunciado": "Según el artículo 14, el recurso al concierto con entidades especializadas para desarrollar actividades de prevención:",
+      "opciones": [
+        "Transfiere al servicio ajeno toda la responsabilidad del empresario",
+        "Complementa las acciones del empresario, sin eximirle del cumplimiento de su deber",
+        "Exime al empresario si el servicio está debidamente acreditado",
+        "Sustituye al plan de prevención de riesgos laborales"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 14.4 dispone que complementarán las acciones del empresario, «sin que por ello le eximan del cumplimiento de su deber en esta materia».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-014",
+      "ley": "ley-31-1995",
+      "articulo": "14.5",
+      "enunciado": "El coste de las medidas relativas a la seguridad y la salud en el trabajo:",
+      "opciones": [
+        "Se repartirá a partes iguales entre empresario y trabajadores",
+        "Recaerá sobre los trabajadores cuando se trate de equipos de protección individual",
+        "No deberá recaer en modo alguno sobre los trabajadores",
+        "Podrá descontarse de la nómina hasta un límite del cinco por ciento"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14.5 es claro: «El coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-015",
+      "ley": "ley-31-1995",
+      "articulo": "15.1.h",
+      "enunciado": "¿Cuál de los siguientes es un principio de la acción preventiva del artículo 15 de la Ley 31/1995?",
+      "opciones": [
+        "Adoptar medidas que antepongan la protección colectiva a la individual",
+        "Adoptar medidas que antepongan la protección individual a la colectiva",
+        "Mantener el trabajo monótono y repetitivo para reducir los errores",
+        "Sustituir lo que entrañe poco peligro por lo más eficaz aunque sea peligroso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 15.1.h) recoge el principio de «Adoptar medidas que antepongan la protección colectiva a la individual».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-016",
+      "ley": "ley-31-1995",
+      "articulo": "15.1.d",
+      "enunciado": "El principio de «adaptar el trabajo a la persona» tiene como finalidad, en particular, la de:",
+      "opciones": [
+        "Aumentar el ritmo de producción para reducir los tiempos de exposición",
+        "Facilitar que el trabajador elija libremente su horario de trabajo",
+        "Sustituir al trabajador por equipos automáticos en todos los puestos",
+        "Atenuar el trabajo monótono y repetitivo y reducir los efectos del mismo en la salud"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15.1.d) lo orienta, en particular, «a atenuar el trabajo monótono y repetitivo y a reducir los efectos del mismo en la salud».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-017",
+      "ley": "ley-31-1995",
+      "articulo": "15.1.b",
+      "enunciado": "¿Qué principio de la acción preventiva se refiere a los riesgos que no se puedan evitar?",
+      "opciones": [
+        "Sustituir lo peligroso por lo que entrañe poco o ningún peligro",
+        "Planificar la prevención buscando un conjunto coherente",
+        "Evaluar los riesgos que no se puedan evitar",
+        "Dar las debidas instrucciones a los trabajadores"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 15.1.b) recoge el principio de «Evaluar los riesgos que no se puedan evitar», a continuación de «Evitar los riesgos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-018",
+      "ley": "ley-31-1995",
+      "articulo": "15.2",
+      "enunciado": "Al encomendar las tareas a los trabajadores, el empresario tomará en consideración:",
+      "opciones": [
+        "Sus capacidades profesionales en materia de seguridad y de salud",
+        "Su antigüedad en la empresa y su categoría profesional",
+        "Su disponibilidad horaria y su lugar de residencia",
+        "Sus preferencias personales respecto del puesto"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 15.2 dispone que «El empresario tomará en consideración las capacidades profesionales de los trabajadores en materia de seguridad y de salud en el momento de encomendarles las tareas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-019",
+      "ley": "ley-31-1995",
+      "articulo": "15.3",
+      "enunciado": "Solo podrán acceder a las zonas de riesgo grave y específico los trabajadores que:",
+      "opciones": [
+        "Tengan más de cinco años de antigüedad en la empresa",
+        "Sean delegados de prevención o miembros del comité",
+        "Hayan firmado una declaración de asunción del riesgo",
+        "Hayan recibido información suficiente y adecuada"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15.3 obliga a garantizar que «sólo los trabajadores que hayan recibido información suficiente y adecuada puedan acceder a las zonas de riesgo grave y específico».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-020",
+      "ley": "ley-31-1995",
+      "articulo": "15.4",
+      "enunciado": "La efectividad de las medidas preventivas deberá prever:",
+      "opciones": [
+        "Las imprudencias temerarias del trabajador, aunque supongan dolo o culpa grave",
+        "Las distracciones o imprudencias no temerarias del trabajador",
+        "Únicamente los fallos técnicos de los equipos de trabajo y de las instalaciones",
+        "Solo las conductas negligentes de terceras personas ajenas a la empresa o al centro"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 15.4 establece que deberá prever «las distracciones o imprudencias no temerarias que pudiera cometer el trabajador».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-021",
+      "ley": "ley-31-1995",
+      "articulo": "16.2",
+      "enunciado": "Según la Ley 31/1995, los instrumentos esenciales para la gestión y aplicación del plan de prevención de riesgos son:",
+      "opciones": [
+        "La evaluación de riesgos laborales y la planificación de la actividad preventiva",
+        "La vigilancia de la salud y la formación de los trabajadores",
+        "La memoria anual y la auditoría externa del sistema",
+        "La información a los trabajadores y la consulta a sus representantes"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 16.2 señala que son «la evaluación de riesgos laborales y la planificación de la actividad preventiva».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-022",
+      "ley": "ley-31-1995",
+      "articulo": "16.2.a",
+      "enunciado": "La evaluación de riesgos será actualizada, entre otros casos, cuando:",
+      "opciones": [
+        "Cambie la persona titular de la empresa",
+        "Transcurra un año desde la evaluación inicial",
+        "Lo solicite un trabajador de la plantilla",
+        "Cambien las condiciones de trabajo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 16.2.a) establece que «La evaluación será actualizada cuando cambien las condiciones de trabajo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-023",
+      "ley": "ley-31-1995",
+      "articulo": "16.2.b",
+      "enunciado": "En la planificación de la actividad preventiva, el empresario incluirá para cada actividad preventiva:",
+      "opciones": [
+        "El nombre del delegado de prevención y la fecha de la próxima auditoría",
+        "El plazo para llevarla a cabo, la designación de responsables y los recursos humanos y materiales necesarios",
+        "El presupuesto anual del servicio de prevención y el calendario de reuniones",
+        "La relación de trabajadores sancionados por incumplimientos y las medidas correctoras"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 16.2.b) exige incluir «el plazo para llevarla a cabo, la designación de responsables y los recursos humanos y materiales necesarios para su ejecución».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-024",
+      "ley": "ley-31-1995",
+      "articulo": "16.3",
+      "enunciado": "Cuando se haya producido un daño para la salud de los trabajadores, el empresario deberá:",
+      "opciones": [
+        "Esperar al informe de la Inspección de Trabajo antes de actuar",
+        "Sustituir al trabajador afectado por otro de mayor cualificación",
+        "Llevar a cabo una investigación al respecto, a fin de detectar las causas de estos hechos",
+        "Encargar la investigación al delegado de prevención, que la dirigirá"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 16.3 dispone que «el empresario llevará a cabo una investigación al respecto, a fin de detectar las causas de estos hechos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    },
+    {
+      "id": "pn-t24-025",
+      "ley": "ley-31-1995",
+      "articulo": "17.2",
+      "enunciado": "Los equipos de protección individual deberán utilizarse cuando los riesgos:",
+      "opciones": [
+        "Se puedan evitar sin coste alguno, pero el trabajador prefiera protegerse",
+        "Sean leves y no requieran medida preventiva alguna",
+        "Hayan sido ya eliminados del todo por medios de protección colectiva",
+        "No se puedan evitar o no puedan limitarse suficientemente por protección colectiva u organización del trabajo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 17.2 prevé su uso «cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 24
+      }
+    }
+  ]
+}
