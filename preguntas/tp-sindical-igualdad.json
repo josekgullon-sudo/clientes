@@ -18,7 +18,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -38,7 +39,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -58,7 +60,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -78,7 +81,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -98,7 +102,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -118,7 +123,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -138,7 +144,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -158,7 +165,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -178,7 +186,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -198,7 +207,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -218,7 +228,8 @@
       "fecha_version_boe": "2025-12-16",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -239,7 +250,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -260,7 +272,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -281,7 +294,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "policia-nacional": 6
+        "policia-nacional": 6,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -302,7 +316,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "policia-nacional": 6
+        "policia-nacional": 6,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -323,7 +338,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "policia-nacional": 6
+        "policia-nacional": 6,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -344,7 +360,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "policia-nacional": 6
+        "policia-nacional": 6,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -365,7 +382,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "policia-nacional": 6
+        "policia-nacional": 6,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -386,7 +404,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "policia-nacional": 6
+        "policia-nacional": 6,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -406,7 +425,8 @@
       "fecha_version_boe": "2026-10-09",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 15
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
       }
     },
     {
@@ -427,7 +447,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -448,7 +469,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -469,7 +491,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -490,7 +513,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -511,7 +535,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -532,7 +557,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -553,7 +579,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -574,7 +601,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -595,7 +623,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -616,7 +645,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -637,7 +667,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -658,7 +689,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -679,7 +711,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -700,7 +733,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     },
     {
@@ -721,7 +755,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 2,
-        "policia-nacional": 23
+        "policia-nacional": 23,
+        "auxilio-judicial": 2
       }
     }
   ]

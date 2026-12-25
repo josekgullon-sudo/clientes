@@ -22,7 +22,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -46,7 +47,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -70,7 +72,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -94,7 +97,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -118,7 +122,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -142,7 +147,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -166,7 +172,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -190,7 +197,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -214,7 +222,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -238,7 +247,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -262,7 +272,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -286,7 +297,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -310,7 +322,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -334,7 +347,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -358,7 +372,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -382,7 +397,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -406,7 +422,8 @@
         "admin-age": 2,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -430,7 +447,8 @@
         "admin-age": 2,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -454,7 +472,8 @@
         "admin-age": 3,
         "agente-aeat": 2,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -478,7 +497,8 @@
         "admin-age": 3,
         "agente-aeat": 2,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -502,7 +522,8 @@
         "admin-age": 3,
         "agente-aeat": 2,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -526,7 +547,8 @@
         "admin-age": 3,
         "agente-aeat": 2,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -550,7 +572,8 @@
         "admin-age": 3,
         "agente-aeat": 2,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -574,7 +597,8 @@
         "admin-age": 5,
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 3
       }
     },
     {
@@ -598,7 +622,8 @@
         "admin-age": 5,
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 3
       }
     },
     {
@@ -622,7 +647,8 @@
         "admin-age": 5,
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 3
       }
     },
     {
@@ -646,7 +672,8 @@
         "admin-age": 4,
         "agente-aeat": 2,
         "tramitacion-procesal": 6,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 6
       }
     },
     {
@@ -670,7 +697,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -694,7 +722,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     },
     {
@@ -718,7 +747,8 @@
         "admin-age": 1,
         "agente-aeat": 1,
         "tramitacion-procesal": 1,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "auxilio-judicial": 1
       }
     }
   ]

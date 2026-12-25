@@ -45,8 +45,9 @@ describe("landings de oposiciones", () => {
     expect(landingDeOposicion("admin-age")).toBe("/administrativo-estado");
     expect(landingDeOposicion("agente-aeat")).toBe("/agente-hacienda");
     expect(landingDeOposicion("tramitacion-procesal")).toBe("/tramitacion-procesal");
+    expect(landingDeOposicion("auxilio-judicial")).toBe("/auxilio-judicial");
     expect(landingDeOposicion("policia-nacional")).toBe("/policia");
-    expect(ENLACES_OPOSICIONES).toHaveLength(5);
+    expect(ENLACES_OPOSICIONES).toHaveLength(6);
   });
 });
 

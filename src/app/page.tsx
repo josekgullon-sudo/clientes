@@ -9,6 +9,7 @@ import {
   Landmark,
   Receipt,
   RotateCcw,
+  Gavel,
   Scale,
   Shield,
   Stamp,
@@ -41,6 +42,7 @@ const ACENTO_OPOSICION: Record<string, { icono: LucideIcon; caja: string }> = {
   "/administrativo-estado": { icono: Landmark, caja: "bg-cielo-suave text-cielo-texto" },
   "/agente-hacienda": { icono: Receipt, caja: "bg-oro-suave text-oro-texto" },
   "/tramitacion-procesal": { icono: Scale, caja: "bg-naranja-suave text-naranja-texto" },
+  "/auxilio-judicial": { icono: Gavel, caja: "bg-morado-suave text-morado-texto" },
   "/policia": { icono: Shield, caja: "bg-[#10234a] text-[#facc15]" },
 };
 
@@ -73,11 +75,11 @@ export default function Inicio() {
     },
     {
       q: "¿Qué oposiciones puedo preparar?",
-      a: "Auxiliar Administrativo del Estado (C2), Administrativo del Estado (C1), Agente de la Hacienda Pública (C1, Agencia Tributaria), Tramitación Procesal (C1, Justicia) y Policía Nacional (Escala Básica), con el temario de la última convocatoria. Eliges una al empezar y puedes cambiarla cuando quieras. La suscripción sirve para todas.",
+      a: "Auxiliar Administrativo del Estado (C2), Administrativo del Estado (C1), Agente de la Hacienda Pública (C1, Agencia Tributaria), Tramitación Procesal (C1, Justicia), Auxilio Judicial (C2, Justicia) y Policía Nacional (Escala Básica), con el temario de la última convocatoria. Eliges una al empezar y puedes cambiarla cuando quieras. La suscripción sirve para todas.",
     },
     {
       q: "¿Está todo el temario?",
-      a: "Sí en el Auxiliar, el Administrativo, Agente de Hacienda y Tramitación Procesal: todos los temas tienen preguntas, también la ofimática con Windows 11 y Microsoft 365 y el Derecho tributario. En Policía Nacional ya están los temas jurídicos y técnicos, y seguimos con el resto cada semana.",
+      a: "Sí en el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal y Auxilio Judicial: todos los temas tienen preguntas. En Policía Nacional ya están los temas jurídicos y técnicos, y seguimos con el resto cada semana.",
     },
     {
       q: "¿La fecha del examen es oficial?",

@@ -19,6 +19,7 @@ describe("oposicionDeQuery", () => {
     expect(oposicionDeQuery("admin-age")).toBe("admin-age");
     expect(oposicionDeQuery("agente-aeat")).toBe("agente-aeat");
     expect(oposicionDeQuery("tramitacion-procesal")).toBe("tramitacion-procesal");
+    expect(oposicionDeQuery("auxilio-judicial")).toBe("auxilio-judicial");
     expect(oposicionDeQuery("guardia-civil")).toBeNull();
     expect(oposicionDeQuery("")).toBeNull();
     expect(oposicionDeQuery(["policia-nacional"])).toBeNull();
@@ -32,6 +33,7 @@ describe("enlaces de conversión", () => {
       "/entrar?registro=1&oposicion=policia-nacional&siguiente=%2Fapp%2Fonboarding%3Foposicion%3Dpolicia-nacional",
     );
     expect(enlaceRegistro("aux-age")).toContain("oposicion=aux-age");
+    expect(enlaceRegistro("auxilio-judicial")).toContain("oposicion=auxilio-judicial");
     expect(enlaceRegistro(null)).toBe("/entrar?registro=1");
     expect(enlaceRegistro("no-existe")).toBe("/entrar?registro=1");
   });

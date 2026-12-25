@@ -4,7 +4,7 @@ vi.mock("server-only", () => ({}));
 
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
-import { indiceMaterias, paginaPublica, rutasPublicas, slugPublicoTema } from "./banco";
+import { detalleOposicion, indiceMaterias, paginaPublica, rutasPublicas, slugPublicoTema, temasDePrograma } from "./banco";
 import { MATERIAS, MINIMO_MATERIA } from "./materias";
 import { INDICE_GUIAS, TODAS_LAS_GUIAS } from "./guias";
 import { MUESTRA_PUBLICA } from "./seleccion";
@@ -38,6 +38,8 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/guias"));
     expect(urls).toContain(urlAbsoluta("/guias/como-preparar-agente-hacienda"));
     expect(urls).toContain(urlAbsoluta("/guias/como-preparar-tramitacion-procesal"));
+    expect(urls).toContain(urlAbsoluta("/auxilio-judicial"));
+    expect(urls).toContain(urlAbsoluta("/guias/como-preparar-auxilio-judicial"));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-policia-nacional"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-policia-nacional"));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-auxiliar-administrativo"));
@@ -112,9 +114,28 @@ describe("landings y guías SEO", () => {
     }
   });
 
-  it("enlaza las cinco oposiciones a su landing, no a un ancla de /test", () => {
+  it("enlaza las oposiciones a su landing, no a un ancla de /test", () => {
     expect(ENLACES_OPOSICIONES.map((e) => e.href)).toEqual(Object.values(LANDING_OPOSICION));
     expect(ENLACES_OPOSICIONES.every((e) => !e.href.includes("#"))).toBe(true);
+  });
+
+  it("publica Auxilio Judicial con recuento real y sin temas vacíos", () => {
+    const programa = temasDePrograma("auxilio-judicial");
+    expect(programa).toHaveLength(26);
+    const detalle = detalleOposicion("auxilio-judicial");
+    expect(detalle.preguntas).toBeGreaterThan(0);
+    expect(detalle.temas.length).toBeGreaterThan(0);
+    expect(detalle.temas.every((t) => t.total > 0)).toBe(true);
+    expect(detalle.temas.length).toBeLessThanOrEqual(programa.length);
+    const urls = sitemap().map((e) => e.url);
+    for (const t of detalle.temas) {
+      expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
+      expect(t.slug.startsWith("auxilio-judicial-")).toBe(true);
+    }
+    const landing = LANDINGS.find((l) => l.oposicion === "auxilio-judicial");
+    expect(landing?.titulo.length).toBeLessThanOrEqual(MAX_TITULO);
+    expect(landing?.descripcion.length).toBeGreaterThanOrEqual(MIN_DESCRIPCION);
+    expect(landing?.descripcion.length).toBeLessThanOrEqual(MAX_DESCRIPCION);
   });
 
   it("resuelve slugs públicos reales para los test que enlazan las guías", () => {

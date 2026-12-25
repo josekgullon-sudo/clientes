@@ -11,7 +11,7 @@ export const SITIO = {
   lema: "Test de oposiciones con cada respuesta explicada",
   url: normalizarUrlBase(process.env.NEXT_PUBLIC_SITE_URL || URL_POR_DEFECTO),
   descripcion:
-    "Test de oposiciones para Auxiliar, Administrativo, Hacienda, Justicia y Policía Nacional. Cada respuesta, explicada con el artículo del BOE.",
+    "Test de oposiciones para Auxiliar, Administrativo, Hacienda, Justicia y Policía. Cada respuesta, explicada con el artículo del BOE.",
   avisoNoOficial:
     "No somos una plataforma oficial ni estamos vinculados al INAP ni a ningún organismo público.",
 } as const;
@@ -33,6 +33,7 @@ export const LANDING_OPOSICION = {
   "admin-age": "/administrativo-estado",
   "agente-aeat": "/agente-hacienda",
   "tramitacion-procesal": "/tramitacion-procesal",
+  "auxilio-judicial": "/auxilio-judicial",
   "policia-nacional": "/policia",
 } as const;
 
@@ -43,12 +44,13 @@ export function landingDeOposicion(slug: string | null | undefined): string | nu
   return slug in LANDING_OPOSICION ? LANDING_OPOSICION[slug as SlugLanding] : null;
 }
 
-/** Enlaces públicos a las cinco oposiciones: cada una apunta a su landing. */
+/** Enlaces públicos a las oposiciones: cada una apunta a su landing. */
 export const ENLACES_OPOSICIONES = [
   { href: LANDING_OPOSICION["aux-age"], nombre: "Auxiliar AGE", detalle: "Grupo C2" },
   { href: LANDING_OPOSICION["admin-age"], nombre: "Administrativo AGE", detalle: "Grupo C1" },
   { href: LANDING_OPOSICION["agente-aeat"], nombre: "Agente de Hacienda", detalle: "Grupo C1" },
   { href: LANDING_OPOSICION["tramitacion-procesal"], nombre: "Tramitación Procesal", detalle: "Justicia" },
+  { href: LANDING_OPOSICION["auxilio-judicial"], nombre: "Auxilio Judicial", detalle: "Justicia C2" },
   { href: LANDING_OPOSICION["policia-nacional"], nombre: "Policía Nacional", detalle: "Escala Básica" },
 ] as const;
 
@@ -58,6 +60,7 @@ export const SLUG_POR_CORTO: Record<string, SlugLanding> = {
   Administrativo: "admin-age",
   "Agente de Hacienda": "agente-aeat",
   "Tramitación Procesal": "tramitacion-procesal",
+  "Auxilio Judicial": "auxilio-judicial",
   "Policía Nacional": "policia-nacional",
 };
 
@@ -158,6 +161,25 @@ const TODAS = [
       II: { nombre: "Administración de Justicia y su personal", titulo: "Administración de Justicia" },
       III: { nombre: "Derecho procesal y Registro Civil", titulo: "Derecho procesal" },
       IV: { nombre: "Informática, Windows y Microsoft 365", titulo: "Ofimática" },
+    },
+  },
+  {
+    slug: "auxilio-judicial",
+    nombre: "Auxilio Judicial",
+    corto: "Auxilio Judicial",
+    grupo: "C2",
+    detalle: "Grupo C2 · Administración de Justicia",
+    escala: 10,
+    penalizacion: "de un cuarto",
+    simulacro:
+      "Es el primer ejercicio: 100 preguntas de los 26 temas, con 100 minutos y un cuarto de penalización. El caso práctico de diligencias no entra.",
+    ritmo: "En el examen tienes 60 s por pregunta (100 min para 100 preguntas).",
+    partes: ["Primer ejercicio · cuestionario", "Segundo ejercicio · caso práctico"],
+    notaPrediccion: " El caso práctico del segundo ejercicio no entra en la predicción.",
+    bloques: {
+      I: { nombre: "Constitución, Gobierno y organización del Estado", titulo: "Organización del Estado" },
+      II: { nombre: "Administración de Justicia y su personal", titulo: "Administración de Justicia" },
+      III: { nombre: "Derecho procesal, Registro Civil y archivo", titulo: "Derecho procesal" },
     },
   },
   {

@@ -319,7 +319,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -340,7 +341,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -361,7 +363,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -382,7 +385,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -403,7 +407,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -424,7 +429,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -445,7 +451,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -466,7 +473,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -487,7 +495,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -508,7 +517,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -529,7 +539,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -550,7 +561,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -571,7 +583,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -592,7 +605,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     },
     {
@@ -613,7 +627,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 12,
-        "tramitacion-procesal": 22
+        "tramitacion-procesal": 22,
+        "auxilio-judicial": 19
       }
     }
   ]

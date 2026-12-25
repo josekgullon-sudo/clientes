@@ -320,6 +320,7 @@ export const GRUPOS_GUIAS = [
   "Administrativo del Estado",
   "Agente de Hacienda",
   "Tramitación Procesal",
+  "Auxilio Judicial",
 ] as const;
 
 export const INDICE_GUIAS = {

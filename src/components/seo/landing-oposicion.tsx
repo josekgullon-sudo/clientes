@@ -22,6 +22,7 @@ import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
 import { detalleOposicion, paginaPublica, temasDePrograma } from "@/lib/seo/banco";
+import { enlaceRegistro } from "@/lib/seo/conversion";
 import type { LandingOposicion as ConfigLanding } from "@/lib/seo/landings";
 import { ENLACES_LANDING } from "@/lib/seo/materias";
 import { tituloCorto } from "@/lib/tema";
@@ -53,8 +54,10 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
     nombre: info.titulo ?? info.nombre,
     temas: programa.filter((t) => t.bloque === clave).map((t) => ({ ...t, test: conTest.get(t.numero) ?? null })),
   }));
-  const registro = `/entrar?registro=1&siguiente=${encodeURIComponent(`/app/onboarding?oposicion=${config.oposicion}`)}`;
+  const registro = enlaceRegistro(config.oposicion);
   const ctaTest = primero ? `/test/${primero.slug}` : registro;
+  const cifras = config.cifras.map((c) => (c.real === "preguntas" ? { ...c, n: miles(preguntas) } : c));
+  const heroFondo = config.heroFondo;
   const micronichos = (ENLACES_LANDING[config.oposicion] ?? [])
     .map((e) => {
       const slug = e.href.replace("/test/", "");
@@ -95,7 +98,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
       <main className="flex-1 overflow-x-clip">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
-        <section className="relative bg-pino-boton text-sobre-pino">
+        <section className={`relative text-sobre-pino ${heroFondo ? "" : "bg-pino-boton"}`} style={heroFondo ? { backgroundColor: heroFondo } : undefined}>
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(55%_70%_at_85%_30%,rgba(250,204,21,0.2),transparent_70%)]" />
           <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pt-10 pb-20 md:grid-cols-[1.15fr_1fr] md:pt-20 md:pb-28">
             <div className="aparecer">
@@ -140,7 +143,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
 
         <section aria-label="El examen en cifras" className="relative z-10 mx-auto -mt-10 max-w-6xl px-4">
           <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
-            {config.cifras.map((c, i) => {
+            {cifras.map((c, i) => {
               const Icono = ICONO_CIFRA[i] ?? Scale;
               return (
                 <li key={c.l} className="tarjeta flex flex-col items-center p-4 text-center">
@@ -347,7 +350,10 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
         </section>
 
         <section className="px-4 pb-16">
-          <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 rounded-[2rem] bg-pino-boton px-6 py-10 text-center text-white">
+          <div
+            className={`mx-auto flex max-w-4xl flex-col items-center gap-4 rounded-[2rem] px-6 py-10 text-center text-white ${heroFondo ? "" : "bg-pino-boton"}`}
+            style={heroFondo ? { backgroundColor: heroFondo } : undefined}
+          >
             <Clara pose="celebra" className="size-28" />
             <h2 className="font-display text-3xl font-black md:text-4xl">Tu primer test, en cinco minutos</h2>
             <p className="max-w-md text-white">Sin tarjeta. Si no te gusta, no pierdes nada.</p>

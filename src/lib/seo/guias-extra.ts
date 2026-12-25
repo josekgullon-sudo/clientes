@@ -170,7 +170,129 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
         a: "Sí. En la landing de Tramitación Procesal eliges un tema y haces hasta tres test de diez sin registrarte.",
       },
     ],
-    relacionadas: [{ href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" }],
+    relacionadas: [
+      { href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" },
+      { href: "/auxilio-judicial", texto: "Test de Auxilio Judicial" },
+      { href: "/guias/como-preparar-auxilio-judicial", texto: "Cómo preparar Auxilio Judicial" },
+    ],
+  },
+  {
+    slug: "como-preparar-auxilio-judicial",
+    ruta: "/guias/como-preparar-auxilio-judicial",
+    titulo: "Cómo preparar Auxilio Judicial",
+    descripcion:
+      "Cómo preparar Auxilio Judicial (C2): examen, 26 temas, requisitos de ESO, caso práctico y plan junto a Tramitación Procesal.",
+    keywords: [
+      "cómo preparar auxilio judicial",
+      "estudiar auxilio judicial justicia",
+      "temario auxilio judicial c2",
+      "examen auxilio judicial 100 preguntas",
+    ],
+    h1: "Cómo preparar Auxilio Judicial (C2)",
+    entradilla:
+      "El primer ejercicio son 100 preguntas en 100 minutos. Luego hay un caso práctico tipo test. Aquí ves el mapa de los 26 temas.",
+    oposicion: "auxilio-judicial",
+    landing: LANDING_OPOSICION["auxilio-judicial"],
+    nombreLanding: "Auxilio Judicial",
+    grupo: "Auxilio Judicial",
+    examen: [
+      { n: "100", l: "preguntas del primer ejercicio" },
+      { n: "100 min", l: "para el cuestionario" },
+      { n: "26", l: "temas del programa" },
+      { n: "1/4", l: "resta cada error" },
+    ],
+    bloques: [
+      {
+        titulo: "Organización del Estado",
+        texto: "Constitución, igualdad, Gobierno, territorio y Unión Europea. Es la base común con Tramitación.",
+        temas: "Temas 1 a 5",
+      },
+      {
+        titulo: "Administración de Justicia",
+        texto: "Poder Judicial, tribunales, oficina judicial y cuerpos. Aquí pesa la LOPJ y el trabajo diario del auxilio.",
+        temas: "Temas 6 a 15",
+      },
+      {
+        titulo: "Derecho procesal",
+        texto: "Civil, penal, contencioso, laboral, actos, comunicaciones, Registro Civil y archivo. Un orden, no saltos.",
+        temas: "Temas 16 a 26",
+      },
+    ],
+    errores: [
+      { t: "Estudiar solo Constitución", d: "El grueso está en Justicia y procesal. Si te quedas en los primeros temas, el test de 100 se hace largo." },
+      { t: "Dejar el caso práctico", d: "El segundo ejercicio son 40 preguntas sobre diligencias. Reserva horas desde el segundo mes." },
+      { t: "Ignorar la penalización", d: "Cada error resta un cuarto. En 100 preguntas, diez fallos al azar se notan." },
+      { t: "Mezclar temarios sin mapa", d: "Si también haces Tramitación, marca qué temas coinciden y cuáles son solo de C1 u ofimática." },
+    ],
+    plan: [
+      { t: "Semanas 1 a 3", d: "Temas 1 a 15: Estado y Justicia. Test de diez al acabar cada tema." },
+      { t: "Semanas 4 a 8", d: "Procesal civil y penal. Mezcla preguntas y abre la LEC o la LECrim en cada fallo." },
+      { t: "Semanas 9 a 12", d: "Resto de procesal, Registro Civil y archivo. Empieza casos de diligencias en papel." },
+      { t: "Último mes", d: "Simulacro del cuestionario. El caso práctico, dos veces por semana, con tiempo." },
+    ],
+    tests: [
+      { oposicion: "auxilio-judicial", numero: 1, texto: "Tema 1 · Constitución" },
+      { oposicion: "auxilio-judicial", numero: 16, texto: "Tema 16 · Proceso civil" },
+      { oposicion: "auxilio-judicial", numero: 23, texto: "Tema 23 · Auxilio judicial y exhortos" },
+    ],
+    tablas: [
+      {
+        titulo: "Así es el examen de Auxilio Judicial",
+        columnas: ["Ejercicio", "Qué piden", "Tiempo", "Nota"],
+        filas: [
+          ["Primero", "100 preguntas test de los 26 temas", "100 min", "0 a 60 · mínimo 30"],
+          ["Segundo", "40 preguntas sobre 2 casos de diligencia judicial", "60 min", "0 a 40 · mínimo 20"],
+        ],
+        nota: "Fuente: Orden PJC/1549/2025 (BOE-A-2025-27053), anexo V.a. Cada error resta un cuarto del acierto. El simulacro de la app reproduce el primer ejercicio.",
+      },
+      {
+        titulo: "Requisitos de acceso (C2)",
+        columnas: ["Requisito", "Qué exige la convocatoria"],
+        filas: [
+          ["Grupo", "C2 · Cuerpo de Auxilio Judicial"],
+          ["Título", "Graduado en ESO o equivalente"],
+          ["Edad", "16 años cumplidos y no haber llegado a la jubilación forzosa"],
+          ["Nacionalidad", "Española, según la convocatoria"],
+        ],
+        nota: "Fuente: Orden PJC/1549/2025, base 4. Contrasta siempre el BOE vigente.",
+      },
+      {
+        titulo: "Auxilio Judicial y Tramitación Procesal",
+        columnas: ["", "Auxilio Judicial", "Tramitación Procesal"],
+        filas: [
+          ["Grupo", "C2 · ESO", "C1 · Bachiller o Técnico"],
+          ["Temas", "26", "37"],
+          ["Primer ejercicio", "100 preguntas · 100 min", "100 preguntas · 100 min"],
+          ["Segundo ejercicio", "Caso práctico tipo test (40 preguntas)", "Caso práctico de 10 preguntas"],
+          ["Ofimática", "No entra", "Tercer ejercicio · 20 preguntas"],
+        ],
+        nota: "Los temas 1 a 15 coinciden casi enteros. Si preparas las dos, estudia ese bloque una vez y separa procesal y ofimática.",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Cómo es el examen de Auxilio Judicial?",
+        a: "El primer ejercicio son 100 preguntas de los 26 temas, en 100 minutos. El error resta un cuarto. El segundo son 40 preguntas sobre dos casos de diligencia judicial. El simulacro de aquí cubre el cuestionario.",
+      },
+      {
+        q: "¿Qué título piden?",
+        a: "Es grupo C2: Graduado en Educación Secundaria Obligatoria o equivalente. Lo concreta la convocatoria del BOE.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: nota("auxilio-judicial"),
+      },
+      {
+        q: "¿Puedo probar un tema ahora?",
+        a: "Sí. En la landing de Auxilio Judicial eliges un tema y haces hasta tres test de diez sin registrarte.",
+      },
+    ],
+    fuentes: ["BOE-A-2025-27053, Orden PJC/1549/2025, anexos V.a y VI.c"],
+    relacionadas: [
+      { href: "/auxilio-judicial", texto: "Test de Auxilio Judicial" },
+      { href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" },
+      { href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" },
+    ],
   },
   {
     slug: "sueldo-policia-nacional",

@@ -19,6 +19,7 @@ const PREFIJO_OPOSICION: Record<string, string> = {
   "admin-age": "administrativo",
   "agente-aeat": "agente-hacienda",
   "tramitacion-procesal": "tramitacion-procesal",
+  "auxilio-judicial": "auxilio-judicial",
   "policia-nacional": "policia",
 };
 
@@ -65,10 +66,11 @@ const CORTO: Record<string, string> = {
   "admin-age": "Administrativo",
   "agente-aeat": "Agente de Hacienda",
   "tramitacion-procesal": "Tramitación Procesal",
+  "auxilio-judicial": "Auxilio Judicial",
   "policia-nacional": "Policía Nacional",
 };
 
-const ORDEN_OPOSICION = ["aux-age", "admin-age", "agente-aeat", "tramitacion-procesal", "policia-nacional"];
+const ORDEN_OPOSICION = ["aux-age", "admin-age", "agente-aeat", "tramitacion-procesal", "auxilio-judicial", "policia-nacional"];
 
 type Datos = {
   leyes: LeyInfo[];

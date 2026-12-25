@@ -302,4 +302,11 @@ export const ENLACES_LANDING: Record<string, { href: string; texto: string }[]> 
     { href: "/test/ley-39-2015", texto: "Ley 39/2015" },
     { href: "/test/trebep", texto: "TREBEP" },
   ],
+  "auxilio-judicial": [
+    { href: "/test/constitucion", texto: "Constitución" },
+    { href: "/test/lo-3-2007", texto: "Igualdad" },
+    { href: "/test/lo-6-1985", texto: "LOPJ" },
+    { href: "/test/ley-1-2000", texto: "LEC" },
+    { href: "/test/lecrim", texto: "LECrim" },
+  ],
 };

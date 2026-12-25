@@ -3,7 +3,7 @@ import { CUOTA_GRATIS, LANDING_OPOSICION, type SlugLanding } from "@/lib/sitio";
 
 export type FaqItem = { q: string; a: string };
 
-export type CifraLanding = { n: string; l: string };
+export type CifraLanding = { n: string; l: string; real?: "preguntas" };
 
 export type LandingOposicion = {
   oposicion: SlugLanding;
@@ -22,6 +22,8 @@ export type LandingOposicion = {
   guias?: { href: string; texto: string }[];
   aviso: string;
   psicotecnicosEnApp: boolean;
+  /** Fondo del hero. Si falta, se usa el pino de las landings anteriores. */
+  heroFondo?: string;
 };
 
 function notaExamen(slug: string): string {
@@ -262,10 +264,71 @@ export const LANDINGS: LandingOposicion[] = [
       ...FAQ_COMUN("Tramitación Procesal y Administrativa"),
     ],
     guia: "/guias/como-preparar-tramitacion-procesal",
-    guias: [{ href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" }],
+    guias: [
+      { href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" },
+      { href: "/auxilio-judicial", texto: "También preparamos Auxilio Judicial" },
+    ],
     aviso:
       "Web independiente. No pertenece al Ministerio de Justicia. La convocatoria oficial se publica en el BOE y en la web del Ministerio de Justicia.",
     psicotecnicosEnApp: false,
+  },
+  {
+    oposicion: "auxilio-judicial",
+    ruta: LANDING_OPOSICION["auxilio-judicial"],
+    titulo: "Test Auxilio Judicial",
+    descripcion:
+      "Test de Auxilio Judicial (C2): 26 temas, Justicia y Derecho procesal. Cada pregunta explica la respuesta y cita el artículo del BOE.",
+    keywords: [
+      "test auxilio judicial",
+      "oposiciones auxilio judicial",
+      "temario auxilio judicial",
+      "examen auxilio judicial justicia",
+      "test derecho procesal auxilio judicial",
+    ],
+    antetitulo: "Oposiciones Auxilio Judicial · Justicia C2",
+    h1: "Test de Auxilio Judicial que",
+    h1Acento: "te explican cada respuesta",
+    entradilla:
+      "Los 26 temas del programa: organización del Estado, Administración de Justicia y Derecho procesal. Cada pregunta cita el artículo del BOE.",
+    nombreMiga: "Auxilio Judicial",
+    cifras: [
+      { n: "26", l: "temas oficiales" },
+      { n: "C2", l: "grupo · título de ESO" },
+      { n: "", l: "preguntas validadas disponibles", real: "preguntas" },
+      { n: "3", l: "tests gratis sin registro" },
+    ],
+    faq: [
+      {
+        q: "¿Cómo es el examen de Auxilio Judicial?",
+        a: "Hay dos ejercicios el mismo día. El primero: 100 preguntas test de los 26 temas, cuatro opciones y 100 minutos. El acierto suma 0,60 y el error resta 0,15 (un cuarto). Se califica de 0 a 60 y el mínimo es 30. El segundo: 40 preguntas sobre dos casos prácticos de diligencia judicial, en 60 minutos. Aquí practicas el cuestionario; el caso práctico no entra en el simulacro.",
+      },
+      {
+        q: "¿Cuántos temas tiene el temario?",
+        a: "Son 26 temas: 1 a 5 de organización del Estado, 6 a 15 de Administración de Justicia y 16 a 26 de Derecho procesal, Registro Civil y archivo judicial.",
+      },
+      {
+        q: "¿Qué título piden?",
+        a: "Es grupo C2: Graduado en Educación Secundaria Obligatoria o equivalente. Lo concreta la convocatoria del BOE.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: `La última convocatoria publicada es ${convocatoria("auxilio-judicial")}. ${notaExamen("auxilio-judicial")}`,
+      },
+      {
+        q: "¿Sirve si también preparo Tramitación Procesal?",
+        a: "Sí. Los temas 1 a 15 coinciden casi enteros. Auxilio es C2 y tiene 26 temas, sin ofimática. Tramitación es C1, con 37 temas y un ejercicio de Windows y Microsoft 365. Puedes cambiar de oposición en tu cuenta.",
+      },
+      ...FAQ_COMUN("Auxilio Judicial"),
+    ],
+    guia: "/guias/como-preparar-auxilio-judicial",
+    guias: [
+      { href: "/guias/como-preparar-auxilio-judicial", texto: "Cómo preparar Auxilio Judicial" },
+      { href: "/tramitacion-procesal", texto: "También preparamos Tramitación Procesal" },
+    ],
+    aviso:
+      "Web independiente. No pertenece al Ministerio de Justicia. La convocatoria oficial se publica en el BOE y en la web del Ministerio de Justicia.",
+    psicotecnicosEnApp: false,
+    heroFondo: "#312e81",
   },
 ];
 

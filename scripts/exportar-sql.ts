@@ -5,6 +5,7 @@
  *
  *   npm run preguntas:sql                       # escribe supabase/produccion/02-preguntas.sql
  *   npm run preguntas:sql -- --solo policia-nacional
+ *   npm run preguntas:sql -- --solo auxilio-judicial
  *       # solo lo que añade esa oposición: catálogo, sus preguntas nuevas (id con prefijo propio) y los temas
  *       # que asigna a preguntas que ya estaban en producción. Escribe 03-<oposición>.sql
  */
