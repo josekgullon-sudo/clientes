@@ -315,6 +315,11 @@ export default function Policia() {
             <h2 id="como" className="font-display text-3xl leading-tight font-extrabold md:text-4xl">
               Así preparas Policía Nacional en tres pasos
             </h2>
+            <p className="mt-3">
+              <Link href="/guias/como-preparar-policia-nacional" className="enlace">
+                Cómo preparar Policía Nacional, paso a paso
+              </Link>
+            </p>
             <ol className="mt-8 grid gap-4 md:grid-cols-3">
               {[
                 { t: "Haz tu test del día", d: "Diez preguntas de un tema. Con la explicación y el artículo al corregir." },

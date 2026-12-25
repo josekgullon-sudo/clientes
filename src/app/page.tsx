@@ -164,7 +164,7 @@ export default function Inicio() {
             <h2 id="oposiciones" className="font-display text-2xl font-extrabold md:text-3xl">
               Elige tu oposición
             </h2>
-            <p className="mt-2 max-w-2xl text-pizarra">Entra al temario o a los test de cada una. Sin registro para probar.</p>
+            <p className="mt-2 max-w-2xl text-pizarra">Entra a la landing de cada una: temario, cifras del examen y test gratis.</p>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {ENLACES_OPOSICIONES.map((o) => (
                 <li key={o.href}>
@@ -192,12 +192,46 @@ export default function Inicio() {
                 ¿Preparas Policía Nacional?
               </h2>
               <p className="mt-1 text-pizarra">45 temas del programa, psicotécnicos y simulacro de 100 preguntas.</p>
-              <div className="mt-3">
+              <div className="mt-3 flex flex-wrap gap-3">
                 <EnlaceBoton href="/policia" variante="secundario">
                   Ver test de Policía <ArrowRight aria-hidden size={18} />
                 </EnlaceBoton>
+                <EnlaceBoton href="/guias/como-preparar-policia-nacional" variante="texto">
+                  Cómo prepararla
+                </EnlaceBoton>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="guias" className="px-4 pt-10">
+          <div className="mx-auto max-w-6xl">
+            <h2 id="guias" className="font-display text-2xl font-extrabold md:text-3xl">
+              Guías para empezar
+            </h2>
+            <p className="mt-2 max-w-2xl text-pizarra">El examen, el temario y un plan. Luego, el test.</p>
+            <ul className="mt-6 grid gap-3 md:grid-cols-3">
+              {[
+                { href: "/guias/como-preparar-policia-nacional", t: "Policía Nacional", d: "Escala Básica, por bloques" },
+                { href: "/guias/como-preparar-auxiliar-administrativo", t: "Auxiliar AGE", d: "C2, ofimática y psico" },
+                { href: "/guias/como-preparar-administrativo-estado", t: "Administrativo", d: "C1, cuestionario y supuesto" },
+              ].map((g) => (
+                <li key={g.href}>
+                  <Link href={g.href} className="tarjeta flex min-h-16 items-center justify-between gap-3 px-5 py-4 transition hover:border-pino/50">
+                    <span>
+                      <span className="block font-bold">{g.t}</span>
+                      <span className="text-sm text-pizarra">{g.d}</span>
+                    </span>
+                    <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4">
+              <Link href="/guias" className="enlace">
+                Ver todas las guías
+              </Link>
+            </p>
           </div>
         </section>
 

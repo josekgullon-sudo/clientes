@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { rutasPublicas } from "@/lib/seo/banco";
-import { urlAbsoluta } from "@/lib/sitio";
+import { GUIAS } from "@/lib/seo/guias";
+import { LANDING_OPOSICION, urlAbsoluta } from "@/lib/sitio";
 
 export const revalidate = 3600;
 
@@ -10,7 +11,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: urlAbsoluta("/"), changeFrequency: "weekly", priority: 1 },
     { url: urlAbsoluta("/test"), changeFrequency: "weekly", priority: 0.9 },
-    { url: urlAbsoluta("/policia"), changeFrequency: "weekly", priority: 0.9 },
+    ...Object.values(LANDING_OPOSICION).map((ruta) => ({
+      url: urlAbsoluta(ruta),
+      changeFrequency: "weekly" as const,
+      priority: 0.9,
+    })),
+    { url: urlAbsoluta("/guias"), changeFrequency: "weekly", priority: 0.8 },
+    ...GUIAS.map((g) => ({
+      url: urlAbsoluta(g.ruta),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     { url: urlAbsoluta("/reto"), changeFrequency: "daily", priority: 0.8 },
     ...paginas.map((p) => ({
       url: urlAbsoluta(`/test/${p.slug}`),

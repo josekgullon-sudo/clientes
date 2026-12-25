@@ -1,8 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
+  ENLACES_OPOSICIONES,
+  LANDING_OPOSICION,
   PRECIOS,
   TITULAR,
   TITULAR_INCOMPLETO,
+  landingDeOposicion,
   normalizarUrlBase,
   precioMesEquivalente,
   urlAbsoluta,
@@ -29,6 +32,21 @@ describe("URL pública", () => {
     expect(urlAbsoluta("/sitemap.xml")).toBe(`${urlAbsoluta("/")}/sitemap.xml`);
     expect(urlAbsoluta("/reto")).not.toContain("//reto");
     expect(`${normalizarUrlBase("https://oposicionesclaras.com/")}/test`).toBe("https://oposicionesclaras.com/test");
+    for (const ruta of Object.values(LANDING_OPOSICION)) {
+      expect(urlAbsoluta(ruta)).not.toMatch(/https?:\/\/[^/]+\/\//);
+    }
+    expect(urlAbsoluta("/guias")).not.toMatch(/https?:\/\/[^/]+\/\//);
+  });
+});
+
+describe("landings de oposiciones", () => {
+  it("asigna a cada oposición una ruta limpia en español", () => {
+    expect(landingDeOposicion("aux-age")).toBe("/auxiliar-administrativo");
+    expect(landingDeOposicion("admin-age")).toBe("/administrativo-estado");
+    expect(landingDeOposicion("agente-aeat")).toBe("/agente-hacienda");
+    expect(landingDeOposicion("tramitacion-procesal")).toBe("/tramitacion-procesal");
+    expect(landingDeOposicion("policia-nacional")).toBe("/policia");
+    expect(ENLACES_OPOSICIONES).toHaveLength(5);
   });
 });
 

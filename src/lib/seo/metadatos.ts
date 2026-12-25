@@ -117,6 +117,7 @@ export function metadatosPublicos(input: {
   descripcion: string;
   ruta: string;
   keywords?: string[];
+  tipo?: "website" | "article";
 }): Metadata {
   const url = urlAbsoluta(input.ruta);
   const title = tituloSeo(input.titulo);
@@ -128,7 +129,7 @@ export function metadatosPublicos(input: {
     keywords: input.keywords,
     alternates: { canonical: url },
     openGraph: {
-      type: "website",
+      type: input.tipo ?? "website",
       siteName: SITIO.nombre,
       locale: "es_ES",
       url,

@@ -27,14 +27,38 @@ export function urlAbsoluta(ruta = "/"): string {
   return `${base}${path.replace(/\/{2,}/g, "/")}`;
 }
 
-/** Enlaces públicos a las cinco oposiciones. Las landings propias de las otras cuatro llegan después. */
+/** Landing pública de cada oposición. Los slugs son cortos y en español, como `/policia`. */
+export const LANDING_OPOSICION = {
+  "aux-age": "/auxiliar-administrativo",
+  "admin-age": "/administrativo-estado",
+  "agente-aeat": "/agente-hacienda",
+  "tramitacion-procesal": "/tramitacion-procesal",
+  "policia-nacional": "/policia",
+} as const;
+
+export type SlugLanding = keyof typeof LANDING_OPOSICION;
+
+export function landingDeOposicion(slug: string | null | undefined): string | null {
+  if (!slug) return null;
+  return slug in LANDING_OPOSICION ? LANDING_OPOSICION[slug as SlugLanding] : null;
+}
+
+/** Enlaces públicos a las cinco oposiciones: cada una apunta a su landing. */
 export const ENLACES_OPOSICIONES = [
-  { href: "/test#aux-age", nombre: "Auxiliar AGE", detalle: "Grupo C2" },
-  { href: "/test#admin-age", nombre: "Administrativo AGE", detalle: "Grupo C1" },
-  { href: "/test#agente-aeat", nombre: "Agente de Hacienda", detalle: "Grupo C1" },
-  { href: "/test#tramitacion-procesal", nombre: "Tramitación Procesal", detalle: "Justicia" },
-  { href: "/policia", nombre: "Policía Nacional", detalle: "Escala Básica" },
+  { href: LANDING_OPOSICION["aux-age"], nombre: "Auxiliar AGE", detalle: "Grupo C2" },
+  { href: LANDING_OPOSICION["admin-age"], nombre: "Administrativo AGE", detalle: "Grupo C1" },
+  { href: LANDING_OPOSICION["agente-aeat"], nombre: "Agente de Hacienda", detalle: "Grupo C1" },
+  { href: LANDING_OPOSICION["tramitacion-procesal"], nombre: "Tramitación Procesal", detalle: "Justicia" },
+  { href: LANDING_OPOSICION["policia-nacional"], nombre: "Policía Nacional", detalle: "Escala Básica" },
 ] as const;
+
+/** Nombre corto de las páginas públicas → slug interno de la oposición. */
+export const SLUG_POR_CORTO: Record<string, SlugLanding> = {
+  Administrativo: "admin-age",
+  "Agente de Hacienda": "agente-aeat",
+  "Tramitación Procesal": "tramitacion-procesal",
+  "Policía Nacional": "policia-nacional",
+};
 
 // Precios mostrados en la web. Stripe cobra 69 € al año y 9,99 € al mes
 // (STRIPE_PRICE_MENSUAL y STRIPE_PRICE_ANUAL). Estos importes tienen que coincidir.

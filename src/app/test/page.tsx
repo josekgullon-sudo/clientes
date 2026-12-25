@@ -21,7 +21,7 @@ import { Pie } from "@/components/pie";
 import { AbrirAncla } from "@/components/seo/abrir-ancla";
 import { indiceOtrasOposiciones, paginaPublica, rutasPublicas } from "@/lib/seo/banco";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
-import { urlAbsoluta } from "@/lib/sitio";
+import { ENLACES_OPOSICIONES, landingDeOposicion, urlAbsoluta } from "@/lib/sitio";
 import { tituloCorto } from "@/lib/tema";
 
 const ICONOS: Record<string, LucideIcon> = {
@@ -88,6 +88,28 @@ export default function IndiceTest() {
           Sin registro. Las leyes de abajo son las del Auxiliar Administrativo del Estado.
         </p>
 
+        <section aria-labelledby="landings-oposicion" className="mt-8">
+          <h2 id="landings-oposicion" className="font-display text-xl font-extrabold">
+            Entra por tu oposición
+          </h2>
+          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+            {ENLACES_OPOSICIONES.map((o) => (
+              <li key={o.href}>
+                <Link
+                  href={o.href}
+                  className="flex min-h-12 items-center justify-between rounded-2xl border-2 border-filete bg-superficie px-4 font-semibold hover:border-pino/50"
+                >
+                  <span>
+                    {o.nombre}
+                    <span className="ml-2 text-sm font-semibold text-pizarra">{o.detalle}</span>
+                  </span>
+                  <ArrowRight aria-hidden size={16} className="text-pino" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         <ul className="mt-8 flex flex-col gap-3">
           {leyes.map((p) => {
             const Icono = ICONOS[p!.slug] ?? BookOpen;
@@ -144,6 +166,13 @@ export default function IndiceTest() {
                   <summary className="min-h-11 cursor-pointer font-bold">
                     {o.nombre} <span className="cifras text-sm font-semibold text-pizarra">· {o.temas.length} temas</span>
                   </summary>
+                  {landingDeOposicion(o.slug) && (
+                    <p className="mt-2">
+                      <Link href={landingDeOposicion(o.slug)!} className="enlace">
+                        Ver la landing de {o.corto}
+                      </Link>
+                    </p>
+                  )}
                   <ul className="mt-3 flex flex-col">
                     {o.temas.map((t) => (
                       <li key={t.slug}>

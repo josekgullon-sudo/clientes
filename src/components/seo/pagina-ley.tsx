@@ -6,9 +6,11 @@ import { Faq } from "@/components/faq";
 import { Pie } from "@/components/pie";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { MuestraPreguntas } from "@/components/seo/muestra-preguntas";
+import { NavVecinos } from "@/components/seo/nav-vecinos";
 import type { PaginaPublica } from "@/lib/seo/banco";
+import { landingDePaginaPublica } from "@/lib/seo/navegacion";
 import { deNorma, introLey, introLeyOposiciones } from "@/lib/seo/textos";
-import { urlAbsoluta } from "@/lib/sitio";
+import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
 
 export function PaginaLey({
   pagina,
@@ -60,6 +62,7 @@ export function PaginaLey({
     },
   ];
 
+  const landing = landingDePaginaPublica(pagina);
   const jsonLd = [
     pagina.preguntas.length > 0
       ? {
@@ -91,7 +94,9 @@ export function PaginaLey({
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },
-        { "@type": "ListItem", position: 2, name: "Test", item: urlAbsoluta("/test") },
+        ...(landing
+          ? [{ "@type": "ListItem", position: 2, name: landing.nombre, item: urlAbsoluta(landing.href) }]
+          : [{ "@type": "ListItem", position: 2, name: "Test", item: urlAbsoluta("/test") }]),
         { "@type": "ListItem", position: 3, name: ley.nombreCorto, item: urlAbsoluta(`/test/${pagina.slug}`) },
       ],
     },
@@ -116,9 +121,15 @@ export function PaginaLey({
             Inicio
           </Link>
           <ChevronRight aria-hidden size={14} />
-          <Link href="/test" className="hover:text-pino hover:underline">
-            Test
-          </Link>
+          {landing ? (
+            <Link href={landing.href} className="hover:text-pino hover:underline">
+              {landing.nombre}
+            </Link>
+          ) : (
+            <Link href="/test" className="hover:text-pino hover:underline">
+              Test
+            </Link>
+          )}
           <ChevronRight aria-hidden size={14} />
           <span>{ley.nombreCorto}</span>
         </nav>
@@ -211,6 +222,30 @@ export function PaginaLey({
           </section>
         )}
 
+        {pagina.oposiciones.length > 1 && (
+          <section aria-labelledby="oposiciones-norma" className="mt-12">
+            <h2 id="oposiciones-norma" className="text-lg font-bold">
+              Oposiciones donde entra
+            </h2>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {pagina.oposiciones.map((nombre) => {
+                const slug = SLUG_POR_CORTO[nombre];
+                if (!slug) return null;
+                return (
+                  <li key={nombre}>
+                    <Link
+                      href={LANDING_OPOSICION[slug]}
+                      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-filete bg-superficie px-4 font-semibold transition hover:border-pino/50 hover:text-pino"
+                    >
+                      {nombre} <ArrowRight aria-hidden size={15} />
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
+
         <section aria-labelledby="faq" className="mt-12">
           <h2 id="faq" className="text-lg font-bold">
             Preguntas frecuentes
@@ -219,6 +254,8 @@ export function PaginaLey({
             <Faq items={faq} />
           </div>
         </section>
+
+        <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
       </main>
       <Pie />
     </>

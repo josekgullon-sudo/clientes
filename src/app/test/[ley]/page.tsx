@@ -7,8 +7,10 @@ import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { PaginaLey } from "@/components/seo/pagina-ley";
 import { TestConIntro } from "@/components/test/test-con-intro";
+import { NavVecinos } from "@/components/seo/nav-vecinos";
 import { paginaPublica, rutasPublicas } from "@/lib/seo/banco";
 import { descripcionDePaginaPublica, metadatosPublicos, tituloDePaginaPublica } from "@/lib/seo/metadatos";
+import { landingDePaginaPublica } from "@/lib/seo/navegacion";
 import { parrafosTema, parrafosTemaOposicion } from "@/lib/seo/textos";
 import { urlAbsoluta } from "@/lib/sitio";
 import { tituloCorto } from "@/lib/tema";
@@ -85,6 +87,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
     },
   ];
 
+  const landing = landingDePaginaPublica(pagina);
   const jsonLd = [
     pagina.preguntas.length > 0
       ? {
@@ -116,8 +119,15 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },
-        { "@type": "ListItem", position: 2, name: "Test", item: urlAbsoluta("/test") },
-        { "@type": "ListItem", position: 3, name: pagina.titulo, item: urlAbsoluta(`/test/${pagina.slug}`) },
+        ...(landing
+          ? [{ "@type": "ListItem", position: 2, name: landing.nombre, item: urlAbsoluta(landing.href) }]
+          : [{ "@type": "ListItem", position: 2, name: "Test", item: urlAbsoluta("/test") }]),
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: pagina.titulo,
+          item: urlAbsoluta(`/test/${pagina.slug}`),
+        },
       ],
     },
   ].filter(Boolean);
@@ -143,14 +153,20 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
         />
-        <nav aria-label="Migas" className="flex items-center gap-1.5 text-sm text-pizarra">
+        <nav aria-label="Migas" className="flex flex-wrap items-center gap-1.5 text-sm text-pizarra">
           <Link href="/" className="hover:text-pino hover:underline">
             Inicio
           </Link>
           <ChevronRight aria-hidden size={14} />
-          <Link href="/test" className="hover:text-pino hover:underline">
-            Test
-          </Link>
+          {landing ? (
+            <Link href={landing.href} className="hover:text-pino hover:underline">
+              {landing.nombre}
+            </Link>
+          ) : (
+            <Link href="/test" className="hover:text-pino hover:underline">
+              Test
+            </Link>
+          )}
         </nav>
         <p className="antetitulo mt-6">{opo ? opo.nombre : "Auxiliar Administrativo del Estado"}</p>
         <h1 className="mt-2 font-display text-[2.25rem] leading-[1.1] font-extrabold md:text-[2.75rem]">{pagina.h1}</h1>
@@ -258,18 +274,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
           </div>
         </section>
 
-        {pagina.siguiente && (
-          <Link
-            href={pagina.siguiente.href}
-            className="tarjeta mt-10 flex items-center justify-between gap-3 px-5 py-4 transition hover:border-pino/50"
-          >
-            <span>
-              <span className="block text-sm font-semibold text-pizarra">Siguiente</span>
-              <span className="font-bold">{pagina.siguiente.texto}</span>
-            </span>
-            <ArrowRight aria-hidden size={20} className="text-pino" />
-          </Link>
-        )}
+        <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
       </main>
       <Pie />
     </>

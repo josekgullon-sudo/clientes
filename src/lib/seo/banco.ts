@@ -43,6 +43,7 @@ export type PaginaPublica = {
   temasRelacionados: TemaInfo[];
   leyesRelacionadas: LeyInfo[];
   siguiente: { href: string; texto: string } | null;
+  anterior: { href: string; texto: string } | null;
   enPreparacion: boolean;
   /** Página de un tema de una oposición distinta del Auxiliar. */
   oposicion: OposicionPublica | null;
@@ -228,26 +229,63 @@ export function temasDePrograma(slug: string) {
   return (o?.temas ?? []).map((t) => ({ numero: t.numero, bloque: t.bloque, titulo: t.titulo }));
 }
 
-/** Resumen de una oposición distinta del Auxiliar: temas con test, preguntas y una muestra corta para la portada. */
+function muestraDe(filas: Fila[]): PreguntaPublica | null {
+  const candidata = filas
+    .filter((f) => f.enunciado.length <= 140 && Math.max(...f.opciones.map((o) => o.length)) <= 70 && f.ley)
+    .sort((a, b) => a.dificultad - b.dificultad || a.id.localeCompare(b.id))[0];
+  return candidata ? aPregunta(candidata) : null;
+}
+
+function vecinos<T extends { slug: string }>(
+  lista: T[],
+  indice: number,
+  texto: (item: T) => string,
+): { anterior: { href: string; texto: string } | null; siguiente: { href: string; texto: string } | null } {
+  const prev = indice > 0 ? lista[indice - 1] : null;
+  const next = indice >= 0 && indice < lista.length - 1 ? lista[indice + 1] : null;
+  return {
+    anterior: prev ? { href: `/test/${prev.slug}`, texto: texto(prev) } : null,
+    siguiente: next ? { href: `/test/${next.slug}`, texto: texto(next) } : null,
+  };
+}
+
+/** Resumen de una oposición: temas con test, preguntas y una muestra corta para la landing. */
 export function detalleOposicion(slug: string) {
   const d = cargar();
+  if (slug === "aux-age") {
+    const temas = d.temas.map((t) => ({ ...t, total: d.porTema.get(t.numero)?.length ?? 0 }));
+    const muestra: PreguntaPublica[] = [];
+    for (const t of temas) {
+      const m = muestraDe(d.porTema.get(t.numero) ?? []);
+      if (m) muestra.push(m);
+    }
+    return {
+      temas: temas.filter((t) => t.total > 0),
+      preguntas: d.filas.length,
+      muestra: muestra.slice(0, 5),
+    };
+  }
   const temas = (d.temasOtras.get(slug) ?? []).map((t) => ({ ...t, total: d.porTemaOtras.get(t.slug)?.length ?? 0 }));
   const muestra: PreguntaPublica[] = [];
-  // Primero los temas más reconocibles del oficio (Policía, delitos, detención, extranjería).
-  const orden = [8, 17, 21, 14, 18, 10, 2, 26, 39];
+  // En Policía, primero los temas más reconocibles del oficio.
+  const orden = slug === "policia-nacional" ? [8, 17, 21, 14, 18, 10, 2, 26, 39] : [];
   const prio = (n: number) => (orden.includes(n) ? orden.indexOf(n) : 99);
   for (const t of [...temas].sort((a, b) => prio(a.numero) - prio(b.numero))) {
-    const candidata = (d.porTemaOtras.get(t.slug) ?? [])
-      .filter((f) => f.enunciado.length <= 140 && Math.max(...f.opciones.map((o) => o.length)) <= 70 && f.ley)
-      .sort((a, b) => a.dificultad - b.dificultad || a.id.localeCompare(b.id))[0];
-    if (candidata) muestra.push(aPregunta(candidata));
+    const m = muestraDe(d.porTemaOtras.get(t.slug) ?? []);
+    if (m) muestra.push(m);
   }
-  // Unas cuantas de temas distintos, repartidas por el programa.
   return {
     temas,
     preguntas: temas.reduce((n, t) => n + t.total, 0),
     muestra: muestra.slice(0, 5),
   };
+}
+
+/** Slug público de un tema, si esa página existe. */
+export function slugPublicoTema(oposicion: string, numero: number): string | null {
+  const d = cargar();
+  if (oposicion === "aux-age") return d.temas.find((t) => t.numero === numero)?.slug ?? null;
+  return (d.temasOtras.get(oposicion) ?? []).find((t) => t.numero === numero)?.slug ?? null;
 }
 
 export function resumenBanco() {
@@ -282,6 +320,7 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
       temasRelacionados: [],
       leyesRelacionadas: [],
       siguiente: datos.leyes[0] ? { href: `/test/${datos.leyes[0].slug}`, texto: datos.leyes[0].nombreCorto } : null,
+      anterior: null,
       enPreparacion: preguntas.length === 0,
       oposicion: null,
       oposiciones: [],
@@ -297,7 +336,7 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
     const preguntas = elegirSemana(filas, ley.slug, fecha).map(aPregunta);
     const temasRelacionados = datos.temas.filter((t) => filas.some((f) => f.temaInfo?.numero === t.numero));
     const indice = datos.leyes.findIndex((l) => l.slug === ley.slug);
-    const sig = datos.leyes[(indice + 1) % datos.leyes.length];
+    const nav = vecinos(datos.leyes, indice, (l) => `Test ${l.nombreCorto} gratis`);
     return {
       slug,
       tipo: "ley",
@@ -316,7 +355,8 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
       articulos: articulosDe(filas),
       temasRelacionados,
       leyesRelacionadas: [],
-      siguiente: sig && sig.slug !== ley.slug ? { href: `/test/${sig.slug}`, texto: `Test ${sig.nombreCorto} gratis` } : null,
+      siguiente: nav.siguiente,
+      anterior: nav.anterior,
       enPreparacion: filas.length === 0,
       oposicion: null,
       oposiciones: [],
@@ -328,7 +368,7 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
   const preguntas = elegirSemana(filas, tema.slug, fecha).map(aPregunta);
   const leyesRelacionadas = datos.leyes.filter((l) => filas.some((f) => f.ley === l.slug));
   const indice = datos.temas.findIndex((t) => t.numero === tema.numero);
-  const sig = datos.temas[(indice + 1) % datos.temas.length];
+  const nav = vecinos(datos.temas, indice, (t) => `Tema ${t.numero}`);
   return {
     slug,
     tipo: "tema",
@@ -346,7 +386,8 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
     articulos: articulosDe(filas),
     temasRelacionados: [],
     leyesRelacionadas,
-    siguiente: sig ? { href: `/test/${sig.slug}`, texto: `Tema ${sig.numero}` } : null,
+    siguiente: nav.siguiente,
+    anterior: nav.anterior,
     enPreparacion: filas.length === 0,
     oposicion: null,
     oposiciones: [],
@@ -367,7 +408,7 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
       .filter((t) => (datos.porTemaOtras.get(t.slug) ?? []).some((f) => f.ley === leyOtra.slug))
       .slice(0, 8);
     const indice = datos.leyesOtras.findIndex((l) => l.slug === leyOtra.slug);
-    const sig = datos.leyesOtras[(indice + 1) % datos.leyesOtras.length];
+    const nav = vecinos(datos.leyesOtras, indice, (l) => `Test ${l.nombreCorto} gratis`);
     return {
       slug,
       tipo: "ley",
@@ -386,7 +427,8 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
       articulos: articulosDe(filas),
       temasRelacionados,
       leyesRelacionadas: [],
-      siguiente: sig && sig.slug !== leyOtra.slug ? { href: `/test/${sig.slug}`, texto: `Test ${sig.nombreCorto} gratis` } : null,
+      siguiente: nav.siguiente,
+      anterior: nav.anterior,
       enPreparacion: filas.length === 0,
       oposicion: null,
       oposiciones: nombres,
@@ -400,7 +442,7 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
     const filas = datos.porTemaOtras.get(tema.slug) ?? [];
     const preguntas = elegirSemana(filas, tema.slug, fecha).map((f) => aPregunta(f));
     const indice = temas.findIndex((t) => t.numero === tema.numero);
-    const sig = temas[(indice + 1) % temas.length];
+    const nav = vecinos(temas, indice, (t) => `Tema ${t.numero}`);
     return {
       slug,
       tipo: "tema",
@@ -418,7 +460,8 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
       articulos: articulosDe(filas),
       temasRelacionados: [],
       leyesRelacionadas: [...new Map(filas.flatMap((f) => (f.leyInfo ? [[f.leyInfo.slug, f.leyInfo] as const] : []))).values()],
-      siguiente: sig && sig.slug !== tema.slug ? { href: `/test/${sig.slug}`, texto: `Tema ${sig.numero}` } : null,
+      siguiente: nav.siguiente,
+      anterior: nav.anterior,
       enPreparacion: false,
       oposicion: o,
       oposiciones: [],
