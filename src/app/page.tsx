@@ -151,6 +151,23 @@ export default function Inicio() {
           )}
         </section>
 
+        <section aria-labelledby="policia" className="px-4 pt-10">
+          <div className="mx-auto flex max-w-3xl items-center gap-4 rounded-[1.75rem] border-2 border-filete bg-superficie p-4 shadow-tarjeta md:gap-6 md:p-6">
+            <Clara pose="senala" traje="policia" className="size-20 shrink-0 md:size-28" />
+            <div className="min-w-0">
+              <h2 id="policia" className="font-display text-xl font-extrabold md:text-2xl">
+                ¿Preparas Policía Nacional?
+              </h2>
+              <p className="mt-1 text-pizarra">45 temas del programa, psicotécnicos y simulacro de 100 preguntas.</p>
+              <div className="mt-3">
+                <EnlaceBoton href="/policia" variante="secundario">
+                  Ver test de Policía <ArrowRight aria-hidden size={18} />
+                </EnlaceBoton>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section aria-labelledby="reto" className="px-4 pt-12">
           <div className="revelar relative mx-auto flex max-w-6xl flex-col items-start gap-5 overflow-hidden rounded-[2rem] border-2 border-subrayador bg-oro-suave px-6 py-8 md:flex-row md:items-center md:px-12">
             <span aria-hidden="true" className="rayo-fondo !inset-auto -top-16 -right-16 size-64" />
