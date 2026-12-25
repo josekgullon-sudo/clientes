@@ -131,7 +131,7 @@ const TODAS = [
 ] as const;
 
 /** Pon `true` cuando el SQL de las preguntas de Policía Nacional esté aplicado en producción. */
-const POLICIA_LISTA = false;
+const POLICIA_LISTA = true;
 
 /** Pon `false` si hay que ocultar Tramitación Procesal de los selectores (por ejemplo, antes de subir sus preguntas). */
 const TRAMITACION_LISTA = true;
