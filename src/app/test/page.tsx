@@ -80,6 +80,11 @@ export default function IndiceTest() {
         <p id="aux-age" className="antetitulo scroll-mt-20">
           Oposiciones de la Administración
         </p>
+        <p className="mt-2">
+          <Link href="/auxiliar-administrativo" className="enlace">
+            Ver la landing de Auxiliar Administrativo
+          </Link>
+        </p>
         <h1 className="mt-3 font-display text-[2rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.75rem]">
           Test gratis por ley y por tema
         </h1>

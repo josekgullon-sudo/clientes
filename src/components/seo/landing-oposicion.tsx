@@ -14,7 +14,6 @@ import {
   Users,
   type LucideIcon,
 } from "lucide-react";
-import { EnlaceBoton } from "@/components/boton";
 import { Cabecera } from "@/components/cabecera";
 import { CtaFija } from "@/components/cta-fija";
 import { Faq } from "@/components/faq";
@@ -92,35 +91,41 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(55%_70%_at_85%_30%,rgba(250,204,21,0.2),transparent_70%)]" />
           <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pt-10 pb-20 md:grid-cols-[1.15fr_1fr] md:pt-20 md:pb-28">
             <div className="aparecer">
-              <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm font-bold text-[#facc15]">
-                <Scale aria-hidden size={16} /> {config.antetitulo}
-              </p>
+              <div className="flex items-start justify-between gap-3">
+                <p className="inline-flex max-w-[calc(100%-5.5rem)] items-center gap-2 rounded-full border border-white/25 bg-black/25 px-3 py-1 text-sm font-bold text-white md:max-w-none">
+                  <Scale aria-hidden size={16} /> {config.antetitulo}
+                </p>
+                <Clara pose="hola" saludoInfinito className="size-20 shrink-0 md:hidden" titulo="Clara te da la bienvenida" />
+              </div>
               <h1 className="mt-5 font-display text-[2.15rem] leading-[1.08] font-black tracking-tight md:text-[3.5rem]">
                 {config.h1} <span className="text-[#facc15]">{config.h1Acento}</span>
               </h1>
-              <p className="mt-5 max-w-xl text-lg text-white/90 md:text-xl">{config.entradilla}</p>
+              <p className="mt-5 max-w-xl text-lg text-white md:text-xl">{config.entradilla}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-                <EnlaceBoton href={ctaTest} className="brillo-boton sm:px-8">
+                <Link
+                  href={ctaTest}
+                  className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-white px-6 font-extrabold tracking-wide text-[#052e16] uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8] sm:px-8"
+                >
                   Probar un test gratis <ArrowRight aria-hidden size={20} />
-                </EnlaceBoton>
+                </Link>
                 <Link
                   href={registro}
-                  className="inline-flex min-h-14 items-center justify-center rounded-2xl border-2 border-white/30 px-6 font-extrabold tracking-wide text-white uppercase hover:bg-white/10"
+                  className="inline-flex min-h-14 items-center justify-center rounded-2xl border-2 border-white/80 bg-white/10 px-6 font-extrabold tracking-wide text-white uppercase hover:bg-white/20"
                 >
                   Crear cuenta gratis
                 </Link>
               </div>
-              <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-white/90">
+              <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-white">
                 {["Sin tarjeta", "Sin registro para probar", "Hecho para el móvil"].map((t) => (
                   <li key={t} className="flex items-center gap-1.5">
-                    <Check aria-hidden size={16} className="text-[#bbf7d0]" strokeWidth={3} /> {t}
+                    <Check aria-hidden size={16} className="text-white" strokeWidth={3} /> {t}
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="aparecer relative flex justify-center [animation-delay:120ms]">
+            <div className="aparecer relative hidden justify-center md:flex [animation-delay:120ms]">
               <div aria-hidden="true" className="absolute top-1/2 left-1/2 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#facc15]/20 blur-3xl" />
-              <Clara pose="hola" saludoInfinito className="relative size-52 md:size-72" titulo="Clara te da la bienvenida" />
+              <Clara pose="hola" saludoInfinito className="relative size-72" titulo="Clara te da la bienvenida" />
             </div>
           </div>
         </section>
@@ -298,13 +303,16 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
         </section>
 
         <section className="px-4 pb-16">
-          <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 rounded-[2rem] bg-pino-boton px-6 py-10 text-center text-sobre-pino">
+          <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 rounded-[2rem] bg-pino-boton px-6 py-10 text-center text-white">
             <Clara pose="celebra" className="size-28" />
             <h2 className="font-display text-3xl font-black md:text-4xl">Tu primer test, en cinco minutos</h2>
-            <p className="max-w-md text-white/90">Sin tarjeta. Si no te gusta, no pierdes nada.</p>
-            <EnlaceBoton href={ctaTest} className="brillo-boton">
+            <p className="max-w-md text-white">Sin tarjeta. Si no te gusta, no pierdes nada.</p>
+            <Link
+              href={ctaTest}
+              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-white px-6 font-extrabold tracking-wide text-[#052e16] uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8]"
+            >
               Hacer un test gratis <ArrowRight aria-hidden size={20} />
-            </EnlaceBoton>
+            </Link>
           </div>
           <p className="mx-auto mt-6 max-w-3xl text-center text-sm text-pizarra">{config.aviso}</p>
         </section>

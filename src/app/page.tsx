@@ -1,6 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Check, Crown, Flame, Gauge, RotateCcw, Timer, Zap } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  Crown,
+  Flame,
+  Gauge,
+  Landmark,
+  Receipt,
+  RotateCcw,
+  Scale,
+  Shield,
+  Stamp,
+  Timer,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
 import { EnlaceBoton } from "@/components/boton";
 import { Cabecera } from "@/components/cabecera";
 import { CtaFija } from "@/components/cta-fija";
@@ -20,6 +35,14 @@ export const metadata: Metadata = metadatosPublicos({
   descripcion: SITIO.descripcion,
   ruta: "/",
 });
+
+const ACENTO_OPOSICION: Record<string, { icono: LucideIcon; caja: string }> = {
+  "/auxiliar-administrativo": { icono: Stamp, caja: "bg-pino-suave text-pino" },
+  "/administrativo-estado": { icono: Landmark, caja: "bg-cielo-suave text-cielo-texto" },
+  "/agente-hacienda": { icono: Receipt, caja: "bg-oro-suave text-oro-texto" },
+  "/tramitacion-procesal": { icono: Scale, caja: "bg-naranja-suave text-naranja-texto" },
+  "/policia": { icono: Shield, caja: "bg-[#10234a] text-[#facc15]" },
+};
 
 export default function Inicio() {
   const banco = resumenBanco();
@@ -166,20 +189,27 @@ export default function Inicio() {
             </h2>
             <p className="mt-2 max-w-2xl text-pizarra">Entra a la landing de cada una: temario, cifras del examen y test gratis.</p>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {ENLACES_OPOSICIONES.map((o) => (
-                <li key={o.href}>
-                  <Link
-                    href={o.href}
-                    className="tarjeta flex min-h-16 items-center justify-between gap-3 px-5 py-4 transition hover:border-pino/50"
-                  >
-                    <span>
-                      <span className="block font-bold">{o.nombre}</span>
-                      <span className="text-sm text-pizarra">{o.detalle}</span>
-                    </span>
-                    <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
-                  </Link>
-                </li>
-              ))}
+              {ENLACES_OPOSICIONES.map((o) => {
+                const acento = ACENTO_OPOSICION[o.href] ?? { icono: Scale, caja: "bg-pino-suave text-pino" };
+                const Icono = acento.icono;
+                return (
+                  <li key={o.href}>
+                    <Link
+                      href={o.href}
+                      className="tarjeta flex min-h-16 items-center gap-3 px-4 py-4 transition hover:border-pino/50"
+                    >
+                      <span className={`grid size-11 shrink-0 place-items-center rounded-2xl ${acento.caja}`}>
+                        <Icono aria-hidden size={20} />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-bold">{o.nombre}</span>
+                        <span className="text-sm text-pizarra">{o.detalle}</span>
+                      </span>
+                      <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
           </div>
         </section>

@@ -167,7 +167,7 @@ export default function Policia() {
                 )}
                 <Link
                   href={REGISTRO}
-                  className="inline-flex min-h-14 items-center justify-center rounded-2xl border-2 border-white/30 px-6 font-extrabold tracking-wide text-white uppercase hover:bg-white/10"
+                  className="inline-flex min-h-14 items-center justify-center rounded-2xl border-2 border-white/60 bg-white/10 px-6 font-extrabold tracking-wide text-white uppercase hover:bg-white/20"
                 >
                   Crear cuenta gratis
                 </Link>

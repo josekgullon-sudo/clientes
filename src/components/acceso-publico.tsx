@@ -34,9 +34,6 @@ export function AccesoPublico() {
 
   return (
     <>
-      <Link href="/policia" className="hidden min-h-11 items-center px-3 font-semibold hover:text-pino md:inline-flex">
-        Policía Nacional
-      </Link>
       <Link href="/entrar" className="inline-flex min-h-11 items-center px-3 font-semibold hover:text-pino">
         Entrar
       </Link>

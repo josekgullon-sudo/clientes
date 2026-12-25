@@ -13,7 +13,7 @@ const legales = [
 
 export function Pie() {
   return (
-    <footer className="mt-auto border-t border-filete bg-superficie">
+    <footer className="mt-auto border-t border-filete bg-superficie pb-24 md:pb-0">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-[1.2fr_1fr_1fr]">
         <div className="max-w-sm">
           <Logo />
