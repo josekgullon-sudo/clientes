@@ -1,0 +1,564 @@
+{
+  "descripcion": "Policía Nacional, tema 45: PRL en seguridad vial. Fuentes consultadas: DGT (tema 2 de oposiciones a técnicos de tráfico), INSST NTP 1090, RACE (descargadas en fuentes/web), RD 2/2006 (2025-12-18) y RGC (2026-12-22).",
+  "preguntas": [
+    {
+      "id": "pn-t45-001",
+      "ley": null,
+      "articulo": "Factores de riesgo en seguridad vial (1)",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "En las investigaciones sobre accidentes de tráfico, ¿qué factor de riesgo es el más importante?",
+      "opciones": [
+        "El estado de la vía",
+        "El factor humano",
+        "Los elementos del vehículo",
+        "Los fenómenos atmosféricos"
+      ],
+      "correcta": 1,
+      "explicacion": "Según la DGT, «los factores de riesgo más importantes parecen asociarse en todas las investigaciones con el llamado factor humano seguido, en segundo lugar, por el estado de la vía y los elementos del vehículo».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-002",
+      "ley": null,
+      "articulo": "Factores de riesgo en seguridad vial (1)",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "El enfoque de sistemas en seguridad vial identifica las interacciones entre:",
+      "opciones": [
+        "Los conductores, los peatones y los agentes de tráfico",
+        "Los usuarios de la vía, el vehículo y el entorno vial",
+        "La vía, la señalización y los seguros de automóviles",
+        "El vehículo, el combustible y la normativa técnica"
+      ],
+      "correcta": 1,
+      "explicacion": "El informe de la OMS de 2004 «identifica las interacciones entre los usuarios de la vía, el vehículo y el entorno vial, es decir, las áreas potenciales de intervención, y se le denomina enfoque de sistemas».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-003",
+      "ley": null,
+      "articulo": "Factores de riesgo en seguridad vial (2)",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "¿Cuál de estos ejemplos es una causa inmediata de los accidentes de tráfico?",
+      "opciones": [
+        "El mal estado del firme de la vía",
+        "Los fenómenos atmosféricos adversos",
+        "La velocidad excesiva o inadecuada",
+        "El trazado de la carretera"
+      ],
+      "correcta": 2,
+      "explicacion": "Las causas inmediatas «constituyen la causa principal e intervienen en el accidente de forma directa»; ejemplos: «las infracciones de tráfico, la velocidad excesiva o inadecuada, las deficiencias en la percepción». Las mediatas incluyen «el trazado y el mal estado del firme de la vía; los fenómenos atmosféricos».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-004",
+      "ley": null,
+      "articulo": "Factores de riesgo en seguridad vial (2)",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Las causas mediatas de un accidente de tráfico son aquellas circunstancias que:",
+      "opciones": [
+        "Intervienen de forma directa y constituyen la causa principal",
+        "Solo dependen del comportamiento del conductor",
+        "Se producen exclusivamente después del accidente",
+        "Influyen en su producción, pero no se relacionan con el accidente de modo directo"
+      ],
+      "correcta": 3,
+      "explicacion": "La DGT define las causas mediatas como «circunstancias que influyen en su producción, pero no se relacionan con el accidente de un modo directo».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-005",
+      "ley": null,
+      "articulo": "2.1 El factor humano",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Dentro del factor humano, ¿cuál es un ejemplo de agente inhibidor de la prudencia?",
+      "opciones": [
+        "La fatiga o la falta de energía",
+        "El consumo de alcohol o de fármacos",
+        "Un defecto sensorial no corregido",
+        "Sobreestimar la propia habilidad como conductor"
+      ],
+      "correcta": 3,
+      "explicacion": "Entre los «Agentes inhibidores de la prudencia» la DGT cita «sobreestimar la propia habilidad como conductor»; la fatiga, el alcohol o los defectos sensoriales son agentes directos.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-006",
+      "ley": null,
+      "articulo": "2.1 El factor humano",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Entre los errores que preceden al accidente en el factor humano se incluyen los errores de:",
+      "opciones": [
+        "Diseño de la vía, de señalización y de mantenimiento del firme",
+        "Reconocimiento e identificación, de procesamiento y toma de decisiones y de ejecución de la maniobra",
+        "Fabricación del vehículo, de montaje y de homologación",
+        "Planificación del tráfico, de regulación semafórica y de control policial"
+      ],
+      "correcta": 1,
+      "explicacion": "La DGT habla de «Errores que preceden al accidente, como errores de reconocimiento e identificación de vehículos, señales, obstáculos, etc.; los de procesamiento y toma de decisiones; o los errores en la ejecución de la maniobra».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-007",
+      "ley": null,
+      "articulo": "2.2 El vehículo",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Según la DGT, los elementos del vehículo determinantes en los accidentes son:",
+      "opciones": [
+        "La marca, el color y el precio",
+        "La potencia, el consumo y las emisiones",
+        "El número de plazas, el maletero y el equipamiento de confort",
+        "El tipo de vehículo, su antigüedad y su estado"
+      ],
+      "correcta": 3,
+      "explicacion": "La DGT señala: «Los elementos del vehículo determinantes en los accidentes son el tipo de vehículo, su antigüedad y su estado».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-008",
+      "ley": null,
+      "articulo": "2.2 El vehículo",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Las deficiencias técnicas que más implicación tienen en los accidentes por fallo mecánico son:",
+      "opciones": [
+        "El deterioro de la tapicería, de los espejos interiores y de la radio",
+        "El desgaste de la pintura, de los parachoques y del tubo de escape",
+        "El mal estado de los neumáticos, los problemas en los frenos y los fallos de iluminación",
+        "El mal funcionamiento del aire acondicionado y de los elevalunas"
+      ],
+      "correcta": 2,
+      "explicacion": "Según la DGT, las deficiencias técnicas de mayor implicación «son el mal estado de los neumáticos, los problemas en los frenos y los fallos de iluminación».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-009",
+      "ley": null,
+      "articulo": "2.2 El vehículo",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "¿A partir de qué antigüedad del vehículo se acelera, según la DGT, la probabilidad de un accidente por fallo mecánico?",
+      "opciones": [
+        "A partir de los 2 o 3 años",
+        "A partir de los 8 o 10 años",
+        "A partir de los 5 o 6 años",
+        "A partir de los 15 o 20 años"
+      ],
+      "correcta": 1,
+      "explicacion": "La DGT indica que «Conforme se incrementa la edad de un vehículo y especialmente a partir de los 8 ó 10 años, se acelera la probabilidad de que se produzca un accidente por fallo mecánico».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-010",
+      "ley": null,
+      "articulo": "2.2 El vehículo",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Las mejoras tecnológicas de los vehículos, si no se forma adecuadamente al usuario, pueden:",
+      "opciones": [
+        "Hacer que algunos conductores sean más proclives a los accidentes",
+        "Anular la utilidad de la seguridad pasiva",
+        "Reducir siempre la siniestralidad con independencia del conductor",
+        "Aumentar la gravedad del accidente solo en vías urbanas"
+      ],
+      "correcta": 0,
+      "explicacion": "La DGT recoge que «si no se forma adecuadamente al usuario, las mejoras tecnológicas en los vehículos (siempre recomendables), pueden hacer que algunos conductores sean más proclives a los accidentes».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-011",
+      "ley": null,
+      "articulo": "2.2 El vehículo",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Un cinturón de seguridad no abrochado o un sistema de retención infantil mal colocado, según la DGT, carecen de:",
+      "opciones": [
+        "Funcionalidad defensiva",
+        "Homologación técnica",
+        "Valor para la seguridad activa",
+        "Eficacia solo en choques laterales"
+      ],
+      "correcta": 0,
+      "explicacion": "La DGT afirma que «un cinturón no abrochado o un sistema de retención infantil no colocado correctamente carecen de funcionalidad defensiva», pues el factor humano condiciona su correcto uso.",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-012",
+      "ley": null,
+      "articulo": "2.3 La vía",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Entre los elementos cambiantes de la vía que modulan la conducción de forma imprevisible se cuentan:",
+      "opciones": [
+        "El trazado, la pendiente y el peralte de la calzada",
+        "La anchura y el número de carriles",
+        "El clima, la niebla, la lluvia, las obras en la vía y los atascos",
+        "La localización de señales y barreras protectoras"
+      ],
+      "correcta": 2,
+      "explicacion": "La DGT enumera como «Elementos cambiantes» «el clima y situaciones u obstrucciones temporales como oscuridad, niebla, lluvia, nieve o hielo, obras en la vía, cruce de animales, otros vehículos y peatones, atascos, retenciones, etc.».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-013",
+      "ley": null,
+      "articulo": "2.2 El vehículo (mantenimiento)",
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf",
+      "enunciado": "Según la DGT, la reparación y el mantenimiento adecuado del vehículo son responsabilidad directa:",
+      "opciones": [
+        "Del fabricante del vehículo",
+        "Del conductor",
+        "De la Administración titular de la vía",
+        "De la aseguradora del vehículo"
+      ],
+      "correcta": 1,
+      "explicacion": "La DGT señala que despliegan todos sus efectos factores que son «responsabilidad directa del conductor»; «Un claro ejemplo son la reparación y el mantenimiento adecuado del vehículo».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-014",
+      "ley": null,
+      "articulo": "Preguntas frecuentes (mantenimiento)",
+      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
+      "enunciado": "Según el RACE, el mantenimiento del vehículo influye en la seguridad:",
+      "opciones": [
+        "Tanto activa como pasiva",
+        "Solo en la activa",
+        "Solo en la pasiva",
+        "En ninguna de las dos, si el vehículo es reciente"
+      ],
+      "correcta": 0,
+      "explicacion": "El RACE afirma que «El mantenimiento del vehículo influye directamente tanto en la seguridad activa como en la pasiva».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-015",
+      "ley": null,
+      "articulo": "Factores de riesgo de los ALT",
+      "fuente": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.090-riesgos-laborales-viarios-marco-conceptual-i-",
+      "enunciado": "Desde la perspectiva laboral, la NTP 1090 del INSST agrupa los factores de riesgo de los accidentes laborales de tráfico en tres ámbitos:",
+      "opciones": [
+        "La organización, el vehículo y la persona",
+        "La vía, el clima y el vehículo",
+        "La empresa, el sindicato y la Administración",
+        "El conductor, el pasajero y el peatón"
+      ],
+      "correcta": 0,
+      "explicacion": "Según la NTP 1090, «Desde la perspectiva laboral se incluirían en tres ámbitos: la organización, el vehículo y la persona».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-016",
+      "ley": null,
+      "articulo": "Factores de riesgo de los ALT (persona)",
+      "fuente": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.090-riesgos-laborales-viarios-marco-conceptual-i-",
+      "enunciado": "Según el INSST, ¿qué dos factores son de las principales causas de distracción al volante?",
+      "opciones": [
+        "El exceso de velocidad y la lluvia",
+        "La música y la climatización",
+        "La edad y la experiencia",
+        "La fatiga y el sueño"
+      ],
+      "correcta": 3,
+      "explicacion": "La NTP 1090 dice: «La fatiga y el sueño son dos de las principales causas de distracción al volante que está en el origen de muchos accidentes de tráfico».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-017",
+      "ley": null,
+      "articulo": "Accidente laboral de tráfico",
+      "fuente": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.090-riesgos-laborales-viarios-marco-conceptual-i-",
+      "enunciado": "¿Qué vías quedan excluidas del concepto de accidente laboral de tráfico?",
+      "opciones": [
+        "Las vías urbanas con límite de 30 km/h",
+        "Las autopistas de peaje",
+        "Las travesías de poblado",
+        "Las vías interiores de los centros de trabajo"
+      ],
+      "correcta": 3,
+      "explicacion": "El accidente laboral de tráfico exige un vehículo en movimiento «en vía pública afectada por la legislación de tráfico»; «Quedarían entonces excluidos los accidentes producidos en vías interiores de centros de trabajo».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-018",
+      "ley": null,
+      "articulo": "Accidente de trabajo in itinere",
+      "fuente": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.090-riesgos-laborales-viarios-marco-conceptual-i-",
+      "enunciado": "Para que un accidente sea «in itinere» debe producirse:",
+      "opciones": [
+        "En el recorrido habitual entre el lugar de residencia y el de trabajo, sin interrupciones",
+        "En cualquier desplazamiento realizado durante la jornada laboral",
+        "En el recorrido entre dos centros de trabajo de la empresa",
+        "En cualquier trayecto del trabajador, siempre que use vehículo propio"
+      ],
+      "correcta": 0,
+      "explicacion": "Según la jurisprudencia citada: «El accidente debe producirse en el recorrido habitual entre el lugar de residencia y el de trabajo» y «No deben producirse interrupciones durante dicho recorrido habitual».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-019",
+      "ley": null,
+      "articulo": "Accidente de trabajo en misión",
+      "fuente": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.090-riesgos-laborales-viarios-marco-conceptual-i-",
+      "enunciado": "El accidente de trabajo «en misión» es el sufrido por el trabajador que:",
+      "opciones": [
+        "Utiliza el vehículo como centro de trabajo de forma continuada, como un transportista",
+        "Se desplaza por la vía pública entre su domicilio y su puesto de trabajo habitual",
+        "Usa el vehículo de forma no continuada y se desplaza fuera de la empresa para cumplir su misión",
+        "Conduce habitualmente un vehículo de transporte de mercancías"
+      ],
+      "correcta": 2,
+      "explicacion": "La NTP 1090 lo define como el «sufrido por el trabajador que utiliza el vehículo de forma no continuada, pero que debe realizar desplazamientos fuera de las instalaciones de la empresa para cumplir con su misión».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-020",
+      "ley": "rd-2-2006",
+      "articulo": "6.2",
+      "enunciado": "Según el RD 2/2006, la Administración proporcionará a los funcionarios del Cuerpo Nacional de Policía equipos de protección individual:",
+      "opciones": [
+        "Adecuados para el desempeño de sus funciones, velando por su uso efectivo y correcto",
+        "Siempre que el funcionario los solicite por escrito",
+        "Únicamente en los servicios de seguridad ciudadana",
+        "Cuando el riesgo no pueda evitarse con protección colectiva, a criterio del funcionario"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6.2 dispone que «La Administración proporcionará a los funcionarios del Cuerpo Nacional de Policía equipos de protección individual adecuados para el desempeño de sus funciones y velará por su uso efectivo y correcto de los mismos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-021",
+      "ley": "rd-2-2006",
+      "articulo": "12.2",
+      "enunciado": "Entre las obligaciones del funcionario policial en prevención de riesgos está:",
+      "opciones": [
+        "Elegir los equipos de protección que considere más adecuados",
+        "Informar de los riesgos únicamente al finalizar el servicio",
+        "Utilizar correctamente los medios y equipos de protección facilitados por la Dirección General de la Policía",
+        "Sustituir por iniciativa propia los dispositivos de seguridad averiados"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 12.2 obliga a «Utilizar correctamente los medios y equipos de protección facilitados por la Dirección General de la Policía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-022",
+      "ley": "rd-2-2006",
+      "articulo": "12.2",
+      "enunciado": "Ante una situación que, por motivos razonables, entrañe un riesgo para la seguridad y la salud de los funcionarios, el funcionario policial debe:",
+      "opciones": [
+        "Informar al delegado de prevención en el plazo de una semana",
+        "Informar de inmediato a su superior jerárquico directo o al servicio de prevención",
+        "Esperar a la siguiente evaluación de riesgos para comunicarlo",
+        "Comunicarlo solo a la Inspección de Trabajo y Seguridad Social"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 12.2 exige «Informar de inmediato a su superior jerárquico directo o al servicio de prevención, acerca de cualquier situación que, a su juicio, entrañe, por motivos razonables, un riesgo para la seguridad y la salud de los funcionarios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-023",
+      "ley": "rd-2-2006",
+      "articulo": "4",
+      "enunciado": "Entre los principios de la acción preventiva del RD 2/2006 está:",
+      "opciones": [
+        "Priorizar la protección individual sobre la colectiva",
+        "Adaptar al funcionario a los puestos de trabajo ya existentes",
+        "Priorizar la protección colectiva sobre la individual",
+        "Evaluar todos los riesgos, incluidos los que sean evitables"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4 incluye entre los principios generales «Priorizar la protección colectiva sobre la individual».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-024",
+      "ley": "rd-2-2006",
+      "articulo": "6.1",
+      "enunciado": "Cuando la utilización de un equipo de trabajo implique complejidad técnica o una determinada cualificación, la Administración debe:",
+      "opciones": [
+        "Limitar su uso a los mandos de la unidad",
+        "Sustituirlo por otro de menor complejidad",
+        "Proporcionar la formación adecuada a las personas encargadas de su manejo",
+        "Entregar únicamente el folleto o manual de uso"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 6.1 señala que, «Además de los folletos y manuales de uso», «cuando su utilización implique complejidad técnica o una determinada cualificación, se proporcionará la formación adecuada a las personas encargadas de su manejo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-025",
+      "ley": "rd-2-2006",
+      "articulo": "8",
+      "enunciado": "La formación en prevención de riesgos laborales de los funcionarios del CNP se impartirá también cuando:",
+      "opciones": [
+        "Cambie la jefatura de la unidad a la que esté adscrito el funcionario",
+        "Se produzca un traslado del funcionario a otra provincia distinta",
+        "Se renueve el material de uniformidad de la plantilla",
+        "Se introduzcan nuevas tecnologías o cambios en los equipos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 8 añade: «Dicha formación también se impartirá cuando se introduzcan nuevas tecnologías o cambios en los equipos de trabajo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-026",
+      "ley": "rd-1428-2003",
+      "articulo": "118.4",
+      "enunciado": "Un conductor de turismo que sale del vehículo y ocupa la calzada o el arcén de una vía interurbana debe utilizar:",
+      "opciones": [
+        "Un casco de protección homologado",
+        "Un chaleco reflectante de alta visibilidad",
+        "Guantes de protección y calzado cerrado",
+        "Un triángulo de preseñalización en la mano"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 118.4 obliga a los conductores de turismos a «utilizar un chaleco reflectante de alta visibilidad, de acuerdo con los requisitos de los equipos de protección individual, que figura entre la dotación obligatoria del vehículo, cuando salgan de éste y ocupen la calzada o el arcén de las vías interurbanas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    },
+    {
+      "id": "pn-t45-027",
+      "ley": "rd-1428-2003",
+      "articulo": "120.1",
+      "enunciado": "Según el Reglamento General de Circulación, afecta a la seguridad vial el exceso en más de un determinado porcentaje en los tiempos de conducción. ¿Cuál?",
+      "opciones": [
+        "El 50 por ciento",
+        "El 10 por ciento",
+        "El 25 por ciento",
+        "El 75 por ciento"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 120.1 dispone: «Se considerará que afecta a la seguridad vial el exceso en más del 50 por ciento en los tiempos de conducción o la minoración en más del 50 por ciento en los tiempos de descanso».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "borrador",
+      "temas": {
+        "policia-nacional": 45
+      }
+    }
+  ]
+}

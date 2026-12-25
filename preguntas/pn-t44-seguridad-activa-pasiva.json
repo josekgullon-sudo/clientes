@@ -382,17 +382,17 @@
     {
       "id": "pn-t44-019",
       "ley": null,
-      "articulo": "Principales elementos de la seguridad pasiva",
-      "fuente": "https://www.race.es/sistemas-seguridad-pasiva-y-activa",
-      "enunciado": "Para que el reposacabezas cumpla su función, el RACE indica que debe situarse con su borde superior a la altura de:",
+      "articulo": "Reposacabezas",
+      "fuente": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche/",
+      "enunciado": "Los reposacabezas activos se diferencian de los pasivos en que:",
       "opciones": [
-        "Las orejas",
-        "Los ojos",
-        "La coronilla",
-        "La nuca"
+        "Se ajustan en altura mediante un mando eléctrico del conductor",
+        "Se acoplan a la cabeza de manera automática",
+        "Solo se instalan en las plazas traseras del vehículo",
+        "Se pliegan automáticamente al abrochar el cinturón de seguridad"
       ],
       "correcta": 1,
-      "explicacion": "El RACE explica que el reposacabezas «debe colocarse correctamente, situando su borde superior a la altura de los ojos».",
+      "explicacion": "La DGT explica: «Existen dos tipos diferentes de reposacabezas; los activos y los pasivos. Los activos se acoplan a la cabeza de manera automática».",
       "dificultad": 3,
       "fecha_version_boe": null,
       "estado": "borrador",
