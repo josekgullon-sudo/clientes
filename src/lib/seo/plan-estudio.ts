@@ -103,6 +103,7 @@ export const RUTA_PLAN: Record<SlugLanding, string> = {
   "tramitacion-procesal": "/plan-estudio/tramitacion-procesal",
   "auxilio-judicial": "/plan-estudio/auxilio-judicial",
   "policia-nacional": "/plan-estudio/policia-nacional",
+  "guardia-civil": "/plan-estudio/guardia-civil",
 };
 
 export const SLUG_PLAN: Record<string, SlugLanding> = {
@@ -112,6 +113,7 @@ export const SLUG_PLAN: Record<string, SlugLanding> = {
   "tramitacion-procesal": "tramitacion-procesal",
   "auxilio-judicial": "auxilio-judicial",
   "policia-nacional": "policia-nacional",
+  "guardia-civil": "guardia-civil",
 };
 
 export function rutaPlanDeOposicion(slug: string): string | null {

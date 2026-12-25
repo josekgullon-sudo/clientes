@@ -21,6 +21,7 @@ const PREFIJO_OPOSICION: Record<string, string> = {
   "tramitacion-procesal": "tramitacion-procesal",
   "auxilio-judicial": "auxilio-judicial",
   "policia-nacional": "policia",
+  "guardia-civil": "guardia-civil",
 };
 
 export type OposicionPublica = {
@@ -68,9 +69,10 @@ const CORTO: Record<string, string> = {
   "tramitacion-procesal": "Tramitación Procesal",
   "auxilio-judicial": "Auxilio Judicial",
   "policia-nacional": "Policía Nacional",
+  "guardia-civil": "Guardia Civil",
 };
 
-const ORDEN_OPOSICION = ["aux-age", "admin-age", "agente-aeat", "tramitacion-procesal", "auxilio-judicial", "policia-nacional"];
+const ORDEN_OPOSICION = ["aux-age", "admin-age", "agente-aeat", "tramitacion-procesal", "auxilio-judicial", "policia-nacional", "guardia-civil"];
 
 type Datos = {
   leyes: LeyInfo[];
@@ -349,7 +351,7 @@ export function detalleOposicion(slug: string) {
   const temas = (d.temasOtras.get(slug) ?? []).map((t) => ({ ...t, total: d.porTemaOtras.get(t.slug)?.length ?? 0 }));
   const muestra: PreguntaPublica[] = [];
   // En Policía, primero los temas más reconocibles del oficio.
-  const orden = slug === "policia-nacional" ? [8, 17, 21, 14, 18, 10, 2, 26, 39] : [];
+  const orden = slug === "policia-nacional" ? [8, 17, 21, 14, 18, 10, 2, 26, 39] : slug === "guardia-civil" ? [4, 8, 9, 15, 13, 12, 1, 25, 11] : [];
   const prio = (n: number) => (orden.includes(n) ? orden.indexOf(n) : 99);
   for (const t of [...temas].sort((a, b) => prio(a.numero) - prio(b.numero))) {
     const m = muestraDe(d.porTemaOtras.get(t.slug) ?? []);

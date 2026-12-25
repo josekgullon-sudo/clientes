@@ -775,7 +775,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 28,
-        "auxilio-judicial": 24
+        "auxilio-judicial": 24,
+        "guardia-civil": 9
       }
     },
     {
@@ -796,7 +797,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 28,
-        "auxilio-judicial": 24
+        "auxilio-judicial": 24,
+        "guardia-civil": 9
       }
     },
     {
@@ -817,7 +819,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 28,
-        "auxilio-judicial": 24
+        "auxilio-judicial": 24,
+        "guardia-civil": 9
       }
     }
   ]

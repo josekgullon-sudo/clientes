@@ -52,7 +52,7 @@ describe("fórmula de la calculadora de nota", () => {
 });
 
 describe("presets de la calculadora", () => {
-  it("carga las seis oposiciones y la opción personalizada", () => {
+  it("carga las siete oposiciones y la opción personalizada", () => {
     expect(PRESETS_CALCULADORA.map((p) => p.id)).toEqual([
       "aux-age",
       "admin-age",
@@ -60,12 +60,17 @@ describe("presets de la calculadora", () => {
       "tramitacion-procesal",
       "auxilio-judicial",
       "policia-nacional",
+      "guardia-civil",
       "personalizada",
     ]);
     expect(presetPorId("agente-aeat").preguntas).toBe(80);
     expect(presetPorId("agente-aeat").penalizacion).toBeCloseTo(0.25, 5);
     expect(presetPorId("policia-nacional").penalizacion).toBeCloseTo(0.5, 5);
     expect(presetPorId("auxilio-judicial").escala).toBe(60);
+    expect(presetPorId("guardia-civil").preguntas).toBe(100);
+    expect(presetPorId("guardia-civil").opciones).toBe(4);
+    expect(presetPorId("guardia-civil").penalizacion).toBeCloseTo(1 / 3, 5);
+    expect(presetPorId("guardia-civil").escala).toBe(100);
     expect(presetPorId("no-existe").id).toBe("aux-age");
   });
 });

@@ -235,7 +235,7 @@ export const MATERIAS: MateriaPublica[] = [
     antetitulo: "Lengua · Policía Nacional",
     resumen: "Ortografía, tildes y gramática, con la norma de la RAE en la explicación.",
     hijos: [],
-    oposiciones: ["Policía Nacional"],
+    oposiciones: ["Policía Nacional", "Guardia Civil"],
     quePracticas: ["Tildes, diptongos e hiatos", "Tilde diacrítica", "Gramática y análisis de la oración"],
     faq: [
       {
@@ -244,14 +244,16 @@ export const MATERIAS: MateriaPublica[] = [
       },
       {
         q: "¿Sirve para Policía Nacional?",
-        a: "Sí. Cubre lengua y ortografía del programa. También te sirve si quieres afianzar tildes y gramática.",
+        a: "Sí. Cubre lengua y ortografía del programa de Policía Nacional. En Guardia Civil el tema 25 es lengua española: estas preguntas te sirven para practicar tildes y gramática.",
       },
       {
         q: "¿Tengo que registrarme?",
         a: "No para estas preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con treinta preguntas al día.",
       },
     ],
-    filtra: (p) => p.ley === null && (p.temas["policia-nacional"] === 36 || p.temas["policia-nacional"] === 37),
+    filtra: (p) =>
+      p.ley === null &&
+      (p.temas["policia-nacional"] === 36 || p.temas["policia-nacional"] === 37 || p.temas["guardia-civil"] === 25),
   },
 ];
 
@@ -308,5 +310,12 @@ export const ENLACES_LANDING: Record<string, { href: string; texto: string }[]> 
     { href: "/test/lo-6-1985", texto: "LOPJ" },
     { href: "/test/ley-1-2000", texto: "LEC" },
     { href: "/test/lecrim", texto: "LECrim" },
+  ],
+  "guardia-civil": [
+    { href: "/test/constitucion", texto: "Constitución" },
+    { href: "/test/lo-2-1986", texto: "LO 2/1986" },
+    { href: "/test/lo-10-1995", texto: "Código Penal" },
+    { href: "/test/lecrim", texto: "LECrim" },
+    { href: "/test/ortografia", texto: "Ortografía" },
   ],
 };

@@ -251,7 +251,8 @@
       "temas": {
         "tramitacion-procesal": 15,
         "policia-nacional": 2,
-        "auxilio-judicial": 15
+        "auxilio-judicial": 15,
+        "guardia-civil": 4
       }
     },
     {
@@ -273,7 +274,8 @@
       "temas": {
         "tramitacion-procesal": 15,
         "policia-nacional": 2,
-        "auxilio-judicial": 15
+        "auxilio-judicial": 15,
+        "guardia-civil": 4
       }
     },
     {
@@ -712,7 +714,8 @@
       "temas": {
         "tramitacion-procesal": 2,
         "policia-nacional": 23,
-        "auxilio-judicial": 2
+        "auxilio-judicial": 2,
+        "guardia-civil": 2
       }
     },
     {
@@ -734,7 +737,8 @@
       "temas": {
         "tramitacion-procesal": 2,
         "policia-nacional": 23,
-        "auxilio-judicial": 2
+        "auxilio-judicial": 2,
+        "guardia-civil": 2
       }
     },
     {
@@ -756,7 +760,8 @@
       "temas": {
         "tramitacion-procesal": 2,
         "policia-nacional": 23,
-        "auxilio-judicial": 2
+        "auxilio-judicial": 2,
+        "guardia-civil": 21
       }
     }
   ]

@@ -75,8 +75,8 @@ describe("plantilla de semana tipo", () => {
 });
 
 describe("generador de calendario por oposición", () => {
-  it("cubre las 6 oposiciones reales con temas de datos/oposiciones.json", () => {
-    expect(PLANES_ESTUDIO).toHaveLength(6);
+  it("cubre las 7 oposiciones reales con temas de datos/oposiciones.json", () => {
+    expect(PLANES_ESTUDIO).toHaveLength(7);
     for (const plan of PLANES_ESTUDIO) {
       const temas = temasDe(plan.oposicion);
       expect(temas.length).toBeGreaterThan(20);

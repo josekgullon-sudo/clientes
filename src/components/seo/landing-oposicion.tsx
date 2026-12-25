@@ -58,6 +58,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
   const ctaTest = primero ? `/test/${primero.slug}` : registro;
   const cifras = config.cifras.map((c) => (c.real === "preguntas" ? { ...c, n: miles(preguntas) } : c));
   const heroFondo = config.heroFondo;
+  const ctaTexto = config.ctaTexto ?? "#052e16";
   const micronichos = (ENLACES_LANDING[config.oposicion] ?? [])
     .map((e) => {
       const slug = e.href.replace("/test/", "");
@@ -115,7 +116,8 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link
                   href={ctaTest}
-                  className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-white px-6 font-extrabold tracking-wide text-[#052e16] uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8] sm:px-8"
+                  className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-white px-6 font-extrabold tracking-wide uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8] sm:px-8"
+                  style={{ color: ctaTexto }}
                 >
                   Probar un test gratis <ArrowRight aria-hidden size={20} />
                 </Link>
@@ -278,7 +280,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                                   Test gratis
                                 </Link>
                               ) : (
-                                <span className="shrink-0 rounded-full bg-papel-hundido px-2 py-0.5 text-xs font-bold">Pronto</span>
+                                <span className="shrink-0 rounded-full bg-papel-hundido px-2 py-0.5 text-xs font-bold">Próximamente</span>
                               )}
                             </div>
                           )}
@@ -359,7 +361,8 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
             <p className="max-w-md text-white">Sin tarjeta. Si no te gusta, no pierdes nada.</p>
             <Link
               href={ctaTest}
-              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-white px-6 font-extrabold tracking-wide text-[#052e16] uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8]"
+              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-white px-6 font-extrabold tracking-wide uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8]"
+              style={{ color: ctaTexto }}
             >
               Hacer un test gratis <ArrowRight aria-hidden size={20} />
             </Link>

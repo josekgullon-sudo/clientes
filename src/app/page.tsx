@@ -13,6 +13,7 @@ import {
   Scale,
   Shield,
   Stamp,
+  TreePine,
   Timer,
   Zap,
   type LucideIcon,
@@ -44,6 +45,7 @@ const ACENTO_OPOSICION: Record<string, { icono: LucideIcon; caja: string }> = {
   "/tramitacion-procesal": { icono: Scale, caja: "bg-naranja-suave text-naranja-texto" },
   "/auxilio-judicial": { icono: Gavel, caja: "bg-morado-suave text-morado-texto" },
   "/policia": { icono: Shield, caja: "bg-[#10234a] text-[#facc15]" },
+  "/guardia-civil": { icono: TreePine, caja: "bg-[#1a2e14] text-[#facc15]" },
 };
 
 export default function Inicio() {
@@ -75,11 +77,11 @@ export default function Inicio() {
     },
     {
       q: "¿Qué oposiciones puedo preparar?",
-      a: "Auxiliar Administrativo del Estado (C2), Administrativo del Estado (C1), Agente de la Hacienda Pública (C1, Agencia Tributaria), Tramitación Procesal (C1, Justicia), Auxilio Judicial (C2, Justicia) y Policía Nacional (Escala Básica), con el temario de la última convocatoria. Eliges una al empezar y puedes cambiarla cuando quieras. La suscripción sirve para todas.",
+      a: "Auxiliar Administrativo del Estado (C2), Administrativo del Estado (C1), Agente de la Hacienda Pública (C1, Agencia Tributaria), Tramitación Procesal (C1, Justicia), Auxilio Judicial (C2, Justicia), Policía Nacional (Escala Básica) y Guardia Civil (Cabos y Guardias), con el temario de la última convocatoria. Eliges una al empezar y puedes cambiarla cuando quieras. La suscripción sirve para todas.",
     },
     {
       q: "¿Está todo el temario?",
-      a: "Sí en el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal y Auxilio Judicial: todos los temas tienen preguntas. En Policía Nacional ya están los temas jurídicos y técnicos, y seguimos con el resto cada semana.",
+      a: "Sí en el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal y Auxilio Judicial: todos los temas tienen preguntas. En Policía Nacional y Guardia Civil ya están los temas con preguntas validadas, y el resto figura como Próximamente.",
     },
     {
       q: "¿La fecha del examen es oficial?",
@@ -123,7 +125,7 @@ export default function Inicio() {
             <div className="aparecer">
               <p className="inline-flex items-center gap-2 rounded-full border border-filete bg-superficie px-3 py-1 text-sm font-semibold text-pizarra shadow-tarjeta">
                 <span className="size-2 rounded-full bg-pino" aria-hidden="true" />
-                Auxiliar, Administrativo, Hacienda, Justicia y Policía
+                Auxiliar, Administrativo, Hacienda, Justicia, Policía y Guardia Civil
               </p>
               <h1 className="mt-5 font-display text-[2.375rem] leading-[1.08] font-extrabold tracking-tight md:text-[3.75rem]">
                 Test que te explican <span className="subrayado subrayado-titular">cada respuesta</span>.
@@ -245,8 +247,8 @@ export default function Inicio() {
             <ul className="mt-6 grid gap-3 md:grid-cols-3">
               {[
                 { href: "/guias/como-preparar-policia-nacional", t: "Policía Nacional", d: "Escala Básica, por bloques" },
+                { href: "/guias/como-preparar-guardia-civil", t: "Guardia Civil", d: "Cabos y Guardias, 25 temas" },
                 { href: "/guias/como-preparar-auxiliar-administrativo", t: "Auxiliar AGE", d: "C2, ofimática y psico" },
-                { href: "/guias/como-preparar-administrativo-estado", t: "Administrativo", d: "C1, cuestionario y supuesto" },
               ].map((g) => (
                 <li key={g.href}>
                   <Link href={g.href} className="tarjeta flex min-h-16 items-center justify-between gap-3 px-5 py-4 transition hover:border-pino/50">

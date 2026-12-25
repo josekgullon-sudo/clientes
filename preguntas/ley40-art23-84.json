@@ -20,7 +20,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -42,7 +43,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -64,7 +66,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -86,7 +89,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -108,7 +112,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -130,7 +135,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -152,7 +158,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -174,7 +181,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -196,7 +204,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -218,7 +227,8 @@
       "temas": {
         "aux-age": 11,
         "admin-age": 18,
-        "agente-aeat": 3
+        "agente-aeat": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -239,7 +249,8 @@
       "estado": "validada",
       "temas": {
         "aux-age": 11,
-        "admin-age": 21
+        "admin-age": 21,
+        "guardia-civil": 10
       }
     },
     {
@@ -260,7 +271,8 @@
       "estado": "validada",
       "temas": {
         "aux-age": 11,
-        "admin-age": 21
+        "admin-age": 21,
+        "guardia-civil": 10
       }
     },
     {
@@ -285,7 +297,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -310,7 +323,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -335,7 +349,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -360,7 +375,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -385,7 +401,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -410,7 +427,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -435,7 +453,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -460,7 +479,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     },
     {
@@ -485,7 +505,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 5,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 10
       }
     }
   ]

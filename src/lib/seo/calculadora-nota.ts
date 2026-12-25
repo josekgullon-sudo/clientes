@@ -105,6 +105,21 @@ export const PRESETS_CALCULADORA: PresetCalculadora[] = [
     fuente: "BOE-A-2026-15055. Fórmula [A − E/(n−1)] · 10/P, con n = 3.",
   },
   {
+    id: "guardia-civil",
+    nombre: "Guardia Civil",
+    preguntas: 100,
+    opciones: 4,
+    penalizacion: 1 / 3,
+    etiquetaPenalizacion: "1/3",
+    escala: 100,
+    etiquetaEscala: "sobre 100",
+    landing: LANDING_OPOSICION["guardia-civil"],
+    oposicion: "guardia-civil",
+    notaAjuste:
+      "Aquí calculas las 100 preguntas de conocimientos generales. El mínimo oficial es 50 sobre 100. Ortografía, gramática e inglés van aparte. Ajusta si tu convocatoria cambia.",
+    fuente: "BOE-A-2026-9982, base 7.3. Fórmula Y/T · (A − E/(N−1)), con N = 4. Cada error resta un tercio.",
+  },
+  {
     id: "personalizada",
     nombre: "Personalizada",
     preguntas: 100,
@@ -146,7 +161,7 @@ export const FAQ_CALCULADORA = [
 export const INDICE_CALCULADORA = {
   titulo: "Calculadora nota oposición",
   descripcion:
-    "Calculadora de nota de oposición: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia y Policía. Nota sobre 10 al momento.",
+    "Calculadora de nota: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia, Policía y Guardia Civil.",
   ruta: "/calculadora-nota",
 };
 

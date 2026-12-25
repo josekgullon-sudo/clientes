@@ -11,7 +11,7 @@ export const SITIO = {
   lema: "Test de oposiciones con cada respuesta explicada",
   url: normalizarUrlBase(process.env.NEXT_PUBLIC_SITE_URL || URL_POR_DEFECTO),
   descripcion:
-    "Test de oposiciones para Auxiliar, Administrativo, Hacienda, Justicia y Policía. Cada respuesta, explicada con el artículo del BOE.",
+    "Test de oposiciones para Auxiliar, Administrativo, Hacienda, Justicia, Policía y Guardia Civil. Cada respuesta, explicada con el artículo del BOE.",
   avisoNoOficial:
     "No somos una plataforma oficial ni estamos vinculados al INAP ni a ningún organismo público.",
 } as const;
@@ -35,6 +35,7 @@ export const LANDING_OPOSICION = {
   "tramitacion-procesal": "/tramitacion-procesal",
   "auxilio-judicial": "/auxilio-judicial",
   "policia-nacional": "/policia",
+  "guardia-civil": "/guardia-civil",
 } as const;
 
 export type SlugLanding = keyof typeof LANDING_OPOSICION;
@@ -52,6 +53,7 @@ export const ENLACES_OPOSICIONES = [
   { href: LANDING_OPOSICION["tramitacion-procesal"], nombre: "Tramitación Procesal", detalle: "Justicia" },
   { href: LANDING_OPOSICION["auxilio-judicial"], nombre: "Auxilio Judicial", detalle: "Justicia C2" },
   { href: LANDING_OPOSICION["policia-nacional"], nombre: "Policía Nacional", detalle: "Escala Básica" },
+  { href: LANDING_OPOSICION["guardia-civil"], nombre: "Guardia Civil", detalle: "Cabos y Guardias" },
 ] as const;
 
 /** Nombre corto de las páginas públicas → slug interno de la oposición. */
@@ -62,6 +64,7 @@ export const SLUG_POR_CORTO: Record<string, SlugLanding> = {
   "Tramitación Procesal": "tramitacion-procesal",
   "Auxilio Judicial": "auxilio-judicial",
   "Policía Nacional": "policia-nacional",
+  "Guardia Civil": "guardia-civil",
 };
 
 // Precios mostrados en la web. Stripe cobra 69 € al año y 9,99 € al mes
@@ -200,6 +203,26 @@ const TODAS = [
       II: { nombre: "Ciencias sociales" },
       III: { nombre: "Materias técnico-científicas", titulo: "Técnico-científicas" },
       IV: { nombre: "Aptitudes numéricas, verbales y lógicas", titulo: "Psicotécnicos" },
+    },
+  },
+  {
+    slug: "guardia-civil",
+    nombre: "Guardia Civil (Escala de Cabos y Guardias)",
+    corto: "Guardia Civil",
+    grupo: "C1",
+    detalle: "Escala de Cabos y Guardias · C1",
+    escala: 100,
+    penalizacion: "de un tercio",
+    simulacro:
+      "Practica las 100 preguntas de conocimientos generales, con cuatro opciones y un tercio de penalización. Ortografía, gramática, inglés, psicotécnicos, físicas y entrevista no entran.",
+    ritmo: "El bloque oficial de conocimientos dura 140 min e incluye ortografía, gramática, 100 preguntas e inglés.",
+    partes: ["Conocimientos generales · 100 preguntas", "Otras pruebas de la oposición"],
+    notaPrediccion: " Ortografía, gramática, inglés, psicotécnicos, físicas y entrevista no entran en la predicción.",
+    bloques: {
+      I: { nombre: "Derechos, igualdad, Constitución, Unión Europea e instituciones", titulo: "Derechos e instituciones" },
+      II: { nombre: "Derecho civil, penal, procesal, administrativo, datos, extranjería y seguridad", titulo: "Derecho y seguridad" },
+      III: { nombre: "Ministerios, Guardia Civil, TIC, topografía y deontología", titulo: "Cuerpo y técnica" },
+      IV: { nombre: "Menores, violencia de género, armas, fiscal, inglés y lengua", titulo: "Materias específicas" },
     },
   },
 ] as const;

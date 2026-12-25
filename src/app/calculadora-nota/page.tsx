@@ -154,7 +154,7 @@ export default function PaginaCalculadoraNota() {
                 </table>
               </div>
               <p className="border-t border-filete px-4 py-3 text-sm text-pizarra">
-                Fuentes: BOE-A-2025-26262, BOE-A-2025-27056, BOE-A-2025-27053 y BOE-A-2026-15055. Contrasta siempre la convocatoria vigente.
+                Fuentes: BOE-A-2025-26262, BOE-A-2025-27056, BOE-A-2025-27053, BOE-A-2026-15055 y BOE-A-2026-9982. Contrasta siempre la convocatoria vigente.
               </p>
             </div>
           </div>

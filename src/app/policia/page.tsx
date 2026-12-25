@@ -86,7 +86,7 @@ const FAQ = [
   },
   {
     q: "¿Sirve para la Guardia Civil?",
-    a: "Parte del temario jurídico se parece (Constitución, derecho penal, seguridad ciudadana), pero los programas son distintos. Preparamos también esa oposición más adelante.",
+    a: "Parte del temario jurídico se parece (Constitución, derecho penal, seguridad ciudadana), pero los programas son distintos. También preparamos Guardia Civil, Escala de Cabos y Guardias.",
   },
 ];
 
@@ -375,6 +375,11 @@ export default function Policia() {
               <li>
                 <Link href="/plan-estudio/policia-nacional" className="enlace">
                   Plan de estudio de Policía Nacional
+                </Link>
+              </li>
+              <li>
+                <Link href="/guardia-civil" className="enlace">
+                  También preparamos Guardia Civil
                 </Link>
               </li>
             </ul>

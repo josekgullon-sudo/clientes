@@ -694,4 +694,298 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       "TREBEP, requisitos de acceso al empleo público.",
     ],
   },
+  {
+    slug: "como-preparar-guardia-civil",
+    ruta: "/guias/como-preparar-guardia-civil",
+    titulo: "Cómo preparar Guardia Civil",
+    descripcion:
+      "Cómo preparar Guardia Civil, Cabos y Guardias: conocimientos, ortografía, inglés, psicotécnicos, físicas y un plan por bloques.",
+    keywords: [
+      "cómo preparar guardia civil",
+      "estudiar guardia civil cabos y guardias",
+      "temario guardia civil",
+      "examen guardia civil 100 preguntas",
+    ],
+    h1: "Cómo preparar Guardia Civil (Cabos y Guardias)",
+    entradilla:
+      "El bloque de conocimientos dura 140 minutos: ortografía, gramática, 100 preguntas e inglés. Luego psicotécnicos, físicas y entrevista.",
+    oposicion: "guardia-civil",
+    landing: LANDING_OPOSICION["guardia-civil"],
+    nombreLanding: "Guardia Civil",
+    grupo: "Guardia Civil",
+    relacionadas: [
+      { href: "/guias/sueldo-guardia-civil", texto: "Sueldo de Guardia Civil" },
+      { href: "/guias/requisitos-guardia-civil", texto: "Requisitos de Guardia Civil" },
+      { href: "/plan-estudio/guardia-civil", texto: "Plan de estudio de Guardia Civil" },
+      { href: "/policia", texto: "También preparamos Policía Nacional" },
+      { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
+    ],
+    examen: [
+      { n: "100", l: "preguntas de conocimientos" },
+      { n: "140 min", l: "para el bloque teórico-práctico" },
+      { n: "25", l: "temas del programa oficial" },
+      { n: "1/3", l: "resta cada error" },
+    ],
+    bloques: [
+      {
+        titulo: "Derechos e instituciones",
+        texto: "Derechos humanos, igualdad, prevención de riesgos, Constitución, Unión Europea e instituciones internacionales. Empieza por la Constitución: se pregunta con artículo.",
+        temas: "Temas 1 a 6",
+      },
+      {
+        titulo: "Derecho y seguridad",
+        texto: "Civil, penal, procesal penal, administrativo, datos, extranjería y seguridad pública y privada. Es el bloque más largo. Un tema, diez preguntas, y a por el siguiente.",
+        temas: "Temas 7 a 13",
+      },
+      {
+        titulo: "Cuerpo y técnica",
+        texto: "Ministerios, Guardia Civil, protección civil, TIC, topografía y deontología. Los temas sin preguntas validadas aparecen como Próximamente.",
+        temas: "Temas 14 a 19",
+      },
+      {
+        titulo: "Específicas y lengua",
+        texto: "Menores, violencia de género, armas, derecho fiscal, inglés y lengua española. Ortografía y gramática son apto o no apto: seis errores te dejan fuera.",
+        temas: "Temas 20 a 25",
+      },
+    ],
+    errores: [
+      { t: "Dejar respuestas al azar", d: "En conocimientos cada error resta un tercio. Si no sabes nada, dejar en blanco suele salir mejor que disparar." },
+      { t: "Olvidar ortografía y gramática", d: "No puntúan como el test, pero son eliminatorias. Seis errores en cualquiera de las dos te declaran no apto." },
+      { t: "Estudiar solo test", d: "El test enseña el hueco. Luego lee la explicación y el artículo. Si no, repites el mismo fallo." },
+      { t: "Aplazar lo físico", d: "Hay 2.000 metros, circuito, extensiones de brazos y 50 metros de natación. Reserva días fijos desde el principio." },
+    ],
+    plan: [
+      { t: "Semanas 1 a 4", d: "Temas 1 a 6: derechos, Constitución y Unión Europea. Test de diez al acabar cada tema." },
+      { t: "Semanas 5 a 8", d: "Temas 7 a 13: penal, procesal, extranjería y seguridad. Ortografía tres días por semana." },
+      { t: "Semanas 9 a 12", d: "Temas 14 a 25 con test donde ya hay preguntas. Un simulacro de 100 cada semana." },
+      { t: "Último mes", d: "Simulacros, lengua e inglés. Nada de temas nuevos la última semana. Las físicas, ya entrenadas." },
+    ],
+    tests: [
+      { oposicion: "guardia-civil", numero: 4, texto: "Tema 4 · Constitución" },
+      { oposicion: "guardia-civil", numero: 8, texto: "Tema 8 · Derecho penal" },
+      { oposicion: "guardia-civil", numero: 9, texto: "Tema 9 · Procesal penal" },
+      { oposicion: "guardia-civil", numero: 15, texto: "Tema 15 · Fuerzas y Cuerpos de Seguridad" },
+      { oposicion: "guardia-civil", numero: 25, texto: "Tema 25 · Lengua española" },
+    ],
+    faq: [
+      {
+        q: "¿En qué se diferencia de Policía Nacional?",
+        a: "Los dos cuerpos preguntan Constitución, penal y seguridad. Guardia Civil tiene 25 temas, pide el nivel de acceso a Grado Medio y no superar 40 años en el año de la convocatoria. Policía Nacional pide Bachiller y no tiene esa edad máxima de 40. Los programas no se copian.",
+      },
+      {
+        q: "¿El examen resta por fallar?",
+        a: "Sí. En conocimientos, inglés y psicotécnicos cada pregunta tiene cuatro opciones y la fórmula resta un tercio por error. El blanco no resta.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: nota("guardia-civil"),
+      },
+      {
+        q: "¿Puedo practicar ya con test?",
+        a: "Sí. En la landing de Guardia Civil tienes los temas con preguntas validadas. Elige uno y haz hasta tres test de diez sin registrarte.",
+      },
+    ],
+  },
+  {
+    slug: "sueldo-guardia-civil",
+    ruta: "/guias/sueldo-guardia-civil",
+    titulo: "Sueldo Guardia Civil",
+    descripcion:
+      "Sueldo de Guardia Civil, Cabos y Guardias: C1, destino 17, específico, turnos y residencia. Sin un neto único inventado.",
+    keywords: [
+      "sueldo guardia civil",
+      "nómina guardia civil cabos y guardias",
+      "complemento específico guardia civil",
+      "retribuciones guardia civil c1",
+    ],
+    h1: "Sueldo de Guardia Civil (Cabos y Guardias)",
+    entradilla:
+      "A efectos retributivos, de Cabo Mayor a Guardia Civil eres C1. El sueldo base y el destino 17 salen de tablas oficiales. El específico singular, los turnos y la residencia dependen del puesto.",
+    oposicion: "guardia-civil",
+    landing: LANDING_OPOSICION["guardia-civil"],
+    nombreLanding: "Guardia Civil",
+    grupo: "Guardia Civil",
+    examen: [
+      { n: "C1", l: "subgrupo retributivo" },
+      { n: "17", l: "nivel de destino · Guardia Civil" },
+      { n: "14", l: "pagas al año (12 + 2 extras)" },
+      { n: "3", l: "años por cada trienio" },
+    ],
+    bloques: [
+      {
+        titulo: "Retribuciones básicas",
+        texto: "Sueldo C1 y trienios. Los fija la normativa presupuestaria de cada año. En 2026 las tablas SEPG publican esas cuantías.",
+        temas: "Ley 29/2014 art. 105 · TREBEP arts. 22 y 23",
+      },
+      {
+        titulo: "Complemento de destino",
+        texto: "El empleo Guardia Civil tiene nivel 17. Cabo y Cabo Primero, nivel 19. El nivel es del empleo, no un extra voluntario.",
+        temas: "RD 950/2005, anexo II",
+      },
+      {
+        titulo: "Complemento específico",
+        texto: "Paga el riesgo y la dedicación. Tiene componente general por empleo y componente singular por puesto. El singular no es una cifra única.",
+        temas: "RD 950/2005, art. 4.B y anexo III",
+      },
+      {
+        titulo: "Turnos, festivos y residencia",
+        texto: "Productividad, festivos, turnicidad y residencia, cuando el puesto los tiene, cambian con el destino. No hay un neto oficial igual para toda España.",
+        temas: "Catálogo de puestos · varía por destino",
+      },
+    ],
+    errores: [],
+    plan: [],
+    tablas: [
+      {
+        titulo: "Cuantías básicas C1 en 2026",
+        columnas: ["Concepto", "Importe oficial"],
+        filas: [
+          ["Sueldo anual (12 pagas)", "10.807,56 €"],
+          ["Sueldo de cada paga extra", "778,42 €"],
+          ["Un trienio al año (12 pagas)", "395,52 €"],
+          ["Trienio en cada paga extra", "28,45 €"],
+          ["Destino nivel 17 (12 pagas)", "5.589,00 €"],
+          ["Destino nivel 17 al mes", "465,75 €"],
+        ],
+        nota: "Fuente: tablas SEPG 2026 (RD-ley 14/2025). El destino se cobra también en las pagas extras. No incluye complemento específico, productividad ni residencia.",
+      },
+      {
+        titulo: "Qué cambia con el destino",
+        columnas: ["Concepto", "De qué depende"],
+        filas: [
+          ["Complemento específico general", "Del empleo. El RD 950/2005 fija el componente general de Guardia Civil."],
+          ["Complemento específico singular", "Del puesto: dificultad, responsabilidad, peligrosidad o penosidad."],
+          ["Turnicidad y festivos", "Del régimen de servicio del puesto, si lo tiene asignado."],
+          ["Residencia e indemnización", "De la localidad y de las normas de indemnización por razón del servicio."],
+        ],
+        nota: "Estas cuantías no se publican como una tabla única para cada destino. Míralas en el catálogo de puestos. No uses una nómina ajena como si fuera la tuya. No publicamos un neto único.",
+      },
+    ],
+    tests: [{ oposicion: "guardia-civil", numero: 15, texto: "Tema 15 · Fuerzas y Cuerpos de Seguridad" }],
+    faq: [
+      {
+        q: "¿Cuánto cobra un Guardia Civil al mes?",
+        a: "No hay una cifra única. Suma el sueldo C1, el destino del empleo, el específico y, si toca, turnos, festivos y residencia. El específico singular sale del puesto, no de un número fijo del cuerpo.",
+      },
+      {
+        q: "¿La Escala de Cabos y Guardias es C1?",
+        a: "Sí, a efectos retributivos. El artículo 105.2 de la Ley 29/2014 equipara de Cabo Mayor a Guardia Civil al grupo C, subgrupo C1.",
+      },
+      {
+        q: "¿El nivel de destino de Guardia Civil es 17?",
+        a: "El anexo II del RD 950/2005 asigna nivel 17 al empleo Guardia Civil. Cabo y Cabo Primero tienen nivel 19.",
+      },
+      {
+        q: "¿Puedo practicar el examen mientras miro el sueldo?",
+        a: "Sí. Abre un test de Guardia Civil y haz hasta tres tandas de diez sin registrarte.",
+      },
+    ],
+    relacionadas: [
+      { href: "/guias/como-preparar-guardia-civil", texto: "Cómo preparar Guardia Civil" },
+      { href: "/guias/requisitos-guardia-civil", texto: "Requisitos de Guardia Civil" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+    ],
+    fuentes: [
+      "Ley 29/2014, art. 105.2 (Cabo Mayor a Guardia Civil, subgrupo C1).",
+      "Real Decreto 950/2005, arts. 3 y 4 y anexos II y III.",
+      "TREBEP, arts. 22 a 24.",
+      "Tablas SEPG de retribuciones del personal funcionario 2026 (RD-ley 14/2025).",
+    ],
+  },
+  {
+    slug: "requisitos-guardia-civil",
+    ruta: "/guias/requisitos-guardia-civil",
+    titulo: "Requisitos Guardia Civil",
+    descripcion:
+      "Requisitos de Guardia Civil 2026: nacionalidad, 18 a 40 años, ESO, carnet B, antecedentes y pruebas físicas. Bases del BOE.",
+    keywords: [
+      "requisitos guardia civil",
+      "edad guardia civil",
+      "requisitos guardia civil cabos y guardias",
+      "carnet B guardia civil",
+    ],
+    h1: "Requisitos para Guardia Civil (Cabos y Guardias)",
+    entradilla:
+      "Las bases de 2026 (BOE-A-2026-9982) piden nacionalidad española, 18 años, no superar 40 en ese año, nivel de ESO, carnet B y aptitud psicofísica.",
+    oposicion: "guardia-civil",
+    landing: LANDING_OPOSICION["guardia-civil"],
+    nombreLanding: "Guardia Civil",
+    grupo: "Guardia Civil",
+    examen: [
+      { n: "18-40", l: "años en el año de la convocatoria" },
+      { n: "ESO", l: "o equivalente de Grado Medio" },
+      { n: "B", l: "permiso de conducción" },
+      { n: "ES", l: "nacionalidad española" },
+    ],
+    bloques: [
+      {
+        titulo: "Nacionalidad y edad",
+        texto: "Nacionalidad española. 18 años cumplidos en el año de la convocatoria y no cumplir 41 en ese mismo año. En 2026 eso equivale a no superar los 40.",
+        temas: "Base 2.1.1, 2.1.6 y 2.1.7",
+      },
+      {
+        titulo: "Titulación y carnet",
+        texto: "Alguno de los requisitos de acceso a Formación Profesional de Grado Medio. El más habitual es el Graduado en ESO. Permiso de la clase B.",
+        temas: "Base 2.1.9 y 2.1.14",
+      },
+      {
+        titulo: "Antecedentes y compromiso",
+        texto: "Sin antecedentes penales. Sin procedimiento abierto por delito doloso. Compromiso de portar armas. Sin separación del servicio ni inhabilitación.",
+        temas: "Base 2.1.3, 2.1.4, 2.1.5 y 2.1.13",
+      },
+      {
+        titulo: "Salud y aspecto",
+        texto: "Aptitud psicofísica: reconocimiento médico según el cuadro de la Orden PCI/155/2019. Hay reglas sobre tatuajes visibles con el uniforme.",
+        temas: "Base 2.1.8 y 2.1.15",
+      },
+    ],
+    errores: [],
+    plan: [],
+    tablas: [
+      {
+        titulo: "Pruebas del proceso",
+        columnas: ["Prueba", "Qué es"],
+        filas: [
+          ["Ortografía", "Apto o no apto. Seis errores o más: no apto."],
+          ["Gramática", "Apto o no apto. Seis errores o más: no apto."],
+          ["Conocimientos", "100 preguntas, cuatro opciones, 0 a 100. Mínimo 50."],
+          ["Inglés", "20 preguntas. Mínimo 8 sobre 20."],
+          ["Psicotécnicos", "80 preguntas en 55 minutos. Mínimo 12 sobre 30."],
+          ["Físicas", "2.000 m, circuito, extensiones de brazos y 50 m de natación. Apto o no apto."],
+          ["Entrevista", "Idoneidad profesional. Apto o no apto."],
+          ["Reconocimiento médico", "Cuadro de exclusiones de la Orden PCI/155/2019. Apto o no apto."],
+        ],
+        nota: "Fuente: BOE-A-2026-9982, bases 5 a 8 y apéndice II. Las marcas físicas cambian por sexo y tramo de edad. Contrasta siempre la convocatoria vigente.",
+      },
+    ],
+    tests: [{ oposicion: "guardia-civil", numero: 4, texto: "Tema 4 · Constitución" }],
+    faq: [
+      {
+        q: "¿Hace falta Bachiller para Guardia Civil?",
+        a: "No. Las bases piden el nivel de acceso a Formación Profesional de Grado Medio. El título habitual es el Graduado en ESO o equivalente. Policía Nacional sí pide Bachiller.",
+      },
+      {
+        q: "¿Hay edad máxima?",
+        a: "Sí. En la convocatoria de 2026 no puedes cumplir 41 años durante ese año. En la práctica, no superar los 40 en el año de la convocatoria.",
+      },
+      {
+        q: "¿Piden carnet de conducir?",
+        a: "Sí. Permiso de la clase B, según la base 2.1.14.",
+      },
+      {
+        q: "¿Puedo ver el tipo de test?",
+        a: "Sí. En la landing de Guardia Civil eliges un tema con preguntas validadas y haces hasta tres test de diez.",
+      },
+    ],
+    relacionadas: [
+      { href: "/guias/como-preparar-guardia-civil", texto: "Cómo preparar Guardia Civil" },
+      { href: "/guias/sueldo-guardia-civil", texto: "Sueldo de Guardia Civil" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+    ],
+    fuentes: [
+      "Resolución 160/38243/2026, BOE-A-2026-9982, bases 2, 5, 6, 7 y 8.",
+      "Orden PCI/155/2019, cuadro médico de exclusiones.",
+      "Temario: Resolución de 26 de junio de 2019, modificada el 3 de octubre de 2022.",
+    ],
+  },
 ];

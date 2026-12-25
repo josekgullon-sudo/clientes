@@ -24,6 +24,8 @@ export type LandingOposicion = {
   psicotecnicosEnApp: boolean;
   /** Fondo del hero. Si falta, se usa el pino de las landings anteriores. */
   heroFondo?: string;
+  /** Color del texto del botón principal sobre el hero. */
+  ctaTexto?: string;
 };
 
 function notaExamen(slug: string): string {
@@ -352,6 +354,69 @@ export const LANDINGS: LandingOposicion[] = [
       "Web independiente. No pertenece al Ministerio de Justicia. La convocatoria oficial se publica en el BOE y en la web del Ministerio de Justicia.",
     psicotecnicosEnApp: false,
     heroFondo: "#312e81",
+  },
+  {
+    oposicion: "guardia-civil",
+    ruta: LANDING_OPOSICION["guardia-civil"],
+    titulo: "Test Guardia Civil",
+    descripcion:
+      "Test de Guardia Civil, Cabos y Guardias: 25 temas oficiales y test por tema. Cada pregunta explica la respuesta y cita el BOE.",
+    keywords: [
+      "test guardia civil",
+      "oposiciones guardia civil",
+      "temario guardia civil cabos y guardias",
+      "examen guardia civil",
+      "test escala de cabos y guardias",
+    ],
+    antetitulo: "Oposiciones Guardia Civil · Cabos y Guardias",
+    h1: "Test de Guardia Civil que",
+    h1Acento: "te explican cada respuesta",
+    entradilla:
+      "Los 25 temas del programa oficial. Practicas los que ya tienen preguntas validadas. Cada una cita el artículo y tus fallos vuelven hasta que los dominas.",
+    nombreMiga: "Guardia Civil",
+    cifras: [
+      { n: "25", l: "temas oficiales" },
+      { n: "", l: "preguntas validadas disponibles", real: "preguntas" },
+      { n: "3", l: "tests gratis sin registro" },
+      { n: "C1", l: "equivalencia retributiva" },
+    ],
+    faq: [
+      {
+        q: "¿Cómo es el examen de Guardia Civil?",
+        a: "El acceso es por concurso-oposición. La prueba de conocimientos dura 140 minutos: ortografía, gramática, 100 preguntas del temario y 20 de inglés. Cada pregunta de conocimientos tiene cuatro opciones y el error resta un tercio. Hace falta al menos 50 sobre 100. Después vienen psicotécnicos, físicas, entrevista y reconocimiento médico.",
+      },
+      {
+        q: "¿Cuántos temas tiene el temario?",
+        a: "Son 25 temas, del temario de la Resolución de 26 de junio de 2019, modificado el 3 de octubre de 2022. Aquí ves todos. El test público solo abre los temas que ya tienen preguntas validadas.",
+      },
+      {
+        q: "¿Qué título piden?",
+        a: "Hay que cumplir alguno de los requisitos de acceso a Formación Profesional de Grado Medio. El más habitual es el Graduado en ESO o un nivel superior. Lo concreta la convocatoria del BOE.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: `La última convocatoria publicada es ${convocatoria("guardia-civil")}. ${notaExamen("guardia-civil")}`,
+      },
+      {
+        q: "¿Sirve si también preparo Policía Nacional?",
+        a: "Hay materias comunes: Constitución, penal, extranjería, seguridad ciudadana y protección de datos. Los programas no son iguales. Policía pide Bachiller; Guardia Civil pide el nivel de acceso a Grado Medio y no superar 40 años en el año de la convocatoria. Puedes cambiar de oposición en tu cuenta.",
+      },
+      ...FAQ_COMUN("la Guardia Civil"),
+    ],
+    guia: "/guias/como-preparar-guardia-civil",
+    guias: [
+      { href: "/guias/como-preparar-guardia-civil", texto: "Cómo preparar Guardia Civil" },
+      { href: "/guias/sueldo-guardia-civil", texto: "Sueldo de Guardia Civil" },
+      { href: "/guias/requisitos-guardia-civil", texto: "Requisitos de Guardia Civil" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+      { href: "/plan-estudio/guardia-civil", texto: "Plan de estudio de Guardia Civil" },
+      { href: "/policia", texto: "También preparamos Policía Nacional" },
+    ],
+    aviso:
+      "Web independiente. No pertenece a la Guardia Civil ni al Ministerio del Interior o de Defensa. La convocatoria oficial se publica en el BOE y en la web de la Guardia Civil.",
+    psicotecnicosEnApp: false,
+    heroFondo: "#1a2e14",
+    ctaTexto: "#1a2e14",
   },
 ];
 

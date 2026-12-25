@@ -19,7 +19,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "guardia-civil": 4
       }
     },
     {
@@ -40,7 +41,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 2
+        "policia-nacional": 2,
+        "guardia-civil": 4
       }
     },
     {
@@ -61,7 +63,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -82,7 +85,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -103,7 +107,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -124,7 +129,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -145,7 +151,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -166,7 +173,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -187,7 +195,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -208,7 +217,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -229,7 +239,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -250,7 +261,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -271,7 +283,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -292,7 +305,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 3
+        "policia-nacional": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -354,7 +368,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 8
+        "agente-aeat": 8,
+        "guardia-civil": 10
       }
     },
     {
@@ -374,7 +389,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 8
+        "agente-aeat": 8,
+        "guardia-civil": 10
       }
     },
     {
@@ -395,7 +411,8 @@
       "estado": "validada",
       "temas": {
         "agente-aeat": 8,
-        "policia-nacional": 4
+        "policia-nacional": 4,
+        "guardia-civil": 5
       }
     },
     {
@@ -415,7 +432,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -435,7 +453,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -455,7 +474,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -475,7 +495,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -495,7 +516,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -515,7 +537,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -535,7 +558,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -555,7 +579,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -575,7 +600,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -595,7 +621,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -615,7 +642,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -635,7 +663,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -655,7 +684,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -675,7 +705,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -695,7 +726,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -715,7 +747,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -735,7 +768,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -755,7 +789,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -775,7 +810,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -795,7 +831,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -815,7 +852,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -835,7 +873,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -855,7 +894,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -875,7 +915,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     },
     {
@@ -895,7 +936,8 @@
       "fecha_version_boe": "2024-11-07",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 9
+        "agente-aeat": 9,
+        "guardia-civil": 10
       }
     }
   ]

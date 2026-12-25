@@ -329,11 +329,12 @@ export const GRUPOS_GUIAS = [
   "Agente de Hacienda",
   "Tramitación Procesal",
   "Auxilio Judicial",
+  "Guardia Civil",
 ] as const;
 
 export const INDICE_GUIAS = {
   titulo: "Guías para opositar",
   descripcion:
-    "Guías para preparar Policía, Auxiliar, Administrativo, Hacienda y Justicia: examen, requisitos, sueldo oficial y test gratis.",
+    "Guías para preparar Policía, Guardia Civil, Auxiliar, Administrativo, Hacienda y Justicia: examen, requisitos, sueldo y test.",
   ruta: "/guias",
 };

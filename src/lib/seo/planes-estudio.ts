@@ -185,6 +185,28 @@ export const PLANES_ESTUDIO: PlanEstudioSeo[] = [
     guia: "/guias/como-preparar-policia-nacional",
     faq: FAQ_VUELTAS("Policía Nacional", 48),
   },
+  {
+    oposicion: "guardia-civil",
+    slug: "guardia-civil",
+    ruta: RUTA_PLAN["guardia-civil"],
+    titulo: "Plan de estudio Guardia Civil",
+    descripcion:
+      "Plan de estudio de Guardia Civil: 25 temas en tres vueltas, calendario semanal y test públicos. Ajusta meses, horas y empieza.",
+    keywords: [
+      "plan de estudio guardia civil",
+      "planning estudio guardia civil",
+      "cómo estudiar guardia civil cabos y guardias",
+      "calendario temario guardia civil",
+    ],
+    h1: "Plan de estudio de",
+    h1Acento: "Guardia Civil",
+    entradilla:
+      "Los 25 temas de Cabos y Guardias. Elige plazo y horas. Ves las tres vueltas, las fechas reales y el test de cada tema publicado.",
+    nombreMiga: "Guardia Civil",
+    landing: LANDING_OPOSICION["guardia-civil"],
+    guia: "/guias/como-preparar-guardia-civil",
+    faq: FAQ_VUELTAS("Guardia Civil", 25),
+  },
 ];
 
 export const FAQ_HUB_PLAN: FaqItem[] = [

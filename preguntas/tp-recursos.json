@@ -558,7 +558,8 @@
       "fecha_version_boe": "2026-04-09",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 24
+        "tramitacion-procesal": 24,
+        "guardia-civil": 9
       }
     },
     {
@@ -578,7 +579,8 @@
       "fecha_version_boe": "2026-04-09",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 24
+        "tramitacion-procesal": 24,
+        "guardia-civil": 9
       }
     },
     {
@@ -598,7 +600,8 @@
       "fecha_version_boe": "2026-04-09",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 24
+        "tramitacion-procesal": 24,
+        "guardia-civil": 9
       }
     },
     {
@@ -618,7 +621,8 @@
       "fecha_version_boe": "2026-04-09",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 24
+        "tramitacion-procesal": 24,
+        "guardia-civil": 9
       }
     },
     {
@@ -638,7 +642,8 @@
       "fecha_version_boe": "2026-04-09",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 24
+        "tramitacion-procesal": 24,
+        "guardia-civil": 9
       }
     },
     {
@@ -658,7 +663,8 @@
       "fecha_version_boe": "2026-04-09",
       "estado": "validada",
       "temas": {
-        "tramitacion-procesal": 24
+        "tramitacion-procesal": 24,
+        "guardia-civil": 9
       }
     }
   ]

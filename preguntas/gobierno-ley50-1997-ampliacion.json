@@ -573,7 +573,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 3,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -598,7 +599,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 3,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 4
       }
     },
     {
@@ -623,7 +625,8 @@
         "agente-aeat": 3,
         "tramitacion-procesal": 3,
         "policia-nacional": 3,
-        "auxilio-judicial": 3
+        "auxilio-judicial": 3,
+        "guardia-civil": 4
       }
     }
   ]

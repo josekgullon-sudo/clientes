@@ -1343,5 +1343,172 @@
         "titulo": "Conceptos de archivo judicial y de documentación judicial en relación con la legislación vigente en materia de archivos judiciales. Formas de remisión de documentación judicial y relaciones documentales. Nuevas tecnologías en los archivos judiciales de gestión. Las juntas de expurgo de la documentación judicial."
       }
     ]
+  },
+  {
+    "slug": "guardia-civil",
+    "nombre": "Guardia Civil (Escala de Cabos y Guardias)",
+    "activa": true,
+    "verificado": true,
+    "formato_simulacro": {
+      "minutos": 140,
+      "penalizacion": 0.3333,
+      "escala": 100,
+      "partes": [
+        {
+          "bloque": "I",
+          "preguntas": 24,
+          "parte": 1
+        },
+        {
+          "bloque": "II",
+          "preguntas": 28,
+          "parte": 1
+        },
+        {
+          "bloque": "III",
+          "preguntas": 24,
+          "parte": 1
+        },
+        {
+          "bloque": "IV",
+          "preguntas": 24,
+          "parte": 1
+        }
+      ],
+      "nota": "Verificado con la Resolución 160/38243/2026, de 5 de mayo (BOE-A-2026-9982), y el temario de la Resolución de 26 de junio de 2019, modificado por la de 3 de octubre de 2022. Acceso directo, concurso-oposición, Escala de Cabos y Guardias. La prueba de conocimientos teórico-prácticos dura 140 minutos e incluye ortografía (apto/no apto), gramática (apto/no apto), 100 preguntas de conocimientos generales y 20 de lengua inglesa. Cada pregunta tiene cuatro opciones; la fórmula es Px = Y/T · (A − E/(N−1)), con N = 4, así que cada error resta un tercio. Conocimientos generales: 0 a 100, mínimo 50. El simulacro practica las 100 preguntas de conocimientos con esa penalización y el tiempo del bloque completo. Ortografía, gramática, inglés, psicotécnicos, físicas, entrevista y reconocimiento médico no entran en el simulacro. El temario oficial tiene 25 temas; aquí se agrupan en cuatro bloques para el estudio."
+    },
+    "examen_estimado": {
+      "fecha": "2027-07-15",
+      "etiqueta": "verano de 2027",
+      "convocatoria": "BOE-A-2026-9982",
+      "nota": "Estimación a partir de la última convocatoria (resolución de mayo de 2026). La convocatoria siguiente todavía no está publicada. No es la fecha oficial: esa se publica en el BOE y en la web de la Guardia Civil."
+    },
+    "temas": [
+      {
+        "numero": 1,
+        "bloque": "I",
+        "titulo": "Derechos humanos. Carta de las Naciones Unidas y sus órganos. Declaración Universal de Derechos Humanos. Convenio europeo para la protección de los derechos y de las libertades fundamentales y Tribunal Europeo de Derechos Humanos. Carta Social Europea. Pactos internacionales de derechos. Convención contra la tortura y su Protocolo facultativo. Carta de los Derechos Fundamentales de la UE. Estatuto de Roma y Ley Orgánica 18/2003. Mecanismo Nacional de Prevención de la Tortura."
+      },
+      {
+        "numero": 2,
+        "bloque": "I",
+        "titulo": "Igualdad efectiva de mujeres y hombres. Ley Orgánica 3/2007, de 22 de marzo: principio de igualdad y tutela contra la discriminación; políticas públicas; igualdad en el empleo público; disposiciones organizativas."
+      },
+      {
+        "numero": 3,
+        "bloque": "I",
+        "titulo": "Prevención de riesgos laborales. Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales. Real Decreto 67/2010. Real Decreto 179/2005, sobre prevención de riesgos laborales en la Guardia Civil."
+      },
+      {
+        "numero": 4,
+        "bloque": "I",
+        "titulo": "Derecho constitucional. La Constitución Española de 1978. Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo. Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen."
+      },
+      {
+        "numero": 5,
+        "bloque": "I",
+        "titulo": "Derecho de la Unión Europea. Tratado de la Unión Europea y Tratado de Funcionamiento de la Unión Europea: instituciones, principios y disposiciones generales."
+      },
+      {
+        "numero": 6,
+        "bloque": "I",
+        "titulo": "Instituciones internacionales: evolución histórica, ámbito geográfico, estructura y funciones. ONU, Consejo de Europa, Unión Europea, OTAN, INTERPOL, EUROPOL, EUROJUST, FRONTEX y CEPOL."
+      },
+      {
+        "numero": 7,
+        "bloque": "II",
+        "titulo": "Derecho civil. Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil: título preliminar y libro I, de las personas."
+      },
+      {
+        "numero": 8,
+        "bloque": "II",
+        "titulo": "Derecho penal. Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal: disposiciones generales, infracción penal, personas responsables, penas y principales delitos del programa."
+      },
+      {
+        "numero": 9,
+        "bloque": "II",
+        "titulo": "Derecho procesal penal. Ley de Enjuiciamiento Criminal. Ley Orgánica 6/1984, de habeas corpus. Ley Orgánica 6/1985, del Poder Judicial. Policía Judicial. Ley 4/2015, del Estatuto de la víctima del delito."
+      },
+      {
+        "numero": 10,
+        "bloque": "II",
+        "titulo": "Derecho administrativo. Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público."
+      },
+      {
+        "numero": 11,
+        "bloque": "II",
+        "titulo": "Protección de datos. Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales."
+      },
+      {
+        "numero": 12,
+        "bloque": "II",
+        "titulo": "Extranjería. Inmigración. Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social. Real Decreto 240/2007, sobre entrada, libre circulación y residencia de ciudadanos de la Unión Europea."
+      },
+      {
+        "numero": 13,
+        "bloque": "II",
+        "titulo": "Seguridad pública y seguridad privada. Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana. Ley 5/2014, de 4 de abril, de Seguridad Privada."
+      },
+      {
+        "numero": 14,
+        "bloque": "III",
+        "titulo": "Ministerio del Interior. Ministerio de Defensa. Estructura orgánica básica de ambos departamentos."
+      },
+      {
+        "numero": 15,
+        "bloque": "III",
+        "titulo": "Fuerzas y Cuerpos de Seguridad. Guardia Civil. Ley Orgánica 2/1986. Ley 29/2014, de Régimen del Personal de la Guardia Civil. Estructura orgánica de los servicios centrales. Historia de la Guardia Civil. Ley Orgánica 11/2007, de derechos y deberes."
+      },
+      {
+        "numero": 16,
+        "bloque": "III",
+        "titulo": "Materias socio-culturales. Protección civil. Desarrollo sostenible. Eficiencia energética."
+      },
+      {
+        "numero": 17,
+        "bloque": "III",
+        "titulo": "Materias técnico-científicas. Tecnologías de la información y la comunicación."
+      },
+      {
+        "numero": 18,
+        "bloque": "III",
+        "titulo": "Topografía. Elementos geográficos, coordenadas, escalas, representación del terreno, planimetría y altimetría."
+      },
+      {
+        "numero": 19,
+        "bloque": "III",
+        "titulo": "Deontología profesional. Principios básicos de la ONU sobre el empleo de la fuerza y de armas de fuego. Real Decreto 176/2022, código de conducta del personal de la Guardia Civil."
+      },
+      {
+        "numero": 20,
+        "bloque": "IV",
+        "titulo": "Responsabilidad penal de los menores. Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores."
+      },
+      {
+        "numero": 21,
+        "bloque": "IV",
+        "titulo": "Protección integral contra la violencia de género. Ley Orgánica 1/2004, de 28 de diciembre."
+      },
+      {
+        "numero": 22,
+        "bloque": "IV",
+        "titulo": "Armas y explosivos. Real Decreto 137/1993, Reglamento de Armas. Real Decreto 130/2017, Reglamento de Explosivos."
+      },
+      {
+        "numero": 23,
+        "bloque": "IV",
+        "titulo": "Derecho fiscal. Ley Orgánica 12/1995, de represión del contrabando. Reglamento (UE) n.º 952/2013, Código Aduanero de la Unión: disposiciones generales, deuda aduanera, despacho a libre práctica, regímenes especiales y salida de mercancías."
+      },
+      {
+        "numero": 24,
+        "bloque": "IV",
+        "titulo": "Inglés. Comprensión escrita y ortografía sobre un texto en inglés, de acuerdo con el currículo de Educación Secundaria Obligatoria."
+      },
+      {
+        "numero": 25,
+        "bloque": "IV",
+        "titulo": "Lengua española. Prueba de ortografía y prueba de gramática, sobre aspectos morfológicos y sintácticos."
+      }
+    ]
   }
 ]

@@ -12,6 +12,7 @@ import {
   Repeat,
   Scale,
   Shield,
+  TreePine,
 } from "lucide-react";
 import { Cabecera } from "@/components/cabecera";
 import { Faq } from "@/components/faq";
@@ -40,6 +41,7 @@ const TARJETAS = [
   { oposicion: "tramitacion-procesal", icono: Scale, fondo: "bg-morado-suave text-morado-texto", detalle: "Justicia C1 · 37 temas" },
   { oposicion: "auxilio-judicial", icono: Gavel, fondo: "bg-naranja-suave text-naranja-texto", detalle: "Justicia C2 · 26 temas" },
   { oposicion: "policia-nacional", icono: Shield, fondo: "bg-teja-suave text-teja", detalle: "Escala Básica · 48 temas" },
+  { oposicion: "guardia-civil", icono: TreePine, fondo: "bg-[#1a2e14] text-[#facc15]", detalle: "Cabos y Guardias · 25 temas" },
 ] as const;
 
 export default function PaginaPlanEstudioHub() {
