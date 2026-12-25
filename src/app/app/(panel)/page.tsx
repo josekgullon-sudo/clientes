@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { Boton, EnlaceBoton } from "@/components/boton";
 import { CaminoJuego } from "@/components/estudio/camino-juego";
 import { CofreDiario } from "@/components/estudio/cofre";
+import { PrimerosPasos } from "@/components/estudio/primeros-pasos";
 import { TarjetaTestHoy } from "@/components/estudio/tarjeta-hoy";
 import { Avatar } from "@/components/ui/avatar";
 import { InstalarApp } from "@/components/app/instalar-app";
@@ -14,7 +15,7 @@ import { Clara } from "@/components/mascota/clara";
 import { caminoTemas, cofreHoy, estadisticasUsuario, ligaSemanal } from "@/lib/datos/estudio";
 import { siguienteBloqueado, siguienteLeccion } from "@/lib/estudio/camino";
 import { diasEntre, hoyMadrid } from "@/lib/seo/seleccion";
-import { examenEstimado } from "@/lib/examen";
+import { fechaExamenVigente } from "@/lib/examen";
 import { curiosidadDelDia } from "@/lib/estudio/curiosidades";
 import { CUOTA_GRATIS, datosOposicion } from "@/lib/sitio";
 import { estadoTestHoy } from "@/lib/datos/retencion";
@@ -151,7 +152,7 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
   const objetivo = estudio?.objetivo_diario ?? 10;
   const hechasHoy = estudio?.preguntas_hoy ?? 0;
   const aciertosHoy = estudio?.aciertos_hoy ?? 0;
-  const fechaExamen = estudio?.fecha_examen ?? examenEstimado(estudio?.oposicion)?.fecha ?? null;
+  const fechaExamen = fechaExamenVigente(estudio?.fecha_examen, estudio?.oposicion);
   const diasExamen = fechaExamen ? diasEntre(hoyMadrid(), fechaExamen) : null;
   const leccion = camino ? siguienteLeccion(camino, suscrito) : null;
   const bloqueada = camino ? siguienteBloqueado(camino, suscrito) : null;
@@ -206,6 +207,17 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
         </span>
         <span className="font-semibold">{mensaje}</span>
       </ClaraDice>
+
+      {estudio && (
+        <PrimerosPasos
+          respuestas={estudio.respuestas_total}
+          racha={rachaVisible}
+          rachaMaxima={estudio.racha_maxima}
+          objetivo={objetivo}
+          hechasHoy={hechasHoy}
+          href="/app/diez"
+        />
+      )}
 
       {!puedeLeccion && !suscrito && (
         <section

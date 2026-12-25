@@ -4,10 +4,21 @@
  * opositor en cada paso: saluda, celebra, anima tras un fallo, piensa o duerme.
  * SVG puro, sin imágenes externas. Los colores son de marca y no cambian con el tema.
  */
+"use client";
 
-import { useId } from "react";
+import { createContext, useContext, useId } from "react";
 
 export type TrajeClara = "policia";
+
+/** Traje por defecto de todas las Claras de un árbol: el área privada se viste según la oposición. */
+const TrajeContexto = createContext<TrajeClara | undefined>(undefined);
+
+export function TrajeClaraProvider({ traje, children }: { traje: TrajeClara | undefined; children: React.ReactNode }) {
+  return <TrajeContexto.Provider value={traje}>{children}</TrajeContexto.Provider>;
+}
+
+/** Traje que corresponde a una oposición. */
+export const trajeDe = (oposicion: string | null | undefined): TrajeClara | undefined => (oposicion === "policia-nacional" ? "policia" : undefined);
 
 export type PoseClara = "hola" | "feliz" | "celebra" | "animo" | "piensa" | "duerme" | "premium" | "senala";
 
@@ -151,7 +162,8 @@ export function Clara({
 }) {
   const [izq, der] = brazos[pose];
   const uid = useId().replace(/:/g, "");
-  const policia = traje === "policia";
+  const delContexto = useContext(TrajeContexto);
+  const policia = (traje ?? delContexto) === "policia";
   return (
     <svg
       viewBox="0 0 120 150"

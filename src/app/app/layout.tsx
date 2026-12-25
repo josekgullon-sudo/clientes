@@ -1,13 +1,16 @@
+import { TrajeClaraProvider, trajeDe } from "@/components/mascota/clara";
 import { Latido } from "@/components/latido";
 import { tocarAcceso } from "@/lib/crm/eventos";
+import { estadisticasUsuario } from "@/lib/datos/estudio";
 
 /** Cualquier visita con sesión actualiza el último acceso, como mucho cada 10 minutos. */
 export default async function LayoutApp({ children }: LayoutProps<"/app">) {
   await tocarAcceso();
+  const estudio = await estadisticasUsuario().catch(() => null);
   return (
-    <>
+    <TrajeClaraProvider traje={trajeDe(estudio?.oposicion)}>
       <Latido />
       {children}
-    </>
+    </TrajeClaraProvider>
   );
 }

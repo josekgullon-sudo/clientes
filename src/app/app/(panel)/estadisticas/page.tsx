@@ -6,7 +6,7 @@ import { EnlaceBoton } from "@/components/boton";
 import { Clara } from "@/components/mascota/clara";
 import { Tablero } from "@/components/estudio/tablero";
 import { estadisticasUsuario } from "@/lib/datos/estudio";
-import { examenEstimado } from "@/lib/examen";
+import { examenEstimado, fechaExamenVigente } from "@/lib/examen";
 import { datosOposicion } from "@/lib/sitio";
 import { diasEntre, hoyMadrid, sumarDias } from "@/lib/seo/seleccion";
 import { tituloCorto } from "@/lib/tema";
@@ -53,7 +53,7 @@ export default async function Estadisticas() {
 
   const textos = datosOposicion(est.oposicion);
   const estimada = examenEstimado(est.oposicion);
-  const fecha = est.fecha_examen ?? estimada?.fecha ?? null;
+  const fecha = fechaExamenVigente(est.fecha_examen, est.oposicion);
   const dias = fecha ? diasEntre(hoyMadrid(), fecha) : null;
   const pendientes = est.temas.reduce((s, t) => s + Math.max(0, t.total - t.dominadas), 0);
   const diasRitmo = est.objetivo_diario > 0 ? Math.ceil(pendientes / est.objetivo_diario) : null;
@@ -100,7 +100,7 @@ export default async function Estadisticas() {
                   {Math.max(0, dias)} <span className="font-sans text-lg font-semibold text-pizarra">días</span>
                 </p>
                 <p className="mt-2 text-sm text-pizarra">
-                  {est.fecha_examen ? "Fecha que guardaste." : estimada ? `Estimación: ${estimada.etiqueta}. ${estimada.nota}` : ""}
+                  {est.fecha_examen && fecha === est.fecha_examen ? "Fecha que guardaste." : estimada ? `Estimación: ${estimada.etiqueta}. ${estimada.nota}` : ""}
                 </p>
               </>
             )}

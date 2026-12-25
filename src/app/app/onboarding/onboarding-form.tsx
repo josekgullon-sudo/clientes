@@ -4,7 +4,10 @@ import { ArrowLeft, CalendarDays, CircleHelp, Landmark } from "lucide-react";
 import { useState } from "react";
 import { Boton } from "@/components/boton";
 import { ClaraDice } from "@/components/mascota/bocadillo";
-import { OPOSICIONES } from "@/lib/sitio";
+import { TrajeClaraProvider, trajeDe } from "@/components/mascota/clara";
+import { fechaExamenVigente } from "@/lib/examen";
+import { diasEntre, hoyMadrid } from "@/lib/seo/seleccion";
+import { OPOSICIONES, datosOposicion } from "@/lib/sitio";
 import { guardarAjustes } from "../ajustes";
 
 const PASOS = 4;
@@ -38,7 +41,11 @@ export function OnboardingForm({
   const [objetivo, setObjetivo] = useState(10);
   const [sinFecha, setSinFecha] = useState(false);
 
+  const fechaPlan = sinFecha || !fecha ? fechaExamenVigente(null, oposicion) : fecha;
+  const diasPlan = fechaPlan ? Math.max(0, diasEntre(hoyMadrid(), fechaPlan)) : null;
+
   return (
+    <TrajeClaraProvider traje={trajeDe(oposicion)}>
     <div className="flex flex-col gap-6">
       <div className="flex items-center gap-2">
         {paso > 1 && (
@@ -198,6 +205,28 @@ export function OnboardingForm({
             </span>
           </ClaraDice>
           <h1 className="sr-only">Test de nivel</h1>
+          <div className="relative overflow-hidden rounded-[1.25rem] border-2 border-pino/40 bg-pino-suave p-5">
+            <div className="confeti" aria-hidden="true">
+              {Array.from({ length: 14 }, (_, i) => (
+                <span key={i} style={{ left: `${4 + i * 7}%`, animationDelay: `${i * 0.05}s` }} />
+              ))}
+            </div>
+            <p className="antetitulo">Tu plan</p>
+            <p className="mt-1 font-display text-xl font-black">{datosOposicion(oposicion).corto}</p>
+            <ul className="mt-3 grid grid-cols-2 gap-3 text-center">
+              <li className="rounded-2xl bg-superficie px-2 py-3">
+                <p className="cifras font-display text-2xl font-black">{objetivo}</p>
+                <p className="text-xs font-semibold text-pizarra">preguntas al día</p>
+              </li>
+              <li className="rounded-2xl bg-superficie px-2 py-3">
+                <p className="cifras font-display text-2xl font-black">{diasPlan ?? "—"}</p>
+                <p className="text-xs font-semibold text-pizarra">días al examen</p>
+              </li>
+            </ul>
+            <p className="mt-3 text-sm font-semibold text-pizarra">
+              Cada día que llegues a tu objetivo suma a tu racha y ganas XP para la liga y el cofre.
+            </p>
+          </div>
           <input type="hidden" name="objetivo" value={objetivo} />
           <input type="hidden" name="fecha" value={sinFecha ? "" : fecha} />
           <input type="hidden" name="completar" value="1" />
@@ -215,5 +244,6 @@ export function OnboardingForm({
         </form>
       )}
     </div>
+    </TrajeClaraProvider>
   );
 }
