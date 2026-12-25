@@ -12,6 +12,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { RAIZ, cargarLeyes, cargarOposiciones, cargarPreguntas, cargarPublicas } from "./lib/cargar";
 
+const iIds = process.argv.indexOf("--ids");
+const prefijosIds = iIds >= 0 ? process.argv[iIds + 1].split(",") : null;
 const iSolo = process.argv.indexOf("--solo");
 const solo = iSolo >= 0 ? process.argv[iSolo + 1] : null;
 const t = (v: string | null | undefined) => (v == null ? "null" : `'${v.replaceAll("'", "''")}'`);
@@ -47,7 +49,7 @@ for (const o of cargarOposiciones()) {
 out.push("");
 
 const preguntas = cargarPreguntas().filter(
-  (p) => (p.estado === "validada" || p.estado === "retirada") && (!solo || solo in p.temas),
+  (p) => (p.estado === "validada" || p.estado === "retirada") && (!solo || solo in p.temas) && (!prefijosIds || prefijosIds.some((x) => p.id.startsWith(x))),
 );
 // Con --solo, las preguntas que ya estaban en producción (ids sin el prefijo de la oposición) solo reciben su tema.
 const esNueva = (id: string) => !solo || id.startsWith("pn-");
@@ -86,6 +88,6 @@ out.push("", "commit;", "");
 
 const dir = join(RAIZ, "supabase", "produccion");
 mkdirSync(dir, { recursive: true });
-const destino = join(dir, solo ? `03-${solo}.sql` : "02-preguntas.sql");
+const destino = join(dir, prefijosIds ? "04-lote.sql" : solo ? `03-${solo}.sql` : "02-preguntas.sql");
 writeFileSync(destino, out.join("\n"));
 console.log(`${subidas.size} preguntas validadas y ${publicas} públicas en ${destino}`);
