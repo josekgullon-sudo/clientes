@@ -4,7 +4,7 @@ export const SITIO = {
   lema: "Test de oposiciones con cada respuesta explicada",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   descripcion:
-    "Test para preparar el Auxiliar, el Administrativo, Agente de Hacienda y Tramitación Procesal con la explicación de cada respuesta y el artículo exacto de la ley. 20 preguntas al día gratis.",
+    "Test para preparar el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal y Policía Nacional con la explicación de cada respuesta y el artículo exacto de la ley. 20 preguntas al día gratis.",
   avisoNoOficial:
     "No somos una plataforma oficial ni estamos vinculados al INAP ni a ningún organismo público.",
 } as const;
@@ -108,12 +108,35 @@ const TODAS = [
       IV: { nombre: "Informática, Windows y Microsoft 365", titulo: "Ofimática" },
     },
   },
+  {
+    slug: "policia-nacional",
+    nombre: "Policía Nacional (Escala Básica)",
+    corto: "Policía Nacional",
+    grupo: "Escala Básica",
+    detalle: "Escala Básica · categoría de Policía",
+    escala: 10,
+    penalizacion: "de un tercio",
+    simulacro:
+      "Reúne 100 preguntas de los 45 temas del programa y 40 psicotécnicos, con el tiempo proporcional al examen real. Las pruebas físicas, la entrevista y el reconocimiento médico no se practican aquí.",
+    ritmo: "En el examen tienes 30 s por pregunta (50 min para 100 preguntas).",
+    partes: ["Primera prueba · test de conocimientos", "Tercera prueba · psicotécnicos"],
+    notaPrediccion: " Las pruebas físicas y la entrevista no entran en la predicción.",
+    bloques: {
+      I: { nombre: "Ciencias jurídicas", titulo: "Ciencias jurídicas" },
+      II: { nombre: "Ciencias sociales" },
+      III: { nombre: "Materias técnico-científicas", titulo: "Técnico-científicas" },
+      IV: { nombre: "Aptitudes numéricas, verbales y lógicas", titulo: "Psicotécnicos" },
+    },
+  },
 ] as const;
+
+/** Pon `true` cuando el SQL de las preguntas de Policía Nacional esté aplicado en producción. */
+const POLICIA_LISTA = false;
 
 /** Pon `false` si hay que ocultar Tramitación Procesal de los selectores (por ejemplo, antes de subir sus preguntas). */
 const TRAMITACION_LISTA = true;
 
-export const OPOSICIONES = TODAS.filter((o) => o.slug !== "tramitacion-procesal" || TRAMITACION_LISTA);
+export const OPOSICIONES = TODAS.filter((o) => (o.slug !== "tramitacion-procesal" || TRAMITACION_LISTA) && (o.slug !== "policia-nacional" || POLICIA_LISTA));
 
 type InfoBloque = { nombre: string; titulo?: string };
 export type DatosOposicion = (typeof OPOSICIONES)[number] & { bloques: Record<string, InfoBloque> };

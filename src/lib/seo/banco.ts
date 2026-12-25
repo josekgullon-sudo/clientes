@@ -16,6 +16,7 @@ const PREFIJO_OPOSICION: Record<string, string> = {
   "admin-age": "administrativo",
   "agente-aeat": "agente-hacienda",
   "tramitacion-procesal": "tramitacion-procesal",
+  "policia-nacional": "policia",
 };
 
 export type OposicionPublica = {
@@ -53,6 +54,7 @@ const CORTO: Record<string, string> = {
   "admin-age": "Administrativo",
   "agente-aeat": "Agente de Hacienda",
   "tramitacion-procesal": "Tramitación Procesal",
+  "policia-nacional": "Policía Nacional",
 };
 
 type Datos = {

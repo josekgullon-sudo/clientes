@@ -17,7 +17,7 @@
       "explicacion": "El NIST lo describe como el software «master control application» que ejecuta el ordenador: es el primer programa que se carga al arrancar y fija las normas que siguen las aplicaciones.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -38,7 +38,7 @@
       "explicacion": "El glosario del NIST indica que el sistema operativo es el primer programa cargado al arrancar y que su núcleo (kernel) permanece en memoria.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -59,7 +59,7 @@
       "explicacion": "NIST SP 800-152 lo define como un conjunto de software que gestiona los recursos hardware y ofrece servicios comunes a los programas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -80,7 +80,7 @@
       "explicacion": "El glosario del NIST señala que las aplicaciones recurren al sistema operativo para la mayoría de las tareas de interfaz de usuario y gestión de archivos.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -101,7 +101,7 @@
       "explicacion": "La documentación oficial del kernel indica que Linux es un núcleo «Unix-like» construido desde cero por Linus Torvalds con ayuda de programadores voluntarios.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -122,7 +122,7 @@
       "explicacion": "El README oficial del kernel establece que Linux se distribuye bajo la licencia GPL versión 2.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -143,7 +143,7 @@
       "explicacion": "La documentación del kernel lo describe como un sistema de tipo Unix que apunta al cumplimiento de POSIX y Single UNIX Specification, con multitarea y memoria virtual.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -164,7 +164,7 @@
       "explicacion": "El README del kernel enumera entre sus características la multitarea, la memoria virtual, las bibliotecas compartidas y la red IPv4/IPv6.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -185,7 +185,7 @@
       "explicacion": "La documentación para desarrolladores indica que «the foundation of the Android platform is the Linux kernel».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -206,7 +206,7 @@
       "explicacion": "La HAL proporciona interfaces estándar que exponen las capacidades del hardware (cámara, Bluetooth…) al framework de la API de Java.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -227,7 +227,7 @@
       "explicacion": "La documentación señala que desde Android 5.0 (API 21) cada app se ejecuta en su propio proceso con su propia instancia de Android Runtime (ART).",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -248,7 +248,7 @@
       "explicacion": "Según la documentación oficial, antes de Android 5.0 (API 21) el entorno de ejecución era Dalvik; después pasó a ser ART.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -269,7 +269,7 @@
       "explicacion": "La documentación explica que ART ejecuta archivos DEX (Dalvik Executable), un bytecode diseñado para Android con una huella de memoria mínima.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -290,7 +290,7 @@
       "explicacion": "El activity manager «manages the lifecycle of apps and provides a common navigation back stack»; las alertas son del notification manager y el intercambio de datos de los content providers.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -311,7 +311,7 @@
       "explicacion": "La documentación indica que los content providers permiten a las apps acceder a datos de otras apps, como la de Contactos, o compartir los propios.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -332,7 +332,7 @@
       "explicacion": "Apple documenta que el entorno del kernel está «built on top of Mach 3.0» y forma parte de Darwin, la base de código abierto del sistema.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -353,7 +353,7 @@
       "explicacion": "La documentación de Apple indica que la capa BSD ofrece el modelo de procesos (IDs, señales), permisos de archivo, hilos POSIX y sockets BSD.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -374,7 +374,7 @@
       "explicacion": "Según la documentación de Apple, los controladores usan I/O Kit, escrito en un subconjunto restringido de C++, con plug and play, conexión en caliente y gestión de energía.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -395,7 +395,7 @@
       "explicacion": "Apple explica que la memoria protegida impide que una aplicación escriba en la memoria de otra o del sistema; además hay multitarea expulsiva y memoria virtual.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -416,7 +416,7 @@
       "explicacion": "Microsoft define el registro como «a system-defined database in which applications and system components store and retrieve configuration data».",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -437,7 +437,7 @@
       "explicacion": "Microsoft define el sistema de archivos como lo que «enables applications to store and retrieve files on storage devices», organizados de forma jerárquica.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -458,7 +458,7 @@
       "explicacion": "La documentación de Microsoft indica que todos los sistemas de archivos soportados tienen volúmenes, directorios (colección jerárquica) y archivos (agrupación lógica de datos).",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -479,7 +479,7 @@
       "explicacion": "La tabla de Microsoft sobre sistemas de archivos fija el tamaño máximo de archivo de FAT32 en 4 GiB, frente a 2^64–1 bytes de NTFS o exFAT.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -500,7 +500,7 @@
       "explicacion": "En la comparativa de Microsoft solo NTFS marca «Yes» en las listas de control de acceso y en el cifrado a nivel de sistema de archivos; FAT32, exFAT y UDF no.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -521,7 +521,7 @@
       "explicacion": "La tabla de Microsoft indica «Metadata-only journaling: Yes» únicamente para NTFS.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -542,7 +542,7 @@
       "explicacion": "Microsoft explica que ReFS usa «checksums for metadata and optionally for file data» (integrity streams) para detectar corrupciones de forma fiable.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -563,7 +563,7 @@
       "explicacion": "La documentación de Microsoft sobre UEFI/GPT dice: «A GPT drive may have up to 128 partitions».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }
@@ -584,7 +584,7 @@
       "explicacion": "Microsoft establece que «the EFI System Partition must be formatted using the FAT32 file format», mientras que la partición de Windows debe ser NTFS.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 38
       }

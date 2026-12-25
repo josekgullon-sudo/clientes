@@ -38,6 +38,9 @@ export const metadata: Metadata = {
   },
   description: SITIO.descripcion,
   applicationName: SITIO.nombre,
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", siteName: SITIO.nombre, locale: "es_ES", url: SITIO.url },
+  twitter: { card: "summary_large_image" },
   appleWebApp: { capable: true, title: "Op. Claras", statusBarStyle: "default" },
 };
 
@@ -60,6 +63,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: scriptTema }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                { "@type": "WebSite", name: SITIO.nombre, url: SITIO.url, inLanguage: "es" },
+                { "@type": "Organization", name: SITIO.nombre, url: SITIO.url, logo: `${SITIO.url}/icon.svg` },
+              ],
+            }).replace(/</g, "\\u003c"),
+          }}
+        />
       </head>
       <body className="flex min-h-full flex-col">
         {children}

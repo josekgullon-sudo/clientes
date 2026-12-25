@@ -17,7 +17,7 @@
       "explicacion": "El RFC 1122 (sección 1.1.3) describe cuatro capas: aplicación, transporte, internet y enlace (link layer).",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -38,7 +38,7 @@
       "explicacion": "El RFC 1122 sitúa IP, junto con ICMP e IGMP, en la capa de internet.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -59,7 +59,7 @@
       "explicacion": "El RFC 1122 describe la capa de transporte con TCP (fiable, orientado a conexión) y UDP (servicio de datagramas sin conexión).",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -80,7 +80,7 @@
       "explicacion": "El RFC 1122 cita Telnet, FTP y SMTP como los protocolos de usuario más habituales de la capa de aplicación.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -101,7 +101,7 @@
       "explicacion": "El RFC 9293 describe el «three-way handshake»: A envía SYN, B responde SYN y ACK, y A contesta con ACK.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -122,7 +122,7 @@
       "explicacion": "El RFC 9293 especifica que los campos Source Port y Destination Port ocupan 16 bits cada uno.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -143,7 +143,7 @@
       "explicacion": "El RFC 9293 indica que TCP detecta pérdidas con números de secuencia y errores con checksums por segmento, y los corrige retransmitiendo.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -164,7 +164,7 @@
       "explicacion": "El RFC 791 establece que las direcciones tienen «fixed length of four octets (32 bits)».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -185,7 +185,7 @@
       "explicacion": "El RFC 8200 dice que «IPv6 increases the IP address size from 32 bits to 128 bits».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -206,7 +206,7 @@
       "explicacion": "El RFC 791 define la clase A con bit inicial 0, campo de red de 7 bits y dirección local de 24 bits.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -227,7 +227,7 @@
       "explicacion": "Según el RFC 791, la clase B empieza por 10 y tiene un campo de red de 14 bits y una dirección local de 16 bits.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -248,7 +248,7 @@
       "explicacion": "Según el RFC 791, la clase C empieza por 110 y tiene un campo de red de 21 bits y una dirección local de 8 bits.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -269,7 +269,7 @@
       "explicacion": "El RFC 791 explica que el TTL (8 bits) es un límite superior al tiempo de vida: cada módulo lo reduce al menos en uno y, si llega a cero, el datagrama se destruye.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -290,7 +290,7 @@
       "explicacion": "El RFC 791 señala que el bit DF prohíbe la fragmentación y que un datagrama con DF que no pueda entregarse sin fragmentar se descarta; el último fragmento lo marca MF a 0.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -311,7 +311,7 @@
       "explicacion": "El RFC 791 indica que el Fragment Offset (13 bits) da la posición del fragmento en el datagrama original en unidades de 8 octetos.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -332,7 +332,7 @@
       "explicacion": "El RFC 8200 establece que «fragmentation in IPv6 is performed only by source nodes, not by routers along a packet's delivery path».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -353,7 +353,7 @@
       "explicacion": "El RFC 8200 explica que el campo Time-to-Live de IPv4 pasa a llamarse Hop Limit en IPv6.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -374,7 +374,7 @@
       "explicacion": "El RFC 8200 señala que la cabecera IPv6 tiene formato fijo y no está cubierta por una suma de verificación de la capa de internet, a diferencia de IPv4.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -395,7 +395,7 @@
       "explicacion": "El RFC 8200 explica que la información opcional va en cabeceras de extensión situadas entre la cabecera IPv6 y la de capa superior, identificadas por el valor Next Header.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -416,7 +416,7 @@
       "explicacion": "El RFC 1918 reserva 10.0.0.0/8, 172.16.0.0/12 (172.16.0.0–172.31.255.255) y 192.168.0.0/16; 172.20.5.9 cae en el segundo bloque.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -437,7 +437,7 @@
       "explicacion": "El RFC 2131 describe DHCP como un mecanismo para entregar a los hosts parámetros de configuración y para asignar direcciones de red.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -458,7 +458,7 @@
       "explicacion": "El RFC 2131 indica que los mensajes del cliente van al puerto 67 («DHCP server» port) y los del servidor al puerto 68.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -479,7 +479,7 @@
       "explicacion": "En el RFC 2131 el cliente difunde DHCPDISCOVER, el servidor responde con DHCPOFFER, el cliente pide con DHCPREQUEST y el servidor confirma con DHCPACK.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -500,7 +500,7 @@
       "explicacion": "El RFC 2131 define el lease como el periodo para el que se asigna una dirección a un cliente, que puede ampliarlo, liberarlo o pedir uno infinito.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -521,7 +521,7 @@
       "explicacion": "Microsoft indica que el cliente recibe una dirección IP válida para la subred y opciones DHCP, como router (puerta de enlace), servidores DNS y dominio DNS.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -542,7 +542,7 @@
       "explicacion": "El RFC 1034 describe el DNS como un sistema que relaciona nombres de dominio con información sobre ellos, como direcciones de host.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -563,7 +563,7 @@
       "explicacion": "Según el RFC 1034, cada servidor de nombres guarda información completa de parte del árbol (sus zonas) y es autoridad sobre ellas; los resolvers extraen la información para los clientes.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -584,7 +584,7 @@
       "explicacion": "El glosario del NIST define el firewall como «a gateway that limits access between networks in accordance with local security policy».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -605,7 +605,7 @@
       "explicacion": "El glosario del NIST (CNSSI 4009) define el proxy server como «a server that services the requests of its clients by forwarding those requests to other servers».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }
@@ -626,7 +626,7 @@
       "explicacion": "El glosario del NIST describe el router como un ordenador que funciona como pasarela entre dos redes en la capa 3 de OSI y reenvía paquetes IP.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 39
       }

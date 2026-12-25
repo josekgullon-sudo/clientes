@@ -3,12 +3,17 @@
  * el mismo catálogo y las mismas preguntas `validada` que `preguntas:importar`.
  * Usa slugs y números de tema en vez de ids, así sirve en cualquier proyecto.
  *
- *   npm run preguntas:sql      # escribe supabase/produccion/02-preguntas.sql
+ *   npm run preguntas:sql                       # escribe supabase/produccion/02-preguntas.sql
+ *   npm run preguntas:sql -- --solo policia-nacional
+ *       # solo lo que añade esa oposición: catálogo, sus preguntas nuevas (id con prefijo propio) y los temas
+ *       # que asigna a preguntas que ya estaban en producción. Escribe 03-<oposición>.sql
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { RAIZ, cargarLeyes, cargarOposiciones, cargarPreguntas, cargarPublicas } from "./lib/cargar";
 
+const iSolo = process.argv.indexOf("--solo");
+const solo = iSolo >= 0 ? process.argv[iSolo + 1] : null;
 const t = (v: string | null | undefined) => (v == null ? "null" : `'${v.replaceAll("'", "''")}'`);
 const arr = (xs: string[]) => `array[${xs.map(t).join(", ")}]::text[]`;
 
@@ -41,9 +46,13 @@ for (const o of cargarOposiciones()) {
 }
 out.push("");
 
-const preguntas = cargarPreguntas().filter((p) => p.estado === "validada" || p.estado === "retirada");
+const preguntas = cargarPreguntas().filter(
+  (p) => (p.estado === "validada" || p.estado === "retirada") && (!solo || solo in p.temas),
+);
+// Con --solo, las preguntas que ya estaban en producción (ids sin el prefijo de la oposición) solo reciben su tema.
+const esNueva = (id: string) => !solo || id.startsWith("pn-");
 for (const p of preguntas) {
-  out.push(
+  if (esNueva(p.id)) out.push(
     `insert into preguntas (id, ley_id, articulo, enunciado, opciones, correcta, explicacion, dificultad, fecha_version_boe, estado, actualizada_en) values (` +
       `${t(p.id)}, ${p.ley ? `(select id from leyes where slug = ${t(p.ley)})` : "null"}, ${t(p.articulo)}, ${t(p.enunciado)}, ${arr(p.opciones)}, ` +
       `${p.correcta}, ${t(p.explicacion)}, ${p.dificultad}, ${t(p.fecha_version_boe)}, ${t(p.estado)}, now()) ` +
@@ -52,6 +61,7 @@ for (const p of preguntas) {
       `estado = excluded.estado, actualizada_en = now();`,
   );
   for (const [opo, num] of Object.entries(p.temas)) {
+    if (solo && opo !== solo) continue;
     out.push(
       `insert into preguntas_oposiciones (pregunta_id, oposicion_id, tema_id) select ${t(p.id)}, o.id, te.id from oposiciones o join temas te on te.oposicion_id = o.id and te.numero = ${num} where o.slug = ${t(opo)} ` +
         `on conflict (pregunta_id, oposicion_id) do update set tema_id = excluded.tema_id;`,
@@ -61,9 +71,9 @@ for (const p of preguntas) {
 out.push("");
 
 const subidas = new Set(preguntas.filter((p) => p.estado === "validada").map((p) => p.id));
-out.push("delete from selecciones_publicas;");
+if (!solo) out.push("delete from selecciones_publicas;");
 let publicas = 0;
-for (const [seleccion, ids] of Object.entries(cargarPublicas())) {
+for (const [seleccion, ids] of Object.entries(solo ? {} : cargarPublicas())) {
   ids
     .filter((id) => subidas.has(id))
     .forEach((id, orden) => {
@@ -76,6 +86,6 @@ out.push("", "commit;", "");
 
 const dir = join(RAIZ, "supabase", "produccion");
 mkdirSync(dir, { recursive: true });
-const destino = join(dir, "02-preguntas.sql");
+const destino = join(dir, solo ? `03-${solo}.sql` : "02-preguntas.sql");
 writeFileSync(destino, out.join("\n"));
 console.log(`${subidas.size} preguntas validadas y ${publicas} públicas en ${destino}`);

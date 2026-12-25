@@ -45,7 +45,7 @@ const ICONOS: Record<string, LucideIcon> = {
 export const metadata: Metadata = {
   title: "Test gratis por ley y por tema",
   description:
-    "Test gratis de oposiciones de la Administración: Auxiliar, Administrativo, Agente de Hacienda y Tramitación Procesal. Por ley y por tema, con diez preguntas y el artículo del BOE.",
+    "Test gratis de oposiciones de la Administración: Auxiliar, Administrativo, Agente de Hacienda, Tramitación Procesal y Policía Nacional. Por ley y por tema, con diez preguntas y el artículo del BOE.",
   alternates: { canonical: `${SITIO.url}/test` },
 };
 
@@ -110,7 +110,7 @@ export default function IndiceTest() {
             <h2 id="otras-normas" className="font-display text-2xl font-extrabold">
               Derecho tributario, procesal y más
             </h2>
-            <p className="mt-2 text-pizarra">Normas de Agente de Hacienda, Tramitación Procesal y Administrativo.</p>
+            <p className="mt-2 text-pizarra">Normas de Agente de Hacienda, Tramitación Procesal, Policía Nacional y Administrativo.</p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {otras.leyes.map((l) => (
                 <li key={l.slug}>
@@ -155,7 +155,7 @@ export default function IndiceTest() {
 
         <section className="mt-12 rounded-[1.75rem] bg-pino-suave px-5 py-6">
           <h2 className="font-display text-2xl font-extrabold">¿Quieres guardar los fallos?</h2>
-          <p className="mt-2 text-pizarra">Crea una cuenta gratis. Diez preguntas al día y el repaso de lo que fallas.</p>
+          <p className="mt-2 text-pizarra">Crea una cuenta gratis. Veinte preguntas al día y el repaso de lo que fallas.</p>
           <div className="mt-5">
             <EnlaceBoton href="/entrar?registro=1">Crear cuenta gratis</EnlaceBoton>
           </div>

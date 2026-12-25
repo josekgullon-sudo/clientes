@@ -3,6 +3,8 @@ import { SITIO } from "@/lib/sitio";
 import { Logo } from "./logo";
 
 const enlaces = [
+  { href: "/test", texto: "Test gratis" },
+  { href: "/policia", texto: "Policía Nacional" },
   { href: "/legal/aviso-legal", texto: "Aviso legal" },
   { href: "/legal/privacidad", texto: "Privacidad" },
   { href: "/legal/cookies", texto: "Cookies" },
