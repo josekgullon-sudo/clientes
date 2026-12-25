@@ -17,8 +17,6 @@ export function TrajeClaraProvider({ traje, children }: { traje: TrajeClara | un
   return <TrajeContexto.Provider value={traje}>{children}</TrajeContexto.Provider>;
 }
 
-/** Traje que corresponde a una oposición. */
-export const trajeDe = (oposicion: string | null | undefined): TrajeClara | undefined => (oposicion === "policia-nacional" ? "policia" : undefined);
 
 export type PoseClara = "hola" | "feliz" | "celebra" | "animo" | "piensa" | "duerme" | "premium" | "senala";
 
