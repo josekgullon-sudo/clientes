@@ -9,6 +9,7 @@ import { estadisticasUsuario } from "@/lib/datos/estudio";
 import { examenEstimado } from "@/lib/examen";
 import { datosOposicion } from "@/lib/sitio";
 import { diasEntre, hoyMadrid, sumarDias } from "@/lib/seo/seleccion";
+import { tituloCorto } from "@/lib/tema";
 
 export const metadata: Metadata = { title: "Progreso", robots: { index: false } };
 
@@ -198,7 +199,7 @@ export default async function Estadisticas() {
                       {debiles.slice(0, 5).map((d) => (
                         <li key={d.numero} className="flex items-baseline justify-between gap-3">
                           <span className="line-clamp-2 leading-snug">
-                            <span className="font-bold">{d.numero}.</span> {d.titulo}
+                            <span className="font-bold">{d.numero}.</span> {tituloCorto(d.titulo)}
                           </span>
                           <span className="cifras shrink-0 rounded-full bg-teja-suave px-2 py-0.5 text-sm font-bold text-teja">
                             {Math.round(d.probabilidad * 100)} %
@@ -279,7 +280,7 @@ export default async function Estadisticas() {
                 <li key={t.tema_id}>
                   <div className="mb-1.5 flex items-baseline justify-between gap-3">
                     <span className="line-clamp-2 text-[0.95rem] leading-snug">
-                      <span className="font-bold">{t.numero}.</span> {t.titulo}
+                      <span className="font-bold">{t.numero}.</span> {tituloCorto(t.titulo)}
                     </span>
                     <span className="cifras shrink-0 text-sm text-pizarra">
                       {t.dominadas}/{t.total}
@@ -297,7 +298,7 @@ export default async function Estadisticas() {
                 <ul className="mt-2 flex flex-col gap-1.5 text-sm text-pizarra">
                   {sinPreguntas.map((t) => (
                     <li key={t.tema_id}>
-                      {t.numero}. {t.titulo}
+                      {t.numero}. {tituloCorto(t.titulo)}
                     </li>
                   ))}
                 </ul>

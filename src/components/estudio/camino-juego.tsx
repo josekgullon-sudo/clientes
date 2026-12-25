@@ -7,6 +7,7 @@ import { Clara } from "@/components/mascota/clara";
 import { datosOposicion } from "@/lib/sitio";
 import { nivelVisible, siguienteLeccion, type NodoCamino } from "@/lib/estudio/camino";
 import { AccionesLeccion, Niveles } from "./camino";
+import { tituloCorto } from "@/lib/tema";
 
 type Estado = "actual" | "empezado" | "corona" | "cerrado" | "vacio" | "pendiente";
 
@@ -223,7 +224,7 @@ export function CaminoJuego({
                           {t.total > 0 && !t.corona ? ` · Nivel ${nivelVisible(t)} de 5` : ""}
                           {t.corona ? " · Completado" : ""}
                         </p>
-                        <p className="mt-1 line-clamp-3 font-display text-lg leading-snug font-black">{t.titulo}</p>
+                        <p className="mt-1 line-clamp-3 font-display text-lg leading-snug font-black">{tituloCorto(t.titulo)}</p>
                         {t.total > 0 && (
                           <div className="mt-2">
                             <Niveles nodo={t} claro={estado === "actual" || estado === "empezado"} />

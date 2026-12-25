@@ -8,6 +8,7 @@ import {
   siguienteLeccion,
   type NodoCamino,
 } from "@/lib/estudio/camino";
+import { tituloCorto } from "@/lib/tema";
 
 type Estado = "actual" | "hecho" | "corona" | "cerrado" | "vacio" | "pendiente";
 
@@ -120,7 +121,7 @@ export function Camino({
                       <div className="tarjeta -mt-1 flex-1 border-pino/40 p-4">
                         <p className="antetitulo">Siguiente lección · Tema {t.numero}</p>
                         <h3 className="mt-1 line-clamp-3 text-[1.0625rem] leading-snug font-bold" title={t.titulo}>
-                          {t.titulo}
+                          {tituloCorto(t.titulo)}
                         </h3>
                         <div className="mt-2 flex items-center gap-3">
                           <Niveles nodo={t} />
@@ -140,7 +141,7 @@ export function Camino({
                       <div className={`min-w-0 flex-1 pt-1.5 ${estado === "vacio" ? "text-pizarra" : ""}`}>
                         <p className={`line-clamp-2 leading-snug ${estado === "vacio" ? "text-[0.95rem]" : "font-semibold"}`} title={t.titulo}>
                           <span className="sr-only">Tema {t.numero}. </span>
-                          {t.titulo}
+                          {tituloCorto(t.titulo)}
                         </p>
                         <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
                           {estado === "vacio" ? (

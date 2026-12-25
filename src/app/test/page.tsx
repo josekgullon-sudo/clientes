@@ -20,6 +20,7 @@ import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { indiceOtrasOposiciones, paginaPublica, rutasPublicas } from "@/lib/seo/banco";
 import { SITIO } from "@/lib/sitio";
+import { tituloCorto } from "@/lib/tema";
 
 const ICONOS: Record<string, LucideIcon> = {
   constitucion: Landmark,
@@ -142,7 +143,7 @@ export default function IndiceTest() {
                     {o.temas.map((t) => (
                       <li key={t.slug}>
                         <Link href={`/test/${t.slug}`} className="enlace inline-flex min-h-11 items-center">
-                          Tema {t.numero}. {t.titulo}
+                          Tema {t.numero}. {tituloCorto(t.titulo)}
                         </Link>
                       </li>
                     ))}

@@ -10,6 +10,7 @@ import { TestConIntro } from "@/components/test/test-con-intro";
 import { paginaPublica, rutasPublicas } from "@/lib/seo/banco";
 import { parrafosTema, parrafosTemaOposicion } from "@/lib/seo/textos";
 import { SITIO } from "@/lib/sitio";
+import { tituloCorto } from "@/lib/tema";
 
 export const revalidate = 3600;
 
@@ -216,7 +217,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
                     <span className="cifras grid size-9 shrink-0 place-items-center rounded-full bg-pino-suave text-sm font-extrabold text-pino">
                       {t.numero}
                     </span>
-                    <span className="line-clamp-2 flex-1 leading-snug font-semibold">{t.titulo}</span>
+                    <span className="line-clamp-2 flex-1 leading-snug font-semibold">{tituloCorto(t.titulo)}</span>
                     <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
                   </Link>
                 </li>

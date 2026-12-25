@@ -5,6 +5,7 @@ import { esquemaArchivo, esquemaLey, esquemaOposicion, type Pregunta } from "@/l
 import type { PreguntaTest } from "@/lib/test/tipos";
 import { elegirSemana, slugTema, type RutaPublica } from "./seleccion";
 import { deNorma, h1Ley } from "./textos";
+import { tituloCorto } from "@/lib/tema";
 
 export type PreguntaPublica = PreguntaTest & { dificultad: 1 | 2 | 3 };
 
@@ -217,6 +218,15 @@ export function indiceOtrasOposiciones() {
   };
 }
 
+/** Todos los temas del programa de una oposición, con o sin test público. */
+export function temasDePrograma(slug: string) {
+  const o = esquemaOposicion
+    .array()
+    .parse(JSON.parse(readFileSync(join(process.cwd(), "datos/oposiciones.json"), "utf8")))
+    .find((x) => x.slug === slug);
+  return (o?.temas ?? []).map((t) => ({ numero: t.numero, bloque: t.bloque, titulo: t.titulo }));
+}
+
 /** Resumen de una oposición distinta del Auxiliar: temas con test, preguntas y una muestra corta para la portada. */
 export function detalleOposicion(slug: string) {
   const d = cargar();
@@ -316,8 +326,8 @@ export function paginaPublica(slug: string, fecha = new Date()): PaginaPublica |
   return {
     slug,
     tipo: "tema",
-    titulo: `Tema ${tema.numero}. ${tema.titulo}`,
-    h1: `Test del tema ${tema.numero}: ${tema.titulo}`,
+    titulo: `Tema ${tema.numero}. ${tituloCorto(tema.titulo)}`,
+    h1: `Test del tema ${tema.numero}: ${tituloCorto(tema.titulo)}`,
     descripcion: `Preguntas del tema ${tema.numero} del Auxiliar Administrativo del Estado (bloque ${tema.bloque}), con explicación y artículo.`,
     ley: null,
     tema,
@@ -379,8 +389,8 @@ function paginaOtra(datos: Datos, slug: string, fecha: Date): PaginaPublica | nu
     return {
       slug,
       tipo: "tema",
-      titulo: `${o.corto}, tema ${tema.numero}. ${tema.titulo}`,
-      h1: `Test del tema ${tema.numero} de ${o.nombre}: ${tema.titulo}`,
+      titulo: `${o.corto}, tema ${tema.numero}. ${tituloCorto(tema.titulo)}`,
+      h1: `Test del tema ${tema.numero} de ${o.nombre}: ${tituloCorto(tema.titulo)}`,
       descripcion: `Preguntas del tema ${tema.numero} de ${o.nombre} (bloque ${tema.bloque}), con explicación y artículo del BOE.`,
       ley: null,
       tema,

@@ -27,6 +27,7 @@ import {
   usuarioActual,
 } from "@/lib/datos/usuario";
 import { crearTest } from "../acciones";
+import { tituloCorto } from "@/lib/tema";
 
 export const metadata: Metadata = { title: "Hoy" };
 
@@ -316,7 +317,7 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
             <section className="tarjeta p-5">
               <p className="antetitulo">Sigue por aquí</p>
               <h2 className="mt-1 font-display text-xl font-black">
-                Tema {temaRespaldo.numero}. {temaRespaldo.titulo}
+                Tema {temaRespaldo.numero}. {tituloCorto(temaRespaldo.titulo)}
               </h2>
               <form action={crearTest} className="mt-4">
                 <input type="hidden" name="modo" value="tema" />

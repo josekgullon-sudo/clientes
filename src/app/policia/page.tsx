@@ -23,7 +23,8 @@ import { PreguntaPortada } from "@/components/inicio/pregunta-portada";
 import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
-import { detalleOposicion } from "@/lib/seo/banco";
+import { detalleOposicion, temasDePrograma } from "@/lib/seo/banco";
+import { tituloCorto } from "@/lib/tema";
 import { CUOTA_GRATIS, SITIO, datosOposicion } from "@/lib/sitio";
 
 const TITULO = "Test Policía Nacional 2027: temario, simulacro y psicotécnicos";
@@ -103,10 +104,12 @@ export default function Policia() {
   const op = datosOposicion("policia-nacional");
   const { temas, preguntas, muestra } = detalleOposicion("policia-nacional");
   const primero = [...temas].sort((a, b) => b.total - a.total)[0];
+  const programa = temasDePrograma("policia-nacional");
+  const conTest = new Map(temas.map((t) => [t.numero, t]));
   const bloques = Object.entries(op.bloques as Record<string, { nombre: string; titulo?: string }>).map(([clave, info]) => ({
     clave,
     nombre: info.titulo ?? info.nombre,
-    temas: temas.filter((t) => t.bloque === clave),
+    temas: programa.filter((t) => t.bloque === clave).map((t) => ({ ...t, test: conTest.get(t.numero) ?? null })),
   }));
 
   const jsonLd = {
@@ -251,38 +254,55 @@ export default function Policia() {
           <div className="mx-auto max-w-5xl px-4">
             <p className="antetitulo">Temario Policía Nacional</p>
             <h2 id="temario" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
-              Test gratis por tema, con {preguntas > 0 ? `${preguntas.toLocaleString("es-ES")} preguntas` : "cientos de preguntas"}
+              Test gratis por tema, con {preguntas > 0 ? `${String(preguntas).replace(/\B(?=(\d{3})+(?!\d))/g, ".")} preguntas` : "cientos de preguntas"}
             </h2>
             <p className="mt-3 max-w-2xl text-lg text-pizarra">
               Elige un tema y haz hasta diez preguntas sin registrarte. Si te gusta, sigues dentro con el banco completo.
             </p>
-            <div className="mt-8 grid gap-5 md:grid-cols-2">
+            <div className="mt-8 flex flex-col gap-6">
               {bloques.map((b) => {
                 const Icono = ICONO_BLOQUE[b.clave as keyof typeof ICONO_BLOQUE] ?? Scale;
+                const hechos = b.temas.filter((t) => t.test).length;
                 return (
-                  <details key={b.clave} open={b.clave === "I"} className="group tarjeta p-5">
-                    <summary className="flex min-h-12 cursor-pointer list-none items-center gap-3 font-display text-lg font-black [&::-webkit-details-marker]:hidden">
-                      <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-pino-suave text-pino">
-                        <Icono aria-hidden size={20} />
+                  <article key={b.clave} className="rounded-3xl border-2 border-filete bg-papel p-4 md:p-6">
+                    <header className="flex items-center gap-3">
+                      <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-[#10234a] text-[#facc15]">
+                        <Icono aria-hidden size={22} />
                       </span>
-                      <span className="flex-1">
-                        Bloque {b.clave} · {b.nombre}
-                        <span className="cifras block text-sm font-semibold text-pizarra">{b.temas.length} temas con test</span>
-                      </span>
-                    </summary>
-                    <ul className="mt-3 flex flex-col">
+                      <div className="min-w-0">
+                        <h3 className="font-display text-xl font-black">
+                          Bloque {b.clave} · {b.nombre}
+                        </h3>
+                        <p className="cifras text-sm font-semibold text-pizarra">
+                          {b.clave === "IV"
+                            ? "Entrenamiento dentro de la app"
+                            : hechos === b.temas.length
+                              ? `${b.temas.length} temas con test`
+                              : `${hechos} de ${b.temas.length} temas con test`}
+                        </p>
+                      </div>
+                    </header>
+                    <ul className="mt-4 grid gap-x-6 md:grid-cols-2">
                       {b.temas.map((t) => (
-                        <li key={t.slug} className="border-t border-filete first:border-t-0">
-                          <Link href={`/test/${t.slug}`} className="enlace flex min-h-11 items-center justify-between gap-3 py-1 text-[0.9375rem]">
-                            <span>
-                              Tema {t.numero}. {t.titulo}
-                            </span>
-                            <ArrowRight aria-hidden size={15} className="shrink-0 text-pino" />
-                          </Link>
+                        <li key={t.numero} className="border-t border-filete">
+                          {t.test ? (
+                            <Link href={`/test/${t.test.slug}`} className="group flex min-h-12 items-center gap-3 py-1.5 text-[0.9375rem] hover:text-pino">
+                              <span className="cifras grid size-8 shrink-0 place-items-center rounded-lg bg-pino-suave text-sm font-black text-pino">{t.numero}</span>
+                              <span className="flex-1 leading-snug" title={t.titulo}>{tituloCorto(t.titulo)}</span>
+                              <span className="cifras shrink-0 text-xs font-bold text-pizarra">{t.test.total} preg.</span>
+                              <ArrowRight aria-hidden size={15} className="shrink-0 text-pino transition group-hover:translate-x-0.5" />
+                            </Link>
+                          ) : (
+                            <div className="flex min-h-12 items-center gap-3 py-1.5 text-[0.9375rem] text-pizarra">
+                              <span className="cifras grid size-8 shrink-0 place-items-center rounded-lg bg-papel-hundido text-sm font-black">{t.numero}</span>
+                              <span className="flex-1 leading-snug" title={t.titulo}>{tituloCorto(t.titulo)}</span>
+                              <span className="shrink-0 rounded-full bg-papel-hundido px-2 py-0.5 text-xs font-bold">{b.clave === "IV" ? "En la app" : "Pronto"}</span>
+                            </div>
+                          )}
                         </li>
                       ))}
                     </ul>
-                  </details>
+                  </article>
                 );
               })}
             </div>

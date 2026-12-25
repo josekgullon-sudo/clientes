@@ -4,6 +4,7 @@ import { Boton } from "@/components/boton";
 import { oposicionActual, progresoPorTema, usuarioActual } from "@/lib/datos/usuario";
 import { datosOposicion } from "@/lib/sitio";
 import { crearTest } from "../../acciones";
+import { tituloCorto } from "@/lib/tema";
 
 export const metadata: Metadata = { title: "Test a medida" };
 
@@ -78,7 +79,7 @@ export default async function NuevoTest({ searchParams }: PageProps<"/app/nuevo"
                       className="size-5 shrink-0 accent-[var(--pino-boton)]"
                     />
                     <span className="flex-1 leading-snug">
-                      <span className="font-bold">{t.numero}.</span> {t.titulo}
+                      <span className="font-bold">{t.numero}.</span> {tituloCorto(t.titulo)}
                     </span>
                     <span className="cifras shrink-0 text-sm text-pizarra">{total || "Pronto"}</span>
                   </label>
