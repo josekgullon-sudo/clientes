@@ -12,6 +12,8 @@ export const metadata: Metadata = metadatosPublicos({
   keywords: LANDING.keywords,
 });
 
+export const revalidate = 600;
+
 export default function GuardiaCivil() {
   return <LandingOposicion config={LANDING} />;
 }

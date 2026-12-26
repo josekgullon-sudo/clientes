@@ -22,11 +22,13 @@ import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
 import { EmblemaOposicion } from "@/components/seo/emblema-oposicion";
+import { BloquePruebaSocial } from "@/components/seo/prueba-social";
 import { detalleOposicion, paginaPublica, temasDePrograma } from "@/lib/seo/banco";
 import { enlaceRegistro } from "@/lib/seo/conversion";
 import { rutaConvocatoriaDeOposicion } from "@/lib/seo/convocatorias";
 import type { LandingOposicion as ConfigLanding } from "@/lib/seo/landings";
 import { ENLACES_LANDING } from "@/lib/seo/materias";
+import { pruebaSocial } from "@/lib/seo/prueba-social";
 import { temaDeLanding } from "@/lib/seo/tema-landing";
 import { tituloCorto } from "@/lib/tema";
 import { SITIO, datosOposicion, urlAbsoluta } from "@/lib/sitio";
@@ -47,8 +49,9 @@ function miles(n: number) {
   return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 }
 
-export function LandingOposicion({ config }: { config: ConfigLanding }) {
+export async function LandingOposicion({ config }: { config: ConfigLanding }) {
   const op = datosOposicion(config.oposicion);
+  const social = await pruebaSocial(config.oposicion);
   const { temas, preguntas, muestra } = detalleOposicion(config.oposicion);
   const primero = [...temas].sort((a, b) => b.total - a.total)[0];
   const programa = temasDePrograma(config.oposicion);
@@ -181,6 +184,8 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
             })}
           </ul>
         </section>
+
+        <BloquePruebaSocial datos={social} acento={tema.numero} suave={tema.suave} />
 
         <section aria-labelledby="examen" className="px-4 pt-16">
           <div className="mx-auto max-w-6xl">

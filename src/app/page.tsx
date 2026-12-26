@@ -28,11 +28,15 @@ import { PreguntaPortada } from "@/components/inicio/pregunta-portada";
 import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
+import { BloquePruebaSocial } from "@/components/seo/prueba-social";
 import { CuentaAnimada } from "@/components/ui/cuenta-animada";
 import { diasHastaExamenEstimado, examenEstimado } from "@/lib/examen";
 import { paginaPublica, resumenBanco, rutasPublicas } from "@/lib/seo/banco";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
+import { pruebaSocial } from "@/lib/seo/prueba-social";
 import { CUOTA_GRATIS, ENLACES_OPOSICIONES, SITIO } from "@/lib/sitio";
+
+export const revalidate = 600;
 
 export const metadata: Metadata = metadatosPublicos({
   titulo: "Test de oposiciones gratis",
@@ -52,8 +56,9 @@ const ACENTO_OPOSICION: Record<string, { icono: LucideIcon; caja: string }> = {
   "/correos": { icono: Mail, caja: "bg-[#003a70] text-[#ffd100]" },
 };
 
-export default function Inicio() {
+export default async function Inicio() {
   const banco = resumenBanco();
+  const social = await pruebaSocial();
   const examen = examenEstimado();
   // Preguntas cortas y fáciles de la demo para responder en la portada.
   const paraPortada = (paginaPublica("demo")?.preguntas ?? [])
@@ -189,6 +194,8 @@ export default function Inicio() {
             </p>
           )}
         </section>
+
+        <BloquePruebaSocial datos={social} />
 
         <section aria-labelledby="oposiciones" className="px-4 pt-10">
           <div className="mx-auto max-w-6xl">

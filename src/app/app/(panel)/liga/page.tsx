@@ -42,7 +42,7 @@ export default async function Liga() {
   const quedan = Math.max(0, diasEntre(hoyMadrid(), liga.fin));
   const yo = liga.filas.find((f) => f.yo);
   const conXp = (yo?.xp ?? 0) > 0;
-  const pocos = liga.participantes < 4;
+  const hayPractica = liga.rivalesPractica > 0;
 
   return (
     <div className="flex flex-col gap-6">
@@ -93,9 +93,12 @@ export default async function Liga() {
                   </span>
                   <Avatar clave={f.avatar} />
                   <span className="min-w-0 flex-1">
-                    <span className="flex items-center gap-2">
+                    <span className="flex flex-wrap items-center gap-2">
                       <span className="truncate font-extrabold">{f.alias}</span>
                       {f.yo && <span className="shrink-0 rounded-full bg-cielo-texto px-2 py-0.5 text-[0.6875rem] font-black text-superficie">TÚ</span>}
+                      {f.practica && (
+                        <span className="shrink-0 rounded-full bg-papel-hundido px-2 py-0.5 text-[0.6875rem] font-black text-pizarra">Práctica</span>
+                      )}
                     </span>
                     {f.racha > 0 && (
                       <span className="cifras inline-flex items-center gap-1 text-xs font-bold text-naranja-texto">
@@ -112,14 +115,15 @@ export default async function Liga() {
             })}
           </ol>
 
-          {pocos && (
+          {hayPractica && (
             <p className="rounded-2xl bg-papel-hundido p-4 text-center text-sm font-semibold text-pizarra">
-              La liga acaba de empezar y aún sois pocos. Cada semana se une más gente.
+              Hay {liga.participantesReales} {liga.participantesReales === 1 ? "opositor real" : "opositores reales"} esta semana.
+              Las filas con la etiqueta Práctica son referencias de ritmo, no personas. Cuando entre más gente, dejan su sitio.
             </p>
           )}
 
           <p className="text-center text-sm text-pizarra">
-            Solo se ven tu alias y tu avatar.{" "}
+            Esta liga es semanal: subes puestos con XP de lunes a domingo. Solo se ven tu alias y tu avatar.{" "}
             <Link href="/app/cuenta#perfil" className="enlace">
               Cámbialos en tu perfil
             </Link>

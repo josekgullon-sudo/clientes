@@ -1,6 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import type { NodoCamino } from "@/lib/estudio/camino";
+import { completarLiga, type LigaVista } from "@/lib/estudio/rivales-liga";
 import { hoyMadrid } from "@/lib/seo/seleccion";
 import { clienteSesion } from "./usuario";
 
@@ -101,14 +102,15 @@ export const perfilPublico = cache(async (): Promise<PerfilPublico | null> => {
   return data as PerfilPublico;
 });
 
-export type FilaLiga = { pos: number; alias: string; avatar: string; xp: number; racha: number; yo: boolean };
-export type Liga = { inicio: string; fin: string; participantes: number; filas: FilaLiga[]; mi_posicion: number | null };
+export type FilaLiga = { pos: number; alias: string; avatar: string; xp: number; racha: number; yo: boolean; practica?: boolean };
+export type Liga = LigaVista;
 
 export const ligaSemanal = cache(async (): Promise<Liga | null> => {
   const supabase = await clienteSesion();
   const { data, error } = await supabase.rpc("liga_semanal");
   if (error || !data) return null;
-  return data as Liga;
+  const cruda = data as { inicio: string; fin: string; participantes: number; filas: FilaLiga[]; mi_posicion: number | null };
+  return completarLiga(cruda);
 });
 
 /** XP del cofre de hoy, o null si aún no se ha abierto. */

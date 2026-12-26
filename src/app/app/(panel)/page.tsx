@@ -420,7 +420,7 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
                 <span className="block font-display text-lg leading-tight font-black">Liga de la semana</span>
                 <span className="text-sm font-semibold text-pizarra">
                   {liga.mi_posicion && (liga.filas.find((f) => f.yo)?.xp ?? 0) > 0
-                    ? `Vas ${liga.mi_posicion}.º de ${liga.participantes}. ¡A por más XP!`
+                    ? `Vas ${liga.mi_posicion}.º de ${liga.participantes} en la tabla. ¡A por más XP!`
                     : "Gana XP esta semana para entrar en la clasificación."}
                 </span>
               </span>

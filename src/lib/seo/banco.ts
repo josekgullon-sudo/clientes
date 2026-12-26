@@ -93,6 +93,7 @@ type Datos = {
   psico: Fila[];
   materias: Map<string, Fila[]>;
   catalogoMaterias: MateriaPublica[];
+  totalValidadas: number;
 };
 
 let cache: Datos | null = null;
@@ -122,11 +123,13 @@ function cargar() {
   const filas: Fila[] = [];
   const todas: Pregunta[] = [];
   const psico: Fila[] = [];
+  const idsValidadas = new Set<string>();
   for (const archivo of readdirSync(join(raiz, "preguntas")).filter((f) => f.endsWith(".json") && f !== "publicas.json")) {
     const parsed = esquemaArchivo.safeParse(JSON.parse(readFileSync(join(raiz, "preguntas", archivo), "utf8")));
     if (!parsed.success) continue;
     for (const p of parsed.data.preguntas) {
       if (p.estado !== "validada") continue;
+      idsValidadas.add(p.id);
       if (p.ley === "psicotecnico") {
         psico.push({
           ...p,
@@ -238,6 +241,7 @@ function cargar() {
     psico,
     materias,
     catalogoMaterias,
+    totalValidadas: idsValidadas.size,
   };
   return cache;
 }
@@ -390,10 +394,11 @@ export function slugPublicoTema(oposicion: string, numero: number): string | nul
 }
 
 export function resumenBanco() {
-  const { filas, temas, porTema } = cargar();
+  const { filas, temas, porTema, totalValidadas } = cargar();
   const conPreguntas = temas.filter((t) => (porTema.get(t.numero)?.length ?? 0) > 0);
   return {
     preguntas: filas.length,
+    preguntasValidadas: totalValidadas,
     temas: temas.length,
     temasConPreguntas: conPreguntas.length,
     temasSinPreguntas: temas.filter((t) => !porTema.get(t.numero)?.length),
