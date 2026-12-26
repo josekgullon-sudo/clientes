@@ -7,6 +7,7 @@ const legales = [
   { href: "/guias", texto: "Guías" },
   { href: "/calculadora-nota", texto: "Calculadora de nota" },
   { href: "/plan-estudio", texto: "Plan de estudio" },
+  { href: "/convocatorias", texto: "Convocatorias" },
   { href: "/legal/aviso-legal", texto: "Aviso legal" },
   { href: "/legal/privacidad", texto: "Privacidad" },
   { href: "/legal/cookies", texto: "Cookies" },

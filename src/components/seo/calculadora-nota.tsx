@@ -80,8 +80,8 @@ function CampoNumero({
   );
 }
 
-export function CalculadoraNota({ tests }: { tests: Record<string, string> }) {
-  const [clave, setClave] = useState<ClaveCalculadora>("aux-age");
+export function CalculadoraNota({ tests, inicial = "aux-age" }: { tests: Record<string, string>; inicial?: ClaveCalculadora }) {
+  const [clave, setClave] = useState<ClaveCalculadora>(inicial);
   const preset = presetPorId(clave);
   const [preguntas, setPreguntas] = useState(preset.preguntas);
   const [opciones, setOpciones] = useState(preset.opciones);

@@ -4,6 +4,7 @@ import {
   ArrowRight,
   BookOpen,
   Calculator,
+  ClipboardList,
   FileText,
   Flag,
   Gavel,
@@ -173,6 +174,10 @@ export default function PaginaPlanEstudioHub() {
               <Link href="/calculadora-nota" className="tarjeta flex min-h-16 items-center gap-3 px-4 py-3 hover:border-pino/50">
                 <Calculator aria-hidden size={20} className="text-pino" />
                 <span className="font-semibold">Calculadora de nota</span>
+              </Link>
+              <Link href="/convocatorias" className="tarjeta flex min-h-16 items-center gap-3 px-4 py-3 hover:border-pino/50">
+                <ClipboardList aria-hidden size={20} className="text-pino" />
+                <span className="font-semibold">Convocatorias y notas de corte</span>
               </Link>
               <Link href="/test" className="tarjeta flex min-h-16 items-center gap-3 px-4 py-3 hover:border-pino/50">
                 <BookOpen aria-hidden size={20} className="text-pino" />

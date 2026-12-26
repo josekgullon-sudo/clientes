@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { rutasPublicas } from "@/lib/seo/banco";
 import { TODAS_LAS_GUIAS } from "@/lib/seo/guias";
+import { FICHAS_CONVOCATORIA, INDICE_CONVOCATORIAS } from "@/lib/seo/convocatorias";
 import { INDICE_PLAN, PLANES_ESTUDIO } from "@/lib/seo/planes-estudio";
 import { LANDING_OPOSICION, urlAbsoluta } from "@/lib/sitio";
 
@@ -18,6 +19,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     })),
     { url: urlAbsoluta("/guias"), changeFrequency: "weekly", priority: 0.8 },
+    { url: urlAbsoluta(INDICE_CONVOCATORIAS.ruta), changeFrequency: "weekly", priority: 0.8 },
+    ...FICHAS_CONVOCATORIA.map((f) => ({
+      url: urlAbsoluta(f.ruta),
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    })),
     { url: urlAbsoluta("/calculadora-nota"), changeFrequency: "monthly", priority: 0.8 },
     { url: urlAbsoluta(INDICE_PLAN.ruta), changeFrequency: "weekly", priority: 0.8 },
     ...PLANES_ESTUDIO.map((p) => ({

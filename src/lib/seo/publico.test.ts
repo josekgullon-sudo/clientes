@@ -64,6 +64,15 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/plan-estudio/policia-nacional"));
     expect(urls).toContain(urlAbsoluta("/plan-estudio/guardia-civil"));
     expect(urls).toContain(urlAbsoluta("/plan-estudio/policia-local-andalucia"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias/auxiliar-administrativo"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias/administrativo-estado"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias/agente-hacienda"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias/tramitacion-procesal"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias/auxilio-judicial"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias/policia-nacional"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias/guardia-civil"));
+    expect(urls).toContain(urlAbsoluta("/convocatorias/policia-local-andalucia"));
     for (const p of PLANES_ESTUDIO) expect(urls).toContain(urlAbsoluta(p.ruta));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-administrativo-estado"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-administrativo-estado"));

@@ -263,9 +263,12 @@ export default function Inicio() {
                 </li>
               ))}
             </ul>
-            <p className="mt-4">
+            <p className="mt-4 flex flex-col gap-2 sm:flex-row sm:gap-6">
               <Link href="/guias" className="enlace">
                 Ver todas las guías
+              </Link>
+              <Link href="/convocatorias" className="enlace">
+                Convocatorias, fechas y notas de corte
               </Link>
             </p>
           </div>

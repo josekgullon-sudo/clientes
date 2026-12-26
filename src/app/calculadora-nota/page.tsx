@@ -7,6 +7,7 @@ import { Pie } from "@/components/pie";
 import { CalculadoraNota } from "@/components/seo/calculadora-nota";
 import { detalleOposicion } from "@/lib/seo/banco";
 import { FAQ_CALCULADORA, INDICE_CALCULADORA, PRESETS_CALCULADORA } from "@/lib/seo/calculadora-nota";
+import { oposicionDesdeQueryConvocatoria } from "@/lib/seo/convocatorias";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
 
@@ -33,7 +34,10 @@ function testsPorOposicion() {
   return tests;
 }
 
-export default function PaginaCalculadoraNota() {
+export default async function PaginaCalculadoraNota({ searchParams }: PageProps<"/calculadora-nota">) {
+  const q = await searchParams;
+  const pedido = Array.isArray(q.oposicion) ? q.oposicion[0] : q.oposicion;
+  const inicial = oposicionDesdeQueryConvocatoria(pedido) ?? "aux-age";
   const tests = testsPorOposicion();
   const jsonLd = {
     "@context": "https://schema.org",
@@ -93,7 +97,7 @@ export default function PaginaCalculadoraNota() {
 
         <section className="px-4 pb-10">
           <div className="mx-auto max-w-3xl">
-            <CalculadoraNota tests={tests} />
+            <CalculadoraNota tests={tests} inicial={inicial} />
           </div>
         </section>
 
@@ -157,6 +161,11 @@ export default function PaginaCalculadoraNota() {
                 Fuentes: BOE-A-2025-26262, BOE-A-2025-27056, BOE-A-2025-27053, BOE-A-2026-15055, BOE-A-2026-9982 y Decreto 8/2026. Contrasta siempre la convocatoria vigente.
               </p>
             </div>
+            <p className="mt-4">
+              <Link href="/convocatorias" className="enlace">
+                Ver convocatorias, fechas de examen y notas de corte
+              </Link>
+            </p>
           </div>
         </section>
 

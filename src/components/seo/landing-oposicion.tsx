@@ -23,6 +23,7 @@ import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
 import { detalleOposicion, paginaPublica, temasDePrograma } from "@/lib/seo/banco";
 import { enlaceRegistro } from "@/lib/seo/conversion";
+import { rutaConvocatoriaDeOposicion } from "@/lib/seo/convocatorias";
 import type { LandingOposicion as ConfigLanding } from "@/lib/seo/landings";
 import { ENLACES_LANDING } from "@/lib/seo/materias";
 import { tituloCorto } from "@/lib/tema";
@@ -322,6 +323,13 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                   </li>
                 ))}
               </ul>
+            )}
+            {rutaConvocatoriaDeOposicion(config.oposicion) && (
+              <p className="mt-4">
+                <Link href={rutaConvocatoriaDeOposicion(config.oposicion)!} className="enlace">
+                  Convocatoria, fecha de examen y nota de corte
+                </Link>
+              </p>
             )}
           </div>
         </section>
