@@ -1,5 +1,5 @@
 {
-  "descripcion": "Policía Nacional, tema 37 (Ortografía de la lengua española). Fuentes de referencia: Ortografía de la lengua española (RAE-ASALE, 2010) y Diccionario panhispánico de dudas; lote en borrador.",
+  "descripcion": "Policía Nacional, tema 37 (Ortografía de la lengua española). Fuentes de referencia: Ortografía de la lengua española (RAE-ASALE, 2010) y Diccionario panhispánico de dudas; lote revisado y validado.",
   "preguntas": [
     {
       "id": "pn-t37-001",
@@ -250,9 +250,9 @@
       "fuente": "https://www.rae.es/dpd/tilde",
       "enunciado": "¿Por qué se escribe con tilde «lápiz»?",
       "opciones": [
-        "Es aguda y termina en -z",
-        "Es esdrújula",
-        "Contiene un hiato",
+        "Es aguda y termina en consonante -z",
+        "Es una palabra esdrújula",
+        "Contiene un hiato entre vocales",
         "Es llana y no termina en -n, -s ni vocal"
       ],
       "correcta": 3,

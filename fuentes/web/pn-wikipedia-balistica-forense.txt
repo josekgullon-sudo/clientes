@@ -47,9 +47,6 @@ cohetes
 ,
 misiles balísticos
 , etc).
-[
-1
-]
 La
 balística forense
 es otra disciplina que estudia ciertos aspectos técnicos de los proyectiles, y sus efectos sobre tejidos biológicos, y su interacción con otros objetos con el fin del esclarecimiento de presuntos delitos.
@@ -77,9 +74,6 @@ proyectiles
 y los
 fenómenos
 relacionados. Esta ciencia se divide en:
-[
-2
-]
 Balística interna, que estudia los fenómenos físicos y químicos y los elementos que caracterizan el movimiento del proyectil desde el inicio de la carga de lanzamiento hasta que sale del cañón del arma;
 Balística externa, que estudia la trayectoria del proyectil fuera del cañón del arma hasta que alcanza el objetivo;
 Balística terminal, que estudia los efectos sobre el proyectil y sobre el objetivo tras el impacto.
@@ -96,9 +90,6 @@ armas de fuego
 empleadas en los crímenes. Suele abarcar el estudio y análisis de los proyectiles y de los impactos determinando el
 calibre
 del arma disparada.
-[
-3
-]
 También se ocupa de determinar la correspondencia entre proyectiles o vainas (cascos o casquillos) halladas en el sitio del suceso con algún arma hallada en poder de un sospechoso o en el lugar mismo del hecho delictivo; asimismo, verifica la presencia de
 residuos de pólvora
 sobre el blanco, con el objeto de obtener una aproximación de la distancia a la que fue realizado el disparo. Los

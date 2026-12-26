@@ -17,7 +17,7 @@
       "explicacion": "El Informe Brundtland define el desarrollo sostenible como el que satisface las necesidades del presente sin comprometer la capacidad de las generaciones futuras de satisfacer las suyas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -38,7 +38,7 @@
       "explicacion": "El informe «Nuestro futuro común» de la Comisión Mundial sobre el Medio Ambiente y el Desarrollo se publicó en 1987.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -59,7 +59,7 @@
       "explicacion": "La Comisión Mundial sobre Medio Ambiente y Desarrollo estuvo presidida por Gro Harlem Brundtland, entonces primera ministra de Noruega.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -80,7 +80,7 @@
       "explicacion": "Los jefes de Estado y de Gobierno adoptaron la Agenda 2030 en Nueva York, el 25-27 de septiembre de 2015; entró en vigor el 1 de enero de 2016.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -90,7 +90,7 @@
       "ley": null,
       "articulo": "Agenda 2030",
       "fuente": "https://sdgs.un.org/2030agenda",
-      "enunciado": "La Agenda 2030 contiene:",
+      "enunciado": "La Agenda 2030 para el Desarrollo Sostenible contiene:",
       "opciones": [
         "8 ODS y 21 metas",
         "12 ODS y 100 metas",
@@ -101,7 +101,7 @@
       "explicacion": "La Agenda 2030 contiene 17 Objetivos de Desarrollo Sostenible y 169 metas asociadas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -119,10 +119,10 @@
         "Tecnológica"
       ],
       "correcta": 0,
-      "explicacion": "La Agenda 2030 busca equilibrar el desarrollo sostenible «en sus tres dimensiones: económica, social y ambiental».",
+      "explicacion": "La Agenda 2030 se compromete a lograr el desarrollo sostenible «in its three dimensions – economic, social and environmental – in a balanced and integrated manner».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -143,7 +143,7 @@
       "explicacion": "Las cinco P son personas, planeta, prosperidad, paz y alianzas; la productividad no figura.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -164,7 +164,7 @@
       "explicacion": "La Agenda 2030 señala que «sustainable development cannot be realized without peace and security».",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -185,7 +185,7 @@
       "explicacion": "Los ODM se aplicaron de 2000 a 2015; a diferencia de ellos, los ODS se aplican a todos los países.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -206,7 +206,7 @@
       "explicacion": "Los ODS, a diferencia de los ODM, se aplican a todos los países, no solo a los países en desarrollo.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -227,7 +227,7 @@
       "explicacion": "El ODS 13 es Acción por el clima; el 14 es Vida submarina y el 15, Vida de ecosistemas terrestres.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -248,7 +248,7 @@
       "explicacion": "El ODS 7 es Energía asequible y no contaminante; el 6 es Agua limpia y saneamiento.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -269,7 +269,7 @@
       "explicacion": "El ODS 11 es Ciudades y comunidades sostenibles; el 10, Reducción de las desigualdades, y el 12, Producción y consumo responsables.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -290,7 +290,7 @@
       "explicacion": "El ODS 16 es Paz, justicia e instituciones sólidas; el 17, Alianzas para lograr los objetivos.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -311,7 +311,7 @@
       "explicacion": "El ODS 17 es Alianzas para lograr los objetivos, ligado a la cooperación y a una alianza mundial renovada.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -332,7 +332,7 @@
       "explicacion": "El ODS 12 es Producción y consumo responsables.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -353,7 +353,7 @@
       "explicacion": "La Conferencia de las Naciones Unidas sobre el Medio Humano se celebró en Estocolmo en junio de 1972 y fue la primera conferencia mundial sobre el medio ambiente.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -374,7 +374,7 @@
       "explicacion": "La Conferencia de Naciones Unidas sobre Medio Ambiente y Desarrollo se celebró en Río de Janeiro en junio de 1992.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -395,7 +395,7 @@
       "explicacion": "En Río 1992 se aprobaron la Declaración de Río, la Agenda 21 y los convenios de cambio climático y diversidad biológica. El Acuerdo de París es de 2015.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -416,7 +416,7 @@
       "explicacion": "Su objetivo es mantener el aumento de la temperatura media «well below 2 °C» sobre niveles preindustriales y proseguir esfuerzos para limitarlo a 1,5 °C.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -437,7 +437,7 @@
       "explicacion": "El Protocolo de Kioto se adoptó en 1997 y regulaba reducciones de emisiones entre 2008 y 2012.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -458,7 +458,7 @@
       "explicacion": "La EIA suele aplicarse a proyectos concretos de particulares o empresas, mientras que la evaluación ambiental estratégica se aplica a políticas, planes y programas.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -479,7 +479,7 @@
       "explicacion": "La EAE evalúa políticas, planes y programas, generalmente de las administraciones; en la UE la regula la Directiva 2001/42/CE.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -500,7 +500,7 @@
       "explicacion": "El MITECO indica que la evaluación de impacto ambiental para proyectos y actividades específicas forma parte de la ley española desde 1986; la de planes y programas, desde 2006.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -521,7 +521,7 @@
       "explicacion": "Las ecoetiquetas de tipo I son programas voluntarios multicriterio en que una tercera parte independiente evalúa el ciclo de vida del producto.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }
@@ -542,7 +542,7 @@
       "explicacion": "Las de tipo II son declaraciones propias de fabricantes o distribuidores, sin necesidad de auditoría de un tercero.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 35
       }

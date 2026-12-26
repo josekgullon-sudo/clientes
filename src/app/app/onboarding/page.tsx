@@ -17,7 +17,7 @@ export default async function Onboarding({ searchParams }: PageProps<"/app/onboa
   return (
     <>
       <Cabecera inicio="/app" derecha={null} />
-      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-6 pb-16">
+      <main className="mx-auto w-full max-w-lectura flex-1 overflow-x-clip px-4 pt-6 pb-16">
         <OnboardingForm
           hayPreguntas={hayPreguntas}
           inicial={oposicionDeQuery(q.oposicion) ?? (esOposicion(estadisticas?.oposicion) ? estadisticas.oposicion : OPOSICIONES[0].slug)}

@@ -1,0 +1,48 @@
+Insider Threat Mitigation | Cybersecurity and Infrastructure Security Agency CISA
+https://www.cisa.gov/topics/physical-security/insider-threat-mitigation
+Descargado: 2026-12-26
+
+Insider Threat Mitigation
+A holistic insider threat mitigation program combines physical security, personnel awareness, and information-centric principles.
+Insider Threat Mitigation
+Defining Insider Threats
+Detecting and Identifying Insider Threats
+Assessing Insider Threats
+Managing Insider Threats
+Insider Threat Mitigation Resources and Tools
+New Insider Threat Mitigation Guide
+CISA’s newly updated Insider Threat Mitigation Guide: 2026 Edition offers practical strategies for critical infrastructure stakeholders to establish or improve an effective insider threat mitigation program.
+Read the Guide
+An insider is any person who has or had authorized access to or knowledge of an organization’s resources, including personnel, facilities, information, equipment, networks, and systems. Insider threat is the potential for an insider to use their authorized access or understanding of an organization to harm that organization. This harm can include intentional or unintentional acts that negatively affect the integrity, confidentiality, and availability of the organization, its data, personnel, or facilities. Insider threats are real and we have the tools to protect against them.
+CISA works with critical infrastructure partners to stay ahead of insider threats by strengthening their ability to spot risks early and respond with confidence. CISA's Insider Threat Mitigation Guide gives organizations the tools to establish or enhance an insider threat prevention and mitigation program.
+CISA’s Role
+CISA provides information and resources to help individuals, organizations, and communities create or improve existing insider threat mitigation programs. Infrastructure communities can protect the nation by working internally to protect against insider threat and sharing lessons learned. Mature insider threat programs are more resilient to disruptions, should they occur.
+The key steps to mitigate insider threat are Define, Detect and Identify, Assess, and Manage. Threat detection and identification is the process by which persons who might present an insider threat risk due to their observable, concerning behaviors come to the attention of an organization or insider threat team. Threat assessments are based on behaviors, which are variable in nature. A threat assessment’s goal is to prevent an insider incident, whether intentional or unintentional. When an assessment suggests that the person of concern has the interest, motive, and ability to attempt a disruptive or destructive act, the threat management team should recommend and coordinate approved measures to continuously monitor, manage, and mitigate the risk of harmful actions.
+Insider Threat Mitigation Fundamentals
+Defining Insider Threats
+Defining insider threats is a key step in comprehending and establishing an insider threat mitigation program.
+Detecting and Identifying Insider Threats
+Observing and identifying concerning behavior is a critical step in recognizing an insider threat that requires both human and technological elements.
+Assessing Insider Threats
+The goal of assessing a possible insider threat is to prevent an insider incident, whether intentional or unintentional.
+Managing Insider Threats
+Proactively managing insider threats can stop the trajectory or change the course of events from a harmful outcome to an effective mitigation.
+CISA’s Insider Threat Mitigation Resources
+Explore products and tools designed for CISA Stakeholders to define, detect, assess, and manage insider threats.
+Insider Threat Mitigation Resources and Tools
+PUBLICATION
+Insider Threat Mitigation Guide
+The Insider Threat Mitigation Guide provides comprehensive information to help federal, state, local, tribal, and territorial governments; non-governmental organizations; and the private sector establish or enhance an insider threat prevention and mitigation program.
+Download File (PDF, 21.27 MB)
+SEPTEMBER 28, 2021
+| PUBLICATION
+Insider Risk Mitigation Program Evaluation (IRMPE)
+This tool pulls from insider threat planning and preparedness resources to allow users to evaluate the maturity of their insider threat program in one convenient and easy-to-navigate fillable PDF.
+Additional Translations Available
+View Files
+Insider Threat Mitigation Resources and Tools
+Insider Threat Video
+The Insider Threat video uses security and behavior experts to discuss how insider threats manifest in a variety of ways including terrorism, workplace violence, and breaches of cybersecurity. Understanding how to recognize and respond to these various types of insider threats, whether non-violent or violent, increases an organization’s ability to protect both its people and sensitive information.
+Contact Us
+For more information on insider threat mitigation, please send an email to central@cisa.dhs.gov .
+In case of an emergency, or to report suspicious activity or events, call 9-1-1 or contact local law enforcement.

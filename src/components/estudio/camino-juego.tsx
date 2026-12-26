@@ -22,7 +22,7 @@ const COLORES_BLOQUE = [
 ];
 
 // Desplazamiento horizontal de cada nodo: un zigzag suave como el de las apps de idiomas.
-const ZIGZAG = [0, 44, 70, 44, 0, -44, -70, -44];
+const ZIGZAG = [0, 28, 44, 28, 0, -28, -44, -28];
 
 function estadoDe(t: NodoCamino, actualId: string | undefined, premium: boolean): Estado {
   if (t.total === 0) return "vacio";
@@ -191,7 +191,7 @@ export function CaminoJuego({
                         <Clara
                           pose="senala"
                           animada={false}
-                          className={`absolute top-1 size-16 ${desplazamiento > 0 ? "right-full mr-6" : "left-full ml-6 -scale-x-100"}`}
+                          className={`absolute top-1 hidden size-14 min-[400px]:block ${desplazamiento > 0 ? "right-full mr-3" : "left-full ml-3 -scale-x-100"}`}
                         />
                       )}
                       <Nodo

@@ -8,16 +8,16 @@
       "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm",
       "enunciado": "Según el FMI, la globalización económica se refiere sobre todo a:",
       "opciones": [
-        "La uniformidad de las legislaciones nacionales",
-        "La desaparición de los Estados nacionales",
-        "La concentración de la producción en un solo continente",
-        "La creciente integración de las economías del mundo, en particular mediante flujos comerciales y financieros"
+        "La uniformidad de las legislaciones nacionales de todos los Estados",
+        "La desaparición progresiva de los Estados nacionales soberanos",
+        "La concentración de toda la producción mundial en un solo continente",
+        "La creciente integración de las economías, sobre todo por comercio y flujos financieros"
       ],
       "correcta": 3,
-      "explicacion": "El FMI explica que la globalización «se refiere a la creciente integración de las economías de todo el mundo, en particular mediante el comercio y los flujos financieros» (en el original: «the increasing integration of economies around the world, particularly through trade and financial flows»).",
+      "explicacion": "El FMI explica que la globalización «refers to the increasing integration of economies around the world, particularly through trade and financial flows».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -29,16 +29,16 @@
       "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm",
       "enunciado": "Según el FMI, ¿qué cuatro aspectos básicos presenta la globalización económica?",
       "opciones": [
-        "Comercio, turismo, deporte y cultura",
-        "Deuda, inflación, empleo y vivienda",
+        "Comercio de bienes, turismo de masas, deporte y cultura popular",
+        "Deuda pública, inflación, empleo y acceso a la vivienda",
         "Comercio, movimientos de capital, migración y difusión del conocimiento",
-        "Inversión, ejércitos, prensa y religión"
+        "Inversión extranjera, ejércitos, prensa y práctica religiosa"
       ],
       "correcta": 2,
       "explicacion": "El FMI considera cuatro aspectos de la globalización: comercio, movimientos de capital, migración (de trabajadores) y difusión del conocimiento (tecnología).",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -59,7 +59,7 @@
       "explicacion": "El informe del FMI señala que el término se usa comúnmente desde la década de 1980, por los avances tecnológicos que agilizan las transacciones internacionales.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -80,7 +80,7 @@
       "explicacion": "El FMI indica que en el período de entreguerras el mundo dio la espalda al internacionalismo y los países se replegaron en economías cerradas, proteccionismo y controles de capitales.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -92,16 +92,16 @@
       "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm",
       "enunciado": "Según el FMI, quienes ven la globalización con hostilidad creen que:",
       "opciones": [
-        "Aumenta la desigualdad dentro de las naciones y entre ellas y amenaza el empleo y los niveles de vida",
-        "Garantiza el reparto equitativo de la riqueza",
-        "Es un proceso reversible y pasajero",
-        "Reduce siempre la pobreza en todos los países"
+        "Aumenta la desigualdad dentro de cada país y entre países, y amenaza el empleo",
+        "Garantiza siempre el reparto equitativo de la riqueza mundial",
+        "Es un proceso reversible, pasajero y de corto alcance",
+        "Reduce siempre la pobreza en todos los países por igual"
       ],
       "correcta": 0,
       "explicacion": "El FMI explica que unos la consideran beneficiosa e inevitable, y otros la ven con hostilidad, creyendo que aumenta la desigualdad dentro de las naciones y entre ellas, amenaza el empleo y los niveles de vida y frena el progreso social.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -113,16 +113,16 @@
       "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm",
       "enunciado": "El FMI afirma que los mercados promueven la eficiencia mediante la competencia y la división del trabajo, pero que:",
       "opciones": [
-        "Garantizan siempre un reparto equitativo",
-        "Hacen innecesaria la cooperación internacional",
-        "Solo benefician a los países más pobres",
-        "No aseguran necesariamente que los beneficios de la mayor eficiencia se repartan entre todos"
+        "Garantizan siempre un reparto equitativo de esos beneficios",
+        "Hacen innecesaria cualquier cooperación internacional",
+        "Solo benefician de forma clara a los países más pobres",
+        "No aseguran que los beneficios de esa eficiencia se repartan entre todos"
       ],
       "correcta": 3,
       "explicacion": "El FMI advierte de que los mercados no aseguran necesariamente que los beneficios de la mayor eficiencia sean compartidos por todos.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -143,7 +143,7 @@
       "explicacion": "La Carta de Principios recuerda que el primer Foro Social Mundial se realizó en Porto Alegre del 25 al 30 de enero de 2001.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -164,7 +164,7 @@
       "explicacion": "El principio 2 de la Carta dice que, «basándose en la proclamación que surgió en Porto Alegre que “otro mundo es posible”», el Foro se convierte en un proceso permanente de búsqueda y construcción de alternativas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -176,16 +176,16 @@
       "fuente": "https://www.pressenza.com/wp-content/uploads/2021/01/FSM-Carta-es.pdf",
       "enunciado": "Según su Carta de Principios, el Foro Social Mundial es:",
       "opciones": [
-        "Un partido político internacional",
-        "Un espacio abierto de encuentro de entidades y movimientos de la sociedad civil opuestos al neoliberalismo",
-        "Una organización intergubernamental de la ONU",
-        "Una federación de sindicatos de empresa"
+        "Un partido político de ámbito internacional",
+        "Un espacio abierto de encuentro de la sociedad civil opuesta al neoliberalismo",
+        "Una organización intergubernamental integrada en la ONU",
+        "Una federación mundial de sindicatos de empresa"
       ],
       "correcta": 1,
       "explicacion": "El principio 1 lo define como «un espacio abierto de encuentro» para entidades y movimientos de la sociedad civil que se opongan al neoliberalismo y al dominio del mundo por el capital.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -206,7 +206,7 @@
       "explicacion": "El principio 5 señala que el Foro reúne entidades de todos los países, «pero no pretende ser una instancia de representación de la sociedad civil mundial».",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -227,7 +227,7 @@
       "explicacion": "El principio 6 dice que «las reuniones del Foro Social Mundial no tienen un carácter deliberativo»: nadie está autorizado a manifestar posiciones en nombre de todos los participantes.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -239,16 +239,16 @@
       "fuente": "https://www.pressenza.com/wp-content/uploads/2021/01/FSM-Carta-es.pdf",
       "enunciado": "Según la Carta de Principios, ¿quiénes no deben participar en el Foro Social Mundial?",
       "opciones": [
-        "Las organizaciones no gubernamentales",
-        "Los sindicatos y movimientos sociales",
-        "Las organizaciones religiosas",
+        "Las organizaciones no gubernamentales de derechos humanos",
+        "Los sindicatos y los movimientos sociales de base",
+        "Las organizaciones religiosas y las comunidades de culto",
         "Las representaciones partidarias y las organizaciones militares"
       ],
       "correcta": 3,
       "explicacion": "El principio 9 establece que «no deben participar del Foro representaciones partidarias ni organizaciones militares», aunque gobernantes y parlamentarios pueden ser invitados a título personal.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -260,16 +260,16 @@
       "fuente": "https://www.pressenza.com/wp-content/uploads/2021/01/FSM-Carta-es.pdf",
       "enunciado": "Según su Carta, ¿qué meta tienen las alternativas surgidas en el Foro Social Mundial?",
       "opciones": [
-        "Suprimir el comercio internacional",
-        "Restaurar las fronteras económicas entre Estados",
-        "Consolidar una globalización solidaria que respete los derechos humanos y el medio ambiente",
-        "Sustituir a la ONU por una nueva institución"
+        "Suprimir por completo el comercio internacional",
+        "Restaurar las fronteras económicas entre los Estados",
+        "Consolidar una globalización solidaria, con derechos humanos y medio ambiente",
+        "Sustituir a la ONU por una nueva institución mundial"
       ],
       "correcta": 2,
       "explicacion": "El principio 4 afirma que las alternativas tienen como meta «consolidar una globalización solidaria» que respete los derechos humanos universales, a todos los ciudadanos y al medio ambiente.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -281,16 +281,16 @@
       "fuente": "https://www.pressenza.com/wp-content/uploads/2021/01/FSM-Carta-es.pdf",
       "enunciado": "La Carta de Principios del Foro Social Mundial contrapone sus alternativas a una globalización:",
       "opciones": [
-        "Impulsada por las organizaciones de la sociedad civil",
-        "Comandada por las grandes corporaciones multinacionales y por los gobiernos e instituciones que sirven a sus intereses",
-        "Dirigida por los sindicatos internacionales",
-        "Limitada a los intercambios culturales"
+        "Impulsada por las organizaciones de la sociedad civil organizada",
+        "Comandada por las grandes corporaciones y por los gobiernos que sirven a sus intereses",
+        "Dirigida por los sindicatos internacionales de trabajadores",
+        "Limitada a los intercambios culturales entre los pueblos"
       ],
       "correcta": 1,
       "explicacion": "El principio 4 contrapone las alternativas del Foro a «un proceso de globalización, comandado por las grandes corporaciones multinacionales y por los gobiernos e instituciones que sirven a sus intereses».",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -311,7 +311,7 @@
       "explicacion": "El principio 10 señala que el Foro «se opone a toda visión totalitaria y reduccionista de la economía, del desarrollo y de la historia y al uso de violencia como medio de control social por parte del Estado».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -332,7 +332,7 @@
       "explicacion": "La Carta fue adoptada en São Paulo el 9 de abril de 2001 y «aprobada con modificaciones por el Consejo Internacional del Foro Social Mundial el día 10 de junio de 2001».",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -353,7 +353,7 @@
       "explicacion": "El principio 13 habla de fortalecer «la capacidad de resistencia social no violenta al proceso de deshumanización que vive el mundo».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -374,7 +374,7 @@
       "explicacion": "La OMC se estableció el 1 de enero de 1995, tras la Ronda Uruguay. El GATT había regido el comercio mundial desde 1948.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -395,7 +395,7 @@
       "explicacion": "Según la propia OMC, el GATT gobernó el comercio mundial desde 1948 hasta que la OMC se estableció en 1995 como resultado de la Ronda Uruguay.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }
@@ -416,7 +416,7 @@
       "explicacion": "La web de la OMC indica que la Tercera Conferencia Ministerial se celebró en Seattle (estado de Washington, EE. UU.) del 30 de noviembre al 3 de diciembre de 1999.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 28
       }

@@ -17,7 +17,7 @@
       "explicacion": "La socialización es el proceso por el que la persona aprende, a lo largo de su vida, los elementos socioculturales de su entorno y los integra en su personalidad, bajo la influencia de experiencias y agentes sociales.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -38,7 +38,7 @@
       "explicacion": "La socialización primaria ocurre en el seno familiar y se extiende hasta la escuela; en ella se adquieren las primeras capacidades intelectuales y sociales y es decisiva para la identidad.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -59,7 +59,7 @@
       "explicacion": "La socialización secundaria tiene lugar cuando una persona ya socializada se incorpora a nuevos ámbitos mediante instituciones específicas (escuela, ejército) y proporciona competencias más concretas.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -80,7 +80,7 @@
       "explicacion": "Entre los agentes de socialización están la familia (el primer nivel social al que accedemos), la escuela, los medios de comunicación y otras instituciones que transmiten la cultura considerada apropiada.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -98,10 +98,10 @@
         "la renuncia a las propias convicciones personales"
       ],
       "correcta": 1,
-      "explicacion": "El artículo 1.1 establece que «La tolerancia consiste en el respeto, la aceptación y el aprecio de la rica diversidad de las culturas de nuestro mundo».",
+      "explicacion": "El artículo 1.1 establece: «Tolerance is respect, acceptance and appreciation of the rich diversity of our world's cultures, our forms of expression and ways of being human».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -119,10 +119,10 @@
         "una exigencia política y jurídica"
       ],
       "correcta": 0,
-      "explicacion": "El artículo 1.2 señala que la tolerancia no es concesión, condescendencia ni complacencia, sino «una actitud activa de reconocimiento de los derechos humanos universales».",
+      "explicacion": "El artículo 1.2 señala: «Tolerance is not concession, condescension or indulgence. Tolerance is, above all, an active attitude prompted by recognition of the universal human rights and fundamental freedoms of others».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -140,10 +140,10 @@
         "aceptar la injusticia social ni renunciar a las propias convicciones"
       ],
       "correcta": 3,
-      "explicacion": "El artículo 1.4 aclara que la tolerancia no significa aceptar la injusticia social ni renunciar a las propias convicciones: cada uno es libre de mantener las suyas y de aceptar que otros mantengan las suyas.",
+      "explicacion": "El artículo 1.4 aclara: «the practice of tolerance does not mean toleration of social injustice or the abandonment or weakening of one's convictions».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -161,10 +161,10 @@
         "la igualdad de trato"
       ],
       "correcta": 2,
-      "explicacion": "El artículo 1.3 vincula la tolerancia con los derechos humanos, el pluralismo, la democracia y el Estado de derecho, y afirma que rechaza el dogmatismo y el absolutismo.",
+      "explicacion": "El artículo 1.3 vincula la tolerancia con los derechos humanos y afirma: «It involves the rejection of dogmatism and absolutism».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -182,10 +182,10 @@
         "crecimiento demográfico"
       ],
       "correcta": 2,
-      "explicacion": "El artículo 2.3 afirma: «Sin tolerancia no puede haber paz, y sin paz no puede haber desarrollo ni democracia».",
+      "explicacion": "El artículo 2.3 afirma: «Without tolerance there can be no peace, and without peace there can be no development or democracy».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -203,10 +203,10 @@
         "pluralismo"
       ],
       "correcta": 1,
-      "explicacion": "El artículo 2.1 señala que la falta de oportunidades económicas y sociales sin discriminación puede engendrar frustración, hostilidad y fanatismo.",
+      "explicacion": "El artículo 2.1 señala: «Exclusion and marginalization can lead to frustration, hostility and fanaticism».",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -224,10 +224,10 @@
         "la defensa de una creencia religiosa concreta"
       ],
       "correcta": 0,
-      "explicacion": "El racismo es «una ideología o prejuicio que sostiene la superioridad o inferioridad de un grupo étnico frente a los demás» y promueve mecanismos de deshumanización, discriminación, persecución y exclusión.",
+      "explicacion": "Wikipedia lo define así: «El racismo es una ideología o prejuicio que sostiene la superioridad o inferioridad de un grupo étnico frente a los demás».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -248,7 +248,7 @@
       "explicacion": "El fanatismo es «la pasión o actividad manifiesta de manera desmedida, irracional» y persistente, a menudo ligada a una ideología.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -269,7 +269,7 @@
       "explicacion": "Entre los rasgos del fanatismo figuran el dogmatismo no examinado, la intransigencia, el pensamiento en blanco y negro sin término medio, la simplificación, la intolerancia y el autoritarismo.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -290,7 +290,7 @@
       "explicacion": "El fundamentalismo es una corriente religiosa o ideológica que lee literalmente, y no contextualmente, sus textos sagrados o fundacionales, o aplica estrictamente una doctrina o práctica.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -311,7 +311,7 @@
       "explicacion": "El término «nació a principios del siglo XX en los EE. UU.» para describir movimientos protestantes que defendían la infalibilidad de la Biblia, a partir de los «Cinco Fundamentos» declarados en 1910.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -332,7 +332,7 @@
       "explicacion": "Una secta es «el conjunto de seguidores de una doctrina ideológica o religiosa concreta»; el término implica separación de un grupo mayor, en torno a un maestro que da origen a la división.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -353,7 +353,7 @@
       "explicacion": "La RAE define hooligan como «hincha británico de comportamiento violento y agresivo»; el término se extendió después a cualquier grupo conocido por su agresividad y violencia.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -374,7 +374,7 @@
       "explicacion": "El término describió originalmente a hinchas británicos que causaban disturbios o actos vandálicos; después se extendió a Europa y se asimiló a los ultras europeos y a las barras bravas sudamericanas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }
@@ -395,7 +395,7 @@
       "explicacion": "En un delito de odio concurren dos elementos: una infracción penal de base y un motivo discriminatorio, es decir, que el hecho se comete por pertenecer la víctima, o percibirse que pertenece, a un grupo protegido.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 30
       }

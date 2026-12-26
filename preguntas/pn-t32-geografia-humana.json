@@ -17,7 +17,7 @@
       "explicacion": "La geografía humana analiza cómo las personas interactúan con su hábitat: las relaciones espaciales entre comunidades, culturas, economías y entorno. El relieve y el clima corresponden a la geografía física.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -38,7 +38,7 @@
       "explicacion": "La geografía de la población estudia la distribución, composición, migración y crecimiento de las poblaciones; las otras ramas atienden a procesos políticos, históricos o económicos.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -59,7 +59,7 @@
       "explicacion": "La geografía urbana estudia ciudades y pueblos: su emplazamiento, su situación y su organización interna.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -77,10 +77,10 @@
         "Beccaria y Bentham"
       ],
       "correcta": 1,
-      "explicacion": "Robert Park y Ernest Burgess identificaron cinco zonas concéntricas en las ciudades en crecimiento, con la «zona de transición» como la más inestable.",
+      "explicacion": "Park y Burgess identificaron cinco zonas concéntricas, incluida la «zone of transition», considerada la más volátil.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -98,10 +98,10 @@
         "La zona de los trabajadores acomodados"
       ],
       "correcta": 2,
-      "explicacion": "Park y Burgess señalaron la «zona de transición» como la más volátil; McKay y Shaw comprobaron que allí se concentraba la delincuencia juvenil.",
+      "explicacion": "Park y Burgess señalaron la «zone of transition» como la más volátil; Shaw y McKay vieron allí concentrada la delincuencia juvenil.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -122,7 +122,7 @@
       "explicacion": "La densidad de población mide el tamaño de la población por unidad de superficie: población dividida por superficie, normalmente en habitantes por km².",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -143,7 +143,7 @@
       "explicacion": "Densidad = población / superficie = 500.000 / 250 = 2.000 habitantes por km².",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -164,7 +164,7 @@
       "explicacion": "La densidad fisiológica relaciona la población con la superficie de tierra cultivable; la densidad agrícola usa solo la población rural.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -185,7 +185,7 @@
       "explicacion": "El crecimiento natural o vegetativo es la diferencia entre nacimientos y defunciones en un periodo, normalmente un año; no incluye las migraciones.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -206,7 +206,7 @@
       "explicacion": "Si nacen menos personas de las que mueren, la diferencia entre nacimientos y defunciones es negativa, es decir, el crecimiento vegetativo es negativo.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -227,7 +227,7 @@
       "explicacion": "El crecimiento natural se distingue del saldo migratorio: depende solo de nacimientos y defunciones, sin contar los movimientos migratorios.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -248,7 +248,7 @@
       "explicacion": "Tasa bruta de natalidad = nacimientos / población x 1.000 = 6.000 / 400.000 x 1.000 = 15 por mil.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -269,7 +269,7 @@
       "explicacion": "Tasa bruta de mortalidad = defunciones / población x 1.000 = 4.000 / 250.000 x 1.000 = 16 por mil.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -290,7 +290,7 @@
       "explicacion": "Crecimiento vegetativo = 12.000 - 9.000 = 3.000 personas; tasa = 3.000 / 300.000 x 1.000 = 10 por mil.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -311,7 +311,7 @@
       "explicacion": "El crecimiento natural es la tasa de natalidad menos la de mortalidad: 12 - 9 = 3 por mil.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -332,7 +332,7 @@
       "explicacion": "En la etapa preindustrial natalidad y mortalidad son altas y casi se compensan, por lo que la población crece muy despacio.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -353,7 +353,7 @@
       "explicacion": "En la etapa 2 la mortalidad cae por mejor alimentación y sanidad, mientras la natalidad sigue alta: la brecha entre ambas se ensancha y la población crece rápido.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -366,15 +366,15 @@
       "enunciado": "La sociedad de masas se caracteriza por:",
       "opciones": [
         "Burocracias e instituciones impersonales que desplazan a la sociedad tradicional",
-        "Comunidades pequeñas con control local",
-        "Ausencia de grandes burocracias",
-        "Decisión local de todos los asuntos"
+        "Comunidades pequeñas con fuerte control local de la vida diaria",
+        "Ausencia de grandes burocracias y de instituciones impersonales",
+        "Decisión local de todos los asuntos públicos relevantes"
       ],
       "correcta": 0,
       "explicacion": "La sociedad de masas es aquella en que burocracias e instituciones impersonales sustituyen a la sociedad tradicional, con riesgo de alienación social.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -395,7 +395,7 @@
       "explicacion": "Ortega y Gasset lamentó el declive de la alta cultura en La rebelión de las masas, obra clave sobre la sociedad de masas.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -413,10 +413,10 @@
         "No existen medios de comunicación"
       ],
       "correcta": 1,
-      "explicacion": "Para Mills, en el «público» las personas dan y reciben opiniones y pueden responder; en la «masa» la mayoría solo recibe comunicaciones difíciles de contestar.",
+      "explicacion": "C. Wright Mills distinguió entre una sociedad de «masses» y «public»: en la masa la mayoría solo recibe comunicaciones.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -437,7 +437,7 @@
       "explicacion": "La OMS indica que las partículas finas (PM) son el principal motor de las muertes por contaminación del aire exterior, con enfermedades cardiovasculares y respiratorias.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -458,7 +458,7 @@
       "explicacion": "Según la OMS, el CO es un gas incoloro, inodoro y tóxico procedente de la combustión incompleta de leña, gasolina, carbón o gas natural.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -479,7 +479,7 @@
       "explicacion": "Según la OMS, el ozono a nivel del suelo, distinto de la capa protectora, se forma por reacción de gases con la luz solar y es un componente principal del smog fotoquímico.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -500,7 +500,7 @@
       "explicacion": "El NO2 se emite principalmente por la combustión de combustibles en el transporte y la industria.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }
@@ -521,7 +521,7 @@
       "explicacion": "Según la OMS, el SO2 se genera al quemar carbón y petróleo y en la fundición de menas minerales con azufre.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 32
       }

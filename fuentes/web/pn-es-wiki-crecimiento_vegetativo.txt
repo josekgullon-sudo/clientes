@@ -1,0 +1,74 @@
+Crecimiento natural - Wikipedia, la enciclopedia libre
+https://es.wikipedia.org/wiki/Crecimiento_vegetativo
+Descargado: 2026-12-26
+
+De Wikipedia, la enciclopedia libre
+(Redirigido desde « Crecimiento vegetativo »)
+Se ha sugerido que este artículo o sección sea fusionado en « Crecimiento poblacional ».
+Motivo : los argumentos están expuestos en la página de discusión .
+Una vez que hayas realizado la fusión de contenidos, pide la fusión de historiales aquí . Este aviso fue puesto el 11 de marzo de 2020.
+Este artículo o sección necesita referencias que aparezcan en una publicación acreditada .
+Busca fuentes: «Crecimiento natural» – noticias · libros · académico · imágenes
+Este aviso fue puesto el 9 de diciembre de 2015.
+Existen dudas o desacuerdos sobre la exactitud de la información en este artículo o sección. Consulta el debate al respecto en la página de discusión .
+Uso de esta plantilla: {{Discutido|t={{sust:CURRENTTIMESTAMP}}}} o {{sust:Discutido}}
+Crecimiento natural de Francia a partir de 2014
+El crecimiento natural de una población es la diferencia entre el número de nacimientos y el número de defunciones de una población en un determinado periodo de tiempo, generalmente un año. Se diferencia del saldo migratorio , que resulta de la diferencia entre entradas y salidas migratorias en una población en un determinado periodo de tiempo.
+La tasa de crecimiento natural es el crecimiento natural expresado en términos relativos al tamaño de la población. Como tal, se puede calcular dividiendo el crecimiento natural de la población entre el número total de habitantes, o bien como la diferencia entre la tasa de natalidad y la tasa de mortalidad . Se suele expresar en tanto por ciento o en tanto por mil . La tasa de crecimiento vegetativo se considera alta si supera el 4 %, moderada si se encuentra entre el 1 % y el 2 %, y baja si es inferior al 1 %, aunque esta escala no debe tomarse en sentido estricto. [ cita requerida ]
+Si el número de nacimientos en un año es superior al número de defunciones en ese mismo año se dice que la tasa de natalidad es mayor a la de mortalidad, es decir, la población aumenta. Por el contrario, si el número de nacimientos es inferior al número de defunciones, la población disminuye. En este caso, se puede hablar de crecimiento natural negativo, crecimiento vegetativo negativo o decrecimiento vegetativo.
+Cálculo del crecimiento natural
+[ editar ]
+Crecimiento natural absoluto
+[ editar ]
+El crecimiento natural absoluto (CN) se expresa como:
+C N = P f − P i
+Símbolo
+Nombre
+C N
+Crecimiento natural absoluto
+P f
+Población final
+P i
+Población inicial
+Tasa de crecimiento natural
+[ editar ]
+La tasa de crecimiento natural (TCN) se expresa como:
+T C N = C N P i = P f − P i P i
+Símbolo
+Nombre
+T C N
+Tasa de crecimiento natural
+P f
+Población final
+P i
+Población inicial
+También se puede considerar como denominador la población media a lo largo del periodo analizado, en lugar de la población inicial. En cualquier caso, el cociente estará expresado en tanto por uno . Para expresar la tasa como un porcentaje, habrá que multiplicar el resultado por 100; para expresarla como tanto por mil, habrá que multiplicar el resultado por 1000.
+Alternativamente,
+T C N = T N − T M
+Símbolo
+Nombre
+T C N
+Tasa de crecimiento natural
+T N
+Tasa de natalidad
+T M
+Tasa de mortalidad
+Referencias
+[ editar ]
+↑ Julio Pérez Díaz (4 de julio de 2010). «Crecimiento natural (o crecimiento vegetativo)» . Apuntes de demografía . Consultado el 20 de septiembre de 2020 .
+↑ Julio Pérez Díaz. «Cálculo del crecimiento de la población» . Apuntes de demografía . Consultado el 20 de septiembre de 2020 .
+Control de autoridades
+Proyectos Wikimedia
+Datos: Q2822899
+Multimedia: Rates of natural increase / Q2822899
+Diccionarios y enciclopedias
+Britannica : url
+Datos: Q2822899
+Multimedia: Rates of natural increase / Q2822899
+Obtenido de « https://es.wikipedia.org/w/index.php?title=Crecimiento_natural&oldid=173717648 »
+Categoría : Indicadores demográficos
+Categorías ocultas: Wikipedia:Fusionar
+Wikipedia:Artículos que necesitan referencias
+Wikipedia:Referenciar (aún sin clasificar)
+Wikipedia:Veracidad discutida (aún sin fecha)
+Wikipedia:Artículos con pasajes que requieren referencias

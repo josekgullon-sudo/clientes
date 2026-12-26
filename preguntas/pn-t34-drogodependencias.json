@@ -8,16 +8,16 @@
       "fuente": "https://www.who.int/health-topics/drugs-psychoactive",
       "enunciado": "Las drogas psicoactivas son sustancias que, al tomarlas, afectan a:",
       "opciones": [
-        "Solo al aparato digestivo y la nutrición",
-        "Únicamente al ritmo cardiaco y respiratorio",
+        "Solo al aparato digestivo y a los procesos de nutrición",
+        "Únicamente al ritmo cardiaco y al ritmo respiratorio",
         "La percepción, la conciencia, la cognición, el estado de ánimo y las emociones",
-        "Solo a la musculatura y la coordinación motora"
+        "Solo a la musculatura voluntaria y a la coordinación motora"
       ],
       "correcta": 2,
       "explicacion": "Según la OMS, las drogas psicoactivas afectan a los procesos mentales: percepción, conciencia, cognición, estado de ánimo y emociones.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -35,10 +35,10 @@
         "Los alimentos ricos en azúcar"
       ],
       "correcta": 0,
-      "explicacion": "Según la OMS, «sustancias psicoactivas» es una categoría más amplia que incluye también alcohol y nicotina.",
+      "explicacion": "La OMS indica que las drogas psicoactivas pertenecen a «a broader category of psychoactive substances that include also alcohol and nicotine».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -56,10 +56,10 @@
         "No necesariamente que produzca dependencia"
       ],
       "correcta": 3,
-      "explicacion": "La OMS señala que «psicoactivo» no implica necesariamente producir dependencia.",
+      "explicacion": "La OMS señala: «Psychoactive does not necessarily imply dependence-producing».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -80,7 +80,7 @@
       "explicacion": "La tolerancia es la reducción de la respuesta a una droga tras el uso repetido; se desarrolla gradualmente.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -101,7 +101,7 @@
       "explicacion": "La tolerancia se desarrolla gradualmente con el tiempo y puede revertirse, por ejemplo con un periodo de descanso del fármaco.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -122,7 +122,7 @@
       "explicacion": "La tolerancia no está necesariamente asociada a la dependencia o la adicción.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -143,7 +143,7 @@
       "explicacion": "La dependencia es «an adaptive state associated with a withdrawal syndrome upon cessation of repeated exposure»: un estado adaptativo con síndrome de abstinencia al cesar el consumo.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -164,7 +164,7 @@
       "explicacion": "La dependencia física implica síntomas corporales de abstinencia (por ejemplo delirium tremens o náuseas); la psicológica, síntomas emocionales y motivacionales.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -185,7 +185,7 @@
       "explicacion": "La dependencia psicológica implica síntomas emocionales y motivacionales de abstinencia, como anhedonia o ansiedad.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -206,7 +206,7 @@
       "explicacion": "La adicción es un trastorno marcado por un deseo fuerte y persistente de consumir la droga; la persona continúa aunque quiera parar.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -227,7 +227,7 @@
       "explicacion": "La abstinencia (withdrawal) se refiere a los síntomas que aparecen después de dejar de consumir tras un uso repetido.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -248,7 +248,7 @@
       "explicacion": "Los depresores reducen la actividad del sistema nervioso central; ejemplos: alcohol y opioides como morfina, fentanilo o codeína.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -269,7 +269,7 @@
       "explicacion": "Los estimulantes incrementan la actividad del sistema nervioso central y pueden aumentar la alerta y la atención; ejemplos: cafeína, cocaína y nicotina.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -290,7 +290,7 @@
       "explicacion": "Los alucinógenos alteran la percepción y el estado emocional; el LSD es un psicodélico, subtipo de alucinógeno.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -311,7 +311,7 @@
       "explicacion": "Morfina, fentanilo y codeína son opioides, drogas depresoras del sistema nervioso central.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -332,7 +332,7 @@
       "explicacion": "Los alucinógenos alteran la percepción, la sensación de espacio y tiempo y el estado emocional.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -353,7 +353,7 @@
       "explicacion": "La vía enteral es la que utiliza el tracto gastrointestinal; incluye normalmente la oral y la rectal.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -374,7 +374,7 @@
       "explicacion": "Parenteral es toda vía no enteral; en el uso común se refiere sobre todo a las cuatro vías de inyección.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -395,7 +395,7 @@
       "explicacion": "La vía intravenosa introduce la sustancia en una vena; es una vía parenteral.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -416,7 +416,7 @@
       "explicacion": "La vía sublingual consiste en aplicar la sustancia bajo la lengua; la bucal, entre mejilla y encía.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -437,7 +437,7 @@
       "explicacion": "La vía intranasal utiliza la nariz y tiene una absorción rápida.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }
@@ -458,7 +458,7 @@
       "explicacion": "La vía intramuscular (en un músculo) y la subcutánea (bajo la piel) son vías parenterales por inyección.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 34
       }

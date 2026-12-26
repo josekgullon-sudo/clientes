@@ -165,6 +165,7 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
   const curiosidad = curiosidadDelDia(hoyMadrid());
   const opo = datosOposicion(estudio?.oposicion);
   const esPolicia = estudio?.oposicion === "policia-nacional";
+  const nuevo = (estudio?.respuestas_total ?? 0) === 0;
 
   const mensaje = !puedeLeccion
     ? `Ya has hecho tus ${CUOTA_GRATIS} preguntas gratis de hoy. Hazte Premium y sigue sin límite.`
@@ -175,9 +176,11 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
       : hechasHoy === 0
         ? rachaVisible > 0
           ? `Llevas ${rachaVisible} ${rachaVisible === 1 ? "día" : "días"} de racha. Haz ${objetivo} preguntas para no perderla.`
-          : esPolicia
-            ? `Haz ${objetivo} preguntas hoy y empieza tu racha: cada test te acerca a la plaza.`
-            : `Haz ${objetivo} preguntas hoy y empieza tu racha.`
+          : nuevo
+            ? `Tu oposición: ${opo.corto}. Empieza con 10 preguntas y ve tu progreso al momento.`
+            : esPolicia
+              ? `Haz ${objetivo} preguntas hoy y empieza tu racha: cada test te acerca a la plaza.`
+              : `Haz ${objetivo} preguntas hoy y empieza tu racha.`
         : `¡Vas bien! Te ${faltan === 1 ? "falta 1 pregunta" : `faltan ${faltan} preguntas`} para el objetivo.`;
 
   return (
@@ -213,6 +216,21 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
         <span className="font-semibold">{mensaje}</span>
       </ClaraDice>
 
+      {nuevo && puedeLeccion && (
+        <section aria-labelledby="primer-reto" className="overflow-hidden rounded-[1.25rem] border-2 border-pino-vivo bg-pino-suave p-4">
+          <p className="antetitulo">Empieza aquí</p>
+          <h2 id="primer-reto" className="mt-1 font-display text-xl leading-tight font-black">
+            Tu primer reto de {opo.corto}
+          </h2>
+          <p className="mt-1 text-sm font-semibold text-pizarra">10 preguntas · ves la explicación al momento · sumas XP</p>
+          <div className="mt-4">
+            <EnlaceBoton href="/app/diez" ancho>
+              Hacer 10 preguntas
+            </EnlaceBoton>
+          </div>
+        </section>
+      )}
+
       {estudio && (
         <PrimerosPasos
           respuestas={estudio.respuestas_total}
@@ -244,14 +262,14 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
 
       <Link
         href="/app/cuenta#oposicion"
-        className="-mt-4 inline-flex min-h-11 items-center gap-2 self-start rounded-full bg-pino-suave px-4 text-sm font-extrabold text-pino hover:brightness-95"
+        className="-mt-4 inline-flex min-h-11 max-w-full items-center gap-2 self-start rounded-full bg-pino-suave px-4 text-sm font-extrabold text-pino hover:brightness-95"
       >
-        <Landmark aria-hidden size={16} />
-        {opo.nombre}
-        <span className="font-semibold text-pizarra">· {q.oposicion ? "¡Lista!" : "Cambiar"}</span>
+        <Landmark aria-hidden size={16} className="shrink-0" />
+        <span className="min-w-0 truncate">{opo.corto}</span>
+        <span className="shrink-0 font-semibold text-pizarra">· {q.oposicion ? "¡Lista!" : "Cambiar"}</span>
       </Link>
 
-      {hoy && (hoy.hecho || hoy.abierto || suscrito || !cuota || cuota.tema > 0) && (
+      {!nuevo && hoy && (hoy.hecho || hoy.abierto || suscrito || !cuota || cuota.tema > 0) && (
         <TarjetaTestHoy
           hecho={hoy.hecho}
           racha={rachaVisible}
@@ -282,7 +300,7 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start xl:grid-cols-[minmax(0,1fr)_24rem] xl:gap-10">
         <div className="flex min-w-0 flex-col gap-8">
           <section aria-labelledby="misiones">
-            <div className="mb-3 flex items-baseline justify-between">
+            <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
               <h2 id="misiones" className="font-display text-xl font-black">
                 Misiones de hoy
               </h2>
@@ -415,17 +433,19 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
             </Link>
           )}
 
-          {!suscrito && cuota && puedeLeccion && (
-            <section aria-label="Tu plan" className="flex items-center gap-4 rounded-[1.25rem] border-2 border-[#a78bfa] bg-morado-suave p-4">
-              <Clara pose="premium" animada={false} className="size-16 shrink-0" />
-              <div className="min-w-0 flex-1">
-                <p className="font-display font-black text-morado-texto">Plan gratis</p>
-                <p className="cifras text-sm font-semibold">
-                  Te quedan {cuota.tema} de {CUOTA_GRATIS} preguntas hoy
-                </p>
+          {!suscrito && cuota && puedeLeccion && !nuevo && (
+            <section aria-label="Tu plan" className="flex flex-col gap-3 rounded-[1.25rem] border-2 border-[#a78bfa] bg-morado-suave p-4 sm:flex-row sm:items-center">
+              <div className="flex min-w-0 flex-1 items-center gap-3">
+                <Clara pose="premium" animada={false} className="size-14 shrink-0" />
+                <div className="min-w-0">
+                  <p className="font-display font-black text-morado-texto">Plan gratis</p>
+                  <p className="cifras text-sm font-semibold">
+                    Te quedan {cuota.tema} de {CUOTA_GRATIS} preguntas hoy
+                  </p>
+                </div>
               </div>
-              <EnlaceBoton href="/suscripcion" variante="premium" tamano="md" className="shrink-0">
-                Premium
+              <EnlaceBoton href="/suscripcion" variante="premium" tamano="md" className="w-full sm:w-auto">
+                Ver Premium
               </EnlaceBoton>
             </section>
           )}

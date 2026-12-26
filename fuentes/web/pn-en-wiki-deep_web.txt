@@ -1,0 +1,134 @@
+Deep web - Wikipedia
+https://en.wikipedia.org/wiki/Deep_web
+Descargado: 2026-12-26
+
+From Wikipedia, the free encyclopedia
+Content of the World Wide Web that is not indexed by search engines
+This article is about the part of the World Wide Web not indexed by traditional search engines. For other uses, see Deep web (disambiguation) .
+Not to be confused with Dark web .
+The surface web and the deep web
+The deep web , also known as the invisible web or the hidden web , is the parts of the World Wide Web whose contents are not indexed by standard web search-engine programs . This is in contrast to the surface web , which is accessible to anyone using the Internet. Computer scientist Michael K. Bergman is credited with inventing the term in 2001 as a search-indexing term.
+Deep web sites can be accessed by a direct URL or IP address , but may require entering a password or other security information to access actual content. Uses of deep web sites include web mail , online banking , cloud storage , restricted-access social-media pages and profiles, and web forums that require registration for viewing content. It also includes paywalled services such as video on demand and some online magazines and newspapers.
+Terminology
+[ edit ]
+The first conflation of the terms "deep web" and " dark web " happened during 2009 when deep web search terminology was discussed together with illegal activities occurring on Freenet and the darknet . Those criminal activities include the commerce of personal passwords , false identity documents , drugs , murders , torture , rape pornography , firearms , and child pornography .
+After reporting on the black-market website Silk Road , media outlets have generally used "deep web" synonymously with the dark web or darknet , a comparison some reject as inaccurate. Consequently, this has become an ongoing source of confusion. Wired reporters Kim Zetter and Andy Greenberg recommend the terms be used in distinct fashions. While the deep web is a reference to any site that cannot be accessed by a traditional search engine, the dark web is a portion of the deep web that has been hidden intentionally and is inaccessible by standard browsers and methods.
+Non-indexed content
+[ edit ]
+Bergman, in a paper on the deep web published in The Journal of Electronic Publishing , mentioned that Jill Ellsworth used the term Invisible Web in 1994 to refer to websites that were not registered with any search engine. Bergman cited a January 1996 article by Frank Garcia:
+It would be a site that's possibly reasonably designed, but they didn't bother to register it with any of the search engines. So, no one can find them! You're hidden. I call that the invisible Web.
+Another early use of the term Invisible Web was by Bruce Mount and Matthew B. Koll of Personal Library Software , in a description of the No. 1 Deep Web program found in a December 1996 press release.
+The first use of the specific term deep web , now generally accepted, occurred in the aforementioned 2001 Bergman study.
+Indexing methods
+[ edit ]
+Methods that prevent web pages from being indexed by traditional search engines may be categorized as one or more of the following:
+Contextual web : pages with content varying for different access contexts (e.g., ranges of client IP addresses or previous navigation sequences).
+Dynamic content : dynamic pages , which are returned in response to a submitted query or accessed only through a form, especially if open-domain input elements (such as text fields) are used; such fields are hard to navigate without domain knowledge .
+Limited access content : sites that limit access to their pages in a technical manner (e.g., using the Robots Exclusion Standard or CAPTCHAs , or no-store directive, which prohibit search engines from browsing them and creating cached copies). Sites may feature an internal search engine for exploring such pages.
+Non-HTML/text content : textual content encoded in multimedia (image or video) files or specific file formats not recognised by search engines.
+Private web : sites that require registration and login (password-protected resources).
+Scripted content : pages that are accessible only by links produced by JavaScript as well as content dynamically downloaded from Web servers via Flash or Ajax solutions.
+Software : certain content is hidden intentionally from the regular Internet, accessible only with special software, such as Tor , I2P , or other darknet software. For example, Tor allows users to access websites using the .onion server address anonymously, hiding their IP address.
+Unlinked content : pages which are not linked to by other pages, which may prevent web crawling programs from accessing the content. This content is referred to as pages without backlinks (also known as inlinks). Also, search engines do not always detect all backlinks from searched web pages.
+Web archives : Web archival services such as the Wayback Machine enable users to see archived versions of web pages across time, including websites that have become inaccessible and are not indexed by search engines such as Google. The Wayback Machine may be termed a program for viewing the deep web, as web archives that are not from the present cannot be indexed, as past versions of websites are impossible to view by a search. All websites are updated at some time, which is why web archives are considered Deep Web content.
+Content types
+[ edit ]
+While it is not always possible to discover directly a specific web server's content so that it may be indexed, a site potentially can be accessed indirectly (due to computer vulnerabilities ).
+To discover content on the web, search engines use web crawlers that follow hyperlinks through known protocol virtual port numbers . This technique is ideal for discovering content on the surface web but is often ineffective at finding deep web content. For example, these crawlers do not attempt to find dynamic pages that are the result of database queries due to the indeterminate number of queries that are possible. It has been noted that this can be overcome (partially) by providing links to query results, but this could unintentionally inflate the popularity of a site of the deep web.
+DeepPeep , Intute , Aleph Open Search , Deep Web Technologies , Scirus , and Ahmia.fi are a few search engines that have accessed the deep web. Intute ran out of funding and is now a temporary static archive as of July 2011. Scirus retired near the end of January 2013.
+Researchers have been exploring how the deep web can be crawled in an automatic fashion, including content that can be accessed only by special software such as Tor . In 2001, Sriram Raghavan and Hector Garcia-Molina (Stanford Computer Science Department, Stanford University) presented an architectural model for a hidden-Web crawler that used important terms provided by users or collected from the query interfaces to query a Web form and crawl the Deep Web content. Alexandros Ntoulas, Petros Zerfos, and Junghoo Cho of UCLA created a hidden-Web crawler that automatically generated meaningful queries to issue against search forms. Several form query languages (e.g., DEQUEL ) have been proposed that, besides issuing a query, also allow extraction of structured data from result pages. Another effort is DeepPeep, a project of the University of Utah sponsored by the National Science Foundation , which gathered hidden-web sources (web forms) in different domains based on novel focused crawler techniques.
+Commercial search engines have begun exploring alternative methods to crawl the deep web. The Sitemap Protocol (first developed and introduced by Google in 2005) and OAI-PMH are mechanisms that allow search engines and other interested parties to discover deep web resources on particular web servers. Both mechanisms allow web servers to advertise the URLs that are accessible on them, thereby allowing automatic discovery of resources that are not linked directly to the surface web. Google's deep web surfacing system computes submissions for each HTML form and adds the resulting HTML pages into the Google search engine index. The surfaced results account for a thousand queries per second to deep web content. In this system, the pre-computation of submissions is done using three algorithms:
+selecting input values for text search inputs that accept keywords,
+identifying inputs that accept only values of a specific type (e.g., date) and
+selecting a small number of input combinations that generate URLs suitable for inclusion into the Web search index.
+In 2008, to facilitate users of Tor hidden services in their access and search of a hidden .onion suffix, Aaron Swartz designed Tor2web —a proxy application able to provide access by means of common web browsers. Using this application, deep web links appear as a random sequence of letters followed by the .onion top-level domain .
+See also
+[ edit ]
+Internet portal
+Clearnet (networking)
+DARPA's Memex program
+Deep linking
+Deep Web Technologies
+Intellectual dark web
+Darknet market
+Darknet
+Dark web
+Tor (network)
+List of Tor onion services
+References
+[ edit ]
+↑ Hamilton, Nigel (2019–2020). "The Mechanics of a Deep Net Metasearch Engine" . In Isaías, Pedro; Palma dos Reis, António (eds.). Proceedings of the IADIS International Conference on e-Society . IADIS Press. pp. 1034– 1036. ISBN 978-972-98947-0-1 . {{ cite book }} : CS1 maint: miscellaneous url ( link )
+↑ Devine, Jane; Egger-Sider, Francine (July 2004). "Beyond google: the invisible web in the academic library". The Journal of Academic Librarianship . 30 (4): 265– 269. doi : 10.1016/j.acalib.2004.04.010 .
+↑ Raghavan, Sriram; Garcia-Molina, Hector (September 11–14, 2001). "Crawling the Hidden Web" . 27th International Conference on Very Large Data Bases .
+↑ Maor, Etay. "Council Post: Lessons Learned from Tracing Cybercrime's Evolution on the Dark Web" . Forbes . Retrieved September 22, 2024 .
+↑ "Surface Web" . Computer Hope . Retrieved June 20, 2018 .
+1 2 3
+Wright, Alex (February 22, 2009). "Exploring a 'Deep Web' That Google Can't Grasp" . The New York Times . Retrieved September 2, 2019 . [...] Mike Bergman, a computer scientist and consultant who is credited with coining the term Deep Web.
+↑ Madhavan, J., Ko, D., Kot, Ł., Ganapathy, V., Rasmussen, A., Halevy, A. (2008). Google's deep web crawl. Proceedings of the VLDB Endowment, 1(2), 1241–1252.
+↑ Shedden, Sam (June 8, 2014). "How Do You Want Me to Do It? Does It Have to Look like an Accident? – an Assassin Selling a Hit on the Net; Revealed Inside the Deep Web" . Sunday Mail . Glasgow, Scotland. Archived from the original on March 1, 2020 – via Questia .
+↑ Beckett, Andy (November 26, 2009). "The dark side of the internet" . Retrieved August 9, 2015 .
+↑ D. Day. Easiest Catch: Don't Be Another Fish in the Dark Net . Wake Forest University: TEDx Talks . Archived from the original on November 13, 2021.
+↑ "Clearing Up Confusion – Deep Web vs. Dark Web" . BrightPlanet . March 27, 2014.
+↑ Solomon, Jane (May 6, 2015). "The Deep Web vs. The Dark Web" . Archived from the original on August 14, 2017 . Retrieved May 26, 2015 .
+↑ NPR Staff (May 25, 2014). "Going Dark: The Internet Behind The Internet" . Retrieved May 29, 2015 .
+↑ Greenberg, Andy (November 19, 2014). "Hacker Lexicon: What Is the Dark Web?" . Retrieved June 6, 2015 .
+↑ "The Impact of the Dark Web on Internet Governance and Cyber Security" (PDF) . January 20, 2014. Archived from the original (PDF) on January 16, 2017 . Retrieved January 15, 2017 .
+↑ "The Deep Web vs. The Dark Web" . Dictionary Blog. May 6, 2015. Archived from the original on August 14, 2017 . Retrieved January 15, 2017 .
+1 2 Bergman, Michael K. (August 2001). "The Deep Web: Surfacing Hidden Value" . The Journal of Electronic Publishing . 7 (1). doi : 10.3998/3336451.0007.104 . hdl : 2027/spo.3336451.0007.104 .
+↑ Garcia, Frank (January 1996). "Business and Marketing on the Internet" . Masthead . 15 (1). Archived from the original on December 5, 1996 . Retrieved February 24, 2009 .
+↑ @1 started with 5.7 terabytes of content, estimated to be 30 times the size of the nascent World Wide Web; PLS was acquired by AOL in 1998 and @1 was abandoned. "PLS introduces AT1, the first 'second generation' Internet search service" (Press release). Personal Library Software. December 1996. Archived from the original on October 21, 1997 . Retrieved February 24, 2009 .
+↑ Fielding, R.; Nottingham, M.; Reschke, J. (2014). Fielding, R.; Nottingham, M.; Reschke, J. (eds.). "Hypertext Transfer Protocol (HTTP/1.1): Caching" . Internet Engineering Task Force . doi : 10.17487/RFC7234 . RFC 7234 . Retrieved July 30, 2014 .
+↑ Special:Search
+↑ "Internet Archive Search" .
+↑ Wiener-Bronner, Danielle (June 10, 2015). "NASA is indexing the 'Deep Web' to show mankind what Google won't" . Fusion. Archived from the original on June 30, 2015 . Retrieved June 27, 2015 . There are other simpler versions of Memex already available. "If you've ever used the Internet Archive's Wayback Machine", which gives you past versions of a website not accessible through Google, then you've technically searched the Deep Web, said Chris Mattmann .
+↑ "Intute FAQ, dead link" . Retrieved October 13, 2012 .
+↑ "Elsevier to Retire Popular Science Search Engine" . library.bldrdoc.gov . December 2013. Archived from the original on June 23, 2015 . Retrieved June 22, 2015 . by end of January 2014, Elsevier will be discontinuing Scirus, its free science search engine. Scirus has been a wide-ranging research tool, with over 575 million items indexed for searching, including webpages, pre-print articles, patents, and repositories.
+↑ Sriram Raghavan; Garcia-Molina, Hector (2000). "Crawling the Hidden Web" (PDF) . Stanford Digital Libraries Technical Report. Archived from the original (PDF) on May 8, 2018 . Retrieved December 27, 2008 .
+↑ Raghavan, Sriram; Garcia-Molina, Hector (2001). "Crawling the Hidden Web" ( (PDF) ) . Proceedings of the 27th International Conference on Very Large Data Bases (VLDB) . pp. 129– 38. Archived from the original on July 28, 2019 . Retrieved May 24, 2006 .
+↑ Alexandros, Ntoulas; Zerfos, Petros; Cho, Junghoo (2005). "Downloading Hidden Web Content" (PDF) . UCLA Computer Science. Archived from the original (PDF) on June 5, 2020 . Retrieved February 24, 2009 .
+↑ Shestakov, Denis; Bhowmick, Sourav S.; Lim, Ee-Peng (2005). "DEQUE: Querying the Deep Web" (PDF) . Data & Knowledge Engineering . 52 (3): 273– 311. doi : 10.1016/S0169-023X(04)00107-7 .
+↑ Barbosa, Luciano; Freire, Juliana (2007). An Adaptive Crawler for Locating Hidden-Web Entry Points (PDF) . WWW Conference 2007. Archived from the original (PDF) on June 5, 2011 . Retrieved March 20, 2009 .
+↑ Barbosa, Luciano; Freire, Juliana (2005). Searching for Hidden-Web Databases (PDF) . WebDB 2005. Archived from the original (PDF) on June 5, 2011 . Retrieved March 20, 2009 .
+↑ Madhavan, Jayant; Ko, David; Kot, Łucja; Ganapathy, Vignesh; Rasmussen, Alex; Halevy, Alon (2008). Google's Deep-Web Crawl (PDF) . PVLDB '08, August 23-28, 2008, Auckland, New Zealand. VLDB Endowment, ACM. Archived from the original (PDF) on September 16, 2012 . Retrieved April 17, 2009 .
+↑ Aaron, Swartz. "In Defense of Anonymity" . Retrieved February 4, 2014 .
+Further reading
+[ edit ]
+Barker, Joe (January 2004). "Invisible Web: What it is, Why it exists, How to find it, and its inherent ambiguity" . University of California, Berkeley, Teaching Library Internet Workshops. Archived from the original on July 29, 2005 . Retrieved July 26, 2011 . .
+Basu, Saikat (March 14, 2010). "10 Search Engines to Explore the Invisible Web" . MakeUseOf.com. .
+Ozkan, Akin (November 2014). "Deep Web /Derin İnternet" . Archived from the original on November 8, 2014 . Retrieved November 6, 2014 . .
+Gruchawka, Steve (June 2006). "How-To Guide to the Deep Web" . Archived from the original on January 5, 2014 . Retrieved February 28, 2007 . .
+Hamilton, Nigel (2003). "The Mechanics of a Deep Net Metasearch Engine" . 12th World Wide Web Conference. .
+He, Bin; Chang, Kevin Chen-Chuan (2003). "Statistical Schema Matching across Web Query Interfaces" ( (PDF) ) . Proceedings of the 2003 ACM SIGMOD International Conference on Management of Data . Archived from the original on July 20, 2011.
+Howell O'Neill, Patrick (October 2013). "How to search the Deep Web" . The Daily Dot . .
+Ipeirotis, Panagiotis G.; Gravano, Luis ; Sahami, Mehran (2001). "Probe, Count, and Classify: Categorizing Hidden-Web Databases" ( (PDF) ) . Proceedings of the 2001 ACM SIGMOD International Conference on Management of Data . pp. 67– 78. Archived from the original on September 12, 2006 . Retrieved September 26, 2006 .
+King, John D.; Li, Yuefeng; Tao, Daniel; Nayak, Richi (November 2007). "Mining World Knowledge for Analysis of Search Engine Content" (PDF) . Web Intelligence and Agent Systems . 5 (3): 233– 53. Archived from the original (PDF) on December 3, 2008 . Retrieved July 26, 2011 .
+McCown, Frank; Liu, Xiaoming; Nelson, Michael L.; Zubair, Mohammad (March–April 2006). "Search Engine Coverage of the OAI-PMH Corpus" (PDF) . IEEE Internet Computing . 10 (2): 66– 73. Bibcode : 2006IIC....10b..66M . doi : 10.1109/MIC.2006.41 . S2CID 15511914 .
+Price, Gary; Sherman, Chris (July 2001). The Invisible Web: Uncovering Information Sources Search Engines Can't See . CyberAge Books. ISBN 978-0-910965-51-4 .
+Shestakov, Denis (June 2008). Search Interfaces on the Web: Querying and Characterizing . TUCS Doctoral Dissertations 104, University of Turku
+Whoriskey, Peter (December 11, 2008). "Firms Push for a More Searchable Federal Web" . The Washington Post . p. D01.
+Wright, Alex (March 2004). "In Search of the Deep Web" . Salon . Archived from the original on March 9, 2007. .
+Scientists, Naked (December 2014). "The Internet: the good, the bad and the ugly – In-depth exploration of the Internet and the Dark Web by Cambridge University's Naked Scientists" (Podcast).
+King, John D. (July 2009). Search Engine Content Analysis (PDF) (Thesis). Queensland University of Technology.
+External links
+[ edit ]
+Media related to Deep web at Wikimedia Commons
+Look up Deep Web in Wiktionary, the free dictionary.
+Authority control databases
+International
+GND
+National
+United States
+hluboký web</span>"}]]}'> Czech Republic
+Israel
+Other
+Yale LUX
+Retrieved from " https://en.wikipedia.org/w/index.php?title=Deep_web&oldid=1392430356 "
+Categories : Dark web
+Internet search engines
+Internet terminology
+2000s neologisms
+Hidden categories: Articles with short description
+Short description with empty Wikidata description
+Use mdy dates from May 2022
+CS1 maint: miscellaneous url
+Commons category link from Wikidata

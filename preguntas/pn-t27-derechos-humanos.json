@@ -52,10 +52,10 @@
       "fuente": "https://acnudh.org/wp-content/uploads/2018/10/UDHR-2017-text-S-compressed.pdf",
       "enunciado": "¿Qué prohíbe el artículo 5 de la Declaración Universal de Derechos Humanos?",
       "opciones": [
-        "Privar arbitrariamente de la propiedad",
+        "Privar arbitrariamente a alguien de su propiedad o de sus bienes",
         "Someter a alguien a torturas o a penas o tratos crueles, inhumanos o degradantes",
-        "Detener arbitrariamente a una persona",
-        "Obligar a pertenecer a una asociación"
+        "Detener arbitrariamente a una persona sin causa legal alguna",
+        "Obligar a alguien a pertenecer a una asociación determinada"
       ],
       "correcta": 1,
       "explicacion": "El artículo 5 establece: «Nadie será sometido a torturas ni a penas o tratos crueles, inhumanos o degradantes».",
@@ -140,10 +140,10 @@
       "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
       "enunciado": "El artículo 3 del Convenio Europeo de Derechos Humanos prohíbe:",
       "opciones": [
-        "La esclavitud y el trabajo forzado",
-        "La pena de muerte en todo caso",
+        "La esclavitud y cualquier forma de trabajo forzado",
+        "La pena de muerte en todo caso y circunstancia",
         "La tortura y las penas o tratos inhumanos o degradantes",
-        "Las detenciones sin orden judicial"
+        "Las detenciones practicadas sin orden judicial"
       ],
       "correcta": 2,
       "explicacion": "El artículo 3 dice: «Nadie podrá ser sometido a tortura ni a penas o tratos inhumanos o degradantes».",
@@ -184,10 +184,10 @@
       "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
       "enunciado": "Conforme al Convenio Europeo, la persona detenida preventivamente por indicios de delito debe ser conducida:",
       "opciones": [
-        "En 72 horas ante el Ministerio Fiscal",
+        "En el plazo máximo de 72 horas ante el Ministerio Fiscal competente",
         "Sin dilación ante un juez u otra autoridad habilitada por la ley para ejercer poderes judiciales",
-        "Antes de 10 días ante el Comité de Ministros",
-        "Ante el Tribunal Europeo de Derechos Humanos"
+        "Antes de diez días ante el Comité de Ministros del Consejo de Europa",
+        "Directamente ante el Tribunal Europeo de Derechos Humanos en Estrasburgo"
       ],
       "correcta": 1,
       "explicacion": "El artículo 5.3 dispone que será conducida «sin dilación ante un juez u otra autoridad habilitada por la ley para ejercer poderes judiciales».",
@@ -207,9 +207,9 @@
       "enunciado": "Según el artículo 6 del Convenio Europeo, todo acusado tiene derecho a ser asistido gratuitamente de un intérprete si:",
       "opciones": [
         "No comprende o no habla la lengua empleada en la audiencia",
-        "Es extranjero, en todo caso",
-        "Lo solicita su abogado defensor",
-        "Carece de medios económicos"
+        "Es extranjero, en todo caso y sin más requisitos",
+        "Lo solicita expresamente su abogado defensor",
+        "Carece de medios económicos para pagarlo"
       ],
       "correcta": 0,
       "explicacion": "El artículo 6.3.e) reconoce el derecho «a ser asistido gratuitamente de un intérprete si no comprende o no habla la lengua empleada en la audiencia».",
@@ -228,9 +228,9 @@
       "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
       "enunciado": "El artículo 8 del Convenio Europeo de Derechos Humanos protege el derecho al respeto de:",
       "opciones": [
-        "La propiedad y los bienes",
-        "La libertad de reunión y asociación",
-        "El derecho a un recurso efectivo",
+        "La propiedad privada y el conjunto de los bienes",
+        "La libertad de reunión pacífica y de asociación",
+        "El derecho a un recurso efectivo ante un tribunal",
         "La vida privada y familiar, el domicilio y la correspondencia"
       ],
       "correcta": 3,
@@ -250,9 +250,9 @@
       "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
       "enunciado": "El artículo 11 del Convenio Europeo permite imponer restricciones legítimas al ejercicio de la libertad de reunión y asociación por parte de:",
       "opciones": [
-        "Los funcionarios judiciales únicamente",
-        "Los extranjeros no residentes",
-        "Los representantes sindicales",
+        "Únicamente los funcionarios judiciales y los miembros del Ministerio Fiscal",
+        "Los extranjeros que no residen legalmente en el territorio del Estado",
+        "Los representantes sindicales, en todo caso y sin excepción posible",
         "Los miembros de las fuerzas armadas, de la policía o de la Administración del Estado"
       ],
       "correcta": 3,
@@ -272,10 +272,10 @@
       "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
       "enunciado": "Según el Convenio Europeo, el Tribunal Europeo de Derechos Humanos puede conocer de una demanda presentada por:",
       "opciones": [
-        "Solo los Estados parte",
-        "Únicamente personas con nacionalidad de un Estado parte",
+        "Solo los Estados parte en el Convenio, mediante demanda interestatal exclusiva",
+        "Únicamente las personas que tengan la nacionalidad de un Estado parte",
         "Cualquier persona física, organización no gubernamental o grupo de particulares que se considere víctima de una violación",
-        "El Comité de Ministros exclusivamente"
+        "El Comité de Ministros del Consejo de Europa, y solo él, actuando de oficio"
       ],
       "correcta": 2,
       "explicacion": "El artículo 34 permite al Tribunal conocer de una demanda presentada por «cualquier persona física, organización no gubernamental o grupo de particulares que se considere víctima de una violación».",
@@ -338,10 +338,10 @@
       "fuente": "https://www.echr.coe.int/documents/d/echr/convention_spa",
       "enunciado": "¿Cuántos jueces componen la Gran Sala del Tribunal Europeo de Derechos Humanos?",
       "opciones": [
-        "Diecisiete",
-        "Siete",
-        "Tres",
-        "Cinco"
+        "Diecisiete jueces",
+        "Siete jueces",
+        "Tres jueces",
+        "Cinco jueces"
       ],
       "correcta": 0,
       "explicacion": "El artículo 26.1 indica que el Tribunal actúa en formación de juez único, en comités de tres jueces, en Salas de siete jueces o «en una Gran Sala de diecisiete jueces».",
@@ -382,10 +382,10 @@
       "fuente": "https://www.boe.es/boe/dias/1987/11/09/pdfs/A33430-33436.pdf",
       "enunciado": "La Convención contra la Tortura de la ONU exige, para definir la tortura, que los dolores o sufrimientos graves sean infligidos:",
       "opciones": [
-        "Únicamente por agentes de las fuerzas armadas",
-        "Siempre por varias personas actuando de forma concertada",
+        "Únicamente por agentes de las fuerzas armadas cuando actúan en acto de servicio oficial",
+        "Siempre por varias personas que actúen de forma concertada, organizada y planificada",
         "Por un funcionario público u otra persona en el ejercicio de funciones públicas, a instigación suya o con su consentimiento o aquiescencia",
-        "Exclusivamente con la finalidad de obtener una confesión"
+        "Exclusivamente con la finalidad de obtener una confesión o una información"
       ],
       "correcta": 2,
       "explicacion": "El artículo 1.1 define la tortura como el acto con dolores o sufrimientos graves «infligidos por un funcionario público u otra persona en el ejercicio de funciones públicas, a instigación suya, o con su consentimiento o aquiescencia».",
@@ -470,9 +470,9 @@
       "fuente": "https://www.boe.es/boe/dias/1987/11/09/pdfs/A33430-33436.pdf",
       "enunciado": "De acuerdo con la Convención contra la Tortura, una declaración que se demuestre hecha como resultado de tortura:",
       "opciones": [
-        "Es válida si se ratifica ante el juez",
-        "Solo vale como prueba si la confirma otra persona",
-        "Es válida en procedimientos administrativos",
+        "Es válida como prueba si después la persona la ratifica ante el juez",
+        "Solo vale como prueba de cargo si la confirma otra persona distinta",
+        "Es válida en cualquier procedimiento administrativo sancionador",
         "No puede ser invocada como prueba en ningún procedimiento, salvo contra la persona acusada de tortura"
       ],
       "correcta": 3,
@@ -514,10 +514,10 @@
       "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128",
       "enunciado": "El objetivo del Protocolo Facultativo de la Convención contra la Tortura es establecer:",
       "opciones": [
-        "Un tribunal internacional para juzgar a los torturadores",
-        "Un registro mundial de detenidos",
+        "Un tribunal internacional permanente para juzgar a quienes practiquen tortura",
+        "Un registro mundial de todas las personas detenidas en cada Estado parte",
         "Un sistema de visitas periódicas a lugares de privación de libertad por órganos internacionales y nacionales independientes",
-        "Un sistema de sanciones económicas a los Estados"
+        "Un sistema de sanciones económicas automáticas a los Estados parte"
       ],
       "correcta": 2,
       "explicacion": "El artículo 1 establece como objetivo «un sistema de visitas periódicas a cargo de órganos internacionales y nacionales independientes a los lugares en que se encuentren personas privadas de su libertad».",
@@ -536,10 +536,10 @@
       "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128",
       "enunciado": "Según el Protocolo Facultativo, cada Estado Parte establecerá, designará o mantendrá a nivel nacional:",
       "opciones": [
-        "Una comisión de investigación penal permanente",
+        "Una comisión de investigación penal de carácter permanente e independiente",
         "Uno o varios órganos de visitas para la prevención de la tortura, el mecanismo nacional de prevención",
-        "Un tribunal especial contra la tortura",
-        "Una fiscalía especializada en derechos humanos"
+        "Un tribunal especial con competencia exclusiva contra la tortura",
+        "Una fiscalía especializada únicamente en derechos humanos y tortura"
       ],
       "correcta": 1,
       "explicacion": "El artículo 3 dice que cada Estado Parte «establecerá, designará o mantendrá, a nivel nacional, uno o varios órganos de visitas para la prevención de la tortura» (el mecanismo nacional de prevención).",
@@ -559,9 +559,9 @@
       "enunciado": "El Protocolo Facultativo obliga a cada Estado Parte a mantener, designar o crear los mecanismos nacionales de prevención a más tardar:",
       "opciones": [
         "Un año después de la entrada en vigor del Protocolo o de su ratificación o adhesión",
-        "Seis meses después de su ratificación",
-        "Dos años después de su ratificación",
-        "Tres años después de la entrada en vigor"
+        "Seis meses después de su ratificación o adhesión",
+        "Dos años después de su ratificación o de la adhesión",
+        "Tres años después de la entrada en vigor del Protocolo"
       ],
       "correcta": 0,
       "explicacion": "El artículo 17 exige hacerlo «a más tardar un año después de la entrada en vigor del presente Protocolo o de su ratificación o adhesión».",
@@ -602,9 +602,9 @@
       "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11128",
       "enunciado": "Entre las facultades mínimas de los mecanismos nacionales de prevención del Protocolo Facultativo figura:",
       "opciones": [
-        "Imponer sanciones disciplinarias a los funcionarios",
-        "Dictar sentencias contra los responsables",
-        "Ordenar la puesta en libertad de los detenidos",
+        "Imponer sanciones disciplinarias firmes a los funcionarios responsables",
+        "Dictar sentencias condenatorias firmes contra los responsables",
+        "Ordenar la puesta en libertad inmediata de todas las personas detenidas",
         "Hacer recomendaciones a las autoridades competentes para mejorar el trato de las personas privadas de libertad"
       ],
       "correcta": 3,
@@ -646,10 +646,10 @@
       "fuente": "https://www.defensordelpueblo.es/mnp/",
       "enunciado": "Entre los lugares que visita el Mecanismo Nacional de Prevención de la Tortura figuran:",
       "opciones": [
-        "Solo los centros penitenciarios",
+        "Solo los centros penitenciarios de cumplimiento de penas privativas de libertad",
         "Comisarías de policía y puestos de la Guardia Civil, centros penitenciarios y centros de internamiento de extranjeros",
-        "Únicamente las dependencias judiciales",
-        "Exclusivamente los centros de menores"
+        "Únicamente las dependencias judiciales, fiscales y de los juzgados de instrucción",
+        "Exclusivamente los centros de internamiento de menores infractores y reformatorios"
       ],
       "correcta": 1,
       "explicacion": "Según el Defensor del Pueblo, el MNP realiza visitas periódicas a prisiones, comisarías, dependencias de la Guardia Civil, centros de internamiento de extranjeros, centros de menores y hospitales psiquiátricos, entre otros lugares.",

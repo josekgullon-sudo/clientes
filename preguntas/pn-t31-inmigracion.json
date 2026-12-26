@@ -14,10 +14,10 @@
         "que regresan siempre a su lugar de origen en un año"
       ],
       "correcta": 0,
-      "explicacion": "La OIM define la migración como «El movimiento de personas lejos de su lugar de residencia habitual, ya sea a través de una frontera internacional o dentro de un Estado».",
+      "explicacion": "La OIM define Migration: «The movement of persons away from their place of usual residence, either across an international border or within a State».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -38,7 +38,7 @@
       "explicacion": "La migración interna es el movimiento dentro de un Estado que implica establecer una nueva residencia, temporal o permanente, y abarca tanto a nacionales como a no nacionales.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -59,7 +59,7 @@
       "explicacion": "La migración internacional es el movimiento de personas que se alejan de su residencia habitual y cruzan una frontera internacional hacia un país del que no son nacionales.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -80,7 +80,7 @@
       "explicacion": "La emigración es, desde la perspectiva del país de partida, el acto de salir del país de nacionalidad o residencia habitual para asentarse en otro.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -101,7 +101,7 @@
       "explicacion": "La inmigración es, desde la perspectiva del país de llegada, el hecho de entrar en un país distinto del propio, que pasa a ser la nueva residencia habitual.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -119,10 +119,10 @@
         "aplicable solo a quien cruza una frontera"
       ],
       "correcta": 0,
-      "explicacion": "«Migrante» es un término paraguas, no definido en el derecho internacional, que designa a quien se traslada de su residencia habitual, dentro de un país o a través de una frontera, temporal o permanentemente.",
+      "explicacion": "La OIM describe Migrant como «An umbrella term, not defined under international law, reflecting the common lay understanding of a person who moves away from his or her place of usual residence».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -143,7 +143,7 @@
       "explicacion": "Según la Convención de 1951, el refugiado tiene un temor fundado de persecución por raza, religión, nacionalidad, pertenencia a un grupo social u opiniones políticas, y no puede o no quiere acogerse a la protección de su país.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -161,10 +161,10 @@
         "únicamente por motivos de estudio o de trabajo"
       ],
       "correcta": 2,
-      "explicacion": "La migración irregular es el movimiento que tiene lugar «fuera de las leyes, regulaciones o acuerdos internacionales» que rigen la entrada o salida del Estado de origen, tránsito o destino.",
+      "explicacion": "Irregular migration es el «Movement of persons that takes place outside the laws, regulations, or international agreements governing the entry into or exit from the State of origin, transit or destination».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -185,7 +185,7 @@
       "explicacion": "Por su duración, la migración puede ser temporal, cuando la persona regresa tras un periodo (por ejemplo, trabajos de temporada), o permanente, cuando se establece definitivamente en el destino.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -206,7 +206,7 @@
       "explicacion": "Por voluntad, la migración puede ser voluntaria, cuando se busca mejorar la calidad de vida, o forzada, cuando se huye de conflictos armados, desastres naturales u otras amenazas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -227,7 +227,7 @@
       "explicacion": "Los factores de expulsión son, por ejemplo, las guerras, la pobreza, la persecución y los desastres; los de atracción son los mejores salarios, la paz, la democracia o el acceso a servicios.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -248,7 +248,7 @@
       "explicacion": "Entre los factores de atracción se citan los mejores salarios, la paz, la democracia y el acceso a servicios; la guerra, la pobreza y la persecución son factores de expulsión.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -269,7 +269,7 @@
       "explicacion": "Entre las causas ambientales, a corto plazo figuran desastres como inundaciones o terremotos y, a largo plazo, la desertificación, la degradación de suelos y los conflictos por recursos.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -290,7 +290,7 @@
       "explicacion": "Las causas políticas de la migración incluyen la inestabilidad, los conflictos, la persecución y los cambios de fronteras, mientras que las económicas se relacionan con la búsqueda de empleo e ingresos.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -311,7 +311,7 @@
       "explicacion": "Las remesas enviadas por los emigrantes pueden ser una fuente importante de divisas para el país de origen, y el retorno de migrantes puede aportar experiencia.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -332,7 +332,7 @@
       "explicacion": "La emigración puede desestructurar familias, alterar los equilibrios por sexo y edad y provocar la pérdida de personal cualificado en el país de origen.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -353,7 +353,7 @@
       "explicacion": "Se mencionan como aportes positivos la fuerza laboral que llega en edad de trabajar, el apoyo a los sistemas de seguridad social en sociedades envejecidas y el efecto amortiguador en los ciclos económicos.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -374,7 +374,7 @@
       "explicacion": "El recorrido histórico de las migraciones comienza con la expansión humana desde África y el poblamiento de América; después llegan los imperios antiguos, la colonización, la Revolución industrial y la Gran Emigración europea.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -395,7 +395,7 @@
       "explicacion": "Entre las grandes migraciones históricas se recogen la era de los descubrimientos, la colonización de América y la trata de esclavos africanos.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -416,7 +416,7 @@
       "explicacion": "Tras la Revolución industrial se produjo el éxodo rural, seguido por la Gran Emigración europea (1800-1950), una de las grandes migraciones de la historia.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -434,10 +434,10 @@
         "una obligación que recae solo en los migrantes"
       ],
       "correcta": 1,
-      "explicacion": "La OIM define la integración como «el proceso bidireccional de adaptación mutua entre los migrantes y las sociedades en las que viven», con responsabilidades compartidas entre migrantes y comunidades.",
+      "explicacion": "La OIM define Integration: «The two-way process of mutual adaptation between migrants and the societies in which they live».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -458,7 +458,7 @@
       "explicacion": "La integración social es el proceso mediante el cual «los recién llegados o las minorías se incorporan a la estructura social de la sociedad de acogida», con el fin de favorecer relaciones pacíficas de convivencia y cohesión.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -479,7 +479,7 @@
       "explicacion": "Park y Burgess (1921) describieron la asimilación como «un proceso de interpenetración y fusión en el que personas y grupos adquieren las memorias» y actitudes de otros grupos, compartiendo una vida cultural común.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -500,7 +500,7 @@
       "explicacion": "Frente a la asimilación, otros investigadores plantearon que los inmigrantes podrían conservar sus identidades étnicas durante la integración y contribuir a una sociedad con un patrimonio cultural diverso.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -521,7 +521,7 @@
       "explicacion": "La trata consiste en captar, trasladar o acoger personas mediante coacción, engaño o abuso de poder con fines de explotación, y el consentimiento es irrelevante; el tráfico de migrantes facilita la entrada irregular a cambio de un beneficio.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -542,7 +542,7 @@
       "explicacion": "Persona apátrida es aquella a quien ningún Estado considera nacional según su legislación; a menudo se vincula con la migración, aunque puede darse sin cruzar fronteras.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -563,7 +563,7 @@
       "explicacion": "La OIM describe la xenofobia como actitudes, prejuicios y comportamientos que rechazan o excluyen a personas consideradas ajenas o extranjeras; no existe una definición internacional universalmente aceptada.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }
@@ -584,7 +584,7 @@
       "explicacion": "Según la OIM, los niños no acompañados están separados de ambos progenitores y de otros familiares y no están al cuidado de un adulto legal o consuetudinariamente responsable; los separados pueden estar con otros familiares.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 31
       }

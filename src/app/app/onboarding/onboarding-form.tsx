@@ -105,8 +105,8 @@ export function OnboardingForm({
                 <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-pino-suave text-pino">
                   <Landmark aria-hidden size={24} />
                 </span>
-                <span>
-                  <span className="block font-extrabold">{o.nombre}</span>
+                <span className="min-w-0">
+                  <span className="block font-extrabold leading-snug">{o.corto}</span>
                   <span className="text-sm text-pizarra">{o.detalle}</span>
                 </span>
               </button>
@@ -136,7 +136,7 @@ export function OnboardingForm({
             <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-pino-suave text-pino">
               <CalendarDays aria-hidden size={22} />
             </span>
-            <span className="flex-1">
+            <span className="min-w-0 flex-1">
               <span className="block font-bold">Ya sé la fecha</span>
               <input
                 type="date"
@@ -147,7 +147,7 @@ export function OnboardingForm({
                   setFecha(e.target.value);
                   setSinFecha(false);
                 }}
-                className="mt-2 min-h-12 w-full rounded-xl border border-filete bg-papel px-3"
+                className="mt-2 min-h-12 w-full max-w-full rounded-xl border border-filete bg-papel px-3"
               />
             </span>
           </label>
@@ -160,7 +160,7 @@ export function OnboardingForm({
             <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-papel-hundido text-pizarra">
               <CircleHelp aria-hidden size={22} />
             </span>
-            <span>
+            <span className="min-w-0">
               <span className="block font-bold">Aún no lo sé</span>
               <span className="text-sm text-pizarra">Usamos la fecha estimada de la próxima convocatoria.</span>
             </span>
@@ -197,7 +197,7 @@ export function OnboardingForm({
                 <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-papel-hundido text-2xl" aria-hidden="true">
                   {o.emoji}
                 </span>
-                <span>
+                <span className="min-w-0">
                   <span className="block font-extrabold">{o.titulo}</span>
                   <span className="text-sm text-pizarra">
                     {o.n} preguntas · {o.texto}
@@ -216,7 +216,7 @@ export function OnboardingForm({
             <span className="block font-display text-lg font-black">¡Todo listo!</span>
             <span className="font-semibold">
               {hayPreguntas
-                ? `Tu objetivo: ${objetivo} preguntas al día. Ahora, 10 de varios temas para ver por dónde empezar.`
+                ? `Tu objetivo: ${objetivo} preguntas al día. El primer test tiene 10, con explicación.`
                 : "Cuando haya preguntas, tu primer test aparecerá aquí."}
             </span>
           </ClaraDice>
@@ -240,7 +240,7 @@ export function OnboardingForm({
               </li>
             </ul>
             <p className="mt-3 text-sm font-semibold text-pizarra">
-              Cada día que llegues a tu objetivo suma a tu racha y ganas XP para la liga y el cofre.
+              Cada día que llegues a tu objetivo suma a tu racha y ganas XP. El plan gratis incluye 30 preguntas al día.
             </p>
           </div>
           <input type="hidden" name="objetivo" value={objetivo} />
@@ -250,7 +250,7 @@ export function OnboardingForm({
           <input type="hidden" name="recordatorio" value="1" />
           {hayPreguntas ? (
             <Boton type="submit" name="empezar" value="1">
-              Hacer el test de nivel
+              Hacer mi primer test
             </Boton>
           ) : (
             <Boton type="submit" name="empezar" value="0">

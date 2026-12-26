@@ -17,7 +17,7 @@
       "explicacion": "La fuente oficial enumera seis pasos en orden: planificación, recopilación, procesamiento, análisis, difusión y evaluación; la planificación fija las prioridades y necesidades de información.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -38,7 +38,7 @@
       "explicacion": "Según intelligence.gov, en la planificación los responsables políticos establecen las prioridades y necesidades de información que guían la recopilación.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -59,7 +59,7 @@
       "explicacion": "La fuente indica que en la recopilación se reúne información por medios lícitos y que los datos en bruto aún no han sido evaluados.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -80,7 +80,7 @@
       "explicacion": "Según intelligence.gov, en el procesamiento se organiza y transforma lo recopilado en formatos utilizables, como traducir mensajes o procesar imágenes.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -101,7 +101,7 @@
       "explicacion": "En la fase de análisis se evalúa la información, se añade contexto y se produce la inteligencia final (finished intelligence) con valoraciones y juicios.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -122,7 +122,7 @@
       "explicacion": "Según intelligence.gov, en la difusión la inteligencia final llega a los responsables políticos y mandos, quienes pueden solicitar más información, lo que reinicia el ciclo.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -143,7 +143,7 @@
       "explicacion": "La fuente describe la evaluación como la valoración continua de productos y procesos (relevancia, sesgo, exactitud, oportunidad y eficiencia) con la retroalimentación del cliente.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -164,7 +164,7 @@
       "explicacion": "El orden de intelligence.gov es planificación, recopilación, procesamiento, análisis, difusión y evaluación; el análisis sigue al procesamiento.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -185,7 +185,7 @@
       "explicacion": "En el orden descrito por intelligence.gov, la difusión de la inteligencia final sigue al análisis y precede a la evaluación.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -206,7 +206,7 @@
       "explicacion": "intelligence.gov define HUMINT (Human-Source Intelligence) como la información obtenida de fuentes humanas, el método de recopilación más antiguo.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -227,7 +227,7 @@
       "explicacion": "Según intelligence.gov, SIGINT (Signals Intelligence) es la interceptación de señales entre personas, entre máquinas o entre ambas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -248,7 +248,7 @@
       "explicacion": "intelligence.gov describe GEOINT (Geospatial Intelligence) como imágenes y datos geoespaciales que combinan imágenes, inteligencia de imágenes e información geográfica.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -269,7 +269,7 @@
       "explicacion": "Según intelligence.gov, MASINT (Measurement and Signature Intelligence) son datos científicos y técnicos para localizar, identificar o describir objetivos específicos.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -290,7 +290,7 @@
       "explicacion": "intelligence.gov define OSINT como información públicamente disponible, en papel o electrónica, como noticias, publicaciones y fuentes en línea.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -311,7 +311,7 @@
       "explicacion": "Las noticias, publicaciones y fuentes en línea son información pública, la base de la inteligencia de fuentes abiertas (OSINT) según intelligence.gov.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -329,10 +329,10 @@
         "Cifrada y destruida tras su primer uso"
       ],
       "correcta": 2,
-      "explicacion": "El NIST define la CTI como información sobre amenazas «collected, processed, analyzed, explained, or enriched» cuyo fin es proporcionar el contexto necesario para la toma de decisiones.",
+      "explicacion": "El NIST define la CTI como información de amenazas «aggregated, transformed, analyzed, interpreted, or enriched to provide the necessary context for decision-making processes».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -353,7 +353,7 @@
       "explicacion": "El NIST (SP 800-61r3) indica que la CTI tiene por objeto «to provide the necessary context for decision-making processes».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -363,7 +363,7 @@
       "ley": null,
       "articulo": "MITRE ATT&CK",
       "fuente": "https://attack.mitre.org/resources/",
-      "enunciado": "MITRE ATT&CK es:",
+      "enunciado": "En ciberseguridad, MITRE ATT&CK es:",
       "opciones": [
         "Un cortafuegos comercial desarrollado por la empresa MITRE",
         "Un protocolo de red de la capa de transporte del modelo TCP/IP",
@@ -374,7 +374,7 @@
       "explicacion": "La documentación de MITRE lo describe como una base de conocimiento de técnicas de adversarios construida a partir de observaciones reales.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -395,7 +395,7 @@
       "explicacion": "MITRE define las tácticas como el «why» (el propósito de la acción del adversario), mientras que las técnicas son el «how».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -416,7 +416,7 @@
       "explicacion": "MITRE explica que las técnicas son el «how», la manera en que los adversarios logran un objetivo táctico.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -437,7 +437,7 @@
       "explicacion": "La fuente la presenta como la parte de la web «accessible to anyone using the Internet», frente a la deep web.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -458,7 +458,7 @@
       "explicacion": "La Deep Web comprende partes de la web cuyo contenido no indexan los buscadores estándar, incluidas páginas con contraseña como correo web, banca en línea o servicios de pago.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -479,7 +479,7 @@
       "explicacion": "Son ejemplos de contenido no indexado por buscadores estándar y protegido por contraseña, es decir, Deep Web.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -489,7 +489,7 @@
       "ley": null,
       "articulo": "Surface Web, Deep Web, Dark Web y Darknet",
       "fuente": "https://en.wikipedia.org/wiki/Deep_web",
-      "enunciado": "La Dark Web es:",
+      "enunciado": "En la arquitectura de Internet, la Dark Web es:",
       "opciones": [
         "Toda la Deep Web, sin excepción alguna",
         "La porción de la Deep Web oculta intencionadamente, inaccesible con navegadores habituales",
@@ -500,7 +500,7 @@
       "explicacion": "La fuente la define como una parte de la Deep Web «hidden intentionally» que no se alcanza con navegadores y métodos estándar; Tor es una de las vías de acceso.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }
@@ -510,7 +510,7 @@
       "ley": null,
       "articulo": "Surface Web, Deep Web, Dark Web y Darknet",
       "fuente": "https://en.wikipedia.org/wiki/Deep_web",
-      "enunciado": "Se llaman Darknets a:",
+      "enunciado": "En ciberseguridad, se llaman Darknets a:",
       "opciones": [
         "Los sitios que indexa cualquier buscador",
         "Las intranets de las empresas sin conexión externa",
@@ -521,7 +521,7 @@
       "explicacion": "La fuente describe las darknets como redes ocultas accesibles con software especial, como I2P.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 40
       }

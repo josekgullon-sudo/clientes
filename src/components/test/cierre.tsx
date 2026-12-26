@@ -13,6 +13,8 @@ export function Cierre({
   titulo,
   acciones,
   porTema = false,
+  extra,
+  mensaje,
 }: {
   aciertos: number;
   total: number;
@@ -23,6 +25,8 @@ export function Cierre({
   acciones: ReactNode;
   /** En el test de nivel se ve el porcentaje de cada tema. */
   porTema?: boolean;
+  extra?: ReactNode;
+  mensaje?: string;
 }) {
   const ratio = total ? aciertos / total : 0;
   return (
@@ -43,6 +47,7 @@ export function Cierre({
           {aciertos}
           <span className="text-3xl text-pizarra">/{total}</span>
         </p>
+        {mensaje && <p className="mt-2 max-w-xs font-semibold text-pizarra">{mensaje}</p>}
       </div>
 
       <div className="grid grid-cols-2 gap-3">
@@ -62,13 +67,15 @@ export function Cierre({
         </div>
       </div>
 
+      {extra}
+
       {temas.length > 0 && (
         <div>
           <h2 className="mb-3 font-display text-lg font-black">{porTema ? "Por tema" : "A repasar"}</h2>
           <ul className="tarjeta divide-y-2 divide-filete">
             {temas.map((tema) => (
-              <li key={tema.etiqueta} className="flex items-center justify-between gap-4 px-4 py-3">
-                <span className="line-clamp-2 leading-snug font-semibold">{tema.etiqueta}</span>
+              <li key={tema.etiqueta} className="flex items-center justify-between gap-3 px-4 py-3">
+                <span className="line-clamp-2 min-w-0 leading-snug font-semibold">{tema.etiqueta}</span>
                 <span
                   className={`cifras shrink-0 rounded-full px-2.5 py-1 text-sm font-extrabold ${
                     tema.porcentaje >= 60 ? "bg-pino-suave text-pino" : "bg-teja-suave text-teja"

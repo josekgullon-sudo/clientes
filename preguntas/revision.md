@@ -22,6 +22,10 @@ Anota aquí las preguntas dudosas que salgan de la validación: id, archivo y mo
 
 Ninguna por ahora.
 
+## Policía Nacional — 26/12/2026
+
+Las 251 preguntas que seguían en `borrador` (temas 28-35, 40, 41 y las sueltas `ce-033`, `pn-t01-012`, `pn-t25-030`, `pn-t42-027..029`) se contrastaron con las fuentes descargadas en `/fuentes` y `/fuentes/web` y pasan a `validada`. Se equilibraron las opciones cuya correcta se adivinaba por longitud, también en t4, t27, t36 y t37. SQL de producción: `supabase/produccion/07-policia-bloque-c-01.sql` y siguientes.
+
 ### Lotes del 2026-10-12 (Ley 40/2015, TREBEP y art. 69.3 CE)
 
 - ~~**l40-040**~~ Resuelta el 2026-10-12: se cambió el distractor y está validada. (Antes: art. 72.3): un distractor dice que los Delegados del Gobierno

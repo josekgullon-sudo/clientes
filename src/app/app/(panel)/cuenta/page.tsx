@@ -126,9 +126,9 @@ export default async function Cuenta({ searchParams }: PageProps<"/app/cuenta">)
                     className="flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 border-filete bg-papel px-4 py-3 transition has-checked:border-cielo has-checked:bg-cielo-suave has-focus-visible:outline-3 has-focus-visible:outline-tinta"
                   >
                     <input type="radio" name="oposicion" value={o.slug} defaultChecked={(estudio.oposicion ?? "aux-age") === o.slug} className="size-5 accent-[var(--cielo)]" />
-                    <span>
-                      <span className="block font-bold">{o.nombre}</span>
-                      <span className="text-sm text-pizarra">Grupo {o.grupo}</span>
+                    <span className="min-w-0">
+                      <span className="block font-bold leading-snug">{o.corto}</span>
+                      <span className="text-sm text-pizarra">{o.detalle}</span>
                     </span>
                   </label>
                 ))}

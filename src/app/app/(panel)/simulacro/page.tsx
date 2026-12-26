@@ -35,11 +35,11 @@ export default async function Simulacro() {
 
   return (
     <div className="mx-auto flex w-full max-w-3xl flex-col gap-6">
-      <header className="flex items-center gap-4">
-        <Clara pose="piensa" className="size-24 shrink-0" />
-        <div>
+      <header className="flex items-center gap-3 sm:gap-4">
+        <Clara pose="piensa" className="size-20 shrink-0 sm:size-24" />
+        <div className="min-w-0">
           <p className="antetitulo">Modo examen</p>
-          <h1 className="mt-1 font-display text-[2rem] leading-tight font-black">
+          <h1 className="mt-1 font-display text-[1.7rem] leading-tight font-black sm:text-[2rem]">
             {soloBloqueI ? "Simulacro del bloque I" : "Simulacro"}
           </h1>
           <p className="mt-1 font-semibold text-pizarra">Con tiempo y sin ver la corrección hasta el final.</p>

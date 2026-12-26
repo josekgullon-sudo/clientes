@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Boton } from "@/components/boton";
+import { Boton, EnlaceBoton } from "@/components/boton";
 import { Cabecera } from "@/components/cabecera";
+import { Celebracion } from "@/components/estudio/celebracion";
 import { Cierre } from "@/components/test/cierre";
 import { ListaCorreccion } from "@/components/test/lista-correccion";
 import { SesionTest } from "@/components/test/sesion-test";
-import { intentoConPreguntas } from "@/lib/datos/usuario";
+import { intentoConPreguntas, usuarioActual } from "@/lib/datos/usuario";
 import type { MetaSesion } from "@/lib/estudio/celebracion";
 import { porcentajesPorTema, recomendarInicio } from "@/lib/test/nivel";
 import { crearTest, siguienteTest, terminarTest } from "../../acciones";
@@ -15,7 +17,7 @@ export const metadata: Metadata = { title: "Test" };
 export default async function PaginaTest({ params }: PageProps<"/app/test/[id]">) {
   const { id } = await params;
   if (!/^[0-9a-f-]{36}$/.test(id)) notFound();
-  const datos = await intentoConPreguntas(id);
+  const [datos, { suscrito }] = await Promise.all([intentoConPreguntas(id), usuarioActual()]);
   if (!datos) notFound();
   const { intento, preguntas, respuestas } = datos;
 
@@ -47,7 +49,7 @@ export default async function PaginaTest({ params }: PageProps<"/app/test/[id]">
     intento.modo === "simulacro"
       ? "Simulacro terminado"
       : esNivel
-        ? "Tu nivel"
+        ? "¡Primer test hecho!"
         : intento.modo === "hoy"
           ? "Test de hoy"
           : "Test terminado";
@@ -55,7 +57,7 @@ export default async function PaginaTest({ params }: PageProps<"/app/test/[id]">
   return (
     <>
       <Cabecera inicio="/app" derecha={null} />
-      <main className="flex-1 pb-16">
+      <main className="flex-1 overflow-x-clip pb-16">
         <Cierre
           titulo={titulo}
           aciertos={intento.aciertos ?? 0}
@@ -64,6 +66,12 @@ export default async function PaginaTest({ params }: PageProps<"/app/test/[id]">
           racha={meta?.racha ?? 0}
           temas={esNivel ? porTema : flojos}
           porTema={esNivel}
+          mensaje={
+            esNivel
+              ? "Ya tienes un punto de partida. Sigue por el tema que más te conviene."
+              : undefined
+          }
+          extra={<Celebracion meta={meta} />}
           acciones={
             <>
               {recomendado?.temaId && (
@@ -92,6 +100,18 @@ export default async function PaginaTest({ params }: PageProps<"/app/test/[id]">
                   Siguiente test
                 </Boton>
               </form>
+              <EnlaceBoton href="/app" variante="texto" ancho>
+                Ir a Hoy
+              </EnlaceBoton>
+              {esNivel && !suscrito && (
+                <p className="text-center text-sm font-semibold text-pizarra">
+                  El plan gratis te deja seguir cada día.{" "}
+                  <Link href="/suscripcion?motivo=nivel" className="enlace">
+                    Premium quita el límite
+                  </Link>
+                  , cuando tú quieras.
+                </p>
+              )}
             </>
           }
         />

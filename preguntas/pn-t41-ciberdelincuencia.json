@@ -17,7 +17,7 @@
       "explicacion": "El NIST la define como un grupo de ordenadores comprometidos que el criminal «can remotely manage», organizados como una red de bots.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -38,7 +38,7 @@
       "explicacion": "CISA explica que las botnets alimentan los ataques DDoS y que algunas se alquilan a servicios de «attack-for-hire».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -59,7 +59,7 @@
       "explicacion": "El NIST (CNSSI 4009) define la DoS como «the prevention of authorized access to resources or the delaying of time-critical operations».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -80,7 +80,7 @@
       "explicacion": "CISA indica que un DDoS es un ataque DoS en el que múltiples máquinas actúan a la vez contra un objetivo, lo que aumenta el volumen y dificulta identificar el origen.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -90,7 +90,7 @@
       "ley": null,
       "articulo": "Ingeniería social",
       "fuente": "https://csrc.nist.gov/glossary/term/social_engineering",
-      "enunciado": "La ingeniería social es:",
+      "enunciado": "En ciberseguridad, la ingeniería social es:",
       "opciones": [
         "Un fallo de programación en una aplicación web",
         "Un tipo de cortafuegos de nueva generación para empresas",
@@ -101,7 +101,7 @@
       "explicacion": "El NIST (SP 800-82r3) la define como «an attempt to trick someone into revealing information (e.g., a password) that can be used to attack systems or networks».",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -122,7 +122,7 @@
       "explicacion": "CISA lo describe como un tipo de ingeniería social que, mediante correo o sitios maliciosos, obtiene información personal haciéndose pasar por una organización fiable.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -132,7 +132,7 @@
       "ley": null,
       "articulo": "Pharming",
       "fuente": "https://csrc.nist.gov/glossary/term/pharming",
-      "enunciado": "El pharming consiste en:",
+      "enunciado": "En ciberseguridad, el pharming consiste en:",
       "opciones": [
         "Enviar correos electrónicos con adjuntos infectados",
         "Cifrar los archivos de la víctima para pedir un rescate",
@@ -143,7 +143,7 @@
       "explicacion": "El NIST (SP 800-44) lo define como el uso de «technical means to redirect users into accessing a fake Web site»; puede lograrse comprometiendo, por ejemplo, el DNS.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -164,7 +164,7 @@
       "explicacion": "El FBI/IC3 lo describe como una estafa en la que se compromete una cuenta de correo legítima, mediante ingeniería social o intrusión informática, para realizar transferencias no autorizadas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -185,7 +185,7 @@
       "explicacion": "El IC3 señala que en algunas variantes el atacante usa la cuenta comprometida para pedir a empleados datos personales (PII) o formularios W-2.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -206,7 +206,7 @@
       "explicacion": "El glosario del NIST: «hardware, firmware, or software that is intentionally included or inserted in a system for a harmful purpose»; incluye virus, gusanos, troyanos y spyware.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -227,7 +227,7 @@
       "explicacion": "El NIST lo define como un programa que «appears to have a useful function, but also has a hidden and potentially malicious function».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -248,7 +248,7 @@
       "explicacion": "El NIST (CNSSI 4009 y SP 800-53) lo define como software instalado de forma secreta en un sistema de información para recoger datos; es malware que viola la privacidad del usuario.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -269,7 +269,7 @@
       "explicacion": "CISA lo describe como malware «designed to encrypt files on a device», lo que hace inutilizables archivos y sistemas, tras lo cual el atacante pide un pago.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -290,7 +290,7 @@
       "explicacion": "CISA describe la táctica de amenazar con vender o filtrar datos o credenciales robados si no se paga el rescate, además del bloqueo de los archivos.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -311,7 +311,7 @@
       "explicacion": "El NIST (NISTIR 7682) define la inyección SQL como ataques contra sitios web que pasan a las bases de datos entradas de usuario insuficientemente procesadas.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -332,7 +332,7 @@
       "explicacion": "OWASP la describe como la «insertion or “injection” of a SQL query via the input data from the client to the application».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -353,7 +353,7 @@
       "explicacion": "OWASP lo define como una inyección en la que se insertan «malicious scripts» en sitios web benignos y de confianza, de forma que el navegador de la víctima los ejecuta.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -374,7 +374,7 @@
       "explicacion": "OWASP distingue el XSS almacenado (persistente), guardado en el servidor, del reflejado, que depende de una petición y respuesta concretas, y del basado en DOM.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -395,7 +395,7 @@
       "explicacion": "El NIST define el zero-day attack como «an attack that exploits a previously unknown hardware, firmware, or software vulnerability».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -416,7 +416,7 @@
       "explicacion": "El NIST (CNSSI 4009) define el spoofing como «an attempt to gain access to a system by posing as an authorized user»; suplantar, enmascarar o imitar son formas de spoofing.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -437,7 +437,7 @@
       "explicacion": "CISA la define como el riesgo de que una persona de confianza explote esa confianza para dañar a la organización; el daño puede ser deliberado o accidental.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -458,7 +458,7 @@
       "explicacion": "El NIST la describe como un adversario con experiencia y recursos significativos que utiliza múltiples vectores y persigue sus objetivos repetidamente durante un periodo prolongado, adaptándose a las defensas.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -479,7 +479,7 @@
       "explicacion": "MITRE los describe como «activity clusters that are tracked by a common name in the security community»; distintas organizaciones pueden rastrear grupos solapados.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -500,7 +500,7 @@
       "explicacion": "El modelo tiene siete fases: reconocimiento, armamento, entrega, explotación, instalación, mando y control, y acciones sobre los objetivos.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -521,7 +521,7 @@
       "explicacion": "La primera fase es el reconocimiento (reconnaissance): el atacante selecciona y estudia el objetivo y busca debilidades.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -542,7 +542,7 @@
       "explicacion": "La segunda fase, el armamento, consiste en construir el malware (un virus o gusano) para vulnerabilidades específicas.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -563,7 +563,7 @@
       "explicacion": "La tercera fase es la entrega: el atacante hace llegar el arma al objetivo por medios como el correo, una web o una unidad USB.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -584,7 +584,7 @@
       "explicacion": "Las fases 4 y 5 son la explotación (el malware se ejecuta y aprovecha una vulnerabilidad) y la instalación (se crea un acceso oculto como una puerta trasera).",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -605,7 +605,7 @@
       "explicacion": "La sexta fase es el mando y control, en la que el atacante mantiene un control remoto continuado de la red comprometida.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }
@@ -626,7 +626,7 @@
       "explicacion": "La séptima fase, acciones sobre los objetivos, es donde el atacante cumple su fin último: robar, destruir o cifrar datos para pedir un rescate.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 41
       }

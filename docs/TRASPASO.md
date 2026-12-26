@@ -52,12 +52,11 @@ Avisos: hay dos migraciones con la misma versión (`20261016180000_modos.sql` y 
 Hecho en la última etapa: oposición Policía Nacional completa (≈1.100 preguntas nuevas, landing `/policia`, Clara uniformada), cuota gratis a 30 preguntas, mejoras SEO, títulos de tema acortados (`src/lib/tema.ts`), panel con «Primeros pasos», plan en el onboarding, fecha de examen vigente, mensajes de oficio para Policía.
 
 **Pendiente, por orden de valor:**
-1. Validar el resto de preguntas de Policía en `borrador` (temas 28–35, 40, 41 y sueltas `pn-t25-030`, `pn-t01-012`, `pn-t42-027..033`): ≈300; requieren contraste con fuente oficial. Mientras tanto esos temas salen como «Pronto» en `/policia`. Luego regenerar SQL delta con `--ids`.
-2. «Momento WOW» tras registrarse: cofre de bienvenida con XP al acabar el primer test (requiere cambiar una RPC en Supabase) y pantalla de celebración del primer test.
-3. Revisión visual del **área privada**: nunca se pudo renderizar en local (sin Supabase). Hay que mirarla en producción con capturas móviles (380 px) y de ordenador, con cuenta de Policía y de Auxiliar. La tarjeta «Primeros pasos» y la de «Tu plan» del onboarding no se han visto renderizadas.
+1. El dueño ejecuta en Supabase `supabase/produccion/07-policia-bloque-c-01.sql` y las partes siguientes (preguntas de Policía que estaban en borrador, más correcciones de longitud de t4/t27/t28/t36/t37 y `ce-033`). Hasta entonces esos temas siguen vacíos en producción.
+2. «Momento WOW» con cofre de bienvenida y XP extra al acabar el primer test: sigue pendiente porque pide cambiar una RPC en Supabase. La pantalla de celebración del primer test ya está en el cierre.
+3. Revisión visual del **área privada** en producción (380 px y escritorio) con cuenta de Policía y de Auxiliar, cuando el SQL anterior esté aplicado.
 4. SEO: dar de alta en Google Search Console y enviar `/sitemap.xml`; redirecciones de slugs truncados; guías de contenido («cómo preparar Policía Nacional 2027»).
-5. Corregir 27 avisos de longitud en las preguntas de t4/t27/t28 de Policía.
-6. Futuro: Guardia Civil y otras oposiciones; verificar en producción que las preguntas de Policía cargan con una cuenta nueva.
+5. Futuro: verificar en producción que las preguntas nuevas de Policía cargan con una cuenta nueva.
 
 ## 7. Preferencias del dueño
 

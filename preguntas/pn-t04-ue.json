@@ -206,9 +206,9 @@
       "enunciado": "Según el TFUE, el reglamento europeo:",
       "opciones": [
         "Es obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro",
-        "Obliga solo en cuanto al resultado",
-        "No es vinculante para los Estados miembros",
-        "Solo obliga a los destinatarios que designe"
+        "Obliga a cada Estado miembro solo en cuanto al resultado que se persigue",
+        "No es vinculante para ninguno de los Estados miembros de la Unión",
+        "Solo obliga a los destinatarios concretos que el propio reglamento designe"
       ],
       "correcta": 0,
       "explicacion": "El artículo 288 TFUE establece que el reglamento «será obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro».",
@@ -249,9 +249,9 @@
       "articulo": "87.1",
       "enunciado": "La cooperación policial de la Unión prevista en el artículo 87 TFUE implica a:",
       "opciones": [
-        "Solo a los cuerpos de policía nacionales",
-        "Exclusivamente a Europol y a Interpol",
-        "Únicamente a las autoridades judiciales",
+        "Solo a los cuerpos de policía nacionales de cada Estado",
+        "Exclusivamente a Europol y a Interpol como agencias",
+        "Únicamente a las autoridades judiciales nacionales",
         "Todas las autoridades competentes de los Estados miembros, incluidos policía y aduanas"
       ],
       "correcta": 3,
@@ -316,9 +316,9 @@
       "enunciado": "Según el TFUE, la función de Eurojust es apoyar y reforzar la coordinación y cooperación entre autoridades nacionales encargadas de:",
       "opciones": [
         "Investigar y perseguir la delincuencia grave que afecte a dos o más Estados miembros",
-        "Controlar las fronteras exteriores de la Unión",
-        "Ejecutar las sentencias del Tribunal de Justicia",
-        "Gestionar el Sistema de Información de Schengen"
+        "Controlar las fronteras exteriores de toda la Unión",
+        "Ejecutar las sentencias del Tribunal de Justicia de la UE",
+        "Gestionar el Sistema de Información de Schengen (SIS)"
       ],
       "correcta": 0,
       "explicacion": "El artículo 85.1 TFUE define la función de Eurojust como «apoyar y reforzar la coordinación y la cooperación entre las autoridades nacionales encargadas de investigar y perseguir la delincuencia grave que afecte a dos o más Estados miembros».",
@@ -536,10 +536,10 @@
       "fuente": "https://eur-lex.europa.eu/legal-content/ES/LSU/?uri=CELEX:32008D0615",
       "enunciado": "Las consultas de perfiles de ADN y de huellas entre Estados miembros según la Decisión Prüm se realizan:",
       "opciones": [
-        "Directamente por cualquier agente, accediendo a todo el fichero extranjero",
+        "Directamente por cualquier agente, accediendo a todo el fichero extranjero sin filtro",
         "A través de los puntos de contacto nacionales, en casos concretos y con el procedimiento de concordancia o no concordancia",
-        "Solo mediante comisión rogatoria judicial",
-        "Exclusivamente a través de Interpol"
+        "Solo mediante comisión rogatoria judicial entre los Estados",
+        "Exclusivamente a través de Interpol y de sus oficinas"
       ],
       "correcta": 1,
       "explicacion": "La síntesis de EUR-Lex señala que las consultas se hacen por los puntos de contacto nacionales, solo para casos individuales y mediante un procedimiento de concordancia/no concordancia.",

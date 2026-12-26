@@ -1,0 +1,149 @@
+spoofing - Glossary | CSRC
+https://csrc.nist.gov/glossary/term/spoofing
+Descargado: 2026-12-26
+
+spoofing - Glossary | CSRC
+You are viewing this page in an unauthorized frame window.
+This is a potential security issue, you are being redirected to https://csrc.nist.gov .
+Official websites use .gov
+A
+.gov website belongs to an official government
+organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock (
+Lock
+Locked padlock icon
+) or https:// means you’ve safely connected to
+the .gov website. Share sensitive information only on official,
+secure websites.
+Information Technology Laboratory
+Computer Security Resource Center
+Projects
+Publications
+Expand or Collapse
+Drafts for Public Comment
+All Public Drafts
+NIST Special Publications (SPs)
+FIPS
+NIST interagency/internal reports (NISTIRs)
+ITL Bulletins
+White Papers
+Journal Articles
+Conference Papers
+Books
+Topics
+Expand or Collapse
+Security & Privacy
+Applications
+Technologies
+Sectors
+Laws & Regulations
+Activities & Products
+News & Updates
+Events
+Glossary
+FAQ
+About CSRC
+Expand or Collapse
+Computer Security Division
+Cryptographic Technology
+Software Security Group
+Hardware Security Group
+Security Engineering and Risk Management
+Applied Cybersecurity Division
+Cybersecurity and Privacy Applications
+National Cybersecurity Center of Excellence (NCCoE)
+National Initiative for Cybersecurity Education (NICE)
+Contact Us
+Search
+Sort By
+Relevance (best match)
+Term (A-Z)
+Term (Z-A)
+Items Per Page
+100
+200
+500
+All
+Please fix the following:
+Search
+Reset
+Glossary
+A
+|
+B
+|
+C
+|
+D
+|
+E
+|
+F
+|
+G
+|
+H
+|
+I
+|
+J
+|
+K
+|
+L
+|
+M
+|
+N
+|
+O
+|
+P
+|
+Q
+|
+R
+|
+S
+|
+T
+|
+U
+|
+V
+|
+W
+|
+X
+|
+Y
+|
+Z
+spoofing
+Share to Facebook
+Share to X
+Share to LinkedIn
+Share ia Email
+Definitions:
+An attempt to gain access to a system by posing as an authorized user. Note: Impersonating, masquerading, piggybacking, and mimicking are forms of spoofing.
+Sources:
+CNSSI 4009-2022
+NIST IR 8323r1
+The deliberate inducement of a user or resource to take incorrect action. Note: Impersonating, masquerading, piggybacking, and mimicking are forms of spoofing.
+Sources:
+NIST IR 8323r1
+Two classes of spoofing include (1) measurement spoofing : introduces signal or signal delay that cause the target receiver to produce incorrect measurements of time of arrival or frequency of arrival or their rates of change; and (2) data spoofing : introduces incorrect digital data to the target receiver for its use in processing of signals and the calculation of PNT.
+Sources:
+NIST IR 8323r1
+from
+DHS GPS CI - adapted
+Within the context of this document, spoofing includes manipulation of legitimate GNSS signals with intent to corrupt PNT data or signal measurement integrity. For example, it includes, but is not limited to: the transmission of delayed or false GNSS signals with intent to manipulate an asset’s computed position or time and frequency.
+Sources:
+NIST IR 8323r1
+About
+See the identified Source document to understand each term-definition pair in its proper context.
+Send inquiries about terminology to the Source's authors; NIST publications will usually include a contact email for that Source.
+For other inquiries, such as comments about the Glossary's presentation and functionality, use this link .
+See the Glossary homepage for more guidance.

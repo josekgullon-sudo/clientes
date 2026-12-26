@@ -3,9 +3,8 @@
   "preguntas": [
     {
       "id": "pn-t33-001",
-      "ley": null,
+      "ley": "ley-5-2014",
       "articulo": "Ley 5/2014, art. 1.1",
-      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
       "enunciado": "Según la Ley de Seguridad Privada, las actividades de seguridad privada son respecto de la seguridad pública:",
       "opciones": [
         "Sustitutivas y autónomas",
@@ -16,17 +15,16 @@
       "correcta": 2,
       "explicacion": "El artículo 1.1 de la Ley 5/2014 establece que estas actividades «tienen la consideración de complementarias y subordinadas respecto de la seguridad pública».",
       "dificultad": 1,
-      "fecha_version_boe": null,
-      "estado": "borrador",
+      "fecha_version_boe": "2026-01-26",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
     },
     {
       "id": "pn-t33-002",
-      "ley": null,
+      "ley": "ley-5-2014",
       "articulo": "Ley 5/2014, art. 1.1",
-      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
       "enunciado": "La Ley 5/2014 regula las actividades de seguridad privada contratadas, voluntaria u obligatoriamente, para:",
       "opciones": [
         "La protección de personas y bienes",
@@ -37,17 +35,16 @@
       "correcta": 0,
       "explicacion": "El artículo 1.1 habla de servicios contratados «para la protección de personas y bienes»; igualmente regula las investigaciones privadas.",
       "dificultad": 1,
-      "fecha_version_boe": null,
-      "estado": "borrador",
+      "fecha_version_boe": "2026-01-26",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
     },
     {
       "id": "pn-t33-003",
-      "ley": null,
+      "ley": "ley-5-2014",
       "articulo": "Ley 5/2014, art. 1.2",
-      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
       "enunciado": "Según su artículo 1.2, la Ley 5/2014 establece el marco para la coordinación de los servicios de seguridad privada con:",
       "opciones": [
         "Los órganos judiciales de instrucción",
@@ -58,17 +55,16 @@
       "correcta": 3,
       "explicacion": "El artículo 1.2 señala que la ley «establece el marco para la más eficiente coordinación de los servicios de seguridad privada con los de las Fuerzas y Cuerpos de Seguridad».",
       "dificultad": 2,
-      "fecha_version_boe": null,
-      "estado": "borrador",
+      "fecha_version_boe": "2026-01-26",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
     },
     {
       "id": "pn-t33-004",
-      "ley": null,
+      "ley": "ley-5-2014",
       "articulo": "Ley 5/2014, art. 2.1",
-      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
       "enunciado": "La seguridad privada la prestan:",
       "opciones": [
         "Solo las empresas de seguridad autorizadas",
@@ -79,17 +75,16 @@
       "correcta": 1,
       "explicacion": "El artículo 2.1 la define como actividades «realizadas o prestados por empresas de seguridad, despachos de detectives privados y personal de seguridad privada».",
       "dificultad": 2,
-      "fecha_version_boe": null,
-      "estado": "borrador",
+      "fecha_version_boe": "2026-01-26",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
     },
     {
       "id": "pn-t33-005",
-      "ley": null,
+      "ley": "ley-5-2014",
       "articulo": "Ley 5/2014, art. 2.10",
-      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
       "enunciado": "Es usuario de seguridad privada quien contrata servicios o adopta medidas de seguridad privada:",
       "opciones": [
         "Solo de forma obligatoria",
@@ -100,17 +95,16 @@
       "correcta": 2,
       "explicacion": "El artículo 2.10 define al usuario como las personas físicas o jurídicas que, «de forma voluntaria u obligatoria, contratan servicios o adoptan medidas de seguridad privada».",
       "dificultad": 2,
-      "fecha_version_boe": null,
-      "estado": "borrador",
+      "fecha_version_boe": "2026-01-26",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
     },
     {
       "id": "pn-t33-006",
-      "ley": null,
+      "ley": "ley-5-2014",
       "articulo": "Ley 5/2014, art. 2.6",
-      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
       "enunciado": "Son prestadores de servicios de seguridad privada:",
       "opciones": [
         "Las empresas de seguridad privada, los despachos de detectives y el personal habilitado",
@@ -121,17 +115,16 @@
       "correcta": 0,
       "explicacion": "El artículo 2.6 los define como «las empresas de seguridad privada, los despachos de detectives y el personal habilitado para el ejercicio de funciones de seguridad privada».",
       "dificultad": 1,
-      "fecha_version_boe": null,
-      "estado": "borrador",
+      "fecha_version_boe": "2026-01-26",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
     },
     {
       "id": "pn-t33-007",
-      "ley": null,
+      "ley": "ley-5-2014",
       "articulo": "Ley 5/2014, art. 2.5",
-      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
       "enunciado": "Se denominan «medidas de seguridad privada» a:",
       "opciones": [
         "Las acciones que materializan las actividades de seguridad",
@@ -142,17 +135,16 @@
       "correcta": 3,
       "explicacion": "El artículo 2.5 las define como «las disposiciones adoptadas para el cumplimiento de los fines de prevención o protección pretendidos».",
       "dificultad": 2,
-      "fecha_version_boe": null,
-      "estado": "borrador",
+      "fecha_version_boe": "2026-01-26",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
     },
     {
       "id": "pn-t33-008",
-      "ley": null,
+      "ley": "ley-5-2014",
       "articulo": "Ley 5/2014, art. 2.3",
-      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
       "enunciado": "Según la Ley 5/2014, los «servicios de seguridad privada» son:",
       "opciones": [
         "Las facultades atribuidas al personal de seguridad privada",
@@ -163,8 +155,8 @@
       "correcta": 1,
       "explicacion": "El artículo 2.3 los define como «las acciones llevadas a cabo por los prestadores de servicios de seguridad privada para materializar las actividades de seguridad privada».",
       "dificultad": 1,
-      "fecha_version_boe": null,
-      "estado": "borrador",
+      "fecha_version_boe": "2026-01-26",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -182,10 +174,10 @@
         "Robert Merton"
       ],
       "correcta": 2,
-      "explicacion": "Beccaria (1763-64) y Bentham defendieron que la pena debe disuadir y ser «pública, pronta, necesaria» y no más dura de lo preciso.",
+      "explicacion": "La escuela clásica pide que la pena sea «public, prompt, necessary, the minimum possible» y no más dura de lo preciso.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -206,7 +198,7 @@
       "explicacion": "La escuela clásica considera que la pena debe disuadir, ser pública, pronta y necesaria, y no más dura de lo preciso; la gravedad se mide por el daño real.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -227,7 +219,7 @@
       "explicacion": "Lombroso, con su discípulo Ferri, fue figura de la escuela positivista, que aplicó el método científico al comportamiento humano.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -248,7 +240,7 @@
       "explicacion": "Ferri, alumno de Lombroso, otorgó más importancia a los factores sociales en la explicación del delito.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -269,7 +261,7 @@
       "explicacion": "Merton, partiendo de la anomia de Durkheim, sostuvo que la desigualdad de oportunidades empuja a algunos a medios ilegítimos para alcanzar las metas sociales.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -290,7 +282,7 @@
       "explicacion": "Sutherland sostuvo que la conducta criminal se aprende mediante la interacción: hay delito cuando pesan más las definiciones favorables a violar la ley que las contrarias.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -311,7 +303,7 @@
       "explicacion": "McKay y Shaw comprobaron que los jóvenes delincuentes se concentraban en la zona de transición, donde la pobreza y la rotación de población debilitaban el control social.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -332,7 +324,7 @@
       "explicacion": "Becker es el principal teórico del etiquetado: ser etiquetado como delincuente puede llevar a asumir la etiqueta y a seguir delinquiendo.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -353,7 +345,7 @@
       "explicacion": "Para el etiquetado, la desviación primaria se convierte en secundaria si el estigma se convierte en estatus principal.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -374,7 +366,7 @@
       "explicacion": "Wilson y Kelling la publicaron en 1982: el desorden visible indica que nadie vigila e invita a más delincuencia.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -395,7 +387,7 @@
       "explicacion": "La teoría sostiene que el desorden visible señala que nadie cuida el lugar e invita a más delitos; por eso se propone atender el desorden menor.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -416,7 +408,7 @@
       "explicacion": "El artículo se publicó en marzo de 1982 en The Atlantic Monthly.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -437,7 +429,7 @@
       "explicacion": "El delito violento incluye actos de agresión contra una persona, como el homicidio, la agresión o el robo con violencia.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -458,7 +450,7 @@
       "explicacion": "El delito de cuello blanco es el delito no violento con móvil económico cometido por personas, empresas o profesionales: fraude, uso de información privilegiada o blanqueo.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -479,7 +471,7 @@
       "explicacion": "La delincuencia contra la propiedad incluye robo en vivienda, hurto y vandalismo.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -500,7 +492,7 @@
       "explicacion": "Los delitos políticos son los que desafían o amenazan al Estado: traición, sedición, espionaje y terrorismo.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -521,7 +513,7 @@
       "explicacion": "La cifra negra o «dark figure of crime» son los delitos no denunciados ni registrados, por lo que las estadísticas oficiales subestiman la delincuencia real.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }
@@ -542,7 +534,7 @@
       "explicacion": "Habitualmente un delito requiere un acto (actus reus) y una intención criminal (mens rea).",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 33
       }

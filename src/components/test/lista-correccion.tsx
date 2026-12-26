@@ -33,7 +33,7 @@ export function ListaCorreccion({
       <h2 id="titulo-correccion" className="font-display text-2xl font-extrabold">
         Corrección
       </h2>
-      <div role="group" aria-label="Filtrar preguntas" className="mt-4 inline-flex rounded-2xl bg-papel-hundido p-1">
+      <div role="group" aria-label="Filtrar preguntas" className="mt-4 flex w-full rounded-2xl bg-papel-hundido p-1">
         {[
           { valor: true, texto: `Fallos y en blanco · ${fallos}` },
           { valor: false, texto: `Todas · ${preguntas.length}` },
@@ -43,7 +43,7 @@ export function ListaCorreccion({
             type="button"
             aria-pressed={soloFallos === f.valor}
             onClick={() => setSoloFallos(f.valor)}
-            className="cifras min-h-11 rounded-xl px-4 text-sm font-bold text-pizarra transition aria-pressed:bg-superficie aria-pressed:text-tinta aria-pressed:shadow-tarjeta"
+            className="cifras min-h-11 flex-1 rounded-xl px-2 text-sm font-bold text-pizarra transition aria-pressed:bg-superficie aria-pressed:text-tinta aria-pressed:shadow-tarjeta sm:px-4"
           >
             {f.texto}
           </button>

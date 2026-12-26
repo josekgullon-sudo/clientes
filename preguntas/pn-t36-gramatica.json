@@ -1,5 +1,5 @@
 {
-  "descripcion": "Policía Nacional, tema 36 (Gramática de la lengua española). Fuentes de referencia: Nueva gramática de la lengua española (RAE-ASALE); lote en borrador.",
+  "descripcion": "Policía Nacional, tema 36 (Gramática de la lengua española). Fuentes de referencia: Nueva gramática de la lengua española (RAE-ASALE); lote revisado y validado.",
   "preguntas": [
     {
       "id": "pn-t36-001",
@@ -537,9 +537,9 @@
       "enunciado": "En «Vive en Madrid», «en Madrid» es:",
       "opciones": [
         "Complemento circunstancial de lugar",
-        "Complemento directo",
-        "Atributo",
-        "Complemento indirecto"
+        "Un complemento directo del verbo",
+        "Un atributo referido al sujeto",
+        "Un complemento indirecto del verbo"
       ],
       "correcta": 0,
       "explicacion": "Indica el lugar donde ocurre la acción: complemento circunstancial de lugar.",
@@ -625,9 +625,9 @@
       "enunciado": "¿Qué indica el demostrativo «aquel» en «aquel coche»?",
       "opciones": [
         "Lejanía respecto del hablante y el oyente",
-        "Cercanía al hablante",
-        "Cercanía al oyente",
-        "Posesión del hablante"
+        "Cercanía respecto del hablante",
+        "Cercanía respecto del oyente",
+        "Posesión por parte del hablante"
       ],
       "correcta": 0,
       "explicacion": "Los demostrativos «aquel» y sus variantes expresan lejanía respecto de quien habla y de quien escucha.",

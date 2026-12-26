@@ -14,10 +14,10 @@
         "exclusivamente racional, sin carga emocional alguna"
       ],
       "correcta": 0,
-      "explicacion": "Una actitud es una «evaluación relativamente duradera y general» de un objeto, persona, grupo, asunto o concepto, que va de lo negativo a lo positivo (diccionario de la APA).",
+      "explicacion": "El diccionario de la APA define attitude como «a relatively enduring and general evaluation of an object, person, group, issue, or concept on a dimension ranging from negative to positive».",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -38,7 +38,7 @@
       "explicacion": "El componente conductual es la tendencia a reaccionar ante los objetos de una manera determinada; es el componente activo de la actitud.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -59,7 +59,7 @@
       "explicacion": "El componente cognitivo es la representación del objeto, integrada por «las percepciones y creencias hacia un objeto» y la información disponible sobre él. Sin conocimiento del objeto no hay actitud.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -80,7 +80,7 @@
       "explicacion": "El componente afectivo es el sentimiento a favor o en contra de un objeto social; es el más característico de las actitudes y lo que las distingue de las creencias y las opiniones.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -101,7 +101,7 @@
       "explicacion": "Las actitudes son aprendidas (Rokeach las describe como una «organización aprendida») y se estructuran con la experiencia; por eso pueden cambiar mediante la educación y la influencia del entorno social.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -122,7 +122,7 @@
       "explicacion": "Entre las funciones de las actitudes se distinguen la cognitiva, la instrumental, la expresiva, la de adaptación social y la ego-defensiva, esta última vinculada a los trabajos de Adorno sobre la personalidad autoritaria.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -143,7 +143,7 @@
       "explicacion": "La función de adaptación social de las actitudes se vincula a los estudios de Sherif sobre el grupo propio (ingroup) y el ajeno (outgroup); la ego-defensiva se asocia a Adorno.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -153,7 +153,7 @@
       "ley": null,
       "articulo": "Estereotipos",
       "fuente": "https://es.wikipedia.org/wiki/Estereotipo",
-      "enunciado": "Un estereotipo es:",
+      "enunciado": "En psicología social, un estereotipo es:",
       "opciones": [
         "un juicio individual basado en la experiencia directa con una persona",
         "una conducta de rechazo hacia un grupo concreto",
@@ -164,7 +164,7 @@
       "explicacion": "Un estereotipo es una percepción o creencia generalizada sobre un grupo o categoría de personas, a menudo rígida y poco ajustada a la realidad, moldeada por factores culturales, sociales y económicos.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -185,7 +185,7 @@
       "explicacion": "El término procede del latín praeiudicium, «juzgado de antemano»: se forma un juicio sobre una persona, objeto o idea de manera anticipada.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -206,7 +206,7 @@
       "explicacion": "El prejuicio es una evaluación preconcebida, normalmente desfavorable, basada en características percibidas de la persona, como su raza, religión, género o clase social.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -227,7 +227,7 @@
       "explicacion": "Gordon Allport (1954) define el prejuicio sobre todo como una etiquetación negativa basada en información generalizada y sin verificar; «pensar mal de otras personas» incluye sentimientos de desprecio, miedo y aversión.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -248,7 +248,7 @@
       "explicacion": "En la secuencia estereotipo, prejuicio y discriminación, la discriminación es la acción: actuar sobre la base de los prejuicios, por ejemplo negando un empleo a alguien por su grupo.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -269,7 +269,7 @@
       "explicacion": "El estereotipo atribuye rasgos a un grupo; el prejuicio es mantener sentimientos negativos hacia él a partir de esas generalizaciones; y la discriminación es actuar según esos prejuicios.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -290,7 +290,7 @@
       "explicacion": "Los estereotipos «facilitan el prejuicio y la discriminación»: son la base cognitiva sobre la que suelen apoyarse los prejuicios.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -311,7 +311,7 @@
       "explicacion": "La personalidad autoritaria (1950) fue obra de Theodor W. Adorno, Else Frenkel-Brunswik, Daniel Levinson y Nevitt Sanford, que describieron al «individuo potencialmente fascista».",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -332,7 +332,7 @@
       "explicacion": "Entre los rasgos descritos están el conformismo con las normas convencionales, la sumisión a las autoridades que las imponen y la agresión hacia quienes parecen violar esos valores.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -353,7 +353,7 @@
       "explicacion": "Entre los rasgos de la personalidad autoritaria figuran la proyección de amenazas sobre grupos «inferiores» y la intolerancia, el prejuicio, la xenofobia y el racismo.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -374,7 +374,7 @@
       "explicacion": "La xenofobia es «el rechazo u odio al extranjero o inmigrante»; puede ir desde el simple rechazo hasta la agresión y suele basarse en un nacionalismo exacerbado.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -395,7 +395,7 @@
       "explicacion": "El dogmatismo sostiene la creencia en verdades absolutas e incuestionables (dogmas) y muestra poca disposición a someterlas a la falsabilidad; sus alternativas son el escepticismo, el relativismo y el criticismo.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -416,7 +416,7 @@
       "explicacion": "Tras la escala F de la personalidad autoritaria, Rokeach propuso una escala de dogmatismo (escala D) para estudiar la creencia dogmática sea cual sea la orientación política.",
       "dificultad": 3,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -437,7 +437,7 @@
       "explicacion": "Para el enfoque de la identidad social la condición clave es «la conciencia de una pertenencia a una categoría común» (Turner, 1982); un grupo social son dos o más individuos con un papel social.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -458,7 +458,7 @@
       "explicacion": "Los grupos primarios son el círculo más cercano, como la familia y los amigos íntimos, con más interacción y cooperación y sin formalización; los secundarios o formales fijan normas, como un sindicato.",
       "dificultad": 1,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -479,7 +479,7 @@
       "explicacion": "Los grupos secundarios o formales establecen normas y reglas para la relación, como un sindicato o una asociación política; los informales surgen por amistad sin estructura definida.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }
@@ -500,7 +500,7 @@
       "explicacion": "El grupo de referencia sirve como patrón de comparación y de imitación de estilos, normas o formas de comportarse; el de pertenencia es aquel al que la persona se une para mostrar su lugar en la sociedad.",
       "dificultad": 2,
       "fecha_version_boe": null,
-      "estado": "borrador",
+      "estado": "validada",
       "temas": {
         "policia-nacional": 29
       }

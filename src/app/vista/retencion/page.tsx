@@ -27,6 +27,7 @@ export default function VistaRetencion() {
       <Marco id="vista-nivel">
         <Cabecera inicio="/vista/retencion" derecha={null} />
         <NivelIntro
+          oposicion="Auxiliar AGE"
           acciones={
             <>
               <EnlaceBoton href="#vista-cierre" ancho>
@@ -67,7 +68,8 @@ export default function VistaRetencion() {
       <Marco id="vista-nivel-fin">
         <Cabecera inicio="/vista/retencion" derecha={null} />
         <Cierre
-          titulo="Tu nivel"
+          titulo="¡Primer test hecho!"
+          mensaje="Ya tienes un punto de partida. Sigue por el tema que más te conviene."
           aciertos={6}
           total={10}
           xp={64}

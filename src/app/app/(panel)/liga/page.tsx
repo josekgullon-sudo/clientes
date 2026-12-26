@@ -54,8 +54,8 @@ export default async function Liga() {
             style={{ background: "#c2410c", boxShadow: "0 4px 0 #9a3412" }}
           >
             <Copa />
-            <div>
-              <h1 id="titulo-liga" className="font-display text-[1.75rem] leading-tight font-black">
+            <div className="min-w-0">
+              <h1 id="titulo-liga" className="font-display text-[1.6rem] leading-tight font-black sm:text-[1.75rem]">
                 Liga semanal
               </h1>
               <p className="font-bold opacity-95">
