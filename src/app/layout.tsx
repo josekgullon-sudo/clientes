@@ -5,6 +5,7 @@ import { Analitica } from "@/components/analitica";
 import { AvisoCookies } from "@/components/aviso-cookies";
 import { CapturaOrigen } from "@/components/captura-origen";
 import { GoogleAds } from "@/components/google-ads";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
 import { tituloSeo } from "@/lib/seo/metadatos";
 import "./globals.css";
@@ -86,6 +87,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col">
         {children}
         <CapturaOrigen />
+        <GoogleAnalytics />
         <GoogleAds />
         <Analitica />
         <AvisoCookies />
