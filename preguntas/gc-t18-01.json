@@ -1,0 +1,285 @@
+{
+  "descripcion": "Guardia Civil, tema 18. Topografía, geodesia y cartografía oficial. Lote 1.",
+  "preguntas": [
+    {
+      "id": "gc-t18-001",
+      "ley": "rd-1071-2007",
+      "articulo": "3",
+      "enunciado": "El sistema de referencia geodésico oficial en la Península y Baleares es:",
+      "opciones": [
+        "ETRS89",
+        "ED50",
+        "REGCAN95",
+        "WGS72"
+      ],
+      "correcta": 0,
+      "explicacion": "El RD 1071/2007 adopta ETRS89 para Península y Baleares. La norma dice: «Se adopta el sistema ETRS89 (European Terrestrial Reference System 1989) como sistema de referencia geodésico oficial en España».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-002",
+      "ley": "rd-1071-2007",
+      "articulo": "3",
+      "enunciado": "En las Islas Canarias el sistema geodésico oficial es:",
+      "opciones": [
+        "NAD27",
+        "REGCAN95",
+        "ETRS89 exclusivamente",
+        "ED50"
+      ],
+      "correcta": 1,
+      "explicacion": "Canarias usa REGCAN95, compatible con ETRS89. La norma dice: «En el caso de las Islas Canarias, se adopta el sistema REGCAN95».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-003",
+      "ley": "rd-1071-2007",
+      "articulo": "3",
+      "enunciado": "ETRS89 y REGCAN95 tienen asociado el elipsoide:",
+      "opciones": [
+        "Struve",
+        "Clarke 1866",
+        "GRS80",
+        "Hayford 1924"
+      ],
+      "correcta": 2,
+      "explicacion": "Ambos sistemas se apoyan en el elipsoide GRS80. La norma dice: «Ambos sistemas tienen asociado el elipsoide GRS80».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-004",
+      "ley": "rd-1071-2007",
+      "articulo": "3",
+      "enunciado": "ETRS89 y REGCAN95 están materializados por la red:",
+      "opciones": [
+        "REDNAP",
+        "ROI antigua",
+        "ED50",
+        "REGENTE"
+      ],
+      "correcta": 3,
+      "explicacion": "La materialización es REGENTE y sus densificaciones. La norma dice: «están materializados por el marco que define la Red Geodésica Nacional por Técnicas Espaciales, REGENTE».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-005",
+      "ley": "rd-1071-2007",
+      "articulo": "4.1",
+      "enunciado": "En la Península, la referencia de altitudes se toma de:",
+      "opciones": [
+        "El nivel medio del mar en Alicante",
+        "El nivel medio del mar en Cádiz",
+        "El mareógrafo de Santander",
+        "El cero del puerto de Valencia"
+      ],
+      "correcta": 0,
+      "explicacion": "El origen altimétrico peninsular es Alicante. La norma dice: «Se tomará como referencia de altitudes los registros del nivel medio del mar en Alicante para la Península».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-006",
+      "ley": "rd-1071-2007",
+      "articulo": "4.2",
+      "enunciado": "El sistema altimétrico está materializado por:",
+      "opciones": [
+        "Los puntos ED50",
+        "Las líneas de la Red de Nivelación de Alta Precisión",
+        "Solo los vértices REGENTE",
+        "La red de mareógrafos de Canarias"
+      ],
+      "correcta": 1,
+      "explicacion": "La altimetría se materializa en la REDNAP. La norma dice: «El sistema está materializado por las líneas de la Red de Nivelación de Alta Precisión».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-007",
+      "ley": "rd-1071-2007",
+      "articulo": "5.1",
+      "enunciado": "Para cartografía terrestre a escala igual o menor de 1:500.000 se adopta:",
+      "opciones": [
+        "La proyección Mercator náutica",
+        "La proyección poliédrica",
+        "ETRS-Cónica Conforme de Lambert",
+        "ETRS-Transversa de Mercator"
+      ],
+      "correcta": 2,
+      "explicacion": "Las escalas pequeñas usan Lambert. La norma dice: «a escala igual o menor de 1:500.000, se adopta el sistema de referencia de coordenadas ETRS-Cónica Conforme de Lambert».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-008",
+      "ley": "rd-1071-2007",
+      "articulo": "5.2",
+      "enunciado": "Para cartografía terrestre a escalas mayores de 1:500.000 se adopta:",
+      "opciones": [
+        "ETRS-Cónica Conforme de Lambert",
+        "La proyección Mercator náutica",
+        "La proyección UTM del Decreto 2303/1970",
+        "ETRS-Transversa de Mercator"
+      ],
+      "correcta": 3,
+      "explicacion": "Las escalas grandes usan Transversa de Mercator. La norma dice: «a escalas mayores de 1:500.000, se adopta el sistema de referencia de coordenadas ETRS-Transversa de Mercator».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-009",
+      "ley": "rd-1071-2007",
+      "articulo": "5.3",
+      "enunciado": "Para la cartografía náutica se adopta la proyección:",
+      "opciones": [
+        "Mercator",
+        "Cónica de Lambert",
+        "Polar estereográfica",
+        "Sinusoidal"
+      ],
+      "correcta": 0,
+      "explicacion": "La náutica usa Mercator. La norma dice: «Para cartografía náutica se adopta la proyección Mercator».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-010",
+      "ley": "rd-1071-2007",
+      "articulo": "6.1",
+      "enunciado": "La serie fundamental de división de hojas de la cartografía oficial es:",
+      "opciones": [
+        "El mapa 1:10.000",
+        "El Mapa Topográfico Nacional a escala 1:50.000",
+        "El mapa 1:25.000 en algunos supuestos",
+        "El mapa 1:200.000"
+      ],
+      "correcta": 1,
+      "explicacion": "El MTN50 es la serie fundamental. La norma dice: «el Mapa Topográfico Nacional a escala 1:50.000 (MTN50) es la serie fundamental en lo que a división de hojas se refiere».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-011",
+      "ley": "rd-1071-2007",
+      "articulo": "6.2",
+      "enunciado": "Las hojas del MTN50 tienen un tamaño de:",
+      "opciones": [
+        "1° en latitud y 1° en longitud",
+        "20' en latitud y 10' en longitud",
+        "10' en latitud y 20' en longitud",
+        "5' en latitud y 10' en longitud"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada hoja MTN50 mide 10 por 20 minutos. La norma dice: «Las hojas del MTN50 tendrán un tamaño de 10' en latitud y 20' en longitud».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-012",
+      "ley": "rd-1071-2007",
+      "articulo": "6.3",
+      "enunciado": "Una hoja 1:25.000 resulta de dividir la hoja MTN50 en:",
+      "opciones": [
+        "Dieciséis partes",
+        "Sesenta y cuatro partes",
+        "Dos mitades",
+        "Cuatro cuartos"
+      ],
+      "correcta": 3,
+      "explicacion": "El 1:25.000 parte el MTN50 en cuatro. La norma dice: «Las hojas a escala 1:25.000 tendrán un tamaño de 5' x 10' que resultará de dividir la correspondiente hoja del MTN50 en cuatro cuartos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-013",
+      "ley": "rd-1071-2007",
+      "articulo": "1",
+      "enunciado": "El RD 1071/2007 regula el sistema de referencia sobre el que se debe compilar:",
+      "opciones": [
+        "Toda la información geográfica y cartografía oficial",
+        "Solo la cartografía militar",
+        "Solo los planos catastrales urbanos",
+        "Solo las cartas náuticas"
+      ],
+      "correcta": 0,
+      "explicacion": "El ámbito es toda la cartografía oficial. La norma dice: «Este real decreto regula el sistema de referencia geodésico sobre el que se debe compilar toda la información geográfica y cartografía oficial».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18-014",
+      "ley": "rd-1071-2007",
+      "articulo": "DT2",
+      "enunciado": "Desde el 1 de enero de 2015, la cartografía oficial de las Administraciones debe compilarse:",
+      "opciones": [
+        "Sin sistema de referencia obligatorio",
+        "Conforme al RD 1071/2007",
+        "Solo en ED50",
+        "Solo en coordenadas locales municipales"
+      ],
+      "correcta": 1,
+      "explicacion": "Desde 2015 rige el nuevo sistema. La norma dice: «deberá compilarse y publicarse conforme a lo que se dispone en este real decreto a partir del 1 de enero de 2015».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    }
+  ]
+}

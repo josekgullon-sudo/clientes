@@ -1,0 +1,285 @@
+{
+  "descripcion": "Correos. Refuerzo de temas 6 a 10. Lote 2.",
+  "preguntas": [
+    {
+      "id": "co-t09-r03",
+      "ley": "rd-437-2024",
+      "articulo": "18",
+      "enunciado": "Quien recibe el envío debe identificarse con:",
+      "opciones": [
+        "DNI, pasaporte, permiso de conducción o tarjeta de residencia",
+        "Solo el carné de biblioteca",
+        "Solo una tarjeta de visita cuando lo pida la norma",
+        "Nada si es conocido del barrio"
+      ],
+      "correcta": 0,
+      "explicacion": "El reglamento enumera los documentos válidos. La norma dice: «mediante la exhibición de su documento nacional de identidad, pasaporte, permiso de conducción o tarjeta de residencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-r04",
+      "ley": "rd-437-2024",
+      "articulo": "19",
+      "enunciado": "El domicilio, a efectos de entrega, incluye:",
+      "opciones": [
+        "Solo el correo electrónico",
+        "Vía, número, código postal y localidad, entre otros datos",
+        "Solo el nombre del destinatario",
+        "Solo el teléfono cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 19 detalla los elementos del domicilio. La norma dice: «Tipo y denominación de la vía pública».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-r05",
+      "ley": "rd-437-2024",
+      "articulo": "20",
+      "enunciado": "Los envíos certificados solo se entregan:",
+      "opciones": [
+        "A cualquier transeúnte",
+        "Solo al remitente si media autorización",
+        "Previa firma, al destinatario o persona autorizada",
+        "Sin firma en el buzón"
+      ],
+      "correcta": 2,
+      "explicacion": "El certificado exige firma e identificación. La norma dice: «Los envíos certificados sólo podrán entregarse, previa firma, a los respectivos destinatarios o a otra persona autorizada por los mismos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-r06",
+      "ley": "rd-437-2024",
+      "articulo": "21",
+      "enunciado": "Los apartados postales son:",
+      "opciones": [
+        "Un tipo de multa en algunos supuestos",
+        "Un sello oficial",
+        "Un buzón de calle",
+        "Una forma alternativa de entrega en casilleros de oficina"
+      ],
+      "correcta": 3,
+      "explicacion": "El apartado es entrega alternativa en oficina. La norma dice: «como forma alternativa de entrega a las otras previstas en este reglamento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-r07",
+      "ley": "rd-437-2024",
+      "articulo": "22",
+      "enunciado": "Si no se pudo entregar en la dirección, el envío puede entregarse:",
+      "opciones": [
+        "En oficina, dejando aviso de llegada",
+        "Tirándolo al contenedor",
+        "Devolviéndolo sin aviso",
+        "Dejándolo en la acera"
+      ],
+      "correcta": 0,
+      "explicacion": "El aviso de llegada permite retirar el envío en oficina. La norma dice: «se procederá a dejar al destinatario un aviso de llegada en el correspondiente casillero».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-r08",
+      "ley": "rd-437-2024",
+      "articulo": "23",
+      "enunciado": "El aviso de llegada se deposita:",
+      "opciones": [
+        "Nunca si media autorización",
+        "En el casillero domiciliario en el intento fallido",
+        "En el tablón del ayuntamiento",
+        "Solo por correo electrónico cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "El aviso se deja en el casillero. La norma dice: «mediante un aviso de llegada que se depositará en el casillero domiciliario en el momento del intento de entrega fallida».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-r09",
+      "ley": "rd-437-2024",
+      "articulo": "23",
+      "enunciado": "En el aviso de llegada debe constar, entre otros datos:",
+      "opciones": [
+        "Solo el peso cuando lo pida la norma",
+        "Solo el precio si media autorización",
+        "El remitente, la oficina, el horario y el plazo de retirada",
+        "Solo el nombre del cartero en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "El aviso informa de dónde y hasta cuándo retirar. La norma dice: «deberá constar, además del remitente del envío, la dirección de la oficina, el horario y el plazo de permanencia en la misma para su retirada».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-r10",
+      "ley": "rd-437-2024",
+      "articulo": "19",
+      "enunciado": "La entrega ordinaria no certificada puede hacerse:",
+      "opciones": [
+        "Solo en mano siempre",
+        "Solo en oficina central",
+        "Solo con notario si media autorización",
+        "En el casillero domiciliario si las dimensiones lo permiten"
+      ],
+      "correcta": 3,
+      "explicacion": "Los ordinarios caben en el casillero si el tamaño lo permite. La norma dice: «se podrá realizar en los casilleros domiciliarios instalados al efecto cuando sus dimensiones lo permitan».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t10-r01",
+      "ley": "rd-951-2005",
+      "articulo": "14",
+      "enunciado": "La unidad de quejas y sugerencias debe:",
+      "opciones": [
+        "Recoger la insatisfacción y las iniciativas de mejora, y responder al ciudadano",
+        "Archivar las quejas sin respuesta en algunos supuestos",
+        "Cobrar por cada queja cuando lo pida la norma",
+        "Remitirlas solo a prensa si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Quejas y sugerencias son herramienta de calidad. La norma dice: «con objeto de recoger y tramitar tanto las manifestaciones de insatisfacción de los usuarios con los servicios como las iniciativas para mejorar su calidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-r02",
+      "ley": "rd-951-2005",
+      "articulo": "15.2",
+      "enunciado": "Las quejas pueden presentarse:",
+      "opciones": [
+        "Solo ante notario si media autorización",
+        "Presencialmente, por correo postal y por medios telemáticos",
+        "Solo en persona en algunos supuestos",
+        "Solo por fax cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay varios canales de presentación. La norma dice: «Los usuarios podrán formular sus quejas o sugerencias presencialmente, por correo postal y por medios telemáticos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-r03",
+      "ley": "rd-951-2005",
+      "articulo": "15.4",
+      "enunciado": "Tras presentar una queja, el usuario:",
+      "opciones": [
+        "Debe esperar un año",
+        "Pierde el derecho a reclamar",
+        "Recibe constancia de su presentación",
+        "No recibe ningún justificante"
+      ],
+      "correcta": 2,
+      "explicacion": "Debe quedar constancia de la presentación. La norma dice: «los usuarios recibirán constancia de su presentación a través del medio que indiquen».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-r04",
+      "ley": "rd-437-2024",
+      "articulo": "9",
+      "enunciado": "Los operadores deben informar a los usuarios:",
+      "opciones": [
+        "Solo si lo pide un juez",
+        "Nunca de los precios",
+        "Solo en inglés",
+        "Sobre los servicios postales"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9 impone informar. La norma dice: «Obligación de información a los usuarios de los servicios postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-r05",
+      "ley": "rd-437-2024",
+      "articulo": "10",
+      "enunciado": "Los operadores deben resolver:",
+      "opciones": [
+        "Reclamaciones e indemnizaciones a los usuarios",
+        "Solo las quejas internas",
+        "Solo los recursos de alzada",
+        "Nada relacionado con usuarios"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay deber de resolver reclamaciones. La norma dice: «Obligación de resolución de reclamaciones e indemnizaciones a los usuarios de los servicios postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-r06",
+      "ley": "ley-43-2010",
+      "articulo": "3.14",
+      "enunciado": "El usuario es titular de los derechos del:",
+      "opciones": [
+        "Reglamento de armas",
+        "Título II de la Ley 43/2010",
+        "Código Penal",
+        "Estatuto de los Trabajadores"
+      ],
+      "correcta": 1,
+      "explicacion": "Los derechos de usuarios están en el título II. La norma dice: «titular de los derechos a que se refiere el Título II de esta ley».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    }
+  ]
+}

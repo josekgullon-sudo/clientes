@@ -598,7 +598,7 @@ export const LANDINGS: LandingOposicion[] = [
       },
       {
         q: "¿Cuántos temas tiene el temario de Guardia Civil?",
-        a: "Son 25 temas, del temario de la Resolución de 26 de junio de 2019, modificado el 3 de octubre de 2022. El test público solo abre los temas que ya tienen preguntas validadas.",
+        a: "Son 25 temas, del temario de la Resolución de 26 de junio de 2019, modificado el 3 de octubre de 2022. El test público abre los 25 temas, todos con preguntas validadas.",
       },
       {
         q: "¿Qué título piden?",
@@ -637,7 +637,7 @@ export const LANDINGS: LandingOposicion[] = [
     pruebaTitulo: "Una pregunta de Guardia Civil",
     pruebaTexto: "Responde un ítem de Cabos y Guardias. Al corregir ves el artículo y el porqué de cada opción.",
     temarioTitulo: "Test por tema de Guardia Civil",
-    temarioTexto: "Abre un tema con preguntas validadas. Los temas aún vacíos aparecen como Próximamente.",
+    temarioTexto: "Abre cualquiera de los 25 temas. Todos tienen preguntas validadas.",
     comoTitulo: "Así preparas Guardia Civil",
     pasos: [
       { t: "Cierra derechos e instituciones", d: "Constitución, igualdad y Unión Europea, con la cita al lado." },

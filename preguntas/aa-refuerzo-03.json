@@ -1,0 +1,945 @@
+{
+  "descripcion": "Administrativo AGE. Personal y selección.",
+  "preguntas": [
+    {
+      "id": "aa-t23-r01",
+      "ley": "trebep",
+      "articulo": "8.1",
+      "enunciado": "Son empleados públicos quienes:",
+      "opciones": [
+        "Desempeñan funciones retribuidas en las Administraciones al servicio de los intereses generales",
+        "Trabajan en cualquier empresa privada en algunos supuestos",
+        "Colaboran sin retribución cuando lo pida la norma",
+        "Solo ocupan cargos electos si media autorización y con límites"
+      ],
+      "correcta": 0,
+      "explicacion": "La retribución y el servicio a los intereses generales definen al empleado público. La norma dice: «Son empleados públicos quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r02",
+      "ley": "trebep",
+      "articulo": "8.2",
+      "enunciado": "Los empleados públicos se clasifican en funcionarios de carrera, interinos, personal laboral y:",
+      "opciones": [
+        "Contratistas",
+        "Personal eventual",
+        "Personal militar exclusivamente",
+        "Becarios"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 8.2 enumera las cuatro clases. La norma dice: «d) Personal eventual.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r03",
+      "ley": "trebep",
+      "articulo": "11.1",
+      "enunciado": "El personal laboral presta servicios en virtud de:",
+      "opciones": [
+        "Real decreto de libre designación",
+        "Contrato verbal",
+        "Contrato de trabajo formalizado por escrito",
+        "Nombramiento estatutario"
+      ],
+      "correcta": 2,
+      "explicacion": "El laboral se vincula por contrato escrito. La norma dice: «en virtud de contrato de trabajo formalizado por escrito».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r04",
+      "ley": "trebep",
+      "articulo": "12.1",
+      "enunciado": "El personal eventual solo realiza funciones:",
+      "opciones": [
+        "Propias de funcionario de carrera",
+        "De autoridad pública permanente",
+        "De inspección tributaria si media autorización",
+        "Expresamente calificadas como de confianza o asesoramiento especial"
+      ],
+      "correcta": 3,
+      "explicacion": "El eventual es de confianza o asesoramiento. La norma dice: «sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r05",
+      "ley": "trebep",
+      "articulo": "12.3",
+      "enunciado": "El cese del personal eventual es:",
+      "opciones": [
+        "Libre, y se produce en todo caso al cesar la autoridad a la que asiste",
+        "Solo por expediente disciplinario",
+        "Imposible durante el mandato cuando lo pida la norma",
+        "Decidido por sorteo si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El cese sigue al de la autoridad. La norma dice: «El nombramiento y cese serán libres. El cese tendrá lugar, en todo caso, cuando se produzca el de la autoridad a la que se preste la función de confianza o asesoramiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r06",
+      "ley": "trebep",
+      "articulo": "13.1",
+      "enunciado": "Es personal directivo el que desarrolla:",
+      "opciones": [
+        "Funciones de personal eventual si media autorización",
+        "Funciones directivas profesionales definidas en las normas de cada Administración",
+        "Solo tareas de archivo en algunos supuestos",
+        "Solo atención telefónica cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "La dirección profesional es una categoría propia. La norma dice: «Es personal directivo el que desarrolla funciones directivas profesionales en las Administraciones Públicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r07",
+      "ley": "trebep",
+      "articulo": "13.2",
+      "enunciado": "La designación del personal directivo atenderá a:",
+      "opciones": [
+        "Sorteo cuando lo pida la norma",
+        "Antigüedad exclusiva si media autorización",
+        "Mérito, capacidad e idoneidad, con publicidad y concurrencia",
+        "Libre cese sin publicidad"
+      ],
+      "correcta": 2,
+      "explicacion": "La designación directiva es pública y concurrencial. La norma dice: «Su designación atenderá a principios de mérito y capacidad y a criterios de idoneidad, y se llevará a cabo mediante procedimientos que garanticen la publicidad y concurrencia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r08",
+      "ley": "constitucion",
+      "articulo": "103.3",
+      "enunciado": "La ley regulará el estatuto de:",
+      "opciones": [
+        "Solo el personal laboral",
+        "Solo los altos cargos",
+        "Solo los contratistas",
+        "Los funcionarios públicos"
+      ],
+      "correcta": 3,
+      "explicacion": "Hay reserva de ley para el estatuto funcionarial. La norma dice: «La ley regulará el estatuto de los funcionarios públicos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r09",
+      "ley": "trebep",
+      "articulo": "9.2",
+      "enunciado": "El ejercicio de potestades públicas corresponde exclusivamente a:",
+      "opciones": [
+        "Los funcionarios públicos, en los términos de la ley de desarrollo",
+        "El personal eventual en algunos supuestos",
+        "Cualquier contratista cuando lo pida la norma",
+        "El personal laboral temporal"
+      ],
+      "correcta": 0,
+      "explicacion": "Las potestades públicas se reservan a funcionarios. La norma dice: «corresponden exclusivamente a los funcionarios públicos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r10",
+      "ley": "trebep",
+      "articulo": "11.3",
+      "enunciado": "La selección del personal laboral se rige por:",
+      "opciones": [
+        "Antigüedad",
+        "Igualdad, mérito y capacidad",
+        "Libre designación",
+        "Sorteo cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "También el laboral se selecciona con esos principios. La norma dice: «rigiéndose en todo caso por los principios de igualdad, mérito y capacidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r11",
+      "ley": "trebep",
+      "articulo": "8.2.a",
+      "enunciado": "Una de las clases de empleados públicos es:",
+      "opciones": [
+        "Diputados",
+        "Jueces sustitutos",
+        "Funcionarios de carrera",
+        "Concejales"
+      ],
+      "correcta": 2,
+      "explicacion": "Los funcionarios de carrera son una clase legal. La norma dice: «a) Funcionarios de carrera.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r12",
+      "ley": "trebep",
+      "articulo": "8.2.b",
+      "enunciado": "Otra clase de empleados públicos es:",
+      "opciones": [
+        "Notarios en algunos supuestos",
+        "Registradores",
+        "Procuradores",
+        "Funcionarios interinos"
+      ],
+      "correcta": 3,
+      "explicacion": "Los interinos son empleados públicos. La norma dice: «b) Funcionarios interinos.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r13",
+      "ley": "trebep",
+      "articulo": "11.1",
+      "enunciado": "Según la duración del contrato, el personal laboral puede ser:",
+      "opciones": [
+        "Fijo, por tiempo indefinido o temporal",
+        "Solo fijo en algunos supuestos",
+        "Solo eventual",
+        "Solo interino"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley distingue tres duraciones. La norma dice: «En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r14",
+      "ley": "trebep",
+      "articulo": "12.2",
+      "enunciado": "El número máximo de personal eventual lo establece:",
+      "opciones": [
+        "El juzgado de lo social",
+        "Los respectivos órganos de gobierno, y será público",
+        "Cada funcionario",
+        "El sindicato cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "Número y retribuciones del eventual son públicos. La norma dice: «El número máximo se establecerá por los respectivos órganos de gobierno. Este número y las condiciones retributivas serán públicas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r15",
+      "ley": "constitucion",
+      "articulo": "103.1",
+      "enunciado": "La Administración actúa de acuerdo con los principios de:",
+      "opciones": [
+        "Secreto y arbitrariedad cuando lo pida la norma",
+        "Autonomía absoluta de cada órgano",
+        "Eficacia, jerarquía, descentralización, desconcentración y coordinación",
+        "Oportunidad política exclusiva"
+      ],
+      "correcta": 2,
+      "explicacion": "Esos principios son constitucionales. La norma dice: «principios de eficacia, jerarquía, descentralización, desconcentración y coordinación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r16",
+      "ley": "trebep",
+      "articulo": "9.1",
+      "enunciado": "Los funcionarios de carrera están vinculados por:",
+      "opciones": [
+        "Un contrato laboral ordinario",
+        "Un contrato mercantil cuando lo pida la norma",
+        "Un convenio colectivo exclusivamente",
+        "Una relación estatutaria regulada por el Derecho Administrativo"
+      ],
+      "correcta": 3,
+      "explicacion": "La relación funcionarial es estatutaria. La norma dice: «están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r17",
+      "ley": "trebep",
+      "articulo": "10.1",
+      "enunciado": "Los interinos se nombran por razones de:",
+      "opciones": [
+        "Necesidad y urgencia, con carácter temporal",
+        "Confianza política",
+        "Libre designación permanente",
+        "Mérito sin convocatoria"
+      ],
+      "correcta": 0,
+      "explicacion": "La interinidad es temporal y justificada. La norma dice: «por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r18",
+      "ley": "trebep",
+      "articulo": "55.1",
+      "enunciado": "El acceso al empleo público se rige por:",
+      "opciones": [
+        "Afinidad",
+        "Igualdad, mérito y capacidad",
+        "Libre designación general",
+        "Sorteo"
+      ],
+      "correcta": 1,
+      "explicacion": "Esos principios rigen el acceso. La norma dice: «de acuerdo con los principios constitucionales de igualdad, mérito y capacidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r19",
+      "ley": "trebep",
+      "articulo": "13",
+      "enunciado": "El régimen del personal directivo lo pueden establecer:",
+      "opciones": [
+        "Solo los ayuntamientos cuando lo pida la norma",
+        "Solo el Consejo de Estado",
+        "El Gobierno y los órganos de gobierno de las comunidades autónomas",
+        "Solo los sindicatos en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "Estado y CCAA desarrollan ese régimen. La norma dice: «El Gobierno y los órganos de gobierno de las comunidades autónomas podrán establecer, en desarrollo de este Estatuto, el régimen jurídico específico del personal directivo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t23-r20",
+      "ley": "trebep",
+      "articulo": "11.2",
+      "enunciado": "Las leyes de Función Pública determinarán los puestos que puede desempeñar:",
+      "opciones": [
+        "Solo el personal eventual en algunos supuestos",
+        "Cualquier ciudadano cuando lo pida la norma",
+        "Solo los interinos si media autorización",
+        "El personal laboral, respetando la reserva de potestades a funcionarios"
+      ],
+      "correcta": 3,
+      "explicacion": "No todo puesto puede ser laboral. La norma dice: «establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 23
+      }
+    },
+    {
+      "id": "aa-t24-r01",
+      "ley": "trebep",
+      "articulo": "55.2.a",
+      "enunciado": "Las convocatorias y sus bases deben respetar el principio de:",
+      "opciones": [
+        "Publicidad",
+        "Secreto",
+        "Oralidad exclusiva",
+        "Gratuidad absoluta"
+      ],
+      "correcta": 0,
+      "explicacion": "La publicidad es principio rector. La norma dice: «Publicidad de las convocatorias y de sus bases».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 24
+      }
+    },
+    {
+      "id": "aa-t24-r02",
+      "ley": "trebep",
+      "articulo": "55.2.b",
+      "enunciado": "Otro principio de los procesos selectivos es:",
+      "opciones": [
+        "Discrecionalidad absoluta",
+        "Transparencia",
+        "Opacidad",
+        "Improvisación"
+      ],
+      "correcta": 1,
+      "explicacion": "La transparencia es principio rector. La norma dice: «Transparencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 24
+      }
+    },
+    {
+      "id": "aa-t24-r03",
+      "ley": "trebep",
+      "articulo": "55.2.c",
+      "enunciado": "Los órganos de selección deben actuar con:",
+      "opciones": [
+        "Dependencia jerárquica absoluta",
+        "Secreto de sus miembros",
+        "Imparcialidad y profesionalidad",
+        "Afinidad política"
+      ],
+      "correcta": 2,
+      "explicacion": "Imparcialidad y profesionalidad son exigibles. La norma dice: «Imparcialidad y profesionalidad de los miembros de los órganos de selección».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 24
+      }
+    },
+    {
+      "id": "aa-t24-r04",
+      "ley": "trebep",
+      "articulo": "55.2.d",
+      "enunciado": "Los órganos de selección actúan con:",
+      "opciones": [
+        "Mandato imperativo del Gobierno",
+        "Instrucciones de los sindicatos",
+        "Órdenes de los aspirantes",
+        "Independencia y discrecionalidad técnica"
+      ],
+      "correcta": 3,
+      "explicacion": "Hay independencia técnica. La norma dice: «Independencia y discrecionalidad técnica en la actuación de los órganos de selección».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 24
+      }
+    },
+    {
+      "id": "aa-t24-r05",
+      "ley": "trebep",
+      "articulo": "55.2.e",
+      "enunciado": "El contenido de los procesos selectivos debe adecuarse a:",
+      "opciones": [
+        "Las funciones o tareas a desarrollar",
+        "El temario de otra oposición",
+        "La voluntad del tribunal",
+        "Un examen único nacional"
+      ],
+      "correcta": 0,
+      "explicacion": "Las pruebas deben conectar con el puesto. La norma dice: «Adecuación entre el contenido de los procesos selectivos y las funciones o tareas a desarrollar».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 24
+      }
+    },
+    {
+      "id": "aa-t24-r06",
+      "ley": "trebep",
+      "articulo": "61.1",
+      "enunciado": "Los procesos selectivos tendrán carácter:",
+      "opciones": [
+        "Limitado a un municipio",
+        "Abierto y garantizarán la libre concurrencia",
+        "Cerrado a funcionarios en algunos supuestos",
+        "Reservado a un sindicato"
+      ],
+      "correcta": 1,
+      "explicacion": "La regla es la libre concurrencia. La norma dice: «Los procesos selectivos tendrán carácter abierto y garantizarán la libre concurrencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 24
+      }
+    },
+    {
+      "id": "aa-t24-r07",
+      "ley": "trebep",
+      "articulo": "61.1",
+      "enunciado": "Los órganos de selección velarán por:",
+      "opciones": [
+        "La exclusión de personas con discapacidad",
+        "La reserva a un territorio",
+        "La igualdad de oportunidades entre sexos",
+        "La preferencia por un sexo"
+      ],
+      "correcta": 2,
+      "explicacion": "La igualdad de sexos es deber del tribunal. La norma dice: «Los órganos de selección velarán por el cumplimiento del principio de igualdad de oportunidades entre sexos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 24
+      }
+    },
+    {
+      "id": "aa-t24-r08",
+      "ley": "trebep",
+      "articulo": "61.2",
+      "enunciado": "Los procedimientos de selección cuidarán la conexión entre las pruebas y:",
+      "opciones": [
+        "La antigüedad de los aspirantes",
+        "El lugar de nacimiento cuando lo pida la norma",
+        "La afiliación sindical",
+        "El desempeño de las tareas de los puestos convocados"
+      ],
+      "correcta": 3,
+      "explicacion": "Las pruebas deben servir para el puesto. La norma dice: «la conexión entre el tipo de pruebas a superar y la adecuación al desempeño de las tareas de los puestos de trabajo convocados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 24
+      }
+    },
+    {
+      "id": "aa-t25-r01",
+      "ley": "trebep",
+      "articulo": "9.1",
+      "enunciado": "Son funcionarios de carrera quienes, en virtud de nombramiento legal:",
+      "opciones": [
+        "Están vinculados por una relación estatutaria de Derecho Administrativo para servicios permanentes",
+        "Firman un contrato laboral de duración determinada con la Administración",
+        "Ocupan un puesto de confianza o de asesoramiento especial",
+        "Trabajan sin nombramiento y sin relación estatutaria"
+      ],
+      "correcta": 0,
+      "explicacion": "Carrera implica nombramiento, estatuto y permanencia. La norma dice: «quienes, en virtud de nombramiento legal, están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales retribuidos de carácter permanente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r02",
+      "ley": "trebep",
+      "articulo": "10.1.a",
+      "enunciado": "Puede nombrarse interino por plaza vacante, si no cabe cubrirla con funcionarios de carrera, por un máximo de:",
+      "opciones": [
+        "Diez años",
+        "Tres años",
+        "Seis meses",
+        "Un mes"
+      ],
+      "correcta": 1,
+      "explicacion": "El tope de la vacante es de tres años. La norma dice: «por un máximo de tres años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r03",
+      "ley": "trebep",
+      "articulo": "10.1.b",
+      "enunciado": "También cabe interinidad por:",
+      "opciones": [
+        "Confianza política",
+        "Jubilación del interesado",
+        "Sustitución transitoria de los titulares",
+        "Libre designación permanente"
+      ],
+      "correcta": 2,
+      "explicacion": "La sustitución es causa típica. La norma dice: «La sustitución transitoria de los titulares, durante el tiempo estrictamente necesario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r04",
+      "ley": "trebep",
+      "articulo": "10.1.d",
+      "enunciado": "El exceso o acumulación de tareas permite interinidad por un máximo de:",
+      "opciones": [
+        "Tres años",
+        "Un mes cuando lo pida la norma",
+        "Cinco años",
+        "Nueve meses dentro de dieciocho"
+      ],
+      "correcta": 3,
+      "explicacion": "El tope es 9 meses en 18. La norma dice: «por plazo máximo de nueve meses, dentro de un periodo de dieciocho meses».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r05",
+      "ley": "trebep",
+      "articulo": "10.2",
+      "enunciado": "La selección de interinos será pública y se regirá por:",
+      "opciones": [
+        "Igualdad, mérito, capacidad, publicidad y celeridad",
+        "Libre designación",
+        "Sorteo cuando lo pida la norma",
+        "Antigüedad si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La celeridad se añade a los principios clásicos. La norma dice: «rigiéndose en todo caso por los principios de igualdad, mérito, capacidad, publicidad y celeridad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r06",
+      "ley": "trebep",
+      "articulo": "10.2",
+      "enunciado": "El nombramiento de interino:",
+      "opciones": [
+        "Es un contrato laboral fijo",
+        "En ningún caso da lugar a la condición de funcionario de carrera",
+        "Convierte automáticamente en funcionario de carrera",
+        "Equivale a personal eventual"
+      ],
+      "correcta": 1,
+      "explicacion": "La interinidad no consolida la carrera. La norma dice: «en ningún caso dará lugar al reconocimiento de la condición de funcionario de carrera».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r07",
+      "ley": "trebep",
+      "articulo": "10.3.a",
+      "enunciado": "La interinidad termina, entre otras causas, por:",
+      "opciones": [
+        "El cambio de Gobierno",
+        "La afiliación sindical",
+        "La cobertura reglada del puesto por funcionario de carrera",
+        "El simple deseo del interino de continuar"
+      ],
+      "correcta": 2,
+      "explicacion": "Cubrir la plaza extingue la interinidad. La norma dice: «Por la cobertura reglada del puesto por personal funcionario de carrera».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r08",
+      "ley": "trebep",
+      "articulo": "10.1.c",
+      "enunciado": "Los programas temporales que justifican interinidad no pueden superar:",
+      "opciones": [
+        "Nueve meses",
+        "Un mes cuando lo pida la norma",
+        "Diez años",
+        "Tres años, ampliables hasta doce meses más"
+      ],
+      "correcta": 3,
+      "explicacion": "El programa temporal tiene tope de tres años más prórroga legal. La norma dice: «que no podrán tener una duración superior a tres años, ampliable hasta doce meses más».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r09",
+      "ley": "trebep",
+      "articulo": "9.2",
+      "enunciado": "Las funciones que implican potestades públicas corresponden:",
+      "opciones": [
+        "Exclusivamente a los funcionarios públicos",
+        "Al personal eventual",
+        "A cualquier laboral temporal",
+        "A los contratistas"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay reserva funcionarial de potestades. La norma dice: «corresponden exclusivamente a los funcionarios públicos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r10",
+      "ley": "trebep",
+      "articulo": "10.3.b",
+      "enunciado": "También finaliza la interinidad por:",
+      "opciones": [
+        "El fin de semana si media autorización",
+        "Supresión o amortización de los puestos asignados",
+        "El cambio de despacho",
+        "Una queja anónima"
+      ],
+      "correcta": 1,
+      "explicacion": "La amortización extingue la interinidad. La norma dice: «Por razones organizativas que den lugar a la supresión o a la amortización de los puestos asignados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r11",
+      "ley": "trebep",
+      "articulo": "10.3.c",
+      "enunciado": "También acaba la interinidad por:",
+      "opciones": [
+        "Un cambio de turno cuando lo pida la norma",
+        "La solicitud de un compañero",
+        "La finalización del plazo autorizado en el nombramiento",
+        "El inicio de las vacaciones"
+      ],
+      "correcta": 2,
+      "explicacion": "El plazo del nombramiento es causa de cese. La norma dice: «Por la finalización del plazo autorizado expresamente recogido en su nombramiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r12",
+      "ley": "trebep",
+      "articulo": "10.3.d",
+      "enunciado": "La interinidad también finaliza por:",
+      "opciones": [
+        "El cambio de mesa en algunos supuestos",
+        "Una baja de un día",
+        "El uso de permiso",
+        "La finalización de la causa que dio lugar al nombramiento"
+      ],
+      "correcta": 3,
+      "explicacion": "Si desaparece la causa, cesa la interinidad. La norma dice: «Por la finalización de la causa que dio lugar a su nombramiento».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r13",
+      "ley": "trebep",
+      "articulo": "10.3",
+      "enunciado": "La finalización de la interinidad se formaliza:",
+      "opciones": [
+        "De oficio por la Administración, sin compensación",
+        "Solo a petición del interino",
+        "Por el juzgado de lo social siempre",
+        "Con indemnización automática de carrera"
+      ],
+      "correcta": 0,
+      "explicacion": "El cese es de oficio y sin compensación por esas causas. La norma dice: «la Administración formalizará de oficio la finalización de la relación de interinidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r14",
+      "ley": "trebep",
+      "articulo": "10.4",
+      "enunciado": "Las vacantes ocupadas por interinos deben cubrirse:",
+      "opciones": [
+        "Solo por concurso de méritos interno secreto",
+        "Por los mecanismos de provisión o movilidad de cada Administración",
+        "Nunca",
+        "Solo por libre designación"
+      ],
+      "correcta": 1,
+      "explicacion": "La vacante no puede quedar indefinidamente en interinidad. La norma dice: «deberán ser objeto de cobertura mediante cualquiera de los mecanismos de provisión o movilidad previstos en la normativa de cada Administración Pública».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r15",
+      "ley": "trebep",
+      "articulo": "9.1",
+      "enunciado": "Los servicios de los funcionarios de carrera son:",
+      "opciones": [
+        "De confianza política cuando lo pida la norma",
+        "Temporales por definición",
+        "Profesionales retribuidos de carácter permanente",
+        "Gratuitos y ocasionales"
+      ],
+      "correcta": 2,
+      "explicacion": "La permanencia distingue a la carrera. La norma dice: «para el desempeño de servicios profesionales retribuidos de carácter permanente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r16",
+      "ley": "trebep",
+      "articulo": "8.2.b",
+      "enunciado": "Los funcionarios interinos son:",
+      "opciones": [
+        "Personal eventual",
+        "Contratistas cuando lo pida la norma",
+        "Altos cargos",
+        "Una clase de empleados públicos"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley los clasifica como empleados públicos. La norma dice: «b) Funcionarios interinos.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r17",
+      "ley": "trebep",
+      "articulo": "55.1",
+      "enunciado": "Todos los ciudadanos tienen derecho al acceso al empleo público según:",
+      "opciones": [
+        "Igualdad, mérito y capacidad",
+        "Libre designación",
+        "Sorteo cuando lo pida la norma",
+        "Afinidad"
+      ],
+      "correcta": 0,
+      "explicacion": "El acceso es un derecho sujeto a esos principios. La norma dice: «Todos los ciudadanos tienen derecho al acceso al empleo público de acuerdo con los principios constitucionales de igualdad, mérito y capacidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r18",
+      "ley": "trebep",
+      "articulo": "10.1",
+      "enunciado": "El interino desempeña:",
+      "opciones": [
+        "Funciones de alto cargo si media autorización",
+        "Funciones propias de funcionarios de carrera",
+        "Solo funciones de confianza",
+        "Solo funciones directivas"
+      ],
+      "correcta": 1,
+      "explicacion": "El interino cubre funciones de carrera. La norma dice: «para el desempeño de funciones propias de funcionarios de carrera».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    },
+    {
+      "id": "aa-t25-r19",
+      "ley": "trebep",
+      "articulo": "9.2",
+      "enunciado": "La reserva de potestades a funcionarios se concreta:",
+      "opciones": [
+        "En una instrucción verbal",
+        "En un contrato privado si media autorización",
+        "En la ley de desarrollo de cada Administración",
+        "En un convenio colectivo"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada Administración desarrolla esa reserva por ley. La norma dice: «en los términos que en la ley de desarrollo de cada Administración Pública se establezca».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-07-31",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 25
+      }
+    }
+  ]
+}

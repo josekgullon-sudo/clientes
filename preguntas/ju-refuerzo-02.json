@@ -1,0 +1,624 @@
+{
+  "descripcion": "Justicia. Refuerzo. Lote 2.",
+  "preguntas": [
+    {
+      "id": "ju-t15-r07",
+      "ley": "ley-31-1995",
+      "articulo": "14.1",
+      "enunciado": "Los trabajadores tienen derecho a:",
+      "opciones": [
+        "Una protección eficaz en seguridad y salud en el trabajo",
+        "Trabajar sin medidas preventivas",
+        "Renunciar siempre a la prevención",
+        "Elegir no informar de riesgos si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La protección eficaz es el derecho básico. La norma dice: «Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
+      }
+    },
+    {
+      "id": "ju-t15-r08",
+      "ley": "ley-31-1995",
+      "articulo": "4.1",
+      "enunciado": "La prevención es el conjunto de medidas para:",
+      "opciones": [
+        "Eliminar la formación",
+        "Evitar o disminuir los riesgos derivados del trabajo",
+        "Aumentar la producción a cualquier coste",
+        "Sancionar al trabajador"
+      ],
+      "correcta": 1,
+      "explicacion": "Prevenir es evitar o reducir el riesgo. La norma dice: «con el fin de evitar o disminuir los riesgos derivados del trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
+      }
+    },
+    {
+      "id": "ju-t27-r01",
+      "ley": "ley-1-2000",
+      "articulo": "171.1",
+      "enunciado": "El auxilio judicial se solicita mediante:",
+      "opciones": [
+        "Recurso de amparo cuando lo pida la norma",
+        "Querella si media autorización",
+        "Exhorto dirigido a la Oficina judicial que deba prestarlo",
+        "Demanda nueva en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "El exhorto es el instrumento del auxilio. La norma dice: «El auxilio judicial se solicitará por el Tribunal que lo requiera mediante exhorto dirigido a la Oficina judicial del que deba prestarlo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r02",
+      "ley": "ley-1-2000",
+      "articulo": "171.1",
+      "enunciado": "La expedición y autorización de los exhortos corresponde:",
+      "opciones": [
+        "Al procurador",
+        "Al alguacil cuando lo pida la norma",
+        "Al Ministerio Fiscal",
+        "Al Letrado de la Administración de Justicia"
+      ],
+      "correcta": 3,
+      "explicacion": "El LAJ expide y autoriza el exhorto. La norma dice: «La expedición y autorización de los exhortos corresponderá al Letrado de la Administración de Justicia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r03",
+      "ley": "ley-1-2000",
+      "articulo": "172.1",
+      "enunciado": "Los exhortos se remiten, como regla:",
+      "opciones": [
+        "Por el sistema informático judicial o medio telemático",
+        "Solo por correo postal",
+        "Solo en mano cuando lo pida la norma",
+        "Solo por fax"
+      ],
+      "correcta": 0,
+      "explicacion": "La remisión telemática es la regla. La norma dice: «Los exhortos se remitirán directamente al órgano exhortado por medio del sistema informático judicial o cualquier otro medio telemático o electrónico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r04",
+      "ley": "ley-1-2000",
+      "articulo": "172.1",
+      "enunciado": "El sistema de remisión debe garantizar:",
+      "opciones": [
+        "La intervención notarial",
+        "La constancia de la remisión y recepción",
+        "El secreto frente al órgano exhortado",
+        "La gratuidad para las partes"
+      ],
+      "correcta": 1,
+      "explicacion": "Debe quedar constancia. La norma dice: «el sistema utilizado deberá garantizar la constancia de la remisión y recepción del exhorto».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r05",
+      "ley": "lecrim",
+      "articulo": "184",
+      "enunciado": "Cuando una diligencia deba ejecutarla otro juez, se usa:",
+      "opciones": [
+        "Solo un telegrama",
+        "Solo un correo informal",
+        "Suplicatorio, exhorto o mandamiento",
+        "Solo una carta particular"
+      ],
+      "correcta": 2,
+      "explicacion": "La LECrim distingue tres formas. La norma dice: «éste encomendará su cumplimiento por medio de suplicatorio, exhorto o mandamiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r06",
+      "ley": "lecrim",
+      "articulo": "184",
+      "enunciado": "Se usa exhorto cuando el destinatario es:",
+      "opciones": [
+        "Un superior en algunos supuestos",
+        "Un subordinado",
+        "Un particular",
+        "Un juez o tribunal de igual grado"
+      ],
+      "correcta": 3,
+      "explicacion": "El exhorto es entre órganos del mismo grado. La norma dice: «la de exhorto, cuando se dirija a uno de igual grado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r07",
+      "ley": "lecrim",
+      "articulo": "184",
+      "enunciado": "Se usa suplicatorio cuando se dirige a:",
+      "opciones": [
+        "Un juez o tribunal superior en grado",
+        "Un igual en algunos supuestos",
+        "Un subordinado",
+        "Un registrador"
+      ],
+      "correcta": 0,
+      "explicacion": "El suplicatorio va al superior. La norma dice: «Empleará la forma del suplicatorio cuando se dirija a un Juez o Tribunal superior en grado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r08",
+      "ley": "lecrim",
+      "articulo": "184",
+      "enunciado": "Se usa mandamiento o carta-orden cuando se dirige a:",
+      "opciones": [
+        "Un tribunal extranjero",
+        "Un subordinado",
+        "Un superior",
+        "Un igual"
+      ],
+      "correcta": 1,
+      "explicacion": "El mandamiento va al subordinado. La norma dice: «la de mandamiento o carta-orden, cuando se dirija a un subordinado suyo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r09",
+      "ley": "lecrim",
+      "articulo": "187",
+      "enunciado": "Para dirigirse a autoridades de otro orden se usan:",
+      "opciones": [
+        "Providencias",
+        "Autos si media autorización",
+        "Oficios o exposiciones",
+        "Sentencias"
+      ],
+      "correcta": 2,
+      "explicacion": "Oficio y exposición son las formas hacia otro orden. La norma dice: «usarán la forma de oficios o exposiciones, según el caso requiera».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r10",
+      "ley": "lecrim",
+      "articulo": "193",
+      "enunciado": "Los exhortos a tribunales extranjeros se dirigen:",
+      "opciones": [
+        "Directamente por el procurador",
+        "Por correo ordinario cuando lo pida la norma",
+        "Por el ayuntamiento si media autorización",
+        "Por la vía diplomática, según tratados o disposiciones del Gobierno"
+      ],
+      "correcta": 3,
+      "explicacion": "La vía diplomática es la regla internacional. La norma dice: «Los exhortos a Tribunales extranjeros se dirigirán por la vía diplomática, en la forma establecida en los tratados».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r11",
+      "ley": "ley-1-2000",
+      "articulo": "149.1",
+      "enunciado": "Las notificaciones tienen por objeto:",
+      "opciones": [
+        "Dar noticia de una resolución o actuación",
+        "Emplazar a personarse",
+        "Citar a una vista cuando lo pida la norma",
+        "Requerir una conducta"
+      ],
+      "correcta": 0,
+      "explicacion": "Notificar es dar noticia. La norma dice: «Notificaciones, cuando tengan por objeto dar noticia de una resolución o actuación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t27-r12",
+      "ley": "ley-1-2000",
+      "articulo": "149.5",
+      "enunciado": "Los mandamientos sirven para ordenar, entre otras cosas:",
+      "opciones": [
+        "La votación si media autorización",
+        "El libramiento de certificaciones o testimonios",
+        "La celebración del juicio",
+        "La deliberación"
+      ],
+      "correcta": 1,
+      "explicacion": "El mandamiento ordena actuaciones a funcionarios o fedatarios. La norma dice: «Mandamientos, para ordenar el libramiento de certificaciones o testimonios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 27,
+        "auxilio-judicial": 23
+      }
+    },
+    {
+      "id": "ju-t28-r01",
+      "ley": "ley-1-2000",
+      "articulo": "149.2",
+      "enunciado": "Los emplazamientos sirven para:",
+      "opciones": [
+        "Fijar día y hora",
+        "Ordenar una conducta",
+        "Personarse y actuar dentro de un plazo",
+        "Dar solo noticia en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "El emplazamiento abre un plazo para actuar. La norma dice: «Emplazamientos, para personarse y para actuar dentro de un plazo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 28,
+        "auxilio-judicial": 24
+      }
+    },
+    {
+      "id": "ju-t28-r02",
+      "ley": "ley-1-2000",
+      "articulo": "149.3",
+      "enunciado": "Las citaciones determinan:",
+      "opciones": [
+        "Solo el plazo de personación",
+        "Solo el objeto del pleito",
+        "Solo la cuantía",
+        "Lugar, fecha y hora para comparecer y actuar"
+      ],
+      "correcta": 3,
+      "explicacion": "La citación fija comparecencia. La norma dice: «Citaciones, cuando determinen lugar, fecha y hora para comparecer y actuar».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 28,
+        "auxilio-judicial": 24
+      }
+    },
+    {
+      "id": "ju-t28-r03",
+      "ley": "ley-1-2000",
+      "articulo": "149.4",
+      "enunciado": "Los requerimientos sirven para:",
+      "opciones": [
+        "Ordenar, conforme a la ley, una conducta o inactividad",
+        "Dar noticia de una sentencia",
+        "Emplazar a contestar",
+        "Citar a juicio si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El requerimiento impone una conducta. La norma dice: «Requerimientos para ordenar, conforme a la ley, una conducta o inactividad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 28,
+        "auxilio-judicial": 24
+      }
+    },
+    {
+      "id": "ju-t28-r04",
+      "ley": "ley-1-2000",
+      "articulo": "149",
+      "enunciado": "Los actos procesales de comunicación incluyen notificaciones, emplazamientos, citaciones, requerimientos y:",
+      "opciones": [
+        "Decretos",
+        "Mandamientos",
+        "Sentencias",
+        "Providencias"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 149 enumera cinco clases. La norma dice: «Los actos procesales de comunicación serán».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 28,
+        "auxilio-judicial": 24
+      }
+    },
+    {
+      "id": "ju-t28-r05",
+      "ley": "ley-1-2000",
+      "articulo": "149.1",
+      "enunciado": "Dar noticia de una resolución es propio de:",
+      "opciones": [
+        "Los requerimientos",
+        "Los mandamientos",
+        "Las notificaciones",
+        "Los emplazamientos"
+      ],
+      "correcta": 2,
+      "explicacion": "La notificación comunica una resolución o actuación. La norma dice: «Notificaciones, cuando tengan por objeto dar noticia de una resolución o actuación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-06",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 28,
+        "auxilio-judicial": 24
+      }
+    },
+    {
+      "id": "tp-t19-r01",
+      "ley": "ley-15-2015",
+      "articulo": "1.1",
+      "enunciado": "La Ley 15/2015 regula:",
+      "opciones": [
+        "El proceso penal en algunos supuestos",
+        "El recurso de amparo cuando lo pida la norma",
+        "El procedimiento administrativo si media autorización",
+        "Los expedientes de jurisdicción voluntaria ante órganos jurisdiccionales"
+      ],
+      "correcta": 3,
+      "explicacion": "Ese es el objeto de la ley. La norma dice: «La presente Ley tiene por objeto la regulación de los expedientes de jurisdicción voluntaria que se tramitan ante los órganos jurisdiccionales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 19
+      }
+    },
+    {
+      "id": "tp-t19-r02",
+      "ley": "ley-15-2015",
+      "articulo": "1.2",
+      "enunciado": "Hay jurisdicción voluntaria cuando se requiere intervención judicial:",
+      "opciones": [
+        "Sin controversia que deba sustanciarse en un proceso contencioso",
+        "Siempre que haya litigio",
+        "Solo en materia penal",
+        "Solo si hay demanda si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La ausencia de controversia es nota esencial. La norma dice: «sin que exista controversia que deba sustanciarse en un proceso contencioso».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 19
+      }
+    },
+    {
+      "id": "tp-t19-r03",
+      "ley": "ley-15-2015",
+      "articulo": "2.1",
+      "enunciado": "La competencia objetiva corresponde, según el caso, a:",
+      "opciones": [
+        "El Tribunal Constitucional",
+        "Los Juzgados de Primera Instancia o de lo Mercantil",
+        "Los Juzgados de lo Penal en algunos supuestos",
+        "Los Juzgados de lo Social"
+      ],
+      "correcta": 1,
+      "explicacion": "Civil y mercantil se reparten la competencia. Tras la LO 1/2025, las referencias a juzgados se entienden hechas a las secciones de los Tribunales de Instancia. La norma dice: «Los Juzgados de Primera Instancia o de lo Mercantil, según el caso, tendrán competencia objetiva».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 19
+      }
+    },
+    {
+      "id": "tp-t19-r04",
+      "ley": "ley-15-2015",
+      "articulo": "2.2",
+      "enunciado": "La competencia territorial en jurisdicción voluntaria:",
+      "opciones": [
+        "La fija el solicitante",
+        "La decide el notario si media autorización",
+        "No puede modificarse por sumisión expresa o tácita",
+        "Puede pactarse libremente"
+      ],
+      "correcta": 2,
+      "explicacion": "No cabe sumisión. La norma dice: «sin que quepa modificarla por sumisión expresa o tácita».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 19
+      }
+    },
+    {
+      "id": "tp-t19-r05",
+      "ley": "ley-15-2015",
+      "articulo": "3.1",
+      "enunciado": "Pueden promover estos expedientes:",
+      "opciones": [
+        "Cualquier persona sin interés",
+        "Solo el Ministerio Fiscal",
+        "Solo el juez de oficio si media autorización",
+        "Quienes tengan derechos o intereses legítimos, o legitimación legal"
+      ],
+      "correcta": 3,
+      "explicacion": "Hace falta legitimación. La norma dice: «quienes sean titulares de derechos o intereses legítimos o cuya legitimación les venga conferida legalmente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 19
+      }
+    },
+    {
+      "id": "tp-t19-r06",
+      "ley": "ley-15-2015",
+      "articulo": "3.2",
+      "enunciado": "Aunque la ley no lo exija, las partes pueden actuar:",
+      "opciones": [
+        "Asistidas o representadas por abogado y procurador",
+        "Solo personalmente",
+        "Solo por gestor cuando lo pida la norma",
+        "Solo por notario"
+      ],
+      "correcta": 0,
+      "explicacion": "La asistencia es facultativa si la ley no la impone. La norma dice: «las partes que lo deseen podrán actuar asistidas o representadas por Abogado y Procurador».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 19
+      }
+    },
+    {
+      "id": "tp-t30-r01",
+      "ley": "ley-20-2011",
+      "articulo": "4.1",
+      "enunciado": "Tiene acceso al Registro Civil el nacimiento.",
+      "opciones": [
+        "Solo si lo pide un juez penal",
+        "Sí, es un hecho inscribible",
+        "No, solo se anota en el padrón",
+        "Solo si hay herencia"
+      ],
+      "correcta": 1,
+      "explicacion": "El nacimiento es el primer hecho inscribible. La norma dice: «1.º El nacimiento.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-24",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 30
+      }
+    },
+    {
+      "id": "tp-t30-r02",
+      "ley": "ley-20-2011",
+      "articulo": "4.2",
+      "enunciado": "También es inscribible:",
+      "opciones": [
+        "La matrícula del coche",
+        "El alta en Hacienda",
+        "La filiación",
+        "El contrato de trabajo"
+      ],
+      "correcta": 2,
+      "explicacion": "La filiación se inscribe. La norma dice: «2.º La filiación.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-24",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 30
+      }
+    },
+    {
+      "id": "tp-t30-r03",
+      "ley": "ley-20-2011",
+      "articulo": "4.3",
+      "enunciado": "Se inscriben el nombre y los apellidos y:",
+      "opciones": [
+        "Solo el nombre de pila",
+        "Solo el primer apellido",
+        "Nada más",
+        "Sus cambios"
+      ],
+      "correcta": 3,
+      "explicacion": "Los cambios también se inscriben. La norma dice: «3.º El nombre y los apellidos y sus cambios.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-24",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 30
+      }
+    },
+    {
+      "id": "tp-t30-r04",
+      "ley": "ley-20-2011",
+      "articulo": "4.7",
+      "enunciado": "Es inscribible el matrimonio y también:",
+      "opciones": [
+        "La separación, nulidad y divorcio",
+        "Solo el matrimonio canónico",
+        "Solo las capitulaciones",
+        "Nada más"
+      ],
+      "correcta": 0,
+      "explicacion": "Las crisis matrimoniales se inscriben. La norma dice: «7.º El matrimonio. La separación, nulidad y divorcio.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-24",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 30
+      }
+    },
+    {
+      "id": "tp-t30-r05",
+      "ley": "ley-20-2011",
+      "articulo": "4",
+      "enunciado": "Acceden al Registro Civil los hechos y actos sobre:",
+      "opciones": [
+        "Solo el patrimonio si media autorización",
+        "Identidad, estado civil y demás circunstancias de la persona",
+        "Solo el domicilio fiscal",
+        "Solo la vecindad administrativa"
+      ],
+      "correcta": 1,
+      "explicacion": "Ese es el ámbito material. La norma dice: «los hechos y actos que se refieren a la identidad, estado civil y demás circunstancias de la persona».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-24",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 30
+      }
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "descripcion": "Guardia Civil, tema 20. LO 5/2000. Lote 1.",
+  "preguntas": [
+    {
+      "id": "gc-t20-001",
+      "ley": "lo-5-2000",
+      "articulo": "1.1",
+      "enunciado": "La LO 5/2000 se aplica a personas:",
+      "opciones": [
+        "Mayores de catorce años y menores de dieciocho",
+        "Mayores de doce y menores de dieciséis",
+        "Mayores de dieciséis y menores de veintiuno",
+        "Menores de catorce en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "El ámbito de edad se fija en el artículo 1.1. La norma dice: «personas mayores de catorce años y menores de dieciocho».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-002",
+      "ley": "lo-5-2000",
+      "articulo": "3",
+      "enunciado": "Si el autor es menor de catorce años:",
+      "opciones": [
+        "Decide solo la policía sin Fiscal si media autorización",
+        "No se le exige responsabilidad por esta Ley y se aplican las normas de protección de menores",
+        "Se le impone internamiento en régimen cerrado en algunos supuestos",
+        "Se le juzga igual que a un adulto cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "Por debajo de 14 años rige la protección, no la responsabilidad penal de menores. La norma dice: «no se le exigirá responsabilidad con arreglo a la presente Ley, sino que se le aplicará lo dispuesto en las normas sobre protección de menores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-003",
+      "ley": "lo-5-2000",
+      "articulo": "2.1",
+      "enunciado": "Son competentes para conocer de estos hechos:",
+      "opciones": [
+        "Los Tribunales de Cuentas",
+        "Los Delegados del Gobierno",
+        "Los Jueces de Menores",
+        "Los Jueces de Paz"
+      ],
+      "correcta": 2,
+      "explicacion": "La competencia objetiva es del Juez de Menores. La norma dice: «Los Jueces de Menores serán competentes para conocer de los hechos cometidos por las personas mencionadas en el artículo 1».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-004",
+      "ley": "lo-5-2000",
+      "articulo": "2.3",
+      "enunciado": "Como regla, la competencia territorial corresponde al Juez de Menores:",
+      "opciones": [
+        "Del domicilio de la víctima",
+        "De Madrid en todo caso",
+        "Del lugar de nacimiento del menor",
+        "Del lugar donde se haya cometido el hecho delictivo"
+      ],
+      "correcta": 3,
+      "explicacion": "El fuero es el lugar de comisión, con la salvedad del artículo 20.3. La norma dice: «La competencia corresponde al Juez de Menores del lugar donde se haya cometido el hecho delictivo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-005",
+      "ley": "lo-5-2000",
+      "articulo": "5.3",
+      "enunciado": "Las edades de la Ley se entienden referidas:",
+      "opciones": [
+        "Al momento de la comisión de los hechos",
+        "Al día del juicio oral",
+        "A la fecha de la denuncia",
+        "Al día en que se ejecuta la medida"
+      ],
+      "correcta": 0,
+      "explicacion": "Cumplir años después no cambia la competencia. La norma dice: «Las edades indicadas en el articulado de esta Ley se han de entender siempre referidas al momento de la comisión de los hechos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-006",
+      "ley": "lo-5-2000",
+      "articulo": "16.1",
+      "enunciado": "La instrucción de estos procedimientos corresponde:",
+      "opciones": [
+        "Al abogado del menor",
+        "Al Ministerio Fiscal",
+        "Al Juez de Menores",
+        "A la policía judicial en exclusiva"
+      ],
+      "correcta": 1,
+      "explicacion": "El Fiscal instruye; el Juez de Menores enjuicia y ejecuta. La norma dice: «Corresponde al Ministerio Fiscal la instrucción de los procedimientos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-007",
+      "ley": "lo-5-2000",
+      "articulo": "17.1",
+      "enunciado": "La detención de un menor debe practicarse:",
+      "opciones": [
+        "Sin informarle de los hechos",
+        "Sin avisar a sus representantes legales",
+        "En la forma que menos le perjudique",
+        "Igual que a un adulto, sin adaptación"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay un deber de mínima lesividad e información inmediata. La norma dice: «deberán practicarla en la forma que menos perjudique a éste».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-008",
+      "ley": "lo-5-2000",
+      "articulo": "17.3",
+      "enunciado": "Durante la detención, los menores deben estar:",
+      "opciones": [
+        "En las mismas celdas que los adultos",
+        "Sin asistencia médica cuando lo pida la norma",
+        "Incomunicados de su letrado",
+        "En dependencias adecuadas y separadas de las de mayores de edad"
+      ],
+      "correcta": 3,
+      "explicacion": "La separación de adultos es obligatoria. La norma dice: «los menores deberán hallarse custodiados en dependencias adecuadas y separadas de las que se utilicen para los mayores de edad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-009",
+      "ley": "lo-5-2000",
+      "articulo": "17.4",
+      "enunciado": "La detención policial de un menor no puede superar, como máximo:",
+      "opciones": [
+        "Veinticuatro horas",
+        "Cuarenta y ocho horas",
+        "Setenta y dos horas",
+        "Doce horas"
+      ],
+      "correcta": 0,
+      "explicacion": "El plazo policial máximo es de 24 horas. La norma dice: «dentro del plazo máximo de veinticuatro horas, el menor detenido deberá ser puesto en libertad o a disposición del Ministerio Fiscal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-010",
+      "ley": "lo-5-2000",
+      "articulo": "17.5",
+      "enunciado": "Puesto el menor a disposición del Fiscal, este debe resolver dentro de:",
+      "opciones": [
+        "Cinco días hábiles",
+        "Cuarenta y ocho horas desde la detención",
+        "Veinticuatro horas desde la detención",
+        "Setenta y dos horas desde la detención"
+      ],
+      "correcta": 1,
+      "explicacion": "El Fiscal tiene 48 horas desde la detención para decidir. La norma dice: «dentro de las cuarenta y ocho horas a partir de la detención».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-011",
+      "ley": "lo-5-2000",
+      "articulo": "17.2",
+      "enunciado": "La declaración del menor detenido se hace, como regla, en presencia de:",
+      "opciones": [
+        "Solo la víctima cuando lo pida la norma",
+        "Nadie más que el menor si media autorización",
+        "Su letrado y quienes ejerzan la patria potestad, tutela o guarda",
+        "Solo el instructor policial"
+      ],
+      "correcta": 2,
+      "explicacion": "La declaración exige letrado y representantes, con salvedades. La norma dice: «Toda declaración del detenido, se llevará a cabo en presencia de su letrado y de aquéllos que ejerzan la patria potestad, tutela o guarda del menor».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-012",
+      "ley": "lo-5-2000",
+      "articulo": "7.1.a",
+      "enunciado": "En el internamiento en régimen cerrado, el menor:",
+      "opciones": [
+        "Duerme en casa y acude al centro de día",
+        "Solo permanece el fin de semana cuando lo pida la norma",
+        "Queda en libertad vigilada sin centro",
+        "Reside en el centro y desarrolla allí las actividades del programa"
+      ],
+      "correcta": 3,
+      "explicacion": "El régimen cerrado concentra residencia y actividades en el centro. La norma dice: «Las personas sometidas a esta medida residirán en el centro y desarrollarán en el mismo las actividades formativas, educativas, laborales y de ocio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-013",
+      "ley": "lo-5-2000",
+      "articulo": "7.1.h",
+      "enunciado": "La libertad vigilada consiste en:",
+      "opciones": [
+        "Hacer un seguimiento de la actividad del menor y de su asistencia a escuela o trabajo",
+        "Internarlo en régimen cerrado en algunos supuestos",
+        "Privarle del permiso de conducir en todo caso cuando lo pida la norma",
+        "Amonestarle una sola vez si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Es una medida de seguimiento socioeducativo. La norma dice: «En esta medida se ha de hacer un seguimiento de la actividad de la persona sometida a la misma y de su asistencia a la escuela».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-014",
+      "ley": "lo-5-2000",
+      "articulo": "7.1.k",
+      "enunciado": "Las prestaciones en beneficio de la comunidad:",
+      "opciones": [
+        "Sustituyen siempre al internamiento",
+        "No pueden imponerse sin el consentimiento del menor",
+        "Se imponen siempre de oficio",
+        "Son retribuidas"
+      ],
+      "correcta": 1,
+      "explicacion": "Hace falta consentimiento del menor. La norma dice: «que no podrá imponerse sin su consentimiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-015",
+      "ley": "lo-5-2000",
+      "articulo": "7.1.m",
+      "enunciado": "La amonestación consiste en:",
+      "opciones": [
+        "Una multa proporcional cuando lo pida la norma y con límites",
+        "La expulsión del territorio si media autorización",
+        "La reprensión del Juez de Menores para hacer comprender la gravedad de los hechos",
+        "Un internamiento de un mes en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "Es la medida menos restrictiva del catálogo. La norma dice: «Esta medida consiste en la reprensión de la persona llevada a cabo por el Juez de Menores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-016",
+      "ley": "lo-5-2000",
+      "articulo": "7.2",
+      "enunciado": "Las medidas de internamiento constan de:",
+      "opciones": [
+        "Solo el periodo en el centro",
+        "Solo libertad vigilada cuando lo pida la norma",
+        "Tres periodos de multa",
+        "Un periodo en el centro y otro en libertad vigilada"
+      ],
+      "correcta": 3,
+      "explicacion": "Tras el centro sigue libertad vigilada. La norma dice: «Las medidas de internamiento constarán de dos períodos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-017",
+      "ley": "lo-5-2000",
+      "articulo": "8",
+      "enunciado": "El Juez de Menores no podrá imponer una medida:",
+      "opciones": [
+        "Más restrictiva o más larga que la pedida por el Fiscal o el acusador particular",
+        "Más leve que la pedida en algunos supuestos",
+        "Distinta de la pedida aunque sea más leve",
+        "De amonestación si media autorización y con límites"
+      ],
+      "correcta": 0,
+      "explicacion": "Rige el principio acusatorio. La norma dice: «El Juez de Menores no podrá imponer una medida que suponga una mayor restricción de derechos ni por un tiempo superior a la medida solicitada por el Ministerio Fiscal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-018",
+      "ley": "lo-5-2000",
+      "articulo": "19.2",
+      "enunciado": "Hay conciliación cuando el menor:",
+      "opciones": [
+        "Niega los hechos si media autorización",
+        "Reconoce el daño, se disculpa y la víctima acepta las disculpas",
+        "Paga una multa al Estado",
+        "Cumple un internamiento cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "La conciliación exige reconocimiento, disculpa y aceptación. La norma dice: «se entenderá producida la conciliación cuando el menor reconozca el daño causado y se disculpe ante la víctima, y ésta acepte sus disculpas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-019",
+      "ley": "lo-5-2000",
+      "articulo": "19.1",
+      "enunciado": "El desistimiento en la continuación del expediente solo cabe si el hecho es:",
+      "opciones": [
+        "Solo falta leve de tráfico",
+        "Siempre, sin límite",
+        "Delito menos grave o falta",
+        "Cualquier delito grave"
+      ],
+      "correcta": 2,
+      "explicacion": "Los delitos graves no permiten ese desistimiento. La norma dice: «El desistimiento en la continuación del expediente sólo será posible cuando el hecho imputado al menor constituya delito menos grave o falta».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-020",
+      "ley": "lo-5-2000",
+      "articulo": "4",
+      "enunciado": "El Fiscal y el Juez de Menores velarán por:",
+      "opciones": [
+        "Solo los derechos del menor expedientado",
+        "Solo la recaudación de multas",
+        "La competencia de los juzgados de adultos",
+        "Los derechos de las víctimas y de las personas perjudicadas"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley protege también a víctimas y perjudicados. La norma dice: «velarán en todo momento por la protección de los derechos de las víctimas y de las personas perjudicadas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    }
+  ]
+}

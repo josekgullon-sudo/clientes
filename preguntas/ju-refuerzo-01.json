@@ -1,0 +1,635 @@
+{
+  "descripcion": "Justicia. Carta, cuerpos, sindical, comunicaciones y archivo. Lote 1.",
+  "preguntas": [
+    {
+      "id": "ju-t09-r01",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Preámbulo",
+      "enunciado": "El Pleno del Congreso aprobó la Carta de Derechos de los Ciudadanos ante la Justicia:",
+      "opciones": [
+        "22 de abril de 2002, como proposición no de ley",
+        "6 de diciembre de 1978",
+        "1 de julio de 1985 cuando lo pida la norma",
+        "14 de abril de 1931"
+      ],
+      "correcta": 0,
+      "explicacion": "La Carta se aprobó como proposición no de ley. La norma dice: «que fue aprobada por el Pleno del Congreso de los Diputados en su sesión del día 22 de abril de 2002 como Proposición no de Ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r02",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Preámbulo",
+      "enunciado": "La sociedad demanda una Justicia más abierta capaz de dar servicio con:",
+      "opciones": [
+        "Menos medios",
+        "Mayor agilidad, calidad y eficacia",
+        "Mayor secreto y lentitud",
+        "Menor información"
+      ],
+      "correcta": 1,
+      "explicacion": "El preámbulo pide agilidad, calidad y eficacia. La norma dice: «una Justicia más abierta que sea capaz de dar servicio a los ciudadanos con mayor agilidad, calidad y eficacia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r03",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Título I",
+      "enunciado": "El ciudadano tiene derecho a recibir información general y actualizada sobre:",
+      "opciones": [
+        "Solo las sentencias firmes dictadas durante el año en curso",
+        "Solo los nombramientos de jueces y magistrados del tribunal",
+        "El funcionamiento de juzgados y tribunales y los requisitos de los procedimientos",
+        "Solo las tasas judiciales y los depósitos previos al pleito"
+      ],
+      "correcta": 2,
+      "explicacion": "El título I reconoce ese derecho de información. La norma dice: «el ciudadano tiene derecho a recibir información general y actualizada sobre el funcionamiento de los juzgados y tribunales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r04",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Título I",
+      "enunciado": "Para ello se impulsará la creación de:",
+      "opciones": [
+        "Solo un registro central",
+        "Solo un buzón de quejas cuando lo pida la norma",
+        "Solo una web ministerial",
+        "Oficinas de Atención al Ciudadano en todo el territorio"
+      ],
+      "correcta": 3,
+      "explicacion": "Las oficinas de atención son instrumento de la Carta. La norma dice: «se impulsará la creación y dotación material de Oficinas de Atención al Ciudadano, asegurando su implantación en todo el territorio nacional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r05",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Apartado 2",
+      "enunciado": "Los ciudadanos tienen derecho a información transparente sobre:",
+      "opciones": [
+        "El estado, la actividad y los asuntos tramitados y pendientes",
+        "Solo el presupuesto del CGPJ",
+        "Solo las oposiciones cuando lo pida la norma",
+        "Solo las vacaciones judiciales"
+      ],
+      "correcta": 0,
+      "explicacion": "La transparencia alcanza a todos los órganos. La norma dice: «recibir información transparente sobre el estado, la actividad y los asuntos tramitados y pendientes de todos los órganos jurisdiccionales de España».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r06",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Apartado 2",
+      "enunciado": "También tienen derecho a conocer:",
+      "opciones": [
+        "Solo las circulares internas",
+        "El contenido actualizado de las leyes españolas y de la Unión Europea",
+        "Solo el BOE en papel en algunos supuestos",
+        "Solo las normas locales cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "El acceso electrónico a las leyes forma parte de la Carta. La norma dice: «el derecho de los ciudadanos a conocer el contenido actualizado de las leyes españolas y de la Unión Europea mediante un sistema electrónico de datos fácilmente accesible».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r07",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Apartado 2",
+      "enunciado": "Los interesados pueden acceder a documentos judiciales:",
+      "opciones": [
+        "Solo si son parte acusadora",
+        "Nunca",
+        "Que no tengan carácter reservado",
+        "Aunque sean secretos"
+      ],
+      "correcta": 2,
+      "explicacion": "El acceso se limita a lo no reservado. La norma dice: «el acceso por los interesados a los documentos, libros, archivos y registros judiciales que no tengan carácter reservado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r08",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Preámbulo",
+      "enunciado": "Los ciudadanos podrán formular:",
+      "opciones": [
+        "Solo recursos de amparo",
+        "Solo denuncias penales cuando lo pida la norma",
+        "Solo reclamaciones patrimoniales",
+        "Quejas y sugerencias sobre el funcionamiento de la Justicia"
+      ],
+      "correcta": 3,
+      "explicacion": "La Carta reconoce quejas y sugerencias. La norma dice: «los ciudadanos podrán formular sus quejas y sugerencias sobre el funcionamiento de la Justicia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r09",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Preámbulo",
+      "enunciado": "Se defiende una Justicia:",
+      "opciones": [
+        "Transparente, comprensible, atenta, responsable, ágil y avanzada",
+        "Opaca y lenta en algunos supuestos",
+        "Solo escrita y cerrada",
+        "Ajena al ciudadano si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Esos son los rasgos que proclama el texto. La norma dice: «una Justicia transparente, comprensible, atenta con el ciudadano, responsable ante él, ágil y tecnológicamente avanzada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r10",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Preámbulo",
+      "enunciado": "La Justicia debe ser protectora de:",
+      "opciones": [
+        "Solo la Administración si media autorización y con límites",
+        "Los más débiles: víctimas, menores, discapacitados y extranjeros vulnerables",
+        "Solo las grandes empresas en algunos supuestos",
+        "Solo los profesionales cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "La protección de los vulnerables es eje de la Carta. La norma dice: «protectora de los más débiles –víctimas del delito, menores, discapacitados, extranjeros que se hallen en situación de vulnerabilidad o riesgo de exclusión social».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r11",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "IV.8",
+      "enunciado": "Quien formule una queja tiene derecho a respuesta, en todo caso, en el plazo máximo de:",
+      "opciones": [
+        "Seis meses",
+        "Un año",
+        "Un mes",
+        "Diez días"
+      ],
+      "correcta": 2,
+      "explicacion": "El Plan de Transparencia reitera el plazo de un mes. La norma dice: «a recibir respuesta a ellas con la mayor celeridad, y en todo caso en el plazo máximo de un mes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r12",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Apartado 2",
+      "enunciado": "La denegación de acceso a información procesal debe ser:",
+      "opciones": [
+        "Verbal y sin razón",
+        "Automática",
+        "Secreta si media autorización",
+        "Motivada por autoridades y funcionarios"
+      ],
+      "correcta": 3,
+      "explicacion": "Denegar exige motivación. La norma dice: «la necesaria motivación por las autoridades y funcionarios de la denegación de acceso a una información de carácter procesal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r13",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Título I",
+      "enunciado": "La información debe incluir las características y requisitos genéricos de:",
+      "opciones": [
+        "Los distintos procedimientos judiciales",
+        "Solo el juicio verbal",
+        "Solo el proceso penal",
+        "Solo la jurisdicción voluntaria"
+      ],
+      "correcta": 0,
+      "explicacion": "La información es general sobre los procedimientos. La norma dice: «sobre las características y requisitos genéricos de los distintos procedimientos judiciales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r14",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Preámbulo",
+      "enunciado": "El Pacto de Estado para la Reforma de la Justicia se suscribió el:",
+      "opciones": [
+        "1 de enero de 2000",
+        "28 de mayo de 2001",
+        "22 de abril de 2002",
+        "6 de diciembre de 1978"
+      ],
+      "correcta": 1,
+      "explicacion": "El Pacto es el antecedente de la Carta. La norma dice: «El Pacto de Estado para la Reforma de la Justicia suscrito el 28 de mayo de 2001».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r15",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Apartado 2",
+      "enunciado": "El ciudadano con interés legítimo tiene derecho a conocer:",
+      "opciones": [
+        "Solo la sala",
+        "Solo el número de registro",
+        "El contenido y estado de los procesos",
+        "Solo el nombre del juez"
+      ],
+      "correcta": 2,
+      "explicacion": "El interés legítimo abre el acceso al estado del proceso. La norma dice: «el derecho a conocer el contenido y estado de los procesos en los que tengan interés legítimo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t09-r16",
+      "ley": "res-transparencia-judicial-2005",
+      "articulo": "Preámbulo",
+      "enunciado": "La Carta se concibió en el marco del apartado 13 del:",
+      "opciones": [
+        "Pacto de Toledo en algunos supuestos",
+        "Pacto de Estabilidad",
+        "Acuerdo de Schengen",
+        "Pacto de Estado para la Reforma de la Justicia"
+      ],
+      "correcta": 3,
+      "explicacion": "El apartado 13 del Pacto previó la Carta. La norma dice: «contempló en su apartado 13 la preparación de una Carta de Derechos de los Ciudadanos ante la Justicia».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 9,
+        "auxilio-judicial": 9
+      }
+    },
+    {
+      "id": "ju-t12-r01",
+      "ley": "lo-6-1985",
+      "articulo": "475.a",
+      "enunciado": "Son Cuerpos Generales cuando su cometido consiste esencialmente en:",
+      "opciones": [
+        "Tareas de contenido procesal",
+        "Funciones médicas",
+        "Funciones de laboratorio",
+        "Funciones notariales"
+      ],
+      "correcta": 0,
+      "explicacion": "Los generales hacen tareas procesales. La norma dice: «Cuerpos Generales, cuando su cometido consista esencialmente en tareas de contenido procesal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 12,
+        "auxilio-judicial": 12
+      }
+    },
+    {
+      "id": "ju-t12-r02",
+      "ley": "lo-6-1985",
+      "articulo": "475.b",
+      "enunciado": "Son Cuerpos Especiales cuando su cometido supone:",
+      "opciones": [
+        "Solo registro",
+        "Funciones de una profesión o titulación específica",
+        "Solo archivo en algunos supuestos",
+        "Solo notificaciones"
+      ],
+      "correcta": 1,
+      "explicacion": "Los especiales exigen titulación específica. La norma dice: «Cuerpos Especiales, cuando su cometido suponga esencialmente el desempeño de funciones objeto de una profesión o titulación específica».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 12,
+        "auxilio-judicial": 12
+      }
+    },
+    {
+      "id": "ju-t12-r03",
+      "ley": "lo-6-1985",
+      "articulo": "475.a",
+      "enunciado": "Para acceder al Cuerpo de Tramitación Procesal se exige:",
+      "opciones": [
+        "Diplomatura",
+        "Licenciatura en Medicina",
+        "Bachiller o equivalente",
+        "Graduado en ESO"
+      ],
+      "correcta": 2,
+      "explicacion": "Tramitación pide Bachiller. La norma dice: «Para el acceso a este Cuerpo se exigirá estar en posesión del título de Bachiller o equivalente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 12,
+        "auxilio-judicial": 12
+      }
+    },
+    {
+      "id": "ju-t12-r04",
+      "ley": "lo-6-1985",
+      "articulo": "475.a",
+      "enunciado": "Para ingresar en Auxilio Judicial se exige:",
+      "opciones": [
+        "Bachiller",
+        "Grado universitario",
+        "Máster",
+        "Graduado en ESO o equivalente"
+      ],
+      "correcta": 3,
+      "explicacion": "Auxilio pide ESO. La norma dice: «Para cuyo ingreso se exigirá estar en posesión del título de graduado en E.S.O. o equivalente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 12,
+        "auxilio-judicial": 12
+      }
+    },
+    {
+      "id": "ju-t12-r05",
+      "ley": "lo-6-1985",
+      "articulo": "475.a",
+      "enunciado": "Para Gestión Procesal se exige:",
+      "opciones": [
+        "Diplomado, ingeniero técnico, arquitecto técnico o equivalente",
+        "Solo ESO en algunos supuestos y con límites",
+        "Solo Bachiller cuando lo pida la norma",
+        "Doctorado si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Gestión pide titulación universitaria de primer ciclo o equivalente. La norma dice: «La titulación exigida para el acceso a este Cuerpo es la de Diplomado Universitario, Ingeniero Técnico, Arquitecto Técnico o equivalente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 12,
+        "auxilio-judicial": 12
+      }
+    },
+    {
+      "id": "ju-t12-r06",
+      "ley": "lo-6-1985",
+      "articulo": "475.b",
+      "enunciado": "Para Médicos Forenses se exige:",
+      "opciones": [
+        "Solo Psicología si media autorización",
+        "Licenciado o Graduado en Medicina y especialista en Medicina Forense",
+        "Solo ESO en algunos supuestos y con límites",
+        "Solo Enfermería cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "La especialidad forense es requisito. La norma dice: «los títulos oficiales de Licenciado o Graduado en Medicina y de especialista en Medicina Forense».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 12,
+        "auxilio-judicial": 12
+      }
+    },
+    {
+      "id": "ju-t12-r07",
+      "ley": "lo-6-1985",
+      "articulo": "477",
+      "enunciado": "Al Cuerpo de Tramitación le corresponde, con carácter general:",
+      "opciones": [
+        "Dirigir la oficina judicial",
+        "Representar a las partes",
+        "Actividades de apoyo a la gestión procesal",
+        "Dictar sentencias"
+      ],
+      "correcta": 2,
+      "explicacion": "Tramitación apoya la gestión procesal. La norma dice: «la realización de cuantas actividades tengan carácter de apoyo a la gestión procesal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 12,
+        "auxilio-judicial": 12
+      }
+    },
+    {
+      "id": "ju-t12-r08",
+      "ley": "lo-6-1985",
+      "articulo": "478.a",
+      "enunciado": "Al Cuerpo de Auxilio Judicial le corresponde, entre otras funciones:",
+      "opciones": [
+        "Dictar decretos en algunos supuestos y con límites",
+        "Celebrar juicios cuando lo pida la norma",
+        "Firmar sentencias si media autorización",
+        "Practicar notificaciones, citaciones, emplazamientos y requerimientos"
+      ],
+      "correcta": 3,
+      "explicacion": "Auxilio practica los actos de comunicación. La norma dice: «La práctica de los actos de comunicación que consistan en notificaciones, citaciones, emplazamientos y requerimientos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 12,
+        "auxilio-judicial": 12
+      }
+    },
+    {
+      "id": "ju-t15-r01",
+      "ley": "constitucion",
+      "articulo": "28.1",
+      "enunciado": "Todos tienen derecho a:",
+      "opciones": [
+        "Sindicarse libremente",
+        "Afiliarse obligatoriamente",
+        "Fundar partidos únicos",
+        "Negarse a la ley"
+      ],
+      "correcta": 0,
+      "explicacion": "La libertad sindical es derecho fundamental. La norma dice: «Todos tienen derecho a sindicarse libremente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
+      }
+    },
+    {
+      "id": "ju-t15-r02",
+      "ley": "constitucion",
+      "articulo": "28.1",
+      "enunciado": "Nadie podrá ser obligado a:",
+      "opciones": [
+        "Declarar",
+        "Afiliarse a un sindicato",
+        "Trabajar",
+        "Pagar impuestos"
+      ],
+      "correcta": 1,
+      "explicacion": "La libertad sindical incluye la no afiliación. La norma dice: «Nadie podrá ser obligado a afiliarse a un sindicato».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
+      }
+    },
+    {
+      "id": "ju-t15-r03",
+      "ley": "constitucion",
+      "articulo": "28.2",
+      "enunciado": "Se reconoce el derecho a la huelga para:",
+      "opciones": [
+        "Paralizar servicios esenciales sin límite",
+        "Sustituir al Parlamento",
+        "La defensa de los intereses de los trabajadores",
+        "Cualquier fin político"
+      ],
+      "correcta": 2,
+      "explicacion": "La huelga tutela intereses de los trabajadores. La norma dice: «Se reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
+      }
+    },
+    {
+      "id": "ju-t15-r04",
+      "ley": "constitucion",
+      "articulo": "7",
+      "enunciado": "Los sindicatos contribuyen a la defensa de:",
+      "opciones": [
+        "Solo intereses empresariales",
+        "Solo intereses del Estado",
+        "Solo intereses locales si media autorización",
+        "Los intereses económicos y sociales que les son propios"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 7 reconoce esa función. La norma dice: «contribuyen a la defensa y promoción de los intereses económicos y sociales que les son propios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
+      }
+    },
+    {
+      "id": "ju-t15-r05",
+      "ley": "lo-11-1985",
+      "articulo": "1.1",
+      "enunciado": "Todos los trabajadores tienen derecho a sindicarse para:",
+      "opciones": [
+        "La promoción y defensa de sus intereses económicos y sociales",
+        "La gestión de empresas en algunos supuestos",
+        "La potestad legislativa",
+        "La función jurisdiccional"
+      ],
+      "correcta": 0,
+      "explicacion": "La LOLS desarrolla el derecho. La norma dice: «Todos los trabajadores tienen derecho a sindicarse libremente para la promoción y defensa de sus intereses económicos y sociales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-16",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
+      }
+    },
+    {
+      "id": "ju-t15-r06",
+      "ley": "lo-11-1985",
+      "articulo": "2.1.a",
+      "enunciado": "La libertad sindical comprende el derecho a:",
+      "opciones": [
+        "Disolver sindicatos por decreto",
+        "Fundar sindicatos sin autorización previa",
+        "Imponer un sindicato único",
+        "Prohibir la afiliación"
+      ],
+      "correcta": 1,
+      "explicacion": "No hace falta autorización previa. La norma dice: «El derecho a fundar sindicatos sin autorización previa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-16",
+      "estado": "validada",
+      "temas": {
+        "tramitacion-procesal": 15,
+        "auxilio-judicial": 15
+      }
+    }
+  ]
+}

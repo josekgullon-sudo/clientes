@@ -1,0 +1,339 @@
+{
+  "descripcion": "Guardia Civil, tema 6. Instituciones internacionales. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "gc-t06-001",
+      "ley": null,
+      "articulo": "Carta ONU",
+      "enunciado": "Según la web oficial de la ONU, las Naciones Unidas nacieron oficialmente el:",
+      "opciones": [
+        "24 de octubre de 1945",
+        "26 de junio de 1945",
+        "10 de diciembre de 1948",
+        "1 de enero de 1946"
+      ],
+      "correcta": 0,
+      "explicacion": "La ONU fija su nacimiento oficial en esa fecha, tras la ratificación de la Carta. La norma dice: «Las Naciones Unidas nacieron oficialmente el 24 de octubre de 1945».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.un.org/es/about-us"
+    },
+    {
+      "id": "gc-t06-002",
+      "ley": null,
+      "articulo": "Estados miembros",
+      "enunciado": "En la actualidad, el número de Estados miembros de las Naciones Unidas es:",
+      "opciones": [
+        "196",
+        "193",
+        "51",
+        "27"
+      ],
+      "correcta": 1,
+      "explicacion": "La página oficial indica el paso de los 51 fundadores a los 193 actuales. La norma dice: «En la actualidad, 193 Estados son miembros de las Naciones Unidas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.un.org/es/about-us"
+    },
+    {
+      "id": "gc-t06-003",
+      "ley": null,
+      "articulo": "Órganos principales",
+      "enunciado": "Entre los órganos principales de la ONU figura:",
+      "opciones": [
+        "El Tribunal de Justicia de la UE",
+        "La Corte Penal Internacional",
+        "La Corte Internacional de Justicia",
+        "El Tribunal Europeo de Derechos Humanos"
+      ],
+      "correcta": 2,
+      "explicacion": "La CIJ es uno de los seis órganos principales creados en 1945. La norma dice: «Los principales órganos de la ONU son la Asamblea General , el Consejo de Seguridad , el Consejo Económico y Social , el Consejo de Administración Fiduciaria , la Corte Internacional de Justicia y la Secretaría de la ONU».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.un.org/es/about-us"
+    },
+    {
+      "id": "gc-t06-004",
+      "ley": null,
+      "articulo": "Secretario General",
+      "enunciado": "El Secretario General de la ONU es nombrado por:",
+      "opciones": [
+        "El Consejo de Seguridad, sin intervención de la Asamblea",
+        "La Corte Internacional de Justicia",
+        "El Consejo Económico y Social",
+        "La Asamblea General, a recomendación del Consejo de Seguridad"
+      ],
+      "correcta": 3,
+      "explicacion": "El nombramiento combina Asamblea y Consejo, con mandato renovable de cinco años. La norma dice: «El Secretario General es nombrado por la Asamblea General por recomendación del Consejo de Seguridad por un período renovable de cinco años».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.un.org/es/about-us"
+    },
+    {
+      "id": "gc-t06-005",
+      "ley": null,
+      "articulo": "Consejo de Seguridad",
+      "enunciado": "La responsabilidad primordial del mantenimiento de la paz y la seguridad internacionales corresponde al:",
+      "opciones": [
+        "Consejo de Seguridad",
+        "Consejo Económico y Social",
+        "Secretaría General",
+        "Consejo de Administración Fiduciaria"
+      ],
+      "correcta": 0,
+      "explicacion": "La Carta atribuye esa responsabilidad primordial al Consejo de Seguridad. La norma dice: «La responsabilidad primordial en el mantenimiento de la paz y la seguridad internacionales corresponde al Consejo de Seguridad».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.un.org/securitycouncil/es/content/what-security-council"
+    },
+    {
+      "id": "gc-t06-006",
+      "ley": null,
+      "articulo": "Decisiones del Consejo",
+      "enunciado": "A diferencia de otros órganos de la ONU, el Consejo de Seguridad puede:",
+      "opciones": [
+        "Aprobar el presupuesto de la Unión Europea",
+        "Adoptar decisiones que los Estados miembros están obligados a aplicar",
+        "Dictar solo recomendaciones sin fuerza vinculante",
+        "Juzgar a particulares por crímenes de guerra"
+      ],
+      "correcta": 1,
+      "explicacion": "Solo el Consejo adopta decisiones de aplicación obligatoria para los miembros. La norma dice: «solo el Consejo de Seguridad tiene el poder de adoptar decisiones que los Estados Miembros están obligados a aplicar en virtud de la Carta».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.un.org/securitycouncil/es/content/what-security-council"
+    },
+    {
+      "id": "gc-t06-007",
+      "ley": null,
+      "articulo": "CIJ",
+      "enunciado": "La Corte Internacional de Justicia es:",
+      "opciones": [
+        "El tribunal penal de La Haya para individuos",
+        "Un órgano del Consejo de Europa",
+        "El órgano judicial principal de las Naciones Unidas",
+        "Un tribunal de la Unión Europea con sede en Luxemburgo"
+      ],
+      "correcta": 2,
+      "explicacion": "La CIJ resuelve controversias entre Estados y emite dictámenes consultivos. La norma dice: «La Corte Internacional de Justicia es el órgano judicial principal de la Organización de las Naciones Unidas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.icj-cij.org/es"
+    },
+    {
+      "id": "gc-t06-008",
+      "ley": "tfue",
+      "articulo": "88.1",
+      "enunciado": "Según el artículo 88.1 del TFUE, Europol tiene como función:",
+      "opciones": [
+        "Dictar sentencias penales en nombre de la Unión",
+        "Sustituir a las policías nacionales en las detenciones",
+        "Dirigir las fuerzas armadas de los Estados miembros",
+        "Apoyar y reforzar la actuación de las autoridades policiales de los Estados miembros"
+      ],
+      "correcta": 3,
+      "explicacion": "Europol apoya a las policías nacionales; no las sustituye. La norma dice: «La función de Europol es apoyar y reforzar la actuación de las autoridades policiales y de los demás servicios con funciones coercitivas de los Estados miembros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      }
+    },
+    {
+      "id": "gc-t06-009",
+      "ley": "tfue",
+      "articulo": "85.1",
+      "enunciado": "Según el TFUE, la función de Eurojust es:",
+      "opciones": [
+        "Apoyar y reforzar la coordinación entre autoridades nacionales de investigación y persecución",
+        "Vigilar las fronteras exteriores con un cuerpo uniformado propio",
+        "Formar a todos los policías de la Unión en una academia única",
+        "Gestionar el sistema de asilo de los Estados miembros"
+      ],
+      "correcta": 0,
+      "explicacion": "Eurojust coordina a fiscales e investigadores en delincuencia grave transfronteriza. La norma dice: «La función de Eurojust es apoyar y reforzar la coordinación y la cooperación entre las autoridades nacionales encargadas de investigar y perseguir la delincuencia grave».",
+      "dificultad": 2,
+      "fecha_version_boe": "2016-06-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      }
+    },
+    {
+      "id": "gc-t06-010",
+      "ley": null,
+      "articulo": "Sede INTERPOL",
+      "enunciado": "Las oficinas centrales de la Secretaría General de INTERPOL están en:",
+      "opciones": [
+        "Estrasburgo",
+        "Lyon",
+        "La Haya",
+        "Bruselas"
+      ],
+      "correcta": 1,
+      "explicacion": "INTERPOL sitúa sus oficinas centrales en Lyon. La norma dice: «Está formada por las oficinas centrales en Lyon».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.interpol.int/es/Quienes-somos/Que-es-INTERPOL"
+    },
+    {
+      "id": "gc-t06-011",
+      "ley": null,
+      "articulo": "Miembros INTERPOL",
+      "enunciado": "INTERPOL se define como una organización intergubernamental que cuenta con:",
+      "opciones": [
+        "193 países miembros",
+        "46 países miembros",
+        "196 países miembros",
+        "27 países miembros"
+      ],
+      "correcta": 2,
+      "explicacion": "La web oficial indica 196 países miembros. La norma dice: «somos una organización intergubernamental que cuenta con 196 países miembros».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.interpol.int/es/Quienes-somos/Que-es-INTERPOL"
+    },
+    {
+      "id": "gc-t06-012",
+      "ley": null,
+      "articulo": "OCN INTERPOL",
+      "enunciado": "En cada país miembro de INTERPOL, el punto de contacto es:",
+      "opciones": [
+        "Una delegación de Europol",
+        "Un juzgado de Eurojust",
+        "Una oficina de Frontex",
+        "Una Oficina Central Nacional"
+      ],
+      "correcta": 3,
+      "explicacion": "Cada país tiene una OCN dirigida por funcionarios de la policía nacional. La norma dice: «una Oficina Central Nacional (OCN) de INTERPOL actúa como punto de contacto para la Secretaría General y otras OCN».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.interpol.int/es/Quienes-somos/Que-es-INTERPOL"
+    },
+    {
+      "id": "gc-t06-013",
+      "ley": null,
+      "articulo": "I-24/7",
+      "enunciado": "El sistema de comunicación protegido de INTERPOL se denomina:",
+      "opciones": [
+        "I-24/7",
+        "SIS II",
+        "ECRIS",
+        "PNR"
+      ],
+      "correcta": 0,
+      "explicacion": "I-24/7 conecta a los países miembros con la Secretaría General y entre sí. La norma dice: «un sistema de comunicación denominado I-24/7».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.interpol.int/es/Quienes-somos/Que-es-INTERPOL"
+    },
+    {
+      "id": "gc-t06-014",
+      "ley": null,
+      "articulo": "Frontex",
+      "enunciado": "Frontex es la Agencia Europea de:",
+      "opciones": [
+        "Asilo y refugio",
+        "la Guardia de Fronteras y Costas",
+        "Cooperación Judicial Penal",
+        "Formación Policial"
+      ],
+      "correcta": 1,
+      "explicacion": "Frontex apoya a los Estados en la gestión de las fronteras exteriores. La norma dice: «Frontex, the European Border and Coast Guard Agency».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.frontex.europa.eu/about-frontex/who-we-are/tasks-mission/"
+    },
+    {
+      "id": "gc-t06-015",
+      "ley": null,
+      "articulo": "Eurojust",
+      "enunciado": "Eurojust se presenta como la Agencia de la Unión Europea para:",
+      "opciones": [
+        "la formación de mandos policiales",
+        "la protección de datos personales",
+        "la cooperación en justicia penal",
+        "la vigilancia de fronteras exteriores"
+      ],
+      "correcta": 2,
+      "explicacion": "Eurojust coordina investigaciones de delincuencia grave transfronteriza. La norma dice: «Eurojust is the European Union Agency for Criminal Justice Cooperation».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.eurojust.europa.eu/about-us"
+    },
+    {
+      "id": "gc-t06-016",
+      "ley": null,
+      "articulo": "OTAN NRF",
+      "enunciado": "El mando general de la antigua Fuerza de Respuesta de la OTAN correspondía a:",
+      "opciones": [
+        "El Secretario General de la ONU",
+        "El presidente de la Comisión Europea",
+        "El director de Europol",
+        "El Comandante Supremo Aliado en Europa (SACEUR)"
+      ],
+      "correcta": 3,
+      "explicacion": "La OTAN atribuye ese mando al SACEUR. La norma dice: «Overall command of the NRF belonged to the Supreme Allied Commander Europe (SACEUR)».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 6
+      },
+      "fuente": "https://www.nato.int/cps/en/natohq/topics_49755.htm"
+    }
+  ]
+}

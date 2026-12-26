@@ -621,5 +621,54 @@
     "nombre_corto": "Ley 10/2010",
     "fecha_version_boe": "2026-11-26",
     "fuente": "ley-10-2010.txt"
+  },
+  {
+    "slug": "lo-5-2000",
+    "nombre": "Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores",
+    "nombre_corto": "LO 5/2000",
+    "fecha_version_boe": "2026-03-05",
+    "fuente": "lo-5-2000.txt"
+  },
+  {
+    "slug": "rd-176-2022",
+    "nombre": "Real Decreto 176/2022, de 4 de marzo, por el que se aprueba el Código de Conducta del personal de la Guardia Civil",
+    "nombre_corto": "RD 176/2022",
+    "fecha_version_boe": "2025-12-20",
+    "fuente": "rd-176-2022.txt"
+  },
+  {
+    "slug": "ley-17-2015",
+    "nombre": "Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil",
+    "nombre_corto": "Ley 17/2015",
+    "fecha_version_boe": "2026-10-13",
+    "fuente": "ley-17-2015.txt"
+  },
+  {
+    "slug": "ley-7-2021",
+    "nombre": "Ley 7/2021, de 20 de mayo, de cambio climático y transición energética",
+    "nombre_corto": "Ley 7/2021",
+    "fecha_version_boe": "2026-11-27",
+    "fuente": "ley-7-2021.txt"
+  },
+  {
+    "slug": "rd-217-2022",
+    "nombre": "Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria",
+    "nombre_corto": "RD 217/2022 (ESO)",
+    "fecha_version_boe": "2025-12-20",
+    "fuente": "rd-217-2022.txt"
+  },
+  {
+    "slug": "rd-1071-2007",
+    "nombre": "Real Decreto 1071/2007, de 27 de julio, por el que se regula el sistema geodésico de referencia oficial en España",
+    "nombre_corto": "RD 1071/2007 (geodesia)",
+    "fecha_version_boe": "2025-12-19",
+    "fuente": "rd-1071-2007.txt"
+  },
+  {
+    "slug": "rd-1545-2007",
+    "nombre": "Real Decreto 1545/2007, de 23 de noviembre, por el que se regula el Sistema Cartográfico Nacional",
+    "nombre_corto": "RD 1545/2007 (cartografía)",
+    "fecha_version_boe": "2025-12-19",
+    "fuente": "rd-1545-2007.txt"
   }
 ]

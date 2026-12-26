@@ -202,16 +202,16 @@ describe("landings y guías SEO", () => {
     expect(detalle.preguntas).toBeGreaterThan(0);
     expect(detalle.temas.length).toBeGreaterThan(0);
     expect(detalle.temas.every((t) => t.total > 0)).toBe(true);
-    expect(detalle.temas.length).toBeLessThan(programa.length);
+    expect(detalle.temas.length).toBe(programa.length);
     const urls = sitemap().map((e) => e.url);
     for (const t of detalle.temas) {
       expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
       expect(t.slug.startsWith("guardia-civil-")).toBe(true);
     }
     const vacios = programa.filter((t) => !detalle.temas.some((x) => x.numero === t.numero)).map((t) => t.numero);
-    expect(vacios).toEqual([16, 18, 19, 20, 24]);
-    for (const n of vacios) {
-      expect(urls.some((u) => u.includes(`/test/guardia-civil-tema-${n}-`) || u.includes(`/test/guardia-civil-${n}-`))).toBe(false);
+    expect(vacios).toEqual([]);
+    for (const n of [16, 18, 19, 20, 24]) {
+      expect(urls.some((u) => u.includes(`/test/guardia-civil-tema-${n}-`) || u.includes(`/test/guardia-civil-${n}-`))).toBe(true);
     }
     const landing = LANDINGS.find((l) => l.oposicion === "guardia-civil");
     expect(landing?.titulo.length).toBeLessThanOrEqual(MAX_TITULO);

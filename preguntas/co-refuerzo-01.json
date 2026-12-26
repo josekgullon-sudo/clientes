@@ -1,0 +1,611 @@
+{
+  "descripcion": "Correos. Refuerzo de temas 6 a 10. Lote 1.",
+  "preguntas": [
+    {
+      "id": "co-t06-r01",
+      "ley": null,
+      "articulo": "PDA Correos",
+      "enunciado": "Las PDA de Correos ayudan especialmente en:",
+      "opciones": [
+        "Clasificación de paquetería y reparto",
+        "Solo la venta de sellos",
+        "Solo la atención telefónica",
+        "Solo la contabilidad"
+      ],
+      "correcta": 0,
+      "explicacion": "La nota oficial vincula las PDA a clasificación y reparto. La norma dice: «Las nuevas PDAs ayudan en los procesos que se realizan en los centros de clasificación de paquetería y mejoran los servicios que se realizan durante el reparto de envíos».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://www.correos.com/sala-prensa/correos-pone-en-funcionamiento-cerca-de-22-000-dispositivos-portatiles-con-mejoras-en-prestaciones-para-su-plantilla-de-reparto/"
+    },
+    {
+      "id": "co-t06-r02",
+      "ley": null,
+      "articulo": "PDA Correos",
+      "enunciado": "El peso aproximado de las nuevas PDA de Correos es:",
+      "opciones": [
+        "100 gramos",
+        "260 gramos",
+        "1 kilo",
+        "500 gramos"
+      ],
+      "correcta": 1,
+      "explicacion": "La nota indica 260 gramos. La norma dice: «con tan solo 260 gramos de peso».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://www.correos.com/sala-prensa/correos-pone-en-funcionamiento-cerca-de-22-000-dispositivos-portatiles-con-mejoras-en-prestaciones-para-su-plantilla-de-reparto/"
+    },
+    {
+      "id": "co-t06-r03",
+      "ley": null,
+      "articulo": "PDA Correos",
+      "enunciado": "La pantalla de las nuevas PDA mide:",
+      "opciones": [
+        "10 pulgadas",
+        "7 pulgadas",
+        "5,5 pulgadas",
+        "3 pulgadas"
+      ],
+      "correcta": 2,
+      "explicacion": "La pantalla es de 5,5 pulgadas. La norma dice: «Su pantalla más grande (5,5 pulgadas)».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://www.correos.com/sala-prensa/correos-pone-en-funcionamiento-cerca-de-22-000-dispositivos-portatiles-con-mejoras-en-prestaciones-para-su-plantilla-de-reparto/"
+    },
+    {
+      "id": "co-t06-r04",
+      "ley": null,
+      "articulo": "PDA Correos",
+      "enunciado": "La memoria interna de las nuevas PDA es de:",
+      "opciones": [
+        "1 GB",
+        "16 GB",
+        "512 MB",
+        "6 GB"
+      ],
+      "correcta": 3,
+      "explicacion": "La memoria pasa a 6 GB. La norma dice: «dispone de una memoria interna de 6 GB».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://www.correos.com/sala-prensa/correos-pone-en-funcionamiento-cerca-de-22-000-dispositivos-portatiles-con-mejoras-en-prestaciones-para-su-plantilla-de-reparto/"
+    },
+    {
+      "id": "co-t06-r05",
+      "ley": null,
+      "articulo": "PDA Correos",
+      "enunciado": "Las nuevas PDA permiten a los carteros rurales ofrecer:",
+      "opciones": [
+        "El pago con tarjeta desde el dispositivo",
+        "Solo el cobro en efectivo",
+        "Solo la firma en papel",
+        "Solo el aviso de llegada"
+      ],
+      "correcta": 0,
+      "explicacion": "El pago con tarjeta se incorpora a la PDA. La norma dice: «ofrecer a los clientes el pago de sus servicios con tarjeta bancaria desde el propio dispositivo portátil».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://www.correos.com/sala-prensa/correos-pone-en-funcionamiento-cerca-de-22-000-dispositivos-portatiles-con-mejoras-en-prestaciones-para-su-plantilla-de-reparto/"
+    },
+    {
+      "id": "co-t06-r06",
+      "ley": null,
+      "articulo": "PDA Correos",
+      "enunciado": "El uso de las PDA contribuye a extender los servicios:",
+      "opciones": [
+        "Solo a oficinas centrales",
+        "Al entorno rural",
+        "Solo a capitales de provincia",
+        "Solo a aeropuertos"
+      ],
+      "correcta": 1,
+      "explicacion": "La nota destaca el entorno rural. La norma dice: «su uso va a contribuir a extender los servicios al entorno rural».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://www.correos.com/sala-prensa/correos-pone-en-funcionamiento-cerca-de-22-000-dispositivos-portatiles-con-mejoras-en-prestaciones-para-su-plantilla-de-reparto/"
+    },
+    {
+      "id": "co-t07-r01",
+      "ley": "rd-437-2024",
+      "articulo": "16",
+      "enunciado": "Los operadores admiten un envío si está debidamente acondicionado y:",
+      "opciones": [
+        "Pesa menos de 20 gramos",
+        "Va sin dirección",
+        "Se satisface el precio correspondiente",
+        "El destinatario es cliente habitual"
+      ],
+      "correcta": 2,
+      "explicacion": "Acondicionamiento y pago son requisitos de admisión. La norma dice: «siempre que se presenten debidamente acondicionados y se satisfaga el precio correspondiente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r02",
+      "ley": "rd-437-2024",
+      "articulo": "16",
+      "enunciado": "Un envío está debidamente acondicionado cuando se presenta:",
+      "opciones": [
+        "Abierto y sin embalaje en algunos supuestos",
+        "Sin dirección cuando lo pida la norma",
+        "Solo con el nombre del remitente si media autorización",
+        "En la forma definitiva para recogerlo, transportarlo y entregarlo, con dirección"
+      ],
+      "correcta": 3,
+      "explicacion": "La forma definitiva incluye la dirección. La norma dice: «cuando se presente en la forma definitiva en la cual debe ser recogido, transportado y entregado, incluyendo la dirección a la que debe ser expedido».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r03",
+      "ley": "rd-437-2024",
+      "articulo": "14.1",
+      "enunciado": "El franqueo acredita:",
+      "opciones": [
+        "El pago de los servicios postales",
+        "La identidad del destinatario",
+        "El peso exacto",
+        "La aduana de destino"
+      ],
+      "correcta": 0,
+      "explicacion": "Franquear es acreditar el pago. La norma dice: «El franqueo es la forma de acreditar el pago de los servicios postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r04",
+      "ley": "rd-437-2024",
+      "articulo": "14.2",
+      "enunciado": "Los sellos de correo oficiales solo pueden usarlos:",
+      "opciones": [
+        "Cualquier particular para reventa",
+        "El operador designado del servicio postal universal",
+        "Cualquier operador privado",
+        "Solo las empresas de mensajería"
+      ],
+      "correcta": 1,
+      "explicacion": "Los signos oficiales son del operador designado. La norma dice: «únicamente podrán ser utilizados por el operador designado para la prestación del servicio postal universal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r05",
+      "ley": "ley-43-2010",
+      "articulo": "3.12.b",
+      "enunciado": "La admisión es el acto por el que el operador:",
+      "opciones": [
+        "Clasifica en el centro de destino",
+        "Archiva la reclamación si media autorización",
+        "Recibe los envíos que le confía el remitente y se hace responsable del proceso",
+        "Entrega el envío al destinatario en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "En la admisión el operador asume el proceso postal. La norma dice: «La admisión por el operador postal de los envíos postales que le son confiados por el remitente para la realización del proceso postal integral y del que se hace responsable».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r06",
+      "ley": "ley-43-2010",
+      "articulo": "3.13",
+      "enunciado": "Son puntos de acceso a la red postal, entre otros:",
+      "opciones": [
+        "Solo los aeropuertos",
+        "Solo los domicilios",
+        "Solo los juzgados",
+        "Oficinas, estafetas y buzones"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley enumera esos puntos de acceso. La norma dice: «tales como los centros de admisión masiva, las oficinas, estafetas y buzones a disposición del público».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r07",
+      "ley": "ley-43-2010",
+      "articulo": "3.2",
+      "enunciado": "Un envío postal es:",
+      "opciones": [
+        "Todo objeto destinado a ser expedido a la dirección indicada por el remitente",
+        "Solo una carta ordinaria en algunos supuestos",
+        "Solo un paquete con valor comercial cuando lo pida la norma",
+        "Solo un telegrama si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El concepto incluye correspondencia y paquetes. La norma dice: «todo objeto destinado a ser expedido a la dirección indicada por el remitente sobre el objeto mismo o sobre su envoltorio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r08",
+      "ley": "ley-43-2010",
+      "articulo": "3.4",
+      "enunciado": "En el servicio de envío certificado, la garantía fija cubre:",
+      "opciones": [
+        "La entrega siempre en menos de dos horas laborables",
+        "Garantía fija contra pérdida, robo o deterioro y, en su caso, prueba de depósito o entrega",
+        "La exención de cualquier franqueo del envío postal ordinario",
+        "La apertura del envío en la oficina de destino final"
+      ],
+      "correcta": 1,
+      "explicacion": "El certificado añade garantía y prueba. La norma dice: «comporta una garantía fija contra los riesgos de pérdida, robo o deterioro, y que facilita al remitente, en su caso y a petición de éste, una prueba de depósito del envío postal o de su entrega al destinatario».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r09",
+      "ley": "ley-43-2010",
+      "articulo": "3.9",
+      "enunciado": "El operador designado es aquel al que el Estado encomienda:",
+      "opciones": [
+        "Solo la filatelia",
+        "Solo el correo interno de la AGE",
+        "La prestación del servicio postal universal",
+        "Solo la paquetería urgente"
+      ],
+      "correcta": 2,
+      "explicacion": "La designación recae en el prestador del SPU. La norma dice: «el operador al que el Estado ha encomendado la prestación del servicio postal universal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r10",
+      "ley": "rd-437-2024",
+      "articulo": "24",
+      "enunciado": "No pueden circular como envío postal:",
+      "opciones": [
+        "Cualquier libro",
+        "Cualquier carta ordinaria",
+        "Cualquier paquete nacional",
+        "Los objetos prohibidos por el reglamento"
+      ],
+      "correcta": 3,
+      "explicacion": "La admisión respeta la lista de objetos prohibidos. La norma dice: «sin perjuicio de lo establecido respecto a los objetos prohibidos para circular como envíos postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r11",
+      "ley": "ley-43-2010",
+      "articulo": "3.1",
+      "enunciado": "El proceso postal completo incluye, además de la recogida:",
+      "opciones": [
+        "Recogida, admisión, clasificación, transporte, distribución y entrega",
+        "Solo la venta de sellos en algunos supuestos",
+        "Solo el transporte aéreo",
+        "Solo la atención telefónica"
+      ],
+      "correcta": 0,
+      "explicacion": "El proceso postal es integral. La norma dice: «cualesquiera servicios consistentes en la recogida, la admisión, la clasificación, el transporte, la distribución y la entrega de envíos postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r12",
+      "ley": "ley-43-2010",
+      "articulo": "3.15",
+      "enunciado": "La dirección postal identifica a remitentes o destinatarios y:",
+      "opciones": [
+        "Solo el correo electrónico",
+        "Las señas de un domicilio",
+        "Solo el número de cuenta",
+        "Solo el DNI"
+      ],
+      "correcta": 1,
+      "explicacion": "La dirección incluye vía y número. La norma dice: «así como las señas de un domicilio, que contendrá el nombre de la vía y el número de la finca».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r13",
+      "ley": "rd-437-2024",
+      "articulo": "15",
+      "enunciado": "Los envíos postales deben circular:",
+      "opciones": [
+        "Solo si son certificados",
+        "Solo en días laborables",
+        "Conforme a las condiciones del reglamento",
+        "Sin ningún requisito en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 15 regula los envíos postales. La norma dice: «Envíos postales».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r14",
+      "ley": "ley-43-2010",
+      "articulo": "3.14",
+      "enunciado": "El usuario del servicio postal puede ser:",
+      "opciones": [
+        "Solo el remitente",
+        "Solo el operador",
+        "Solo el cartero",
+        "Remitente o destinatario"
+      ],
+      "correcta": 3,
+      "explicacion": "Usuario es remitente o destinatario. La norma dice: «beneficiaria de la prestación de un servicio postal como remitente o como destinatario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r15",
+      "ley": "rd-437-2024",
+      "articulo": "8",
+      "enunciado": "Los operadores deben cumplir la obligación de:",
+      "opciones": [
+        "Identificación",
+        "Ocultar su nombre comercial",
+        "No informar de precios",
+        "Rechazar toda reclamación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 8 impone identificarse. La norma dice: «Obligación de identificación de los operadores postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-r16",
+      "ley": "ley-43-2010",
+      "articulo": "23.c",
+      "enunciado": "No se puede denegar la admisión si el envío reúne los requisitos y:",
+      "opciones": [
+        "El envío es urgente",
+        "Se satisface el precio",
+        "El remitente es famoso",
+        "El destino es capital"
+      ],
+      "correcta": 1,
+      "explicacion": "Requisitos y precio bastan para admitir. La norma dice: «No denegar la admisión de los envíos cuando estos reúnan los requisitos reglamentarios y se satisfaga el precio correspondiente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t08-r01",
+      "ley": "ley-43-2010",
+      "articulo": "3.12.c",
+      "enunciado": "Dentro de la red postal, clasificar un envío significa llevarlo:",
+      "opciones": [
+        "La aduana siempre",
+        "El archivo",
+        "El centro de distribución",
+        "El domicilio del destinatario"
+      ],
+      "correcta": 2,
+      "explicacion": "Clasificar es ordenar hasta el centro de distribución. La norma dice: «La clasificación de estos envíos desde el punto de acceso a la red postal hasta el centro de distribución».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-r02",
+      "ley": "ley-43-2010",
+      "articulo": "3.12.d",
+      "enunciado": "El transporte de los envíos se realiza:",
+      "opciones": [
+        "Solo a pie en algunos supuestos",
+        "Solo en avión cuando lo pida la norma",
+        "Solo en tren si media autorización",
+        "Por cualquier tipo de medios hasta su distribución final"
+      ],
+      "correcta": 3,
+      "explicacion": "El medio de transporte no está tasado. La norma dice: «El transporte de los envíos postales efectuado por cualquier tipo de medios hasta su distribución final».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-r03",
+      "ley": "ley-43-2010",
+      "articulo": "3.12.a",
+      "enunciado": "La recogida se hace en:",
+      "opciones": [
+        "Los puntos de acceso de todo el territorio nacional",
+        "Solo en Madrid en algunos supuestos",
+        "Solo en oficinas centrales",
+        "Solo en domicilios rurales"
+      ],
+      "correcta": 0,
+      "explicacion": "La red cubre todo el territorio. La norma dice: «La recogida de los envíos postales en los puntos de acceso de todo el territorio nacional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-r04",
+      "ley": "rd-437-2024",
+      "articulo": "12",
+      "enunciado": "Los servicios postales se prestan:",
+      "opciones": [
+        "Solo en festivos si media autorización",
+        "Según el reglamento de servicios postales",
+        "Sin norma aplicable",
+        "Solo por contrato verbal"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 12 define los servicios postales. La norma dice: «Servicios postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-r05",
+      "ley": "rd-437-2024",
+      "articulo": "13",
+      "enunciado": "Los servicios postales se clasifican:",
+      "opciones": [
+        "Solo en urgentes",
+        "Solo en internacionales",
+        "Según el reglamento",
+        "Libremente por cada cartero"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 13 clasifica los servicios. La norma dice: «Clasificación de los servicios postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-r06",
+      "ley": "ley-43-2010",
+      "articulo": "3.12",
+      "enunciado": "La red postal permite, en particular, recogida, admisión, clasificación, transporte, distribución y:",
+      "opciones": [
+        "Archivo judicial",
+        "Inspección tributaria",
+        "Matriculación",
+        "Entrega"
+      ],
+      "correcta": 3,
+      "explicacion": "La red cubre todo el proceso hasta la entrega. La norma dice: «permiten, en particular».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t09-r01",
+      "ley": "rd-437-2024",
+      "articulo": "17",
+      "enunciado": "Con carácter general, los envíos se entregan:",
+      "opciones": [
+        "Al destinatario o persona autorizada en la dirección de la cubierta",
+        "A cualquier vecino sin identificar",
+        "Solo en oficina central cuando lo pida la norma",
+        "Solo al remitente si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La entrega ordinaria es en la dirección del envío. La norma dice: «los envíos postales se entregarán al destinatario o persona autorizada en la dirección que figure en la cubierta del envío postal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-r02",
+      "ley": "rd-437-2024",
+      "articulo": "18",
+      "enunciado": "Salvo prohibición, puede recibir el envío:",
+      "opciones": [
+        "Solo el portero sin DNI si media autorización",
+        "Cualquier persona en esa dirección que se identifique y se haga cargo",
+        "Solo el destinatario en persona",
+        "Cualquier menor sin identificar"
+      ],
+      "correcta": 1,
+      "explicacion": "La autorización tácita exige identidad y hacerse cargo. La norma dice: «cualquier persona que se encuentre en la dirección que figure en la cubierta del envío, haga constar su identidad y se haga cargo de ellos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    }
+  ]
+}

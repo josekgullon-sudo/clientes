@@ -1,0 +1,85 @@
+{
+  "descripcion": "Guardia Civil, tema 16. Protección civil y eficiencia energética. Preguntas validadas.",
+  "preguntas": [
+    {
+      "id": "gc-t16-001",
+      "ley": "ley-17-2015",
+      "articulo": "1.1",
+      "enunciado": "Según la Ley 17/2015, la protección civil es:",
+      "opciones": [
+        "El servicio público que protege a las personas y bienes ante emergencias y catástrofes",
+        "Un cuerpo policial autonómico de intervención en catástrofes",
+        "Un organismo militar de defensa civil",
+        "Una competencia exclusiva de los municipios"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley la define como servicio público de la política de seguridad pública. La norma dice: «la protección civil, como instrumento de la política de seguridad pública, es el servicio público que protege a las personas y bienes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 16
+      }
+    },
+    {
+      "id": "gc-t16-002",
+      "ley": "ley-17-2015",
+      "articulo": "2.6",
+      "enunciado": "Según la Ley 17/2015, una catástrofe es una situación que:",
+      "opciones": [
+        "Solo puede originarse por causas naturales",
+        "Altera el funcionamiento de una comunidad y supera sus medios disponibles",
+        "Afecta solo a un particular sin riesgo colectivo",
+        "Se limita a un corte de suministro de menos de una hora"
+      ],
+      "correcta": 1,
+      "explicacion": "La catástrofe supera los medios de la propia comunidad. La norma dice: «Una situación o acontecimiento que altera o interrumpe sustancialmente el funcionamiento de una comunidad o sociedad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 16
+      }
+    },
+    {
+      "id": "gc-t16-003",
+      "ley": "ley-7-2021",
+      "articulo": "3.d",
+      "enunciado": "La Ley 7/2021 fija como objetivo mejorar la eficiencia energética disminuyendo el consumo de energía primaria en, al menos:",
+      "opciones": [
+        "Un 23 % respecto a 2005",
+        "Un 74 % respecto a 2017",
+        "Un 39,5 % respecto a la línea de base",
+        "Un 10 % respecto a 1990 en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3.d recoge ese objetivo de eficiencia energética. La norma dice: «Mejorar la eficiencia energética disminuyendo el consumo de energía primaria en, al menos, un 39,5 %».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-27",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 16
+      }
+    },
+    {
+      "id": "gc-t16-004",
+      "ley": "ley-7-2021",
+      "articulo": "3",
+      "enunciado": "Según la Ley 7/2021, España deberá alcanzar la neutralidad climática a más tardar en:",
+      "opciones": [
+        "2030",
+        "2040",
+        "2027",
+        "2050"
+      ],
+      "correcta": 3,
+      "explicacion": "El título I fija 2030 para reducciones intermedias y 2050 para la neutralidad. La norma dice: «se deberá alcanzar la neutralidad climática a más tardar en el año 2050».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-27",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 16
+      }
+    }
+  ]
+}

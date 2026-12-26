@@ -90,7 +90,7 @@ export default async function Inicio() {
     },
     {
       q: "¿Está todo el temario?",
-      a: "Sí en el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal, Auxilio Judicial y Correos: todos los temas tienen preguntas. En Policía Nacional, Guardia Civil y Policía Local de Andalucía ya están los temas con preguntas validadas, y el resto figura como Próximamente.",
+      a: "Sí en el Auxiliar, el Administrativo, Agente de Hacienda, Tramitación Procesal, Auxilio Judicial, Guardia Civil y Correos: todos los temas tienen preguntas. En Policía Nacional y Policía Local de Andalucía ya están los temas con preguntas validadas, y el resto figura como Próximamente.",
     },
     {
       q: "¿La fecha del examen es oficial?",

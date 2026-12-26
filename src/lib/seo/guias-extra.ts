@@ -740,7 +740,7 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       },
       {
         titulo: "Cuerpo y técnica",
-        texto: "Ministerios, Guardia Civil, protección civil, TIC, topografía y deontología. Los temas sin preguntas validadas aparecen como Próximamente.",
+        texto: "Ministerios, Guardia Civil, protección civil, TIC, topografía y deontología. Cada tema tiene test con preguntas validadas.",
         temas: "Temas 14 a 19",
       },
       {

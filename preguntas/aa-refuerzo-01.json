@@ -1,0 +1,605 @@
+{
+  "descripcion": "Administrativo AGE. Refuerzo de temas flojos. Lote 1.",
+  "preguntas": [
+    {
+      "id": "aa-t16-r01",
+      "ley": "constitucion",
+      "articulo": "9.3",
+      "enunciado": "La Constitución garantiza, entre otros, el principio de:",
+      "opciones": [
+        "Jerarquía normativa",
+        "Unidad de mercado europea",
+        "Libre designación de jueces",
+        "Inmunidad de la Administración"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 9.3 enumera la jerarquía normativa. La norma dice: «la jerarquía normativa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 16
+      }
+    },
+    {
+      "id": "aa-t16-r02",
+      "ley": "ley-40-2015",
+      "articulo": "128.2",
+      "enunciado": "Las fundaciones del sector público estatal:",
+      "opciones": [
+        "Nombran funcionarios",
+        "No podrán ejercer potestades públicas",
+        "Ejercen siempre potestades públicas",
+        "Dictan reglamentos"
+      ],
+      "correcta": 1,
+      "explicacion": "Las fundaciones no ejercen potestades públicas. La norma dice: «Las fundaciones no podrán ejercer potestades públicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 16
+      }
+    },
+    {
+      "id": "aa-t16-r03",
+      "ley": "constitucion",
+      "articulo": "103.1",
+      "enunciado": "La Administración Pública actúa con sometimiento pleno:",
+      "opciones": [
+        "Solo a las instrucciones verbales",
+        "Solo a la costumbre",
+        "A la ley y al Derecho",
+        "Solo a los reglamentos internos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 103.1 impone ese sometimiento. La norma dice: «con sometimiento pleno a la ley y al Derecho».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 16
+      }
+    },
+    {
+      "id": "aa-t16-r04",
+      "ley": "ley-40-2015",
+      "articulo": "47.1",
+      "enunciado": "Los convenios no podrán tener por objeto:",
+      "opciones": [
+        "Fines comunes entre Administraciones",
+        "Colaboración con universidades públicas",
+        "Acuerdos con sujetos privados para un fin común",
+        "Prestaciones propias de los contratos"
+      ],
+      "correcta": 3,
+      "explicacion": "Si hay prestación contractual, rige la LCSP. La norma dice: «Los convenios no podrán tener por objeto prestaciones propias de los contratos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 16
+      }
+    },
+    {
+      "id": "aa-t20-r01",
+      "ley": "ley-40-2015",
+      "articulo": "3.1",
+      "enunciado": "Las Administraciones sirven con objetividad:",
+      "opciones": [
+        "Los intereses generales",
+        "Solo los intereses del Gobierno",
+        "Solo los de sus funcionarios",
+        "Solo los de los contratistas"
+      ],
+      "correcta": 0,
+      "explicacion": "El servicio objetivo a los intereses generales es principio básico. La norma dice: «Las Administraciones Públicas sirven con objetividad los intereses generales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r02",
+      "ley": "ley-40-2015",
+      "articulo": "3.1",
+      "enunciado": "Entre los principios de actuación figura:",
+      "opciones": [
+        "Libre disposición de fondos",
+        "Eficacia, jerarquía, descentralización, desconcentración y coordinación",
+        "Arbitrariedad y secreto",
+        "Unidad de caja privada cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.1 enumera esos principios. La norma dice: «eficacia, jerarquía, descentralización, desconcentración y coordinación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r03",
+      "ley": "ley-40-2015",
+      "articulo": "3.1.a",
+      "enunciado": "Uno de los principios de relación con los ciudadanos es:",
+      "opciones": [
+        "Silencio como regla de oro",
+        "Proximidad solo digital",
+        "Servicio efectivo a los ciudadanos",
+        "Servicio solo a empresas"
+      ],
+      "correcta": 2,
+      "explicacion": "El servicio efectivo es principio de actuación. La norma dice: «Servicio efectivo a los ciudadanos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r04",
+      "ley": "ley-40-2015",
+      "articulo": "3.1.b",
+      "enunciado": "También deben respetar:",
+      "opciones": [
+        "Oscuridad y lejanía en algunos supuestos",
+        "Complejidad deliberada",
+        "Opacidad si media autorización",
+        "Simplicidad, claridad y proximidad a los ciudadanos"
+      ],
+      "correcta": 3,
+      "explicacion": "Claridad y proximidad son principios. La norma dice: «Simplicidad, claridad y proximidad a los ciudadanos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r05",
+      "ley": "ley-40-2015",
+      "articulo": "3.1.c",
+      "enunciado": "La actuación administrativa debe respetar:",
+      "opciones": [
+        "Participación, objetividad y transparencia",
+        "Secreto y parcialidad",
+        "Improvisación cuando lo pida la norma",
+        "Discrecionalidad absoluta"
+      ],
+      "correcta": 0,
+      "explicacion": "Transparencia y objetividad son exigibles. La norma dice: «Participación, objetividad y transparencia de la actuación administrativa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r06",
+      "ley": "ley-40-2015",
+      "articulo": "128.2",
+      "enunciado": "Las actividades propias de las fundaciones del sector público estatal se realizan:",
+      "opciones": [
+        "Para ejercer policía si media autorización",
+        "Sin ánimo de lucro, para fines de interés general",
+        "Con ánimo de lucro siempre",
+        "Para repartir dividendos"
+      ],
+      "correcta": 1,
+      "explicacion": "No hay ánimo de lucro. La norma dice: «las realizadas, sin ánimo de lucro, para el cumplimiento de fines de interés general».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r07",
+      "ley": "constitucion",
+      "articulo": "103.2",
+      "enunciado": "Los órganos de la Administración del Estado son creados, regidos y coordinados:",
+      "opciones": [
+        "Por costumbre",
+        "Por cada funcionario",
+        "De acuerdo con la ley",
+        "Por decreto verbal"
+      ],
+      "correcta": 2,
+      "explicacion": "Rige la reserva de ley organizativa. La norma dice: «Los órganos de la Administración del Estado son creados, regidos y coordinados de acuerdo con la ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r08",
+      "ley": "ley-40-2015",
+      "articulo": "47.1",
+      "enunciado": "Son convenios los acuerdos con efectos jurídicos adoptados para:",
+      "opciones": [
+        "Un precio de mercado",
+        "Una sanción",
+        "Una expropiación",
+        "Un fin común"
+      ],
+      "correcta": 3,
+      "explicacion": "El convenio persigue un fin común. La norma dice: «para un fin común».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r09",
+      "ley": "ley-40-2015",
+      "articulo": "47.1",
+      "enunciado": "No son convenios los protocolos que:",
+      "opciones": [
+        "Comporten meras declaraciones de intención sin compromisos exigibles",
+        "Creen obligaciones jurídicas concretas",
+        "Tengan efectos jurídicos plenos",
+        "Sean contratos de obras si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Sin compromisos exigibles no hay convenio. La norma dice: «los Protocolos Generales de Actuación o instrumentos similares que comporten meras declaraciones de intención».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r10",
+      "ley": "ley-40-2015",
+      "articulo": "128.1",
+      "enunciado": "Una fundación es del sector público estatal si, entre otros casos:",
+      "opciones": [
+        "Que su sede social esté situada en Madrid capital",
+        "La mayoría de derechos de voto del patronato corresponde a representantes públicos estatales",
+        "Que tenga más de diez personas empleadas de forma estable y continuada",
+        "Que publique cada año una memoria completa de sus actividades"
+      ],
+      "correcta": 1,
+      "explicacion": "El control del patronato es un criterio. La norma dice: «La mayoría de derechos de voto en su patronato corresponda a representantes de la Administración General del Estado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r11",
+      "ley": "ley-39-2015",
+      "articulo": "34.1",
+      "enunciado": "Los actos administrativos se producen:",
+      "opciones": [
+        "Solo a instancia de parte",
+        "Solo de oficio si media autorización",
+        "Por el órgano competente, de oficio o a instancia del interesado",
+        "Por cualquier empleado en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "Competencia y procedimiento son requisitos. La norma dice: «se producirán por el órgano competente ajustándose a los requisitos y al procedimiento establecido».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r12",
+      "ley": "ley-39-2015",
+      "articulo": "34.2",
+      "enunciado": "El contenido de los actos debe ser:",
+      "opciones": [
+        "Indeterminado en algunos supuestos",
+        "Secreto siempre",
+        "Verbal siempre",
+        "Determinado y adecuado a sus fines"
+      ],
+      "correcta": 3,
+      "explicacion": "El contenido no puede ser indeterminado. La norma dice: «será determinado y adecuado a los fines de aquéllos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r13",
+      "ley": "ley-40-2015",
+      "articulo": "3.1.d",
+      "enunciado": "También es principio de actuación:",
+      "opciones": [
+        "Racionalización y agilidad de los procedimientos",
+        "Lentitud deliberada",
+        "Duplicar trámites cuando lo pida la norma",
+        "Evitar la gestión"
+      ],
+      "correcta": 0,
+      "explicacion": "Agilidad y racionalización son principios. La norma dice: «Racionalización y agilidad de los procedimientos administrativos y de las actividades materiales de gestión».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r14",
+      "ley": "constitucion",
+      "articulo": "103.3",
+      "enunciado": "La ley regulará el acceso a la función pública de acuerdo con:",
+      "opciones": [
+        "El sorteo",
+        "Los principios de mérito y capacidad",
+        "La libre designación política",
+        "La antigüedad exclusiva"
+      ],
+      "correcta": 1,
+      "explicacion": "Mérito y capacidad son constitucionales. La norma dice: «el acceso a la función pública de acuerdo con los principios de mérito y capacidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r15",
+      "ley": "ley-40-2015",
+      "articulo": "128.2",
+      "enunciado": "En la denominación de estas fundaciones debe figurar:",
+      "opciones": [
+        "La palabra «empresa» cuando lo pida la norma",
+        "Ninguna mención especial",
+        "«fundación del sector público» o «F.S.P.»",
+        "Solo el nombre comercial"
+      ],
+      "correcta": 2,
+      "explicacion": "La denominación es obligatoria. La norma dice: «deberá figurar necesariamente la indicación «fundación del sector público» o su abreviatura «F.S.P.»».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t20-r16",
+      "ley": "ley-40-2015",
+      "articulo": "3.1",
+      "enunciado": "Las Administraciones actúan con sometimiento pleno a:",
+      "opciones": [
+        "Solo a las circulares",
+        "Solo a la costumbre",
+        "Solo a los planes internos",
+        "La Constitución, a la Ley y al Derecho"
+      ],
+      "correcta": 3,
+      "explicacion": "El sometimiento es pleno. La norma dice: «con sometimiento pleno a la Constitución, a la Ley y al Derecho».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 20
+      }
+    },
+    {
+      "id": "aa-t21-r01",
+      "ley": "ley-40-2015",
+      "articulo": "32.1",
+      "enunciado": "Los particulares tienen derecho a ser indemnizados de toda lesión que sea consecuencia:",
+      "opciones": [
+        "Del funcionamiento normal o anormal de los servicios públicos",
+        "Solo de un delito del funcionario",
+        "Solo de fuerza mayor cuando lo pida la norma",
+        "Solo de un contrato privado"
+      ],
+      "correcta": 0,
+      "explicacion": "La responsabilidad cubre funcionamiento normal o anormal. La norma dice: «siempre que la lesión sea consecuencia del funcionamiento normal o anormal de los servicios públicos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r02",
+      "ley": "ley-40-2015",
+      "articulo": "32.1",
+      "enunciado": "No hay derecho a indemnización en casos de:",
+      "opciones": [
+        "Cualquier molestia",
+        "Fuerza mayor o daños que el particular deba soportar",
+        "Cualquier daño menor",
+        "Cualquier retraso cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "Fuerza mayor y deber de soportar excluyen la indemnización. La norma dice: «salvo en los casos de fuerza mayor o de daños que el particular tenga el deber jurídico de soportar».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r03",
+      "ley": "ley-40-2015",
+      "articulo": "32.1",
+      "enunciado": "La anulación de un acto:",
+      "opciones": [
+        "Impide reclamar",
+        "Obliga a dimitir al órgano",
+        "No presupone por sí misma derecho a indemnización",
+        "Genera siempre indemnización automática"
+      ],
+      "correcta": 2,
+      "explicacion": "Anular no equivale a indemnizar. La norma dice: «no presupone, por sí misma, derecho a la indemnización».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r04",
+      "ley": "ley-40-2015",
+      "articulo": "32.2",
+      "enunciado": "El daño alegado habrá de ser:",
+      "opciones": [
+        "Hipotético y general en algunos supuestos",
+        "Solo moral no evaluable",
+        "Futuro e incierto siempre",
+        "Efectivo, evaluable económicamente e individualizado"
+      ],
+      "correcta": 3,
+      "explicacion": "Esos tres requisitos son legales. La norma dice: «el daño alegado habrá de ser efectivo, evaluable económicamente e individualizado».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r05",
+      "ley": "ley-40-2015",
+      "articulo": "32.7",
+      "enunciado": "La responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia se rige por:",
+      "opciones": [
+        "La Ley Orgánica del Poder Judicial",
+        "El Código Civil exclusivamente",
+        "La Ley de Contratos",
+        "El Estatuto de los Trabajadores"
+      ],
+      "correcta": 0,
+      "explicacion": "La justicia tiene régimen específico en la LOPJ. La norma dice: «se regirá por la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r06",
+      "ley": "ley-40-2015",
+      "articulo": "32.3",
+      "enunciado": "También cabe indemnización por actos legislativos de naturaleza no expropiatoria:",
+      "opciones": [
+        "Solo si lo pide el Defensor del Pueblo",
+        "Cuando así lo establezca el propio acto legislativo",
+        "Siempre y en todo caso",
+        "Nunca"
+      ],
+      "correcta": 1,
+      "explicacion": "Hace falta previsión en el propio acto legislativo. La norma dice: «cuando así se establezca en los propios actos legislativos y en los términos que en ellos se especifiquen».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r07",
+      "ley": "ley-40-2015",
+      "articulo": "33",
+      "enunciado": "Si varias Administraciones concurren en el daño, la responsabilidad puede ser:",
+      "opciones": [
+        "Siempre del municipio",
+        "Inexistente",
+        "Concurrente, según el artículo 33",
+        "Siempre exclusiva del Estado"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 33 regula la concurrencia. La norma dice: «Responsabilidad concurrente de las Administraciones Públicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r08",
+      "ley": "ley-40-2015",
+      "articulo": "32.4",
+      "enunciado": "Si el daño deriva de una ley declarada inconstitucional, procede indemnizar cuando el particular:",
+      "opciones": [
+        "No recurrió nunca en algunos supuestos y con límites",
+        "Aceptó el acto sin más cuando lo pida la norma",
+        "Pidió solo una queja si media autorización",
+        "Obtuvo sentencia firme desestimatoria habiendo alegado esa inconstitucionalidad"
+      ],
+      "correcta": 3,
+      "explicacion": "Hay requisitos procesales estrictos. La norma dice: «cuando el particular haya obtenido, en cualquier instancia, sentencia firme desestimatoria de un recurso contra la actuación administrativa que ocasionó el daño».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r09",
+      "ley": "ley-40-2015",
+      "articulo": "32.5.a",
+      "enunciado": "Si el daño deriva de una norma contraria al Derecho de la UE, la norma ha de:",
+      "opciones": [
+        "Tener por objeto conferir derechos a los particulares",
+        "Ser un reglamento interno",
+        "Carecer de destinatarios",
+        "Ser una recomendación si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Es uno de los tres requisitos del apartado 5. La norma dice: «La norma ha de tener por objeto conferir derechos a los particulares».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r10",
+      "ley": "ley-40-2015",
+      "articulo": "32.5.b",
+      "enunciado": "Además, el incumplimiento del Derecho de la UE ha de estar:",
+      "opciones": [
+        "Pendiente de recurso",
+        "Suficientemente caracterizado",
+        "Apenas insinuado",
+        "Basado en un rumor"
+      ],
+      "correcta": 1,
+      "explicacion": "El incumplimiento debe estar caracterizado. La norma dice: «El incumplimiento ha de estar suficientemente caracterizado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "descripcion": "Administrativo AGE. Cierre de temas flojos.",
+  "preguntas": [
+    {
+      "id": "aa-t36-r05",
+      "ley": "ley-47-2003",
+      "articulo": "79.2",
+      "enunciado": "También tienen carácter de a justificar los pagos en localidad donde:",
+      "opciones": [
+        "No exista dependencia del ministerio u organismo",
+        "Haya delegación completa",
+        "Esté la sede central",
+        "Haya intervención si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La falta de dependencia local justifica ese libramiento. La norma dice: «para satisfacer gastos a realizar en localidad donde no exista dependencia del ministerio, organismo, entidad gestora o servicio común de que se trate».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r06",
+      "ley": "ley-47-2003",
+      "articulo": "78.1",
+      "enunciado": "Los ministros establecen las normas de anticipos de caja fija previo informe de:",
+      "opciones": [
+        "El Consejo de Estado siempre",
+        "Su Intervención Delegada",
+        "El Tribunal Constitucional",
+        "El Defensor del Pueblo"
+      ],
+      "correcta": 1,
+      "explicacion": "La intervención informa esas normas. La norma dice: «previo informe de su Intervención Delegada en ambos casos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r07",
+      "ley": "ley-47-2003",
+      "articulo": "78.2",
+      "enunciado": "En la Seguridad Social, las normas de fondos de maniobra las establece:",
+      "opciones": [
+        "El alcalde cuando lo pida la norma",
+        "El juez de lo social si media autorización",
+        "El Director General de la Tesorería, previo informe de la Intervención",
+        "Cada empresa en algunos supuestos y con límites"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay un régimen específico para la Seguridad Social. La norma dice: «El Director General de la Tesorería General de la Seguridad Social, previo informe de la Intervención General de la Seguridad Social».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r08",
+      "ley": "ley-47-2003",
+      "articulo": "79.2",
+      "enunciado": "La autorización de pagos a justificar en localidad sin dependencia corresponde a:",
+      "opciones": [
+        "Cualquier habilitado",
+        "El interesado cuando lo pida la norma",
+        "El banco pagador",
+        "Ministros o presidentes de organismos"
+      ],
+      "correcta": 3,
+      "explicacion": "La autorización es del titular del departamento u organismo. La norma dice: «la expedición de pagos a justificar será autorizada por los ministros, presidentes o directores de los organismos autónomos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r09",
+      "ley": "ley-47-2003",
+      "articulo": "73.1.b",
+      "enunciado": "La segunda fase de la gestión del gasto es:",
+      "opciones": [
+        "El compromiso de gasto",
+        "El pago material",
+        "La aprobación",
+        "La prórroga"
+      ],
+      "correcta": 0,
+      "explicacion": "Tras aprobar viene el compromiso. La norma dice: «b) Compromiso de gasto.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r10",
+      "ley": "ley-47-2003",
+      "articulo": "32",
+      "enunciado": "Los PGE expresan derechos y obligaciones a liquidar durante:",
+      "opciones": [
+        "El trimestre",
+        "El ejercicio",
+        "La legislatura",
+        "El mes"
+      ],
+      "correcta": 1,
+      "explicacion": "La referencia temporal es el ejercicio. La norma dice: «a liquidar durante el ejercicio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r11",
+      "ley": "ley-47-2003",
+      "articulo": "34.1",
+      "enunciado": "Al ejercicio se imputan los derechos liquidados:",
+      "opciones": [
+        "Solo los cobrados en enero",
+        "Solo los de capital si media autorización",
+        "Durante el ejercicio, cualquiera que sea el periodo del que deriven",
+        "Solo los nacidos ese año en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "Rige el criterio de liquidación en el ejercicio. La norma dice: «Los derechos económicos liquidados durante el ejercicio, cualquiera que sea el período del que deriven».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r12",
+      "ley": "ley-47-2003",
+      "articulo": "26.1",
+      "enunciado": "Otro principio de programación presupuestaria es:",
+      "opciones": [
+        "Opacidad en algunos supuestos y con límites",
+        "Improvisación cuando lo pida la norma",
+        "Libre disposición si media autorización",
+        "Eficiencia en la asignación y utilización de los recursos públicos"
+      ],
+      "correcta": 3,
+      "explicacion": "La eficiencia es principio legal. La norma dice: «eficiencia en la asignación y utilización de los recursos públicos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r13",
+      "ley": "ley-47-2003",
+      "articulo": "26.1",
+      "enunciado": "En la programación presupuestaria también rigen:",
+      "opciones": [
+        "Responsabilidad y lealtad institucional",
+        "Secreto y arbitrariedad",
+        "Autonomía absoluta",
+        "Discrecionalidad sin control"
+      ],
+      "correcta": 0,
+      "explicacion": "Esos principios cierran la lista. La norma dice: «responsabilidad y lealtad institucional».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r14",
+      "ley": "ley-47-2003",
+      "articulo": "78.1",
+      "enunciado": "Los anticipos se realizan a:",
+      "opciones": [
+        "Particulares",
+        "Pagadurías, cajas y habilitaciones",
+        "Cuentas privadas de funcionarios",
+        "Empresas concesionarias"
+      ],
+      "correcta": 1,
+      "explicacion": "Los perceptores son órganos de pago internos. La norma dice: «que se realicen a pagadurías, cajas y habilitaciones».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r15",
+      "ley": "ley-47-2003",
+      "articulo": "79.1",
+      "enunciado": "Los libramientos a justificar tienen carácter:",
+      "opciones": [
+        "Obligatorio en todo gasto",
+        "Prohibido",
+        "Excepcional",
+        "Ordinario y general"
+      ],
+      "correcta": 2,
+      "explicacion": "Es un régimen excepcional. La norma dice: «podrán tramitarse propuestas de pagos presupuestarios y librarse fondos con el carácter de a justificar».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r16",
+      "ley": "ley-47-2003",
+      "articulo": "73.2",
+      "enunciado": "La aprobación reserva:",
+      "opciones": [
+        "Todo el presupuesto del ministerio",
+        "Un crédito extraordinario siempre",
+        "Fondos privados",
+        "La totalidad o parte de un crédito presupuestario"
+      ],
+      "correcta": 3,
+      "explicacion": "Sin reserva de crédito no hay aprobación. La norma dice: «reservando a tal fin la totalidad o parte de un crédito presupuestario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r17",
+      "ley": "ley-47-2003",
+      "articulo": "74.1",
+      "enunciado": "Los ministros también reconocen:",
+      "opciones": [
+        "Las obligaciones económicas correspondientes",
+        "Las sentencias penales en algunos supuestos",
+        "Los recursos de amparo",
+        "Las ordenanzas locales"
+      ],
+      "correcta": 0,
+      "explicacion": "Reconocer la obligación es competencia de gestión. La norma dice: «así como reconocer las obligaciones económicas correspondientes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r18",
+      "ley": "ley-47-2003",
+      "articulo": "73.1",
+      "enunciado": "Las fases de gestión del gasto se aplican también a:",
+      "opciones": [
+        "Solo fundaciones si media autorización",
+        "Organismos autónomos y Seguridad Social con presupuesto limitativo",
+        "Solo empresas privadas en algunos supuestos",
+        "Solo entidades locales forales"
+      ],
+      "correcta": 1,
+      "explicacion": "El procedimiento alcanza a esos entes. La norma dice: «de las Entidades gestoras y Servicios comunes de la Seguridad Social».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r19",
+      "ley": "ley-47-2003",
+      "articulo": "78.1",
+      "enunciado": "Los gastos atendidos con anticipos de caja fija son:",
+      "opciones": [
+        "Transferencias de capital",
+        "Amortizaciones de deuda",
+        "Periódicos o repetitivos",
+        "Inversiones singulares"
+      ],
+      "correcta": 2,
+      "explicacion": "El anticipo cubre gasto repetitivo. La norma dice: «de gastos periódicos o repetitivos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    },
+    {
+      "id": "aa-t36-r20",
+      "ley": "ley-47-2003",
+      "articulo": "79.2",
+      "enunciado": "La designación del órgano que gestiona pagos a justificar implica competencia para:",
+      "opciones": [
+        "Aprobar el presupuesto",
+        "Nombrar al ministro",
+        "Dictar reglamentos si media autorización",
+        "Realizar gastos y pagos y rendir las cuentas"
+      ],
+      "correcta": 3,
+      "explicacion": "Quien gestiona debe justificar. La norma dice: «la atribución de competencias para la realización de los gastos y pagos que de ellos se deriven y la formación, rendición y justificación de las correspondientes cuentas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-09-30",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 36
+      }
+    }
+  ]
+}

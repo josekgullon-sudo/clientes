@@ -1,0 +1,165 @@
+{
+  "descripcion": "Administrativo AGE. Refuerzo de temas flojos. Lote 2.",
+  "preguntas": [
+    {
+      "id": "aa-t21-r11",
+      "ley": "ley-40-2015",
+      "articulo": "32.5.c",
+      "enunciado": "También debe existir:",
+      "opciones": [
+        "Relación de causalidad directa entre el incumplimiento y el daño",
+        "Solo una coincidencia temporal",
+        "Una mera sospecha cuando lo pida la norma",
+        "Un daño hipotético"
+      ],
+      "correcta": 0,
+      "explicacion": "La causalidad directa es requisito. La norma dice: «Ha de existir una relación de causalidad directa entre el incumplimiento de la obligación impuesta a la Administración responsable por el Derecho de la Unión Europea y el daño sufrido por los particulares».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r12",
+      "ley": "ley-40-2015",
+      "articulo": "32.9",
+      "enunciado": "La responsabilidad por daños en la ejecución de contratos se determina:",
+      "opciones": [
+        "Sin procedimiento si media autorización",
+        "Por el procedimiento de la Ley de Procedimiento Administrativo Común",
+        "Solo ante el orden social en algunos supuestos",
+        "Solo por arbitraje privado"
+      ],
+      "correcta": 1,
+      "explicacion": "El procedimiento es el de la Ley 39/2015, con especialidades contractuales. La norma dice: «Se seguirá el procedimiento previsto en la Ley de Procedimiento Administrativo Común de las Administraciones Públicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r13",
+      "ley": "ley-40-2015",
+      "articulo": "34.1",
+      "enunciado": "No son indemnizables los daños que se deriven de hechos:",
+      "opciones": [
+        "Solo los causados por dolo cuando lo pida la norma",
+        "Solo los de cuantía inferior a 100 euros",
+        "Que no se hubieran podido prever o evitar según el estado de la ciencia",
+        "Cualesquiera, aunque fueran previsibles"
+      ],
+      "correcta": 2,
+      "explicacion": "El riesgo del desarrollo puede excluir la indemnización. La norma dice: «No serán indemnizables los daños que se deriven de hechos o circunstancias que no se hubiesen podido prever o evitar según el estado de los conocimientos de la ciencia o de la técnica existentes en el momento de producción de aquéllos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r14",
+      "ley": "ley-40-2015",
+      "articulo": "34.3",
+      "enunciado": "La cuantía de la indemnización se calcula con referencia:",
+      "opciones": [
+        "Al día de la sentencia siempre",
+        "Al día de la reclamación",
+        "Al día del pago",
+        "Al día en que la lesión efectivamente se produjo"
+      ],
+      "correcta": 3,
+      "explicacion": "La fecha de la lesión fija el cálculo, sin perjuicio de actualizaciones. La norma dice: «La cuantía de la indemnización se calculará con referencia al día en que la lesión efectivamente se produjo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r15",
+      "ley": "ley-40-2015",
+      "articulo": "36.2",
+      "enunciado": "Tras indemnizar, la Administración exigirá de oficio a sus autoridades y personal:",
+      "opciones": [
+        "La responsabilidad en que hubieran incurrido por dolo, culpa o negligencia graves",
+        "Nada, porque responde solo el patrimonio público",
+        "Solo una amonestación verbal cuando lo pida la norma",
+        "La dimisión automática si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay acción de regreso por dolo o culpa grave. La norma dice: «la Administración correspondiente, cuando hubiere indemnizado a los lesionados, exigirá de oficio en vía administrativa de sus autoridades y demás personal a su servicio la responsabilidad en que hubieran incurrido por dolo, o culpa o negligencia graves».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r16",
+      "ley": "ley-40-2015",
+      "articulo": "32.8",
+      "enunciado": "Cuando el Tribunal Constitucional declare funcionamiento anormal en amparo, el importe lo fija:",
+      "opciones": [
+        "El municipio",
+        "El Consejo de Ministros",
+        "El propio recurrente",
+        "El Defensor del Pueblo"
+      ],
+      "correcta": 1,
+      "explicacion": "El Consejo de Ministros fija esas indemnizaciones. La norma dice: «El Consejo de Ministros fijará el importe de las indemnizaciones que proceda abonar».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r17",
+      "ley": "ley-40-2015",
+      "articulo": "32.2",
+      "enunciado": "El daño debe estar individualizado con relación a:",
+      "opciones": [
+        "Solo las empresas",
+        "Solo el Estado",
+        "Una persona o grupo de personas",
+        "Toda la población siempre"
+      ],
+      "correcta": 2,
+      "explicacion": "No basta un daño genérico. La norma dice: «individualizado con relación a una persona o grupo de personas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    },
+    {
+      "id": "aa-t21-r18",
+      "ley": "ley-40-2015",
+      "articulo": "32.1",
+      "enunciado": "El derecho a indemnización corresponde a:",
+      "opciones": [
+        "Solo los funcionarios",
+        "Solo las Administraciones",
+        "Solo los concesionarios",
+        "Los particulares"
+      ],
+      "correcta": 3,
+      "explicacion": "El titular es el particular lesionado. La norma dice: «Los particulares tendrán derecho a ser indemnizados por las Administraciones Públicas correspondientes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "admin-age": 21
+      }
+    }
+  ]
+}

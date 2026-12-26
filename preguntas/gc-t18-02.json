@@ -1,0 +1,305 @@
+{
+  "descripcion": "Guardia Civil, tema 18. Sistema Cartográfico Nacional y escalas. Lote 2.",
+  "preguntas": [
+    {
+      "id": "gc-t18b-001",
+      "ley": "rd-1545-2007",
+      "articulo": "2.1",
+      "enunciado": "El Sistema Cartográfico Nacional es un modelo de actuación constituido en desarrollo de:",
+      "opciones": [
+        "La Ley 7/1986, de Ordenación de la Cartografía",
+        "La Ley 17/2015 de Protección Civil",
+        "La Ley 39/2015",
+        "El Código Civil"
+      ],
+      "correcta": 0,
+      "explicacion": "El SCN desarrolla la Ley de Ordenación de la Cartografía. La norma dice: «El Sistema Cartográfico Nacional es un modelo de actuación, constituido en desarrollo de la Ley 7/1986, de 24 de enero, de Ordenación de la Cartografía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-002",
+      "ley": "rd-1545-2007",
+      "articulo": "2.3.a",
+      "enunciado": "Entre los instrumentos del Sistema Cartográfico Nacional figura:",
+      "opciones": [
+        "El Consejo General del Poder Judicial",
+        "El Equipamiento Geográfico de Referencia Nacional",
+        "El Consejo de Seguridad Nuclear",
+        "La Agencia Tributaria"
+      ],
+      "correcta": 1,
+      "explicacion": "El EGRN es uno de los instrumentos del Sistema. La norma dice: «El Equipamiento Geográfico de Referencia Nacional».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-003",
+      "ley": "rd-1545-2007",
+      "articulo": "2.3.c",
+      "enunciado": "Otro instrumento del Sistema Cartográfico Nacional es:",
+      "opciones": [
+        "El Registro Mercantil",
+        "El Catastro de rústica únicamente",
+        "El Registro Central de Cartografía",
+        "El Registro Civil Central"
+      ],
+      "correcta": 2,
+      "explicacion": "El Registro Central de Cartografía forma parte del Sistema. La norma dice: «El Registro Central de Cartografía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-004",
+      "ley": "rd-1545-2007",
+      "articulo": "2.3.e",
+      "enunciado": "El órgano de coordinación del Sistema Cartográfico Nacional es:",
+      "opciones": [
+        "El Consejo de Ministros en pleno",
+        "El Instituto Nacional de Estadística",
+        "La Comisión Nacional de Energía",
+        "El Consejo Superior Geográfico"
+      ],
+      "correcta": 3,
+      "explicacion": "El Consejo Superior Geográfico es instrumento del Sistema. La norma dice: «El Consejo Superior Geográfico».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-005",
+      "ley": "rd-1545-2007",
+      "articulo": "5",
+      "enunciado": "La cartografía oficial se clasifica, entre otras, en cartografía:",
+      "opciones": [
+        "Topográfica y temática",
+        "Solo militar secreta",
+        "Solo catastral urbana",
+        "Solo náutica deportiva"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5 clasifica la cartografía oficial. La norma dice: «cartografía oficial».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-006",
+      "ley": "rd-1545-2007",
+      "articulo": "1",
+      "enunciado": "El RD 1545/2007 regula la recogida, almacenamiento, tratamiento y difusión de:",
+      "opciones": [
+        "Solo historiales clínicos",
+        "Información geográfica sobre el territorio nacional",
+        "Solo datos tributarios en algunos supuestos",
+        "Solo padrones municipales"
+      ],
+      "correcta": 1,
+      "explicacion": "El objeto es la información geográfica oficial. La norma dice: «regula las actividades de recogida, almacenamiento, tratamiento y difusión de información geográfica sobre el territorio nacional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-007",
+      "ley": "rd-1545-2007",
+      "articulo": "2.2.a",
+      "enunciado": "Un objetivo del Sistema Cartográfico Nacional es garantizar:",
+      "opciones": [
+        "La prohibición de difundir mapas",
+        "La eliminación de las escalas",
+        "La homogeneidad de la información producida por los organismos públicos",
+        "La competencia exclusiva de un único ministerio"
+      ],
+      "correcta": 2,
+      "explicacion": "El Sistema busca coherencia e interoperabilidad. La norma dice: «Garantizar la homogeneidad de la información producida por la multiplicidad de organismos públicos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-008",
+      "ley": "rd-1545-2007",
+      "articulo": "2.2.c",
+      "enunciado": "También es objetivo del Sistema asegurar:",
+      "opciones": [
+        "El secreto de toda la cartografía",
+        "La venta exclusiva a empresas cuando lo pida la norma",
+        "La supresión del IGN si media autorización",
+        "La disponibilidad pública y actualización de los datos cartográficos de referencia"
+      ],
+      "correcta": 3,
+      "explicacion": "Los datos de referencia deben estar disponibles y actualizados. La norma dice: «Asegurar la disponibilidad pública y actualización de los datos cartográficos de referencia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-009",
+      "ley": "rd-1071-2007",
+      "articulo": "4.1",
+      "enunciado": "En cada una de las islas, la referencia de altitudes se toma de:",
+      "opciones": [
+        "Las referencias mareográficas locales",
+        "El nivel medio del mar en Alicante",
+        "El cero de Cádiz",
+        "Un vértice REGENTE elegido al azar"
+      ],
+      "correcta": 0,
+      "explicacion": "Las islas no usan el origen de Alicante. La norma dice: «las referencias mareográficas locales para cada una de las islas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-010",
+      "ley": "rd-1071-2007",
+      "articulo": "6.3",
+      "enunciado": "Las hojas a escala 1:10.000 resultan de dividir la hoja MTN50 en:",
+      "opciones": [
+        "Ocho partes",
+        "Dieciséis partes",
+        "Cuatro partes",
+        "Sesenta y cuatro partes"
+      ],
+      "correcta": 1,
+      "explicacion": "El 1:10.000 parte el MTN50 en dieciséis. La norma dice: «Las hojas a escala 1:10.000 tendrán un tamaño de 2' 30'' x 5' que resultará de dividir la correspondiente hoja del MTN50 en dieciséis partes».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-011",
+      "ley": "rd-1071-2007",
+      "articulo": "6.3",
+      "enunciado": "Las hojas a escala 1:5.000 resultan de dividir la hoja MTN50 en:",
+      "opciones": [
+        "Cuatro partes",
+        "Treinta y dos partes",
+        "Sesenta y cuatro partes",
+        "Dieciséis partes"
+      ],
+      "correcta": 2,
+      "explicacion": "El 1:5.000 parte el MTN50 en sesenta y cuatro. La norma dice: «Las hojas a escala 1:5.000 tendrán un tamaño de 1' 15'' x 2' 30'' que resultará de dividir la correspondiente hoja del MTN50 en sesenta y cuatro partes».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-012",
+      "ley": "rd-1545-2007",
+      "articulo": "2.3.d",
+      "enunciado": "Entre los instrumentos del Sistema Cartográfico Nacional está:",
+      "opciones": [
+        "La Seguridad Social",
+        "El Banco de España cuando lo pida la norma",
+        "El Consejo de Estado",
+        "La Infraestructura Nacional de Información Geográfica"
+      ],
+      "correcta": 3,
+      "explicacion": "La IDE nacional es instrumento del Sistema. La norma dice: «La Infraestructura Nacional de Información Geográfica».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-013",
+      "ley": "rd-1545-2007",
+      "articulo": "2.2.d",
+      "enunciado": "El Sistema Cartográfico Nacional debe asegurar la calidad de:",
+      "opciones": [
+        "La producción cartográfica oficial y su utilidad como servicio público",
+        "Solo los mapas turísticos privados",
+        "Solo la cartografía militar clasificada",
+        "Solo los planos de obra menor si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La calidad y el servicio público son objetivos del Sistema. La norma dice: «Asegurar la calidad de la producción cartográfica oficial y su utilidad como servicio público».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-014",
+      "ley": "rd-1071-2007",
+      "articulo": "4.3",
+      "enunciado": "El cero hidrográfico, datum de las sondas, lo define y publica:",
+      "opciones": [
+        "Puertos del Estado en exclusiva",
+        "El Instituto Hidrográfico de la Marina",
+        "El Instituto Geográfico Nacional",
+        "Cada ayuntamiento costero"
+      ],
+      "correcta": 1,
+      "explicacion": "La altimetría náutica corresponde al Instituto Hidrográfico de la Marina. La norma dice: «será definido y publicado por el Instituto Hidrográfico de la Marina».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    },
+    {
+      "id": "gc-t18b-015",
+      "ley": "rd-1545-2007",
+      "articulo": "2.3.b",
+      "enunciado": "Otro instrumento del Sistema Cartográfico Nacional son:",
+      "opciones": [
+        "Los planes de pensiones",
+        "Los planes urbanísticos municipales aislados",
+        "Los Planes de producción de la cartografía oficial",
+        "Los planes de igualdad de empresa"
+      ],
+      "correcta": 2,
+      "explicacion": "Los planes de producción forman parte de los instrumentos del Sistema. La norma dice: «Los Planes de producción de la cartografía oficial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 18
+      }
+    }
+  ]
+}

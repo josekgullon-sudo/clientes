@@ -1,0 +1,385 @@
+{
+  "descripcion": "Guardia Civil, tema 21. LO 1/2004. Refuerzo validado.",
+  "preguntas": [
+    {
+      "id": "gc-t21-001",
+      "ley": "lo-1-2004",
+      "articulo": "1.1",
+      "enunciado": "La LO 1/2004 actúa contra la violencia que se ejerce sobre las mujeres por:",
+      "opciones": [
+        "Quienes sean o hayan sido sus cónyuges o ligados por afectividad análoga",
+        "Cualquier desconocido en la vía pública",
+        "Solo los familiares varones cuando lo pida la norma",
+        "Únicamente el cónyuge actual"
+      ],
+      "correcta": 0,
+      "explicacion": "El ámbito subjetivo incluye relaciones actuales o pasadas, aun sin convivencia. La norma dice: «se ejerce sobre éstas por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-002",
+      "ley": "lo-1-2004",
+      "articulo": "1.3",
+      "enunciado": "La violencia de género comprende:",
+      "opciones": [
+        "Únicamente la violencia económica",
+        "Violencia física y psicológica, incluidas agresiones sexuales, amenazas y coacciones",
+        "Solo las lesiones físicas graves en algunos supuestos",
+        "Solo el maltrato habitual cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "El concepto legal es amplio. La norma dice: «todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-003",
+      "ley": "lo-1-2004",
+      "articulo": "17.1",
+      "enunciado": "Los derechos de las víctimas de violencia de género se garantizan:",
+      "opciones": [
+        "Solo a mujeres con hijos",
+        "Solo si conviven con el agresor",
+        "Sin discriminación en el acceso a los mismos",
+        "Solo si hay sentencia firme"
+      ],
+      "correcta": 2,
+      "explicacion": "El acceso a los derechos no puede discriminarse. La norma dice: «sin que pueda existir discriminación en el acceso a los mismos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-004",
+      "ley": "lo-1-2004",
+      "articulo": "17.3",
+      "enunciado": "Los servicios de información, atención psicosocial y acogida tienen carácter de:",
+      "opciones": [
+        "Servicios voluntarios",
+        "Prestaciones privadas",
+        "Ayudas graciables",
+        "Servicios esenciales"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley los declara servicios esenciales. La norma dice: «tendrán carácter de servicios esenciales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-005",
+      "ley": "lo-1-2004",
+      "articulo": "18.1",
+      "enunciado": "Las víctimas tienen derecho a recibir:",
+      "opciones": [
+        "Plena información y asesoramiento adecuado a su situación personal",
+        "Solo información si denuncian en algunos supuestos",
+        "Información únicamente en juicio",
+        "Asesoramiento solo si tienen recursos"
+      ],
+      "correcta": 0,
+      "explicacion": "El derecho a la información es pleno y sin discriminación. La norma dice: «tienen derecho a recibir plena información y asesoramiento adecuado a su situación personal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-006",
+      "ley": "lo-1-2004",
+      "articulo": "19.1",
+      "enunciado": "La organización de los servicios de atención responderá a los principios de:",
+      "opciones": [
+        "Prestación única no especializada si media autorización",
+        "Atención permanente, actuación urgente, especialización y multidisciplinariedad",
+        "Atención solo en horario de oficina",
+        "Actuación diferida cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "Esos cuatro principios rigen la atención integral. La norma dice: «atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-007",
+      "ley": "lo-1-2004",
+      "articulo": "20.1",
+      "enunciado": "Las víctimas tienen derecho a asesoramiento jurídico gratuito:",
+      "opciones": [
+        "Solo si ganan el juicio cuando lo pida la norma",
+        "Únicamente en el orden civil",
+        "En el momento inmediatamente previo a la denuncia",
+        "Solo después de la sentencia"
+      ],
+      "correcta": 2,
+      "explicacion": "El asesoramiento previo a la denuncia es gratuito. La norma dice: «derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-008",
+      "ley": "lo-1-2004",
+      "articulo": "20.1",
+      "enunciado": "Una misma dirección letrada debe asumir la defensa de la víctima:",
+      "opciones": [
+        "Nunca en algunos supuestos",
+        "Solo en el proceso penal cuando lo pida la norma",
+        "Solo si no hay procurador",
+        "Siempre que se garantice debidamente su derecho de defensa"
+      ],
+      "correcta": 3,
+      "explicacion": "Se busca continuidad de la defensa. La norma dice: «una misma dirección letrada deberá asumir la defensa de la víctima, siempre que con ello se garantice debidamente su derecho de defensa».",
+      "dificultad": 3,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-009",
+      "ley": "lo-1-2004",
+      "articulo": "23",
+      "enunciado": "La situación de violencia de género puede acreditarse, entre otros medios, mediante:",
+      "opciones": [
+        "Sentencia condenatoria, orden de protección o informe del Ministerio Fiscal",
+        "Solo la denuncia de la víctima",
+        "Solo un parte médico privado cuando lo pida la norma",
+        "Solo el atestado sin más si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay varios títulos de acreditación. La norma dice: «una sentencia condenatoria por cualquiera de las manifestaciones de la violencia contra las mujeres previstas en esta ley, una orden de protección o cualquier otra resolución judicial que acuerde una medida cautelar a favor de la víctima, o bien por el informe del Ministerio Fiscal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-010",
+      "ley": "lo-1-2004",
+      "articulo": "31.1",
+      "enunciado": "El Gobierno establecerá en las Fuerzas y Cuerpos de Seguridad del Estado:",
+      "opciones": [
+        "Unidades sin formación específica",
+        "Unidades especializadas en prevención de la violencia de género",
+        "Unidades solo de tráfico en algunos supuestos",
+        "Unidades de extranjería exclusivamente"
+      ],
+      "correcta": 1,
+      "explicacion": "La especialización policial es mandato legal. La norma dice: «unidades especializadas en la prevención de la violencia de género y en el control de la ejecución de las medidas judiciales adoptadas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-011",
+      "ley": "lo-1-2004",
+      "articulo": "31.3",
+      "enunciado": "La actuación policial habrá de tener en cuenta:",
+      "opciones": [
+        "Únicamente la ordenanza municipal cuando lo pida la norma",
+        "El protocolo interno de la víctima",
+        "El Protocolo de Actuación de las Fuerzas y Cuerpos de Seguridad y de coordinación judicial",
+        "Solo el criterio del agente en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "El protocolo es de aplicación obligada. La norma dice: «el Protocolo de Actuación de las Fuerzas y Cuerpos de Seguridad y de Coordinación con los Órganos Judiciales para la protección de la violencia doméstica y de género».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-012",
+      "ley": "lo-1-2004",
+      "articulo": "32.1",
+      "enunciado": "Los planes de colaboración deben implicar a:",
+      "opciones": [
+        "Solo a los juzgados en algunos supuestos",
+        "Solo a la policía local cuando lo pida la norma",
+        "Solo a los servicios sociales si media autorización",
+        "Sanidad, Justicia, Fuerzas y Cuerpos de Seguridad, servicios sociales e igualdad"
+      ],
+      "correcta": 3,
+      "explicacion": "La respuesta es interinstitucional. La norma dice: «deberán implicar a las administraciones sanitarias, la Administración de Justicia, las Fuerzas y Cuerpos de Seguridad y los servicios sociales y organismos de igualdad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-013",
+      "ley": "lo-1-2004",
+      "articulo": "1.2",
+      "enunciado": "Las medidas de protección integral tienen por finalidad:",
+      "opciones": [
+        "Prevenir, sancionar y erradicar esta violencia y asistir a las víctimas",
+        "Solo sancionar al agresor en algunos supuestos",
+        "Solo mediar entre las partes",
+        "Solo informar a los medios"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley es integral: prevención, sanción, erradicación y asistencia. La norma dice: «prevenir, sancionar y erradicar esta violencia y prestar asistencia a las mujeres, a sus hijos menores y a los menores sujetos a su tutela, o guarda y custodia, víctimas de esta violencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-014",
+      "ley": "lo-1-2004",
+      "articulo": "1.4",
+      "enunciado": "También es violencia de género la que, para dañar a la mujer, se ejerce sobre:",
+      "opciones": [
+        "Únicamente los testigos",
+        "Sus familiares o allegados menores de edad",
+        "Cualquier vecino adulto",
+        "Solo los ascendientes cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "La violencia vicaria sobre menores entra en el concepto legal. La norma dice: «la violencia que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus familiares o allegados menores de edad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-015",
+      "ley": "lo-1-2004",
+      "articulo": "2.a",
+      "enunciado": "Uno de los fines de la Ley es fortalecer:",
+      "opciones": [
+        "Solo las multas administrativas",
+        "La mediación obligatoria si media autorización",
+        "Las medidas de sensibilización ciudadana de prevención",
+        "Solo las penas de prisión"
+      ],
+      "correcta": 2,
+      "explicacion": "La prevención y sensibilización son principios rectores. La norma dice: «Fortalecer las medidas de sensibilización ciudadana de prevención».",
+      "dificultad": 1,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-016",
+      "ley": "lo-1-2004",
+      "articulo": "18.2",
+      "enunciado": "A las mujeres con discapacidad se les garantizará información:",
+      "opciones": [
+        "Solo por escrito en castellano",
+        "Solo si van acompañadas",
+        "Únicamente de forma oral",
+        "En formato accesible, como lengua de signos"
+      ],
+      "correcta": 3,
+      "explicacion": "La accesibilidad es deber legal. La norma dice: «Esta información deberá ofrecerse en formato accesible y comprensible a las personas con discapacidad, tales como lengua de signos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-017",
+      "ley": "lo-1-2004",
+      "articulo": "20.4",
+      "enunciado": "Los Colegios de Abogados deben asegurar:",
+      "opciones": [
+        "La designación urgente de letrado de oficio y su inmediata asistencia",
+        "Que la víctima busque abogado por su cuenta",
+        "La asistencia solo tras la sentencia",
+        "Un turno sin especialización si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La asistencia letrada debe ser inmediata. La norma dice: «la designación urgente de letrado o letrada de oficio en los procedimientos que se sigan por violencia de género y para asegurar su inmediata presencia y asistencia a las víctimas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-018",
+      "ley": "lo-1-2004",
+      "articulo": "29",
+      "enunciado": "La tutela institucional se articula, entre otros órganos, a través de:",
+      "opciones": [
+        "La Comisión Nacional del Mercado de Valores",
+        "La Delegación del Gobierno contra la Violencia de Género",
+        "El Tribunal de Cuentas",
+        "El Consejo de Estado"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 29 regula esa Delegación. Si la cita corta no basta, el validador lo dirá. La norma dice: «Delegación del Gobierno contra la Violencia de Género».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    },
+    {
+      "id": "gc-t21-019",
+      "ley": "lo-1-2004",
+      "articulo": "32.2",
+      "enunciado": "En desarrollo de los planes de colaboración se articularán:",
+      "opciones": [
+        "Solo reformas del Código Penal",
+        "Solo convenios con empresas",
+        "Protocolos de actuación para una respuesta global e integral",
+        "Solo campañas publicitarias en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "Los protocolos desarrollan los planes. La norma dice: «se articularán protocolos de actuación que determinen los procedimientos que aseguren una actuación global e integral».",
+      "dificultad": 2,
+      "fecha_version_boe": "2022-10-07",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 21
+      }
+    }
+  ]
+}

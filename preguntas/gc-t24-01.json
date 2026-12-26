@@ -1,0 +1,405 @@
+{
+  "descripcion": "Guardia Civil, tema 24. Inglés ESO: comprensión y ortografía. Lote 1.",
+  "preguntas": [
+    {
+      "id": "gc-t24-001",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'The station is open every day from 8 a.m. to 8 p.m.' When does it close?",
+      "opciones": [
+        "At 8 p.m.",
+        "At 8 a.m.",
+        "At noon",
+        "At midnight"
+      ],
+      "correcta": 0,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-002",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'Please wait here until an officer arrives.' What should you do?",
+      "opciones": [
+        "Open the door",
+        "Stay here until an officer comes",
+        "Leave immediately",
+        "Call a taxi cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-003",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'Do not enter. Staff only.' Who may enter?",
+      "opciones": [
+        "Only children",
+        "Nobody ever",
+        "Only staff",
+        "Any visitor"
+      ],
+      "correcta": 2,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-004",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'The meeting starts at half past nine.' When does it start?",
+      "opciones": [
+        "At 9:00",
+        "At 8:30",
+        "At 10:30",
+        "At 9:30"
+      ],
+      "correcta": 3,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-005",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Which sentence is spelled correctly?",
+      "opciones": [
+        "The officer wrote a report.",
+        "The officer writed a report.",
+        "The officer writen a report.",
+        "The officer writinged a report."
+      ],
+      "correcta": 0,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-006",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Which spelling of the word meaning 'needed' is correct?",
+      "opciones": [
+        "neccesary",
+        "necessary",
+        "neccessary",
+        "necesary"
+      ],
+      "correcta": 1,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-007",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Which spelling of the verb meaning 'to get' is correct?",
+      "opciones": [
+        "receeve",
+        "receve",
+        "receive",
+        "recieve"
+      ],
+      "correcta": 2,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-008",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Which spelling of the word meaning 'to divide' is correct?",
+      "opciones": [
+        "seperate",
+        "separete",
+        "sepparate",
+        "separate"
+      ],
+      "correcta": 3,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-009",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Which spelling of the noun for a postal location is correct?",
+      "opciones": [
+        "address",
+        "adress",
+        "addres",
+        "addresse"
+      ],
+      "correcta": 0,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-010",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'If you see smoke, leave the building and call 112.' What should you do first if you see smoke?",
+      "opciones": [
+        "Ignore it",
+        "Leave the building",
+        "Hide in a room",
+        "Open all windows and wait"
+      ],
+      "correcta": 1,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-011",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'Tickets are cheaper on weekdays than at the weekend.' When are tickets cheaper?",
+      "opciones": [
+        "Only on Sunday",
+        "Never",
+        "On weekdays",
+        "At the weekend"
+      ],
+      "correcta": 2,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-012",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Choose the correct plural of 'child'.",
+      "opciones": [
+        "childs",
+        "childes",
+        "childrens",
+        "children"
+      ],
+      "correcta": 3,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-013",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Choose the correct past form of 'go'.",
+      "opciones": [
+        "went",
+        "goed",
+        "goneed",
+        "goinged"
+      ],
+      "correcta": 0,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-014",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'Anna has lived in Seville since 2019.' Where does Anna live?",
+      "opciones": [
+        "In Paris",
+        "In Seville",
+        "In Madrid",
+        "In London"
+      ],
+      "correcta": 1,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-015",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'You must show your ID at the entrance.' What must you show?",
+      "opciones": [
+        "Your phone",
+        "Nothing",
+        "Your ID",
+        "Your ticket only"
+      ],
+      "correcta": 2,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-016",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Which sentence is correct?",
+      "opciones": [
+        "She don't like coffee.",
+        "She not likes coffee.",
+        "She no like coffee.",
+        "She doesn't like coffee."
+      ],
+      "correcta": 3,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-017",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Which spelling of the word for the natural world is correct?",
+      "opciones": [
+        "environment",
+        "enviroment",
+        "environement",
+        "enviornment"
+      ],
+      "correcta": 0,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-018",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Which spelling of the word for the people who rule a country is correct?",
+      "opciones": [
+        "goverrnment",
+        "government",
+        "goverment",
+        "governement"
+      ],
+      "correcta": 1,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-019",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'The library is next to the bank, opposite the park.' Where is the library?",
+      "opciones": [
+        "Behind the station",
+        "Far from the bank",
+        "Next to the bank",
+        "Inside the park"
+      ],
+      "correcta": 2,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    },
+    {
+      "id": "gc-t24-020",
+      "ley": "rd-217-2022",
+      "articulo": "LE 1.1",
+      "enunciado": "Read: 'Because it was raining, they cancelled the outdoor event.' Why was it cancelled?",
+      "opciones": [
+        "Because it was sunny",
+        "Because it was Monday",
+        "Because tickets were free",
+        "Because it was raining"
+      ],
+      "correcta": 3,
+      "explicacion": "La comprensión escrita de ESO pide extraer la información explícita del texto y aplicar la ortografía y la gramática básicas. La norma dice: «Interpretar y analizar el sentido global y la información específica y explícita de textos orales, escritos y multimodales breves y sencillos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 24
+      }
+    }
+  ]
+}

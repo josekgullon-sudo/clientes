@@ -1,0 +1,165 @@
+{
+  "descripcion": "Guardia Civil, tema 20. LO 5/2000. Lote 2.",
+  "preguntas": [
+    {
+      "id": "gc-t20-021",
+      "ley": "lo-5-2000",
+      "articulo": "7.1.g",
+      "enunciado": "La permanencia de fin de semana dura como máximo:",
+      "opciones": [
+        "Treinta y seis horas",
+        "Setenta y dos horas",
+        "Doce horas",
+        "Una semana"
+      ],
+      "correcta": 0,
+      "explicacion": "El tope es de 36 horas entre el viernes y el domingo. La norma dice: «permanecerán en su domicilio o en un centro hasta un máximo de treinta y seis horas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-022",
+      "ley": "lo-5-2000",
+      "articulo": "7.1.f",
+      "enunciado": "En la asistencia a un centro de día, el menor:",
+      "opciones": [
+        "Pierde la patria potestad si media autorización",
+        "Reside en su domicilio y acude al centro a realizar actividades",
+        "Reside siempre en el centro",
+        "Queda internado el fin de semana"
+      ],
+      "correcta": 1,
+      "explicacion": "El centro de día no implica internamiento. La norma dice: «Las personas sometidas a esta medida residirán en su domicilio habitual y acudirán a un centro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-023",
+      "ley": "lo-5-2000",
+      "articulo": "7.3",
+      "enunciado": "Para elegir la medida se atiende especialmente a:",
+      "opciones": [
+        "Solo la petición de la víctima cuando lo pida la norma",
+        "Solo el informe policial si media autorización",
+        "La edad, las circunstancias familiares y sociales, la personalidad y el interés del menor",
+        "Solo la gravedad abstracta del delito en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "El interés del menor es criterio central. La norma dice: «especialmente a la edad, las circunstancias familiares y sociales, la personalidad y el interés del menor».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-024",
+      "ley": "lo-5-2000",
+      "articulo": "16.3",
+      "enunciado": "Incoado el expediente, el Fiscal da cuenta:",
+      "opciones": [
+        "Al Juez de Paz",
+        "Al Delegado del Gobierno",
+        "Al alcalde",
+        "Al Juez de Menores"
+      ],
+      "correcta": 3,
+      "explicacion": "El Juez abre las diligencias de trámite. La norma dice: «el Ministerio Fiscal dará cuenta de la incoación del expediente al Juez de Menores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-025",
+      "ley": "lo-5-2000",
+      "articulo": "17.6",
+      "enunciado": "El hábeas corpus de un menor lo conoce:",
+      "opciones": [
+        "El Juez de Instrucción del lugar de privación de libertad",
+        "El Juez de Menores en todo caso",
+        "El Fiscal instructor cuando lo pida la norma",
+        "El alcalde del municipio"
+      ],
+      "correcta": 0,
+      "explicacion": "El hábeas corpus no lo resuelve el Juez de Menores. La norma dice: «El Juez competente para el procedimiento de hábeas corpus en relación a un menor será el Juez de Instrucción del lugar en el que se encuentre el menor privado de libertad».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-026",
+      "ley": "lo-5-2000",
+      "articulo": "2.2",
+      "enunciado": "Los Jueces de Menores también conocen de:",
+      "opciones": [
+        "Los recursos de amparo si media autorización",
+        "Las responsabilidades civiles derivadas de esos hechos",
+        "Los divorcios de los padres",
+        "Los expedientes de extranjería"
+      ],
+      "correcta": 1,
+      "explicacion": "La pieza civil se tramita en el mismo ámbito. La norma dice: «competentes para resolver sobre las responsabilidades civiles derivadas de los hechos cometidos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-027",
+      "ley": "lo-5-2000",
+      "articulo": "7.1.i",
+      "enunciado": "La prohibición de aproximarse a la víctima impide al menor:",
+      "opciones": [
+        "Usar el transporte público",
+        "Acudir a su propio colegio",
+        "Acercarse a ella, a su domicilio, centro docente o lugar de trabajo",
+        "Salir de su municipio en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "La prohibición cubre lugares frecuentados por la víctima. La norma dice: «Esta medida impedirá al menor acercarse a ellos, en cualquier lugar donde se encuentren, así como a su domicilio, a su centro docente, a sus lugares de trabajo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    },
+    {
+      "id": "gc-t20-028",
+      "ley": "lo-5-2000",
+      "articulo": "18",
+      "enunciado": "El Fiscal puede desistir de incoar el expediente si los hechos son delitos menos graves:",
+      "opciones": [
+        "Aunque haya violencia grave",
+        "Solo si el menor es reincidente",
+        "Nunca",
+        "Sin violencia o intimidación en las personas"
+      ],
+      "correcta": 3,
+      "explicacion": "El desistimiento inicial exige ausencia de violencia o intimidación. La norma dice: «cuando los hechos denunciados constituyan delitos menos graves sin violencia o intimidación en las personas o faltas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 20
+      }
+    }
+  ]
+}

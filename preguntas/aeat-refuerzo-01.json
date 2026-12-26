@@ -1,0 +1,385 @@
+{
+  "descripcion": "Agente de Hacienda. AEAT, declaraciones y extinción.",
+  "preguntas": [
+    {
+      "id": "ae-t14-r01",
+      "ley": "ley-31-1990",
+      "articulo": "103.Uno.1",
+      "enunciado": "La AEAT se crea como:",
+      "opciones": [
+        "Ente de Derecho Público con personalidad jurídica propia",
+        "Organismo autónomo sin personalidad",
+        "Sociedad mercantil privada",
+        "Órgano sin personalidad"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley de 1990 crea la Agencia como ente de Derecho público. La norma dice: «un Ente de Derecho Público de los previstos en el artículo 6.5 de la Ley General Presupuestaria, con personalidad jurídica propia y plena capacidad pública y privada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r02",
+      "ley": "ley-31-1990",
+      "articulo": "103.Uno.2",
+      "enunciado": "La AEAT aplica, en nombre del Estado:",
+      "opciones": [
+        "Solo las sanciones penales",
+        "El sistema tributario estatal y el aduanero",
+        "Solo el IRPF en algunos supuestos",
+        "Solo las tasas locales"
+      ],
+      "correcta": 1,
+      "explicacion": "Su misión es aplicar el sistema tributario y aduanero. La norma dice: «la aplicación efectiva del sistema tributario estatal y del aduanero».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r03",
+      "ley": "ley-31-1990",
+      "articulo": "103.Uno.3",
+      "enunciado": "La Agencia actúa mediante procedimientos de:",
+      "opciones": [
+        "Solo recaudación ejecutiva",
+        "Solo información",
+        "Gestión, inspección y recaudación",
+        "Solo inspección"
+      ],
+      "correcta": 2,
+      "explicacion": "Esos tres procedimientos son el núcleo de su actuación. La norma dice: «mediante los procedimientos de gestión, inspección y recaudación tanto formal como material».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r04",
+      "ley": "ley-31-1990",
+      "articulo": "103.Tres.1",
+      "enunciado": "Los órganos rectores de la Agencia son:",
+      "opciones": [
+        "Solo el Ministro",
+        "Solo el Consejo de Ministros",
+        "Solo el Director de Informática",
+        "El Presidente y el Director General"
+      ],
+      "correcta": 3,
+      "explicacion": "Presidente y Director General rigen la Agencia. La norma dice: «Los Organos rectores de la Agencia serán el Presidente y el Director General».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r05",
+      "ley": "ley-31-1990",
+      "articulo": "103.Tres.1",
+      "enunciado": "El Presidente de la AEAT será:",
+      "opciones": [
+        "El Secretario de Estado de Hacienda o quien designe el Gobierno",
+        "El Director General en algunos supuestos",
+        "El Gobernador del Banco de España",
+        "El Interventor General"
+      ],
+      "correcta": 0,
+      "explicacion": "La presidencia recae en el Secretario de Estado de Hacienda, salvo designación. La norma dice: «El Presidente será el Secretario de Estado de Hacienda o la persona que al efecto designe el Gobierno».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r06",
+      "ley": "ley-31-1990",
+      "articulo": "103.Tres.1",
+      "enunciado": "El Director General de la AEAT tiene rango de:",
+      "opciones": [
+        "Director general ordinario",
+        "Subsecretario",
+        "Ministro",
+        "Secretario de Estado"
+      ],
+      "correcta": 1,
+      "explicacion": "El rango es de Subsecretario. La norma dice: «El Director General, que tendrá rango de Subsecretario».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r07",
+      "ley": "orden-pre-3581-2007",
+      "articulo": "1.1.a",
+      "enunciado": "Uno de los departamentos de la AEAT es:",
+      "opciones": [
+        "Puertos",
+        "Universidades",
+        "Gestión Tributaria",
+        "Carreteras"
+      ],
+      "correcta": 2,
+      "explicacion": "Gestión es departamento central. La norma dice: «a) Departamento de Gestión Tributaria.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-26",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r08",
+      "ley": "orden-pre-3581-2007",
+      "articulo": "1.1.b",
+      "enunciado": "Otro departamento es:",
+      "opciones": [
+        "Obras Públicas",
+        "Sanidad cuando lo pida la norma",
+        "Educación",
+        "Inspección Financiera y Tributaria"
+      ],
+      "correcta": 3,
+      "explicacion": "Inspección es departamento central. La norma dice: «b) Departamento de Inspección Financiera y Tributaria.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-26",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r09",
+      "ley": "orden-pre-3581-2007",
+      "articulo": "1.1.c",
+      "enunciado": "También existe el Departamento de:",
+      "opciones": [
+        "Recaudación",
+        "Justicia",
+        "Defensa",
+        "Cultura"
+      ],
+      "correcta": 0,
+      "explicacion": "Recaudación es departamento central. La norma dice: «c) Departamento de Recaudación.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-26",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r10",
+      "ley": "orden-pre-3581-2007",
+      "articulo": "1.1.d",
+      "enunciado": "La AEAT cuenta con el Departamento de:",
+      "opciones": [
+        "Turismo",
+        "Aduanas e Impuestos Especiales",
+        "Agricultura",
+        "Pesca cuando lo pida la norma"
+      ],
+      "correcta": 1,
+      "explicacion": "Aduanas e IIEE forman un departamento. La norma dice: «d) Departamento de Aduanas e Impuestos Especiales.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-06-26",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t14-r11",
+      "ley": "orden-pre-3581-2007",
+      "articulo": "1.1",
+      "enunciado": "Los departamentos dependen directamente de:",
+      "opciones": [
+        "El Congreso",
+        "El Tribunal de Cuentas",
+        "La Dirección General de la Agencia",
+        "Cada delegación provincial"
+      ],
+      "correcta": 2,
+      "explicacion": "La dependencia es de la Dirección General. La norma dice: «con dependencia directa de la Dirección General de la Agencia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-06-26",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 14
+      }
+    },
+    {
+      "id": "ae-t18-r01",
+      "ley": "ley-58-2003",
+      "articulo": "119.1",
+      "enunciado": "Una declaración tributaria es todo documento donde se:",
+      "opciones": [
+        "Pague siempre la deuda",
+        "Recurra una sanción cuando lo pida la norma",
+        "Solicite un aplazamiento",
+        "Reconozca o manifieste un hecho relevante para aplicar los tributos"
+      ],
+      "correcta": 3,
+      "explicacion": "Declarar es manifestar hechos relevantes. La norma dice: «todo documento presentado ante la Administración tributaria donde se reconozca o manifieste la realización de cualquier hecho relevante para la aplicación de los tributos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 18
+      }
+    },
+    {
+      "id": "ae-t18-r02",
+      "ley": "ley-58-2003",
+      "articulo": "119.1",
+      "enunciado": "Presentar una declaración:",
+      "opciones": [
+        "No implica aceptar la procedencia de la obligación tributaria",
+        "Equivale a pagar en algunos supuestos",
+        "Impide comprobar cuando lo pida la norma",
+        "Cierra el expediente"
+      ],
+      "correcta": 0,
+      "explicacion": "Declarar no es allanarse. La norma dice: «La presentación de una declaración no implica aceptación o reconocimiento por el obligado tributario de la procedencia de la obligación tributaria».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 18
+      }
+    },
+    {
+      "id": "ae-t18-r03",
+      "ley": "ley-58-2003",
+      "articulo": "120.1",
+      "enunciado": "En la autoliquidación el obligado, además de declarar datos:",
+      "opciones": [
+        "Espera la liquidación administrativa",
+        "Califica y cuantifica la deuda o la cantidad a devolver",
+        "Solo informa sin calcular",
+        "Delega el cálculo en un tercero siempre"
+      ],
+      "correcta": 1,
+      "explicacion": "La autoliquidación incluye el cálculo del obligado. La norma dice: «realizan por sí mismos las operaciones de calificación y cuantificación necesarias para determinar e ingresar el importe de la deuda tributaria».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 18
+      }
+    },
+    {
+      "id": "ae-t18-r04",
+      "ley": "ley-58-2003",
+      "articulo": "120.2",
+      "enunciado": "Las autoliquidaciones pueden ser objeto de:",
+      "opciones": [
+        "Solo recurso del interesado",
+        "Solo inspección penal",
+        "Verificación y comprobación por la Administración",
+        "Ningún control en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "La Administración puede comprobarlas. La norma dice: «podrán ser objeto de verificación y comprobación por la Administración, que practicará, en su caso, la liquidación que proceda».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 18
+      }
+    },
+    {
+      "id": "ae-t22-r01",
+      "ley": "ley-58-2003",
+      "articulo": "71.1",
+      "enunciado": "Las deudas tributarias pueden extinguirse por compensación con:",
+      "opciones": [
+        "Cualquier crédito privado en algunos supuestos",
+        "Deudas de un tercero cuando lo pida la norma",
+        "Sanciones penales si media autorización",
+        "Créditos reconocidos por acto administrativo a favor del mismo obligado"
+      ],
+      "correcta": 3,
+      "explicacion": "La compensación exige crédito reconocido del mismo obligado. La norma dice: «podrán extinguirse total o parcialmente por compensación con créditos reconocidos por acto administrativo a favor del mismo obligado».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 22
+      }
+    },
+    {
+      "id": "ae-t22-r02",
+      "ley": "ley-58-2003",
+      "articulo": "71.2",
+      "enunciado": "La compensación se acordará:",
+      "opciones": [
+        "De oficio o a instancia del obligado",
+        "Solo de oficio",
+        "Solo a instancia",
+        "Solo por juez si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Caben ambas vías. La norma dice: «La compensación se acordará de oficio o a instancia del obligado tributario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 22
+      }
+    },
+    {
+      "id": "ae-t22-r03",
+      "ley": "ley-58-2003",
+      "articulo": "72.1",
+      "enunciado": "El obligado puede pedir compensación de deudas en periodo:",
+      "opciones": [
+        "Solo de apremio",
+        "Voluntario o ejecutivo",
+        "Solo voluntario",
+        "Solo ejecutivo"
+      ],
+      "correcta": 1,
+      "explicacion": "La solicitud cabe en ambos periodos. La norma dice: «tanto en período voluntario de pago como en período ejecutivo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 22
+      }
+    },
+    {
+      "id": "ae-t22-r04",
+      "ley": "ley-58-2003",
+      "articulo": "65.1",
+      "enunciado": "El aplazamiento o fraccionamiento procede cuando la situación económico-financiera:",
+      "opciones": [
+        "Es permanente e irreversible siempre",
+        "No se acredita",
+        "Impide de forma transitoria pagar en plazo",
+        "Es holgada"
+      ],
+      "correcta": 2,
+      "explicacion": "La imposibilidad debe ser transitoria. La norma dice: «cuando su situación económico-financiera le impida, de forma transitoria, efectuar el pago en los plazos establecidos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-09",
+      "estado": "validada",
+      "temas": {
+        "agente-aeat": 22
+      }
+    }
+  ]
+}

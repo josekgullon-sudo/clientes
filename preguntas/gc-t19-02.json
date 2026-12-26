@@ -1,0 +1,170 @@
+{
+  "descripcion": "Guardia Civil, tema 19. Deontología y empleo de la fuerza. Lote 2.",
+  "preguntas": [
+    {
+      "id": "gc-t19-021",
+      "ley": null,
+      "articulo": "Principio 15",
+      "enunciado": "Con personas bajo custodia, la fuerza solo cabe cuando sea:",
+      "opciones": [
+        "Estrictamente necesaria para mantener la seguridad y el orden o si peligra la integridad física",
+        "Útil para obtener una declaración en algunos supuestos",
+        "Rutinaria en todo cacheo cuando lo pida la norma y con límites",
+        "Libre si el detenido protesta si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La custodia no autoriza la fuerza rutinaria. La norma dice: «no emplearán la fuerza, salvo cuando sea estrictamente necesario para mantener la seguridad y el orden en los establecimientos o cuando corra peligro la integridad física de las personas».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 19
+      },
+      "fuente": "https://www.ohchr.org/es/instruments-mechanisms/instruments/basic-principles-use-force-and-firearms-law-enforcement"
+    },
+    {
+      "id": "gc-t19-022",
+      "ley": null,
+      "articulo": "Principio 19",
+      "enunciado": "Quien deba portar armas de fuego solo podrá hacerlo:",
+      "opciones": [
+        "Sin examen si tiene experiencia militar",
+        "Tras finalizar la capacitación especializada en su empleo",
+        "Desde el primer día de servicio",
+        "Si un compañero le presta el arma"
+      ],
+      "correcta": 1,
+      "explicacion": "La autorización exige capacitación especializada previa. La norma dice: «Los funcionarios que deban portar armas de fuego deben estar autorizados para hacerlo sólo tras haber finalizado la capacitación especializada en su empleo».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 19
+      },
+      "fuente": "https://www.ohchr.org/es/instruments-mechanisms/instruments/basic-principles-use-force-and-firearms-law-enforcement"
+    },
+    {
+      "id": "gc-t19-023",
+      "ley": null,
+      "articulo": "Principio 22",
+      "enunciado": "En caso de muerte o lesiones graves por uso de la fuerza:",
+      "opciones": [
+        "No hay deber de informar si hubo orden",
+        "Solo se informa si lo pide la familia",
+        "Se enviará rápidamente un informe detallado a las autoridades competentes",
+        "Bastará un parte verbal al compañero en algunos supuestos"
+      ],
+      "correcta": 2,
+      "explicacion": "El principio 22 impone informe y revisión. La norma dice: «En caso de muerte y lesiones graves u otras consecuencias de importancia, se enviará rápidamente un informe detallado a las autoridades competentes».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 19
+      },
+      "fuente": "https://www.ohchr.org/es/instruments-mechanisms/instruments/basic-principles-use-force-and-firearms-law-enforcement"
+    },
+    {
+      "id": "gc-t19-024",
+      "ley": null,
+      "articulo": "Principio 25",
+      "enunciado": "No se sancionará al funcionario que, cumpliendo el Código y estos Principios:",
+      "opciones": [
+        "Obedezca cualquier orden de disparar",
+        "Oculte un uso ilícito de la fuerza",
+        "Retrase el informe obligatorio si media autorización",
+        "Se niegue a ejecutar una orden de emplear la fuerza o denuncie ese empleo"
+      ],
+      "correcta": 3,
+      "explicacion": "La negativa a una orden ilícita y la denuncia están protegidas. La norma dice: «se nieguen a ejecutar una orden de emplear la fuerza o armas de fuego o denuncien ese empleo por otros funcionarios».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 19
+      },
+      "fuente": "https://www.ohchr.org/es/instruments-mechanisms/instruments/basic-principles-use-force-and-firearms-law-enforcement"
+    },
+    {
+      "id": "gc-t19-025",
+      "ley": null,
+      "articulo": "Principio 26",
+      "enunciado": "No cabe alegar obediencia debida si se sabía que la orden de usar la fuerza era:",
+      "opciones": [
+        "Manifiestamente ilícita y hubo oportunidad razonable de negarse",
+        "Impopular entre los vecinos",
+        "Dictada un día festivo",
+        "Verbal y no escrita si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La obediencia no cubre órdenes manifiestamente ilícitas. La norma dice: «era manifiestamente ilícita y tuvieron una oportunidad razonable de negarse a cumplirla».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 19
+      },
+      "fuente": "https://www.ohchr.org/es/instruments-mechanisms/instruments/basic-principles-use-force-and-firearms-law-enforcement"
+    },
+    {
+      "id": "gc-t19-026",
+      "ley": "rd-176-2022",
+      "articulo": "Código 15",
+      "enunciado": "La disciplina obliga a:",
+      "opciones": [
+        "Obedecer solo las órdenes escritas",
+        "Mandar con responsabilidad y obedecer lo mandado",
+        "Obedecer cualquier orden, aunque sea ilícita",
+        "Mandar sin responsabilidad del superior"
+      ],
+      "correcta": 1,
+      "explicacion": "La disciplina es bidireccional: mando responsable y obediencia. La norma dice: «obliga a mandar con responsabilidad y a obedecer lo mandado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 19
+      }
+    },
+    {
+      "id": "gc-t19-027",
+      "ley": "rd-176-2022",
+      "articulo": "Código 7",
+      "enunciado": "Serán responsables, personal y directamente, de:",
+      "opciones": [
+        "Únicamente de las órdenes que firmen",
+        "Nada, porque responde siempre el Cuerpo",
+        "Las actuaciones que lleven a cabo en el ejercicio de sus funciones",
+        "Solo de las actuaciones con resultado lesivo"
+      ],
+      "correcta": 2,
+      "explicacion": "La responsabilidad personal no se diluye en el Cuerpo. La norma dice: «Serán responsables, personal y directamente, de las actuaciones que lleven a cabo en el ejercicio de sus funciones».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 19
+      }
+    },
+    {
+      "id": "gc-t19-028",
+      "ley": "rd-176-2022",
+      "articulo": "Código 9",
+      "enunciado": "El espíritu de sacrificio implica:",
+      "opciones": [
+        "Anteponer el interés personal al servicio",
+        "Evitar cualquier riesgo aunque el deber lo exija",
+        "Actuar solo si hay recompensa",
+        "Anteponer el bien común al propio"
+      ],
+      "correcta": 3,
+      "explicacion": "El Código pide abnegación en el cumplimiento del deber. La norma dice: «Mantendrán una disposición permanente para anteponer el bien común al suyo propio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "guardia-civil": 19
+      }
+    }
+  ]
+}
