@@ -104,7 +104,15 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
   return (
     <>
       <Cabecera />
-      <main className="flex-1 overflow-x-clip">
+      <main
+        className="landing-op flex-1 overflow-x-clip"
+        style={{
+          ["--op-numero" as string]: tema.numero,
+          ["--op-suave" as string]: tema.suave,
+          ["--op-numero-oscuro" as string]: tema.numeroOscuro,
+          ["--op-suave-oscuro" as string]: tema.suaveOscuro,
+        }}
+      >
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
         <section className="relative text-white" style={{ backgroundColor: tema.fondo }}>
@@ -176,7 +184,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
               const Icono = ICONO_CIFRA[i] ?? Scale;
               return (
                 <li key={c.l} className="tarjeta flex flex-col items-center p-4 text-center">
-                  <Icono aria-hidden size={22} style={{ color: tema.numero }} />
+                  <Icono aria-hidden size={22} style={{ color: "var(--op-acento-ui)" }} />
                   <p className="cifras mt-1 font-display text-3xl font-black">{c.n}</p>
                   <p className="text-sm font-semibold text-pizarra">{c.l}</p>
                 </li>
@@ -185,11 +193,11 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
           </ul>
         </section>
 
-        <BloquePruebaSocial datos={social} acento={tema.numero} suave={tema.suave} />
+        <BloquePruebaSocial datos={social} />
 
         <section aria-labelledby="examen" className="px-4 pt-16">
           <div className="mx-auto max-w-6xl">
-            <p className="antetitulo" style={{ color: tema.numero }}>
+            <p className="antetitulo" style={{ color: "var(--op-acento-ui)" }}>
               El examen
             </p>
             <h2 id="examen" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
@@ -200,7 +208,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
                 <li key={p} className="tarjeta flex items-start gap-3 p-4">
                   <span
                     className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-full text-sm font-black"
-                    style={{ backgroundColor: tema.suave, color: tema.numero }}
+                    style={{ backgroundColor: "var(--op-fondo-suave)", color: "var(--op-acento-ui)" }}
                   >
                     <Check aria-hidden size={16} strokeWidth={3} />
                   </span>
@@ -215,7 +223,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
           <section aria-labelledby="prueba" className="px-4 pt-16">
             <div className="mx-auto grid max-w-6xl items-center gap-8 md:grid-cols-[1fr_1.1fr]">
               <div>
-                <p className="antetitulo" style={{ color: tema.numero }}>
+                <p className="antetitulo" style={{ color: "var(--op-acento-ui)" }}>
                   Pruébalo aquí
                 </p>
                 <h2 id="prueba" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
@@ -235,7 +243,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
 
         <section aria-labelledby="motivos" className="bloque">
           <div className="mx-auto max-w-6xl px-4">
-            <p className="antetitulo" style={{ color: tema.numero }}>
+            <p className="antetitulo" style={{ color: "var(--op-acento-ui)" }}>
               Hecho para opositar
             </p>
             <h2 id="motivos" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
@@ -244,7 +252,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
             <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {MOTIVOS.map((m) => (
                 <li key={m.t} className="tarjeta p-5">
-                  <span className="grid size-11 place-items-center rounded-2xl" style={{ backgroundColor: tema.suave, color: tema.numero }}>
+                  <span className="grid size-11 place-items-center rounded-2xl" style={{ backgroundColor: "var(--op-fondo-suave)", color: "var(--op-acento-ui)" }}>
                     <m.i aria-hidden size={22} />
                   </span>
                   <h3 className="mt-3 font-display text-lg font-black">{m.t}</h3>
@@ -269,7 +277,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
                         <span className="block font-bold">{e.texto}</span>
                         <span className="cifras text-sm text-pizarra">{e.total} preguntas validadas</span>
                       </span>
-                      <ArrowRight aria-hidden size={18} className="shrink-0" style={{ color: tema.numero }} />
+                      <ArrowRight aria-hidden size={18} className="shrink-0" style={{ color: "var(--op-acento-ui)" }} />
                     </Link>
                   </li>
                 ))}
@@ -280,7 +288,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
 
         <section aria-labelledby="temario" className="bloque border-y border-filete bg-superficie">
           <div className="mx-auto max-w-6xl px-4">
-            <p className="antetitulo" style={{ color: tema.numero }}>
+            <p className="antetitulo" style={{ color: "var(--op-acento-ui)" }}>
               Temario {op.corto}
             </p>
             <h2 id="temario" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
@@ -321,7 +329,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
                             <Link href={`/test/${t.test.slug}`} className="group flex min-h-12 items-center gap-3 py-1.5 text-[0.9375rem] hover:opacity-80">
                               <span
                                 className="cifras grid size-8 shrink-0 place-items-center rounded-lg text-sm font-black"
-                                style={{ backgroundColor: tema.suave, color: tema.numero }}
+                                style={{ backgroundColor: "var(--op-fondo-suave)", color: "var(--op-acento-ui)" }}
                               >
                                 {t.numero}
                               </span>
@@ -329,7 +337,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
                                 {tituloCorto(t.titulo)}
                               </span>
                               <span className="cifras shrink-0 text-xs font-bold text-pizarra">{t.test.total} preg.</span>
-                              <ArrowRight aria-hidden size={15} className="shrink-0 transition group-hover:translate-x-0.5" style={{ color: tema.numero }} />
+                              <ArrowRight aria-hidden size={15} className="shrink-0 transition group-hover:translate-x-0.5" style={{ color: "var(--op-acento-ui)" }} />
                             </Link>
                           ) : (
                             <div className="flex min-h-12 items-center gap-3 py-1.5 text-[0.9375rem] text-pizarra">
@@ -341,7 +349,7 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
                                 <Link
                                   href={config.oposicion === "policia-nacional" ? "/test/psicotecnicos-policia-nacional" : "/test/psicotecnicos"}
                                   className="shrink-0 rounded-full px-2 py-0.5 text-xs font-bold"
-                                  style={{ backgroundColor: tema.suave, color: tema.numero }}
+                                  style={{ backgroundColor: "var(--op-fondo-suave)", color: "var(--op-acento-ui)" }}
                                 >
                                   Test gratis
                                 </Link>

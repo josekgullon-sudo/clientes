@@ -128,6 +128,24 @@
   color-scheme: dark;
 }
 
+/* Acento de cada landing: oscuro en modo claro, luminoso en modo oscuro. */
+.landing-op {
+  --op-acento-ui: var(--op-numero);
+  --op-fondo-suave: var(--op-suave);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .landing-op {
+    --op-acento-ui: var(--op-numero-oscuro);
+    --op-fondo-suave: var(--op-suave-oscuro);
+  }
+}
+
+:root[data-theme="dark"] .landing-op {
+  --op-acento-ui: var(--op-numero-oscuro);
+  --op-fondo-suave: var(--op-suave-oscuro);
+}
+
 @theme inline {
   --color-papel: var(--papel);
   --color-superficie: var(--superficie);

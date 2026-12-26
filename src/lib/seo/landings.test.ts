@@ -38,6 +38,11 @@ describe("landings de oposición", () => {
       expect(contraste(tema.acento, tema.fondo)).toBeGreaterThanOrEqual(3);
       expect(contraste(tema.ctaTexto, tema.ctaFondo)).toBeGreaterThanOrEqual(4.5);
       expect(contraste(tema.numero, tema.suave)).toBeGreaterThanOrEqual(4.5);
+      expect(contraste(tema.numero, "#f7f9f6")).toBeGreaterThanOrEqual(4.5);
+      expect(contraste(tema.numeroOscuro, "#131F24")).toBeGreaterThanOrEqual(4.5);
+      expect(contraste(tema.numeroOscuro, "#0D1417")).toBeGreaterThanOrEqual(4.5);
+      expect(contraste(tema.numeroOscuro, "#17201c")).toBeGreaterThanOrEqual(4.5);
+      expect(contraste(tema.numeroOscuro, tema.suaveOscuro)).toBeGreaterThanOrEqual(4.5);
     }
     expect(TEMAS_LANDING.correos.ctaFondo).toBe("#FFD100");
     expect(TEMAS_LANDING.correos.ctaTexto).toBe("#003A70");
