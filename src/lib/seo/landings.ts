@@ -411,12 +411,77 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/plan-estudio/guardia-civil", texto: "Plan de estudio de Guardia Civil" },
       { href: "/policia", texto: "También preparamos Policía Nacional" },
+      { href: "/policia-local-andalucia", texto: "También preparamos Policía Local de Andalucía" },
     ],
     aviso:
       "Web independiente. No pertenece a la Guardia Civil ni al Ministerio del Interior o de Defensa. La convocatoria oficial se publica en el BOE y en la web de la Guardia Civil.",
     psicotecnicosEnApp: false,
     heroFondo: "#1a2e14",
     ctaTexto: "#1a2e14",
+  },
+  {
+    oposicion: "policia-local-andalucia",
+    ruta: LANDING_OPOSICION["policia-local-andalucia"],
+    titulo: "Test Policía Local Andalucía",
+    descripcion:
+      "Test de Policía Local de Andalucía (C1): 45 temas oficiales y test por tema. Cada pregunta explica la respuesta y cita el BOE.",
+    keywords: [
+      "test policía local andalucía",
+      "oposiciones policía local andalucía",
+      "temario policía local andalucía",
+      "examen policía local andalucía",
+      "test policía local c1",
+    ],
+    antetitulo: "Oposiciones Policía Local · Andalucía C1",
+    h1: "Test de Policía Local de Andalucía que",
+    h1Acento: "te explican cada respuesta",
+    entradilla:
+      "Los 45 temas del temario unificado. Practicas los que ya tienen preguntas validadas. Cada una cita el artículo y tus fallos vuelven hasta que los dominas.",
+    nombreMiga: "Policía Local Andalucía",
+    cifras: [
+      { n: "45", l: "temas oficiales" },
+      { n: "", l: "preguntas validadas disponibles", real: "preguntas" },
+      { n: "3", l: "tests gratis sin registro" },
+      { n: "C1", l: "subgrupo · Bachiller o Técnico" },
+    ],
+    faq: [
+      {
+        q: "¿Cómo es el examen de Policía Local de Andalucía?",
+        a: "El acceso a Policía es por oposición. Hay pruebas físicas, un cuestionario de 100 preguntas con cuatro opciones y un caso práctico, psicotécnicos y reconocimiento médico. El cuestionario y el caso se califican de 0 a 10 y hace falta un 5 en cada uno. El conjunto dura, como mínimo, tres horas. El Decreto 8/2026 penaliza los errores; la fracción la concreta cada convocatoria. Aquí practicamos el cuestionario.",
+      },
+      {
+        q: "¿Cuántos temas tiene el temario?",
+        a: "Son 45 temas del anexo III del Decreto 8/2026, comunes a los ayuntamientos andaluces. Aquí ves todos. El test público solo abre los temas que ya tienen preguntas validadas. El resto figura como Próximamente.",
+      },
+      {
+        q: "¿Qué título piden?",
+        a: "La escala básica es subgrupo C1: Bachiller, Técnico o titulación equivalente. Lo concreta el Decreto 8/2026 y la convocatoria de cada ayuntamiento.",
+      },
+      {
+        q: "¿Quién convoca las plazas?",
+        a: "Cada ayuntamiento andaluz publica su convocatoria en el Boletín Oficial de la Provincia, con anuncio en el BOE y en el BOJA. El Decreto 8/2026 también permite la convocatoria unificada si el municipio se lo encomienda a la Junta.",
+      },
+      {
+        q: "¿Sirve si también preparo Policía Nacional o Guardia Civil?",
+        a: "Hay materias comunes: Constitución, penal, seguridad ciudadana y Fuerzas y Cuerpos. Los programas no son iguales. Policía Local de Andalucía pide Bachiller o Técnico, carnets A2 y B, y no tiene un tope de 40 años. Puedes cambiar de oposición en tu cuenta.",
+      },
+      ...FAQ_COMUN("la Policía Local de Andalucía"),
+    ],
+    guia: "/guias/como-preparar-policia-local-andalucia",
+    guias: [
+      { href: "/guias/como-preparar-policia-local-andalucia", texto: "Cómo preparar Policía Local de Andalucía" },
+      { href: "/guias/sueldo-policia-local-andalucia", texto: "Sueldo de Policía Local de Andalucía" },
+      { href: "/guias/requisitos-policia-local-andalucia", texto: "Requisitos de Policía Local de Andalucía" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+      { href: "/plan-estudio/policia-local-andalucia", texto: "Plan de estudio de Policía Local de Andalucía" },
+      { href: "/policia", texto: "También preparamos Policía Nacional" },
+      { href: "/guardia-civil", texto: "También preparamos Guardia Civil" },
+    ],
+    aviso:
+      "Web independiente. No pertenece a ningún ayuntamiento andaluz ni a la Junta de Andalucía. La convocatoria oficial se publica en el BOP, el BOJA y el BOE.",
+    psicotecnicosEnApp: false,
+    heroFondo: "#0C4C86",
+    ctaTexto: "#083056",
   },
 ];
 

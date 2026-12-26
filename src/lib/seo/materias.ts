@@ -318,4 +318,11 @@ export const ENLACES_LANDING: Record<string, { href: string; texto: string }[]> 
     { href: "/test/lecrim", texto: "LECrim" },
     { href: "/test/ortografia", texto: "Ortografía" },
   ],
+  "policia-local-andalucia": [
+    { href: "/test/constitucion", texto: "Constitución" },
+    { href: "/test/lo-2-1986", texto: "LO 2/1986" },
+    { href: "/test/lo-10-1995", texto: "Código Penal" },
+    { href: "/test/lecrim", texto: "LECrim" },
+    { href: "/test/ley-39-2015", texto: "Ley 39/2015" },
+  ],
 };

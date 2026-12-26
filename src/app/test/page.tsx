@@ -69,7 +69,7 @@ const ICONO_MATERIA: Record<string, LucideIcon> = {
 export const metadata: Metadata = metadatosPublicos({
   titulo: "Test de oposiciones por ley",
   descripcion:
-    "Test gratis por ley y por tema: Auxiliar, Administrativo, Hacienda, Justicia, Policía y Guardia Civil. Con el BOE. Sin registro.",
+    "Test gratis por ley y por tema: Auxiliar, Administrativo, Hacienda, Justicia, Policía, Guardia Civil y Policía Local. Con el BOE.",
   ruta: "/test",
 });
 
@@ -254,7 +254,7 @@ export default function IndiceTest() {
             <h2 id="otras-normas" className="font-display text-2xl font-extrabold">
               Derecho tributario, procesal y más
             </h2>
-            <p className="mt-2 text-pizarra">Normas de Agente de Hacienda, Tramitación Procesal, Auxilio Judicial, Policía Nacional, Guardia Civil y Administrativo.</p>
+            <p className="mt-2 text-pizarra">Normas de Agente de Hacienda, Tramitación Procesal, Auxilio Judicial, Policía Nacional, Guardia Civil, Policía Local y Administrativo.</p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {otras.leyes.map((l) => (
                 <li key={l.slug}>

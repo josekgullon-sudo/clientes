@@ -26,7 +26,7 @@ export default function Imagen() {
           Test de oposiciones que explican cada respuesta
         </div>
         <div style={{ display: "flex", marginTop: 32, fontSize: 36 }}>
-          Auxiliar · Administrativo · Hacienda · Justicia · Policía · Guardia Civil
+          Auxiliar · Administrativo · Hacienda · Justicia · Policía · Guardia Civil · Policía Local
         </div>
       </div>
     ),

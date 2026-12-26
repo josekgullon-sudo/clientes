@@ -49,7 +49,8 @@ describe("landings de oposiciones", () => {
     expect(landingDeOposicion("auxilio-judicial")).toBe("/auxilio-judicial");
     expect(landingDeOposicion("policia-nacional")).toBe("/policia");
     expect(landingDeOposicion("guardia-civil")).toBe("/guardia-civil");
-    expect(ENLACES_OPOSICIONES).toHaveLength(7);
+    expect(landingDeOposicion("policia-local-andalucia")).toBe("/policia-local-andalucia");
+    expect(ENLACES_OPOSICIONES).toHaveLength(8);
   });
 });
 

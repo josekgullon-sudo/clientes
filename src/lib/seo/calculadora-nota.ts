@@ -120,6 +120,21 @@ export const PRESETS_CALCULADORA: PresetCalculadora[] = [
     fuente: "BOE-A-2026-9982, base 7.3. Fórmula Y/T · (A − E/(N−1)), con N = 4. Cada error resta un tercio.",
   },
   {
+    id: "policia-local-andalucia",
+    nombre: "Policía Local Andalucía",
+    preguntas: 100,
+    opciones: 4,
+    penalizacion: 1 / 3,
+    etiquetaPenalizacion: "1/3",
+    escala: 10,
+    etiquetaEscala: "sobre 10",
+    landing: LANDING_OPOSICION["policia-local-andalucia"],
+    oposicion: "policia-local-andalucia",
+    notaAjuste:
+      "Aquí calculas el cuestionario de 100 preguntas, sobre 10. El Decreto 8/2026 penaliza los errores y deja la fracción a cada convocatoria. Usamos un tercio, que es lo habitual con cuatro opciones. El caso práctico va aparte. Ajusta si tu convocatoria cambia.",
+    fuente: "Decreto 8/2026, art. 20.2.b. 100 preguntas, cuatro opciones, nota de 0 a 10. Penalización típica de un tercio.",
+  },
+  {
     id: "personalizada",
     nombre: "Personalizada",
     preguntas: 100,
@@ -161,7 +176,7 @@ export const FAQ_CALCULADORA = [
 export const INDICE_CALCULADORA = {
   titulo: "Calculadora nota oposición",
   descripcion:
-    "Calculadora de nota: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia, Policía y Guardia Civil.",
+    "Calculadora de nota: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia, Policía, Guardia Civil y Policía Local.",
   ruta: "/calculadora-nota",
 };
 

@@ -25,7 +25,7 @@
 - Preguntas en `/preguntas/*.json`, esquema en `src/lib/preguntas/esquema.ts`. Nuevas siempre en
   `estado: "borrador"`. Solo se importan las `validada`.
 - Fuentes legales en `/fuentes` (un archivo por ley).
-- Siete oposiciones (`datos/oposiciones.json`): `aux-age` (28 temas legales y de ofimática + bloque III de psicotécnicos, temas 29 a 32) y
+- Ocho oposiciones (`datos/oposiciones.json`): `aux-age` (28 temas legales y de ofimática + bloque III de psicotécnicos, temas 29 a 32) y
   `admin-age` (45 temas del anexo III de BOE-A-2025-26262). Cada persona elige la suya (`perfil_estudio.oposicion`); una pregunta puede
   llevar tema en las dos (`temas: { "aux-age": 13, "admin-age": 26 }`). Los psicotécnicos (`ley: "psicotecnico"`, sin artículo ni BOE) se
   generan con `npx tsx scripts/generar-psicotecnicos.ts` (series, cálculo, plazos, DNI… calculados por programa) y la parte verbal está
@@ -33,3 +33,4 @@
 
 - `policia-nacional` (Escala Básica: 45 temas del anexo I de BOE-A-2026-15055 + psicotécnicos 46-48; simulacro de 100 test + 40 psicotécnicos, penalización ⅓, escala 10) reutiliza preguntas del Auxiliar y tiene lotes `pn-tNN-*.json`. Solo están `validada` las que citan ley y las de fuentes oficiales; los temas 28-37, 40 y 41 siguen en `borrador` (fuentes débiles). Landing pública en `/policia` con Clara `traje="policia"` (sin emblemas oficiales). SQL de producción solo de esta oposición: `npm run preguntas:sql -- --solo policia-nacional`.
 - `guardia-civil` (Escala de Cabos y Guardias: 25 temas del temario de 2019, modificado en 2022; convocatoria BOE-A-2026-9982; 100 preguntas de conocimientos, cuatro opciones, penalización ⅓, nota 0 a 100) reutiliza preguntas `validada` del banco. Los temas sin preguntas (16, 18, 19, 20 y 24) se marcan «Próximamente» y no tienen página `/test`. Landing en `/guardia-civil`. SQL de producción: `npm run preguntas:sql -- --solo guardia-civil` → `supabase/produccion/05-guardia-civil.sql`.
+- `policia-local-andalucia` (Cuerpo de Policía Local, subgrupo C1: 45 temas del anexo III del Decreto 8/2026; cuestionario de 100 preguntas y caso práctico, nota 0 a 10; el Decreto penaliza errores y cada convocatoria fija la fracción, aquí un tercio típico) reutiliza preguntas `validada` del banco. Los temas sin preguntas se marcan «Próximamente» y no tienen página `/test`. Landing en `/policia-local-andalucia`. SQL de producción: `npm run preguntas:sql -- --solo policia-local-andalucia` → `supabase/produccion/06-policia-local-andalucia.sql`.

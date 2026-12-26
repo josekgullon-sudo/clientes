@@ -330,11 +330,12 @@ export const GRUPOS_GUIAS = [
   "Tramitación Procesal",
   "Auxilio Judicial",
   "Guardia Civil",
+  "Policía Local Andalucía",
 ] as const;
 
 export const INDICE_GUIAS = {
   titulo: "Guías para opositar",
   descripcion:
-    "Guías para preparar Policía, Guardia Civil, Auxiliar, Administrativo, Hacienda y Justicia: examen, requisitos, sueldo y test.",
+    "Guías para preparar Policía, Guardia Civil, Policía Local, Auxiliar, Administrativo, Hacienda y Justicia: examen, sueldo y test.",
   ruta: "/guias",
 };

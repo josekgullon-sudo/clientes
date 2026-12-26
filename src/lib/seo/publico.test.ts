@@ -42,10 +42,14 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/guias/como-preparar-tramitacion-procesal"));
     expect(urls).toContain(urlAbsoluta("/auxilio-judicial"));
     expect(urls).toContain(urlAbsoluta("/guardia-civil"));
+    expect(urls).toContain(urlAbsoluta("/policia-local-andalucia"));
     expect(urls).toContain(urlAbsoluta("/guias/como-preparar-auxilio-judicial"));
     expect(urls).toContain(urlAbsoluta("/guias/como-preparar-guardia-civil"));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-guardia-civil"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-guardia-civil"));
+    expect(urls).toContain(urlAbsoluta("/guias/como-preparar-policia-local-andalucia"));
+    expect(urls).toContain(urlAbsoluta("/guias/sueldo-policia-local-andalucia"));
+    expect(urls).toContain(urlAbsoluta("/guias/requisitos-policia-local-andalucia"));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-policia-nacional"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-policia-nacional"));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-auxiliar-administrativo"));
@@ -59,6 +63,7 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/plan-estudio/auxilio-judicial"));
     expect(urls).toContain(urlAbsoluta("/plan-estudio/policia-nacional"));
     expect(urls).toContain(urlAbsoluta("/plan-estudio/guardia-civil"));
+    expect(urls).toContain(urlAbsoluta("/plan-estudio/policia-local-andalucia"));
     for (const p of PLANES_ESTUDIO) expect(urls).toContain(urlAbsoluta(p.ruta));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-administrativo-estado"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-administrativo-estado"));
@@ -118,7 +123,7 @@ describe("landings y guías SEO", () => {
       {
         titulo: "Calculadora nota oposición",
         descripcion:
-          "Calculadora de nota: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia, Policía y Guardia Civil.",
+          "Calculadora de nota: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia, Policía, Guardia Civil y Policía Local.",
         ruta: "/calculadora-nota",
       },
       { titulo: INDICE_PLAN.titulo, descripcion: INDICE_PLAN.descripcion, ruta: INDICE_PLAN.ruta },
@@ -194,6 +199,30 @@ describe("landings y guías SEO", () => {
     expect(landing?.descripcion.length).toBeLessThanOrEqual(MAX_DESCRIPCION);
   });
 
+  it("publica Policía Local de Andalucía con recuento real y sin temas vacíos", () => {
+    const programa = temasDePrograma("policia-local-andalucia");
+    expect(programa).toHaveLength(45);
+    const detalle = detalleOposicion("policia-local-andalucia");
+    expect(detalle.preguntas).toBeGreaterThan(0);
+    expect(detalle.temas.length).toBeGreaterThan(0);
+    expect(detalle.temas.every((t) => t.total > 0)).toBe(true);
+    expect(detalle.temas.length).toBeLessThan(programa.length);
+    const urls = sitemap().map((e) => e.url);
+    for (const t of detalle.temas) {
+      expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
+      expect(t.slug.startsWith("policia-local-andalucia-")).toBe(true);
+    }
+    const vacios = programa.filter((t) => !detalle.temas.some((x) => x.numero === t.numero)).map((t) => t.numero);
+    expect(vacios).toEqual([5, 6, 17, 18, 19, 20, 21, 24, 28, 29, 35, 38, 39, 40, 41, 43, 44]);
+    for (const n of vacios) {
+      expect(urls.some((u) => u.includes(`/test/policia-local-andalucia-tema-${n}-`) || u.includes(`/test/policia-local-andalucia-${n}-`))).toBe(false);
+    }
+    const landing = LANDINGS.find((l) => l.oposicion === "policia-local-andalucia");
+    expect(landing?.titulo.length).toBeLessThanOrEqual(MAX_TITULO);
+    expect(landing?.descripcion.length).toBeGreaterThanOrEqual(MIN_DESCRIPCION);
+    expect(landing?.descripcion.length).toBeLessThanOrEqual(MAX_DESCRIPCION);
+  });
+
   it("agrupa sueldo y requisitos de cada cuerpo y cruza las tres guías", () => {
     const cuerpos = [
       ["Administrativo del Estado", "como-preparar-administrativo-estado", "sueldo-administrativo-estado", "requisitos-administrativo-estado"],
@@ -201,6 +230,7 @@ describe("landings y guías SEO", () => {
       ["Tramitación Procesal", "como-preparar-tramitacion-procesal", "sueldo-tramitacion-procesal", "requisitos-tramitacion-procesal"],
       ["Auxilio Judicial", "como-preparar-auxilio-judicial", "sueldo-auxilio-judicial", "requisitos-auxilio-judicial"],
       ["Guardia Civil", "como-preparar-guardia-civil", "sueldo-guardia-civil", "requisitos-guardia-civil"],
+      ["Policía Local Andalucía", "como-preparar-policia-local-andalucia", "sueldo-policia-local-andalucia", "requisitos-policia-local-andalucia"],
     ] as const;
     for (const [grupo, preparar, sueldo, requisitos] of cuerpos) {
       const delGrupo = TODAS_LAS_GUIAS.filter((g) => g.grupo === grupo).map((g) => g.slug);

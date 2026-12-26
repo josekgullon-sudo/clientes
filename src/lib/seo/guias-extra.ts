@@ -719,6 +719,7 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/plan-estudio/guardia-civil", texto: "Plan de estudio de Guardia Civil" },
       { href: "/policia", texto: "También preparamos Policía Nacional" },
       { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
+      { href: "/policia-local-andalucia", texto: "También preparamos Policía Local de Andalucía" },
     ],
     examen: [
       { n: "100", l: "preguntas de conocimientos" },
@@ -986,6 +987,300 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       "Resolución 160/38243/2026, BOE-A-2026-9982, bases 2, 5, 6, 7 y 8.",
       "Orden PCI/155/2019, cuadro médico de exclusiones.",
       "Temario: Resolución de 26 de junio de 2019, modificada el 3 de octubre de 2022.",
+    ],
+  },
+  {
+    slug: "como-preparar-policia-local-andalucia",
+    ruta: "/guias/como-preparar-policia-local-andalucia",
+    titulo: "Cómo preparar Policía Local",
+    descripcion:
+      "Cómo preparar Policía Local de Andalucía: test, caso práctico, físicas, psicotécnico y médico. Temario de 45 temas y plan.",
+    keywords: [
+      "cómo preparar policía local andalucía",
+      "estudiar policía local andalucía",
+      "temario policía local andalucía 45 temas",
+      "examen policía local decreto 8/2026",
+    ],
+    h1: "Cómo preparar Policía Local de Andalucía",
+    entradilla:
+      "La prueba de conocimientos junta 100 preguntas y un caso práctico. Luego psicotécnico, físicas y reconocimiento médico. El temario es el mismo en todos los ayuntamientos.",
+    oposicion: "policia-local-andalucia",
+    landing: LANDING_OPOSICION["policia-local-andalucia"],
+    nombreLanding: "Policía Local Andalucía",
+    grupo: "Policía Local Andalucía",
+    relacionadas: [
+      { href: "/guias/sueldo-policia-local-andalucia", texto: "Sueldo de Policía Local de Andalucía" },
+      { href: "/guias/requisitos-policia-local-andalucia", texto: "Requisitos de Policía Local de Andalucía" },
+      { href: "/plan-estudio/policia-local-andalucia", texto: "Plan de estudio de Policía Local de Andalucía" },
+      { href: "/policia", texto: "También preparamos Policía Nacional" },
+      { href: "/guardia-civil", texto: "También preparamos Guardia Civil" },
+      { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
+      { href: "/guias/como-preparar-guardia-civil", texto: "Cómo preparar Guardia Civil" },
+    ],
+    examen: [
+      { n: "100", l: "preguntas del cuestionario" },
+      { n: "3 h", l: "mínimo para conocimientos" },
+      { n: "45", l: "temas del programa oficial" },
+      { n: "5", l: "mínimo sobre 10 en cada parte" },
+    ],
+    bloques: [
+      {
+        titulo: "Estado, Andalucía y municipio",
+        texto: "Constitución, derechos, órganos, territorio, Estatuto, Junta, Unión Europea y entidades locales. Empieza por la Constitución: se pregunta con artículo.",
+        temas: "Temas 1 a 9",
+      },
+      {
+        titulo: "Administración y empleo",
+        texto: "Fuentes, Ley 39/2015, Ley 40/2015 y TREBEP. Un tema, diez preguntas, y a por el siguiente.",
+        temas: "Temas 10 a 13",
+      },
+      {
+        titulo: "Seguridad y policía local",
+        texto: "Fuerzas y Cuerpos, seguridad ciudadana, armas y la Ley 6/2023. Los temas autonómicos sin preguntas validadas aparecen como Próximamente.",
+        temas: "Temas 14 a 21",
+      },
+      {
+        titulo: "Penal, tráfico e igualdad",
+        texto: "Código Penal, LECrim, víctimas, tráfico e igualdad. El caso práctico no se practica aquí: primero asegura el cuestionario.",
+        temas: "Temas 22 a 45",
+      },
+    ],
+    errores: [
+      { t: "Dejar respuestas al azar", d: "El Decreto penaliza los errores. Si no sabes nada, dejar en blanco suele salir mejor que disparar. Mira la fracción de tu convocatoria." },
+      { t: "Olvidar el caso práctico", d: "Hace falta un 5 en el cuestionario y otro 5 en el caso. Aquí entrenas el test. El caso lo preparas aparte, con el mismo temario." },
+      { t: "Estudiar solo test", d: "El test enseña el hueco. Luego lee la explicación y el artículo. Si no, repites el mismo fallo." },
+      { t: "Aplazar lo físico", d: "Las físicas son eliminatorias. Reserva días fijos desde el principio, con las marcas del anexo II del Decreto 8/2026." },
+    ],
+    plan: [
+      { t: "Semanas 1 a 4", d: "Temas 1 a 9: Constitución, territorio, Unión Europea y municipio. Test de diez al acabar cada tema publicado." },
+      { t: "Semanas 5 a 8", d: "Temas 10 a 21: procedimiento, empleo, Fuerzas y Cuerpos y seguridad. El Estatuto y la Ley 6/2023, en lectura aunque aún no haya test." },
+      { t: "Semanas 9 a 12", d: "Temas 22 a 45 con test donde ya hay preguntas. Un simulacro de 100 cada semana." },
+      { t: "Último mes", d: "Simulacros y caso práctico. Nada de temas nuevos la última semana. Las físicas, ya entrenadas." },
+    ],
+    tests: [
+      { oposicion: "policia-local-andalucia", numero: 1, texto: "Tema 1 · Constitución" },
+      { oposicion: "policia-local-andalucia", numero: 14, texto: "Tema 14 · Fuerzas y Cuerpos de Seguridad" },
+      { oposicion: "policia-local-andalucia", numero: 22, texto: "Tema 22 · Derecho penal" },
+      { oposicion: "policia-local-andalucia", numero: 23, texto: "Tema 23 · Procedimientos penales" },
+      { oposicion: "policia-local-andalucia", numero: 37, texto: "Tema 37 · Circulación" },
+    ],
+    faq: [
+      {
+        q: "¿En qué se diferencia de Policía Nacional y Guardia Civil?",
+        a: "Los tres preguntan Constitución, penal y seguridad. Policía Local de Andalucía tiene 45 temas, pide Bachiller o Técnico, carnets A2 y B, y no fija un tope de 40 años. Policía Nacional pide Bachiller. Guardia Civil pide el nivel de Grado Medio y no superar 40 años en el año de la convocatoria. Cada ayuntamiento convoca sus plazas.",
+      },
+      {
+        q: "¿El examen resta por fallar?",
+        a: "Sí. El Decreto 8/2026 dice que el cuestionario penaliza los errores. No fija la fracción: la pone cada convocatoria. Con cuatro opciones, lo habitual es restar un tercio. El blanco no resta.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: "No hay una fecha única. Cada ayuntamiento publica su convocatoria en el BOP, con anuncio en el BOE y el BOJA. El Decreto 8/2026 también permite la convocatoria unificada de la Junta.",
+      },
+      {
+        q: "¿Puedo practicar ya con test?",
+        a: "Sí. En la landing de Policía Local Andalucía tienes los temas con preguntas validadas. Elige uno y haz hasta tres test de diez sin registrarte.",
+      },
+    ],
+    fuentes: [
+      "Ley 6/2023, de 7 de julio, de Policías Locales de Andalucía (BOE-A-2023-17647).",
+      "Decreto 8/2026, de 28 de enero (BOJA núm. 22, de 3 de febrero de 2026), arts. 4, 5 y 20 y anexo III.",
+    ],
+  },
+  {
+    slug: "sueldo-policia-local-andalucia",
+    ruta: "/guias/sueldo-policia-local-andalucia",
+    titulo: "Sueldo Policía Local Andalucía",
+    descripcion:
+      "Sueldo de Policía Local de Andalucía: C1, sueldo base, trienios, destino y específico municipal. Sin un neto único inventado.",
+    keywords: [
+      "sueldo policía local andalucía",
+      "nómina policía local andalucía",
+      "retribuciones policía local c1",
+      "complemento específico policía local",
+    ],
+    h1: "Sueldo de Policía Local de Andalucía",
+    entradilla:
+      "Eres personal funcionario de Administración Local, subgrupo C1. El sueldo base y los trienios salen de tablas oficiales. El destino, el específico, la nocturnidad y los festivos los fija cada ayuntamiento.",
+    oposicion: "policia-local-andalucia",
+    landing: LANDING_OPOSICION["policia-local-andalucia"],
+    nombreLanding: "Policía Local Andalucía",
+    grupo: "Policía Local Andalucía",
+    examen: [
+      { n: "C1", l: "subgrupo de la escala básica" },
+      { n: "14", l: "pagas al año (12 + 2 extras)" },
+      { n: "3", l: "años por cada trienio" },
+      { n: "Ayto.", l: "fija destino y específico" },
+    ],
+    bloques: [
+      {
+        titulo: "Retribuciones básicas",
+        texto: "Sueldo C1 y trienios. Los fija la normativa presupuestaria de cada año. En 2026 las tablas SEPG publican esas cuantías.",
+        temas: "TREBEP arts. 22 y 23 · SEPG 2026",
+      },
+      {
+        titulo: "Complemento de destino",
+        texto: "Paga el nivel del puesto. En la Policía Local ese nivel lo asigna cada ayuntamiento. No hay un nivel único para toda Andalucía.",
+        temas: "TREBEP art. 24 · relación de puestos",
+      },
+      {
+        titulo: "Complemento específico",
+        texto: "Paga el riesgo, la dedicación y las condiciones del puesto. Cambia de un municipio a otro. No publicamos una cifra única.",
+        temas: "TREBEP art. 24 · cada Ayuntamiento",
+      },
+      {
+        titulo: "Turnos, noches y festivos",
+        texto: "Nocturnidad, festivos y turnicidad, cuando el puesto los tiene, cambian con el servicio. No hay un neto oficial igual para toda Andalucía.",
+        temas: "Ley 6/2023 · retribuciones adecuadas al riesgo y al horario",
+      },
+    ],
+    errores: [],
+    plan: [],
+    tablas: [
+      {
+        titulo: "Cuantías básicas C1 en 2026",
+        columnas: ["Concepto", "Importe oficial"],
+        filas: [
+          ["Sueldo anual (12 pagas)", "10.807,56 €"],
+          ["Sueldo de cada paga extra", "778,42 €"],
+          ["Un trienio al año (12 pagas)", "395,52 €"],
+          ["Trienio en cada paga extra", "28,45 €"],
+        ],
+        nota: "Fuente: tablas SEPG 2026 (RD-ley 14/2025). No incluye complemento de destino, específico, nocturnidad, festivos ni turnicidad.",
+      },
+      {
+        titulo: "Qué cambia con el ayuntamiento",
+        columnas: ["Concepto", "De qué depende"],
+        filas: [
+          ["Complemento de destino", "Del nivel que asigne el Ayuntamiento a la plaza de Policía."],
+          ["Complemento específico", "Del puesto: riesgo, dedicación, incompatibilidad y horario."],
+          ["Nocturnidad y festivos", "Del régimen de turnos del municipio, si el puesto los tiene."],
+          ["Turnicidad", "De cómo organice el servicio cada plantilla."],
+        ],
+        nota: "Estas cuantías no se publican como una tabla única para todos los municipios andaluces. Míralas en la relación de puestos o en la nómina tipo de tu Ayuntamiento. No publicamos un neto único.",
+      },
+    ],
+    tests: [{ oposicion: "policia-local-andalucia", numero: 13, texto: "Tema 13 · Empleo público" }],
+    faq: [
+      {
+        q: "¿Cuánto cobra un Policía Local en Andalucía al mes?",
+        a: "No hay una cifra única. Suma el sueldo C1, el destino y el específico de tu Ayuntamiento y, si toca, noches, festivos y turnos. El específico sale del puesto municipal, no de un número fijo del cuerpo.",
+      },
+      {
+        q: "¿La categoría de Policía es C1?",
+        a: "Sí. El artículo 23 de la Ley 6/2023 clasifica la escala básica, categorías Oficial y Policía, en el grupo C, subgrupo C1.",
+      },
+      {
+        q: "¿El complemento específico es igual en todos los municipios?",
+        a: "No. Cada Ayuntamiento fija el específico de sus puestos. Por eso no publicamos un neto único.",
+      },
+      {
+        q: "¿Puedo practicar el examen mientras miro el sueldo?",
+        a: "Sí. Abre un test de Policía Local Andalucía y haz hasta tres tandas de diez sin registrarte.",
+      },
+    ],
+    relacionadas: [
+      { href: "/guias/como-preparar-policia-local-andalucia", texto: "Cómo preparar Policía Local de Andalucía" },
+      { href: "/guias/requisitos-policia-local-andalucia", texto: "Requisitos de Policía Local de Andalucía" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+    ],
+    fuentes: [
+      "Ley 6/2023, art. 23 (escala básica, subgrupo C1) y régimen retributivo.",
+      "TREBEP, arts. 22 a 24.",
+      "Tablas SEPG de retribuciones del personal funcionario 2026 (RD-ley 14/2025).",
+    ],
+  },
+  {
+    slug: "requisitos-policia-local-andalucia",
+    ruta: "/guias/requisitos-policia-local-andalucia",
+    titulo: "Requisitos Policía Local",
+    descripcion:
+      "Requisitos de Policía Local de Andalucía: nacionalidad, 18 años, Bachiller, carnets A2 y B, armas y reconocimiento médico.",
+    keywords: [
+      "requisitos policía local andalucía",
+      "edad policía local andalucía",
+      "carnet A2 policía local",
+      "titulación policía local andalucía",
+    ],
+    h1: "Requisitos para Policía Local de Andalucía",
+    entradilla:
+      "El Decreto 8/2026 pide nacionalidad española, 18 años, Bachiller o Técnico, carnets A2 y B, compromiso de armas y no tener antecedentes por delitos dolosos.",
+    oposicion: "policia-local-andalucia",
+    landing: LANDING_OPOSICION["policia-local-andalucia"],
+    nombreLanding: "Policía Local Andalucía",
+    grupo: "Policía Local Andalucía",
+    examen: [
+      { n: "18", l: "años cumplidos · sin tope general de 40" },
+      { n: "C1", l: "Bachiller, Técnico o equivalente" },
+      { n: "A2+B", l: "permisos de conducción" },
+      { n: "ES", l: "nacionalidad española" },
+    ],
+    bloques: [
+      {
+        titulo: "Nacionalidad y edad",
+        texto: "Nacionalidad española. 18 años cumplidos y no haber cumplido la edad de jubilación forzosa. No hay un tope general de 40 años.",
+        temas: "Ley 6/2023 art. 49 · Decreto 8/2026 art. 18",
+      },
+      {
+        titulo: "Titulación y carnets",
+        texto: "Bachiller, Técnico o equivalente, propio del subgrupo C1. Permisos A2 y B, sin que ambos estén limitados a vehículos automáticos. Compromiso de conducir vehículos policiales.",
+        temas: "Decreto 8/2026 arts. 18 y 19",
+      },
+      {
+        titulo: "Antecedentes y compromiso",
+        texto: "Sin antecedentes penales por delitos dolosos, salvo rehabilitación. Sin separación del servicio ni inhabilitación. Compromiso de portar armas y, en su caso, usarlas.",
+        temas: "Decreto 8/2026 art. 18",
+      },
+      {
+        titulo: "Salud y pruebas",
+        texto: "Reconocimiento médico según el cuadro de exclusiones del anexo V. También físicas, psicotécnico, conocimientos y el curso de ingreso.",
+        temas: "Decreto 8/2026 art. 20 y anexos II, IV y V",
+      },
+    ],
+    errores: [],
+    plan: [],
+    tablas: [
+      {
+        titulo: "Pruebas del proceso",
+        columnas: ["Prueba", "Qué es"],
+        filas: [
+          ["Físicas", "Fuerza, agilidad, flexibilidad, velocidad y resistencia. Marcas del anexo II. Eliminatoria."],
+          ["Conocimientos", "100 preguntas, cuatro opciones, y un caso práctico. De 0 a 10. Mínimo 5 en cada parte."],
+          ["Psicotécnico", "Aptitudes y actitudes, con entrevista. Apto o no apto."],
+          ["Reconocimiento médico", "Cuadro de exclusiones del anexo V. Apto o no apto."],
+          ["Curso de ingreso", "Preceptivo para obtener la plaza de Policía."],
+        ],
+        nota: "Fuente: Decreto 8/2026, art. 20 y anexos II a V. Las marcas físicas cambian por sexo. Contrasta siempre la convocatoria de tu Ayuntamiento.",
+      },
+    ],
+    tests: [{ oposicion: "policia-local-andalucia", numero: 1, texto: "Tema 1 · Constitución" }],
+    faq: [
+      {
+        q: "¿Hace falta Bachiller para Policía Local de Andalucía?",
+        a: "Sí. La escala básica pide Bachiller, Técnico o titulación equivalente, propio del subgrupo C1.",
+      },
+      {
+        q: "¿Hay edad máxima?",
+        a: "No hay un tope general de 40 años. El Decreto pide 18 años cumplidos y no haber cumplido la edad de jubilación forzosa.",
+      },
+      {
+        q: "¿Piden carnet de moto?",
+        a: "Sí. Permisos de las clases A2 y B. Ninguno de los dos puede estar limitado solo a vehículos automáticos.",
+      },
+      {
+        q: "¿Puedo ver el tipo de test?",
+        a: "Sí. En la landing de Policía Local Andalucía eliges un tema con preguntas validadas y haces hasta tres test de diez.",
+      },
+    ],
+    relacionadas: [
+      { href: "/guias/como-preparar-policia-local-andalucia", texto: "Cómo preparar Policía Local de Andalucía" },
+      { href: "/guias/sueldo-policia-local-andalucia", texto: "Sueldo de Policía Local de Andalucía" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+    ],
+    fuentes: [
+      "Ley 6/2023, arts. 23, 46 y 49.",
+      "Decreto 8/2026, arts. 18, 19 y 20 y anexos II a V.",
+      "TREBEP, titulación del subgrupo C1.",
     ],
   },
 ];

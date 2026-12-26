@@ -20,7 +20,8 @@
       "temas": {
         "agente-aeat": 13,
         "policia-nacional": 2,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -86,7 +87,8 @@
       "temas": {
         "agente-aeat": 13,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 4
       }
     },
     {
@@ -108,7 +110,8 @@
       "temas": {
         "agente-aeat": 13,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 4
       }
     },
     {
@@ -130,7 +133,8 @@
       "temas": {
         "agente-aeat": 13,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 4
       }
     },
     {
@@ -152,7 +156,8 @@
       "temas": {
         "agente-aeat": 13,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 4
       }
     },
     {
@@ -174,7 +179,8 @@
       "temas": {
         "agente-aeat": 13,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 4
       }
     },
     {
@@ -514,7 +520,8 @@
       "fecha_version_boe": "2026-10-05",
       "estado": "validada",
       "temas": {
-        "agente-aeat": 13
+        "agente-aeat": 13,
+        "policia-local-andalucia": 9
       }
     },
     {

@@ -7,9 +7,10 @@
  *   npm run preguntas:sql -- --solo policia-nacional
  *   npm run preguntas:sql -- --solo auxilio-judicial
  *   npm run preguntas:sql -- --solo guardia-civil
+ *   npm run preguntas:sql -- --solo policia-local-andalucia
  *       # solo lo que añade esa oposición: catálogo, sus preguntas nuevas (id con prefijo propio) y los temas
- *       # que asigna a preguntas que ya estaban en producción. Escribe 03-<oposición>.sql
- *       # o 05-guardia-civil.sql, porque 04-lote.sql ya existe.
+ *       # que asigna a preguntas que ya estaban en producción. Escribe 03-<oposición>.sql,
+ *       # 05-guardia-civil.sql o 06-policia-local-andalucia.sql, porque 04-lote.sql ya existe.
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -93,7 +94,15 @@ const dir = join(RAIZ, "supabase", "produccion");
 mkdirSync(dir, { recursive: true });
 const destino = join(
   dir,
-  prefijosIds ? "04-lote.sql" : solo === "guardia-civil" ? "05-guardia-civil.sql" : solo ? `03-${solo}.sql` : "02-preguntas.sql",
+  prefijosIds
+    ? "04-lote.sql"
+    : solo === "guardia-civil"
+      ? "05-guardia-civil.sql"
+      : solo === "policia-local-andalucia"
+        ? "06-policia-local-andalucia.sql"
+        : solo
+          ? `03-${solo}.sql`
+          : "02-preguntas.sql",
 );
 writeFileSync(destino, out.join("\n"));
 console.log(`${subidas.size} preguntas validadas y ${publicas} públicas en ${destino}`);

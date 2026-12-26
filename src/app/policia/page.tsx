@@ -86,7 +86,7 @@ const FAQ = [
   },
   {
     q: "¿Sirve para la Guardia Civil?",
-    a: "Parte del temario jurídico se parece (Constitución, derecho penal, seguridad ciudadana), pero los programas son distintos. También preparamos Guardia Civil, Escala de Cabos y Guardias.",
+    a: "Parte del temario jurídico se parece (Constitución, derecho penal, seguridad ciudadana), pero los programas son distintos. También preparamos Guardia Civil y Policía Local de Andalucía.",
   },
 ];
 
@@ -380,6 +380,11 @@ export default function Policia() {
               <li>
                 <Link href="/guardia-civil" className="enlace">
                   También preparamos Guardia Civil
+                </Link>
+              </li>
+              <li>
+                <Link href="/policia-local-andalucia" className="enlace">
+                  También preparamos Policía Local de Andalucía
                 </Link>
               </li>
             </ul>

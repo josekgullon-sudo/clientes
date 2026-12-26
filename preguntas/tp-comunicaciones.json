@@ -776,7 +776,8 @@
       "temas": {
         "tramitacion-procesal": 28,
         "auxilio-judicial": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     },
     {
@@ -798,7 +799,8 @@
       "temas": {
         "tramitacion-procesal": 28,
         "auxilio-judicial": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     },
     {
@@ -820,7 +822,8 @@
       "temas": {
         "tramitacion-procesal": 28,
         "auxilio-judicial": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     }
   ]

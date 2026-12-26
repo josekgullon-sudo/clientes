@@ -1510,5 +1510,271 @@
         "titulo": "Lengua española. Prueba de ortografía y prueba de gramática, sobre aspectos morfológicos y sintácticos."
       }
     ]
+  },
+  {
+    "slug": "policia-local-andalucia",
+    "nombre": "Policía Local de Andalucía (Cuerpo de Policía Local — Subgrupo C1)",
+    "activa": true,
+    "verificado": true,
+    "formato_simulacro": {
+      "minutos": 180,
+      "penalizacion": 0.3333,
+      "escala": 10,
+      "partes": [
+        {
+          "bloque": "I",
+          "preguntas": 20,
+          "parte": 1
+        },
+        {
+          "bloque": "II",
+          "preguntas": 16,
+          "parte": 1
+        },
+        {
+          "bloque": "III",
+          "preguntas": 16,
+          "parte": 1
+        },
+        {
+          "bloque": "IV",
+          "preguntas": 28,
+          "parte": 1
+        },
+        {
+          "bloque": "V",
+          "preguntas": 20,
+          "parte": 1
+        }
+      ],
+      "nota": "Verificado con la Ley 6/2023, de 7 de julio, de Policías Locales de Andalucía (BOE-A-2023-17647) y el Decreto 8/2026, de 28 de enero (BOJA núm. 22, de 3 de febrero de 2026). Categoría de Policía, escala básica, subgrupo C1, turno libre, oposición. La prueba de conocimientos es un cuestionario de 100 preguntas, con al menos cinco de reserva y cuatro respuestas alternativas, que penaliza los errores, más un caso práctico. Cada parte se califica de 0 a 10 y hace falta un mínimo de 5 en cada una. El conjunto dura, como mínimo, tres horas. El Decreto no fija la fracción de penalización: la concreta cada convocatoria. En las bases municipales es habitual restar un tercio por error con cuatro opciones; el simulacro usa esa penalización típica y 100 preguntas. El caso práctico, las físicas, el psicotécnico y el reconocimiento médico no entran en el simulacro. El temario oficial de la categoría de Policía tiene 45 temas (anexo III); aquí se agrupan en cinco bloques para el estudio."
+    },
+    "temas": [
+      {
+        "numero": 1,
+        "bloque": "I",
+        "titulo": "La Constitución Española de 1978. Estructura y contenido. El Estado español como Estado social y democrático de derecho. Los derechos fundamentales y libertades públicas. Los derechos y deberes de la ciudadanía. Los principios rectores de la política social y económica. La protección y suspensión de los derechos y libertades. El Defensor del Pueblo. La reforma de la Constitución Española."
+      },
+      {
+        "numero": 2,
+        "bloque": "I",
+        "titulo": "Libertad ideológica, religiosa y de culto. Derecho a la libertad y seguridad. La inviolabilidad del domicilio y el secreto de las comunicaciones. La libertad de residencia y de circulación. El derecho a la libertad de expresión. Derecho de reunión. Derecho de asociación. La tutela judicial efectiva y la prohibición de indefensión. La imposición de condena o sanción del artículo 25 de la Constitución, sentido de las penas y medidas de seguridad. Prohibición de tribunales de honor. Derecho a la sindicación y a la huelga, especial referencia al personal de las fuerzas y cuerpos de seguridad."
+      },
+      {
+        "numero": 3,
+        "bloque": "I",
+        "titulo": "Los órganos constitucionales. La Corona. Las Cortes Generales. El Congreso de los Diputados y el Senado: Composición y funciones. Procedimiento de elaboración de las leyes. El Gobierno. El Poder Judicial. El Tribunal Constitucional."
+      },
+      {
+        "numero": 4,
+        "bloque": "I",
+        "titulo": "Organización territorial del Estado. Las Comunidades Autónomas. Los Estatutos de Autonomía. Delimitación de las funciones y competencias del Estado y de las Comunidades Autónomas. La Administración Local: Tipología de los Entes Locales."
+      },
+      {
+        "numero": 5,
+        "bloque": "I",
+        "titulo": "La Comunidad Autónoma de Andalucía: Antecedentes histórico-culturales. El Estatuto de Autonomía para Andalucía: Fundamento, estructura y contenido básico. Competencias de la Comunidad Autónoma. Reforma del Estatuto."
+      },
+      {
+        "numero": 6,
+        "bloque": "I",
+        "titulo": "Organización Institucional de la Comunidad Autónoma de Andalucía. El Parlamento de Andalucía. El Presidente de la Junta de Andalucía y el Consejo de Gobierno. El Tribunal Superior de Justicia de Andalucía. El Defensor del Pueblo Andaluz. La Oficina Andaluza contra el fraude y la corrupción. Organización central y territorial de la Administración de la Junta de Andalucía."
+      },
+      {
+        "numero": 7,
+        "bloque": "I",
+        "titulo": "La Unión Europea: Los Tratados originarios y modificativos de las Comunidades Europeas. Instituciones y órganos de la Unión Europea el Consejo, la Comisión, el Parlamento Europeo y el Tribunal de Justicia de la Unión Europea. Competencias de la Unión Europea. El Derecho comunitario y sus distintas fuentes. El Espacio Europeo de libertad, seguridad y justicia. El acuerdo de Schengen."
+      },
+      {
+        "numero": 8,
+        "bloque": "I",
+        "titulo": "Las Entidades Locales. El municipio: organización y competencias. La población. El padrón de habitantes. Órganos de gobierno municipales. Régimen de organización de los municipios de gran población. La provincia: organización y competencias. Las Entidades Locales Autónomas. La Ley de Autonomía Local de Andalucía."
+      },
+      {
+        "numero": 9,
+        "bloque": "I",
+        "titulo": "Ordenanzas y reglamentos de las Entidades Locales. Clases. Procedimiento de elaboración y aprobación. Los bandos de la Alcaldía. La Policía Local como policía administrativa. La licencia municipal. Tipos. Actividades sometidas a licencia. Tramitación."
+      },
+      {
+        "numero": 10,
+        "bloque": "II",
+        "titulo": "Fuentes del Derecho administrativo: Clasificación. Jerarquía normativa. La Ley: Concepto y clases. Disposiciones del Ejecutivo con fuerza de Ley. El Reglamento: Concepto y clasificación. La potestad reglamentaria: Fundamento titularidad y límites. Procedimiento de elaboración de los Reglamentos."
+      },
+      {
+        "numero": 11,
+        "bloque": "II",
+        "titulo": "Legislación básica de procedimiento administrativo común. Las personas interesadas en el procedimiento. La actividad de las administraciones públicas. Los actos administrativos. Disposiciones sobre el procedimiento administrativo común. La revisión de los actos en vía administrativa."
+      },
+      {
+        "numero": 12,
+        "bloque": "II",
+        "titulo": "Legislación básica de régimen jurídico del sector público. Disposiciones generales. Órganos de las administraciones públicas. Principios de la potestad sancionadora. La responsabilidad patrimonial de las administraciones públicas."
+      },
+      {
+        "numero": 13,
+        "bloque": "II",
+        "titulo": "Personal al servicio de las administraciones públicas. Derechos y deberes. Adquisición y pérdida de la condición de personal funcionario. Situaciones administrativas. Ley de incompatibilidades del personal al servicio de las administraciones públicas. Personal al servicio de las Entidades Locales."
+      },
+      {
+        "numero": 14,
+        "bloque": "III",
+        "titulo": "Ley de Fuerzas y Cuerpos de Seguridad: Disposiciones generales. Principios básicos de actuación. Disposiciones estatutarias comunes. Las funciones y competencias de las Fuerzas y Cuerpos de Seguridad. Las Policías Locales. Las Juntas Locales de Seguridad."
+      },
+      {
+        "numero": 15,
+        "bloque": "III",
+        "titulo": "Ley de Seguridad Ciudadana. Disposiciones generales. Documentación e identificación personal. Actuaciones para el mantenimiento y restablecimiento de la seguridad ciudadana. Potestades especiales de policía administrativa de seguridad. Régimen sancionador."
+      },
+      {
+        "numero": 16,
+        "bloque": "III",
+        "titulo": "Reglamento de armas: objeto y ámbito. Definiciones. Clasificación de las armas reglamentadas. Armas prohibidas. Armas de guerra. Tenencia y uso de armas."
+      },
+      {
+        "numero": 17,
+        "bloque": "III",
+        "titulo": "Ley de Policías Locales de Andalucía y normas de desarrollo. Los Cuerpos de la Policía Local. Régimen estatutario. Selección y formación. Régimen disciplinario. El Instituto de Emergencias y Seguridad Pública de Andalucía."
+      },
+      {
+        "numero": 18,
+        "bloque": "III",
+        "titulo": "La actividad de la Policía Local como policía administrativa I: Regulación en materia de consumidores. Hojas de Quejas y Reclamaciones. Actividades comerciales. Horarios. Comercio minorista de alimentación. Comercio ambulante. Etiquetado de productos. Inspección de consumo de las Administraciones Locales."
+      },
+      {
+        "numero": 19,
+        "bloque": "III",
+        "titulo": "La actividad de la Policía Local como policía administrativa II: Legislación de espectáculos públicos y actividades recreativas en Andalucía. Catálogo de Espectáculos Públicos, Actividades Recreativas y Establecimientos Públicos de Andalucía. Seguro obligatorio. Drogas y tabaco. Potestades administrativas en materia de determinadas actividades de ocio en los espacios abiertos de los municipios de Andalucía. El juego. Los espectáculos deportivos."
+      },
+      {
+        "numero": 20,
+        "bloque": "III",
+        "titulo": "La actividad de la Policía Local como policía administrativa III: Distribución de competencias en materia de urbanismo. Clases y usos del suelo. Procedimiento sancionador. La prevención y control ambiental. La mejora de la calidad ambiental. Residuos y suelos contaminados. Vertidos ilegales de efluentes líquidos. Contaminación acústica. Protección animal de Andalucía. El régimen jurídico de los animales considerados potencialmente peligrosos. Protección del patrimonio."
+      },
+      {
+        "numero": 21,
+        "bloque": "III",
+        "titulo": "Ley de Gestión de Emergencias en Andalucía y normas de desarrollo. Los planes de emergencia en los municipios. Organización de la Protección Civil. Las Agrupaciones Locales del Voluntariado de Protección Civil. La Agencia de Seguridad y Gestión Integral de Emergencias de Andalucía."
+      },
+      {
+        "numero": 22,
+        "bloque": "IV",
+        "titulo": "Concepto y elementos de la infracción penal. Clases de delitos. Autoría, participación y encubrimiento. El responsable civil. Las penas. Circunstancias modificativas de la responsabilidad penal."
+      },
+      {
+        "numero": 23,
+        "bloque": "IV",
+        "titulo": "Procedimientos penales. La instrucción. La denuncia y la querella. Diligencias previas del procedimiento abreviado. Sumario ordinario por delitos graves. Juicio rápido por delito. Juicio por delito leve. Procedimiento ante el tribunal del jurado."
+      },
+      {
+        "numero": 24,
+        "bloque": "IV",
+        "titulo": "Delitos contra la Administración pública: Prevaricación del personal funcionario público. Abandono de destino y omisión del deber de perseguir delitos. Desobediencia y denegación de auxilio. Infidelidad en la custodia de documentos y violación de secretos. Cohecho. Tráfico de influencias. Malversación. Fraudes y exacciones ilegales. Negociaciones y actividades prohibidas a los funcionarios públicos y abusos en el ejercicio de su función."
+      },
+      {
+        "numero": 25,
+        "bloque": "IV",
+        "titulo": "Delitos de odio y discriminación. Delitos contra la libertad de conciencia, los sentimientos religiosos y el respeto a los difuntos. Delitos cometidos por el personal funcionario público contra las garantías constitucionales. Delitos contra el orden público: Atentados contra la autoridad y sus agentes y los funcionarios públicos, resistencia y desobediencia. Desórdenes públicos."
+      },
+      {
+        "numero": 26,
+        "bloque": "IV",
+        "titulo": "Delitos contra la vida y la integridad física: Homicidio y sus formas. Asesinato. Lesiones. Riña tumultuaria. Delitos contra la libertad: Detenciones ilegales y secuestros, amenazas y coacciones. Torturas y otros delitos contra la integridad moral. La omisión del deber de socorro."
+      },
+      {
+        "numero": 27,
+        "bloque": "IV",
+        "titulo": "Delitos contra el patrimonio y el orden socioeconómico: Hurto. Sustracción de cosa propia. Robo. Extorsión. Robo o hurto de vehículo a motor. Usurpación. Estafa. Apropiación indebida. Delitos relativos al mercado y a los consumidores. Delitos relacionados con la ordenación del territorio, el urbanismo, la protección del patrimonio histórico y el medio ambiente."
+      },
+      {
+        "numero": 28,
+        "bloque": "IV",
+        "titulo": "Delitos contra la salud pública: Favorecimiento al consumo. Supuestos generales y atenuados. Modalidades delictivas. Tipos agravados."
+      },
+      {
+        "numero": 29,
+        "bloque": "IV",
+        "titulo": "Delitos contra la seguridad vial: Delito de conducción bajo los efectos del alcohol o drogas. Delito de conducción temeraria. Delito de conducción temeraria agravado. Delito de omisión del deber de socorro. Delito de negativa a someterse a las pruebas de alcoholemia o drogas. Delito de conducción sin permiso. Delito de alteración de la seguridad de la vía."
+      },
+      {
+        "numero": 30,
+        "bloque": "IV",
+        "titulo": "Detención: concepto, clases y supuestos. Plazos de detención. Derechos de la persona detenida, derecho a la asistencia letrada. Procedimiento de habeas corpus. Responsabilidades penales del personal funcionario y autoridades derivadas de la detención. Detención de menores infractores."
+      },
+      {
+        "numero": 31,
+        "bloque": "IV",
+        "titulo": "Principios de actuación de la policía judicial. El atestado policial en la Ley de Enjuiciamiento Criminal. La Policía Local como policía judicial. Unidades adscritas de policía judicial."
+      },
+      {
+        "numero": 32,
+        "bloque": "IV",
+        "titulo": "Violencia de género y doméstica. Delitos contra la libertad sexual: Agresiones sexuales. Agresiones sexuales a menores de dieciséis años. El acoso sexual. Exhibicionismo y provocación sexual. Prostitución, explotación sexual y corrupción de menores. Trata de personas."
+      },
+      {
+        "numero": 33,
+        "bloque": "IV",
+        "titulo": "Medidas de Protección Integral contra la Violencia de Género. Principios rectores. Sensibilización, prevención y detección. Derechos de las mujeres víctimas de violencia de género. Tutela institucional: Especial referencia a las unidades de las Fuerzas y Cuerpos de Seguridad especializadas en la prevención y en el control de la aplicación de medidas judiciales. Tutela penal y tutela judicial. Medidas judiciales de protección y seguridad de las víctimas. El Sistema Viogén."
+      },
+      {
+        "numero": 34,
+        "bloque": "IV",
+        "titulo": "Estatuto de la víctima del delito. Ámbito. Concepto general de víctima. Derechos básicos. Protección de las víctimas. Medidas de protección a la víctima."
+      },
+      {
+        "numero": 35,
+        "bloque": "IV",
+        "titulo": "Responsabilidad penal de los menores. Hechos delictivos de personas menores de edad. Responsabilidad penal de las personas menores de edad. Régimen de los menores de catorce años. Medidas susceptibles de ser impuestas a los menores. Detención de los menores. Protección integral a la infancia y la adolescencia frente a la violencia. Delincuencia juvenil. Criterios generales de actuación. Derechos de los niños, niñas y adolescentes víctimas de violencia. Deber de comunicación de situaciones de violencia. Intervención de las Fuerzas y Cuerpos de Seguridad."
+      },
+      {
+        "numero": 36,
+        "bloque": "V",
+        "titulo": "Disposiciones generales en materia de tráfico. Definiciones. Competencias sobre tráfico, circulación de vehículos a motor y seguridad vial. Reglamento General de Circulación: Normas generales de comportamiento en la circulación. Señales de circulación. Clasificación y orden de prioridad."
+      },
+      {
+        "numero": 37,
+        "bloque": "V",
+        "titulo": "Normas generales de circulación: lugar en la vía, velocidad, prioridad de paso, cambios de dirección y sentido. Adelantamientos. Parada y estacionamiento. Vehículos en servicio de urgencia. Utilización del alumbrado. Cinturón y casco de seguridad."
+      },
+      {
+        "numero": 38,
+        "bloque": "V",
+        "titulo": "El permiso y la licencia de conducción. Clases de permisos de conducción y requisitos para la obtención. Clases de licencias de conducción y requisitos para la obtención. Vigencias y prórrogas de los permisos y licencias. Pérdida de vigencia. Permisos de conducción obtenidos en otros países."
+      },
+      {
+        "numero": 39,
+        "bloque": "V",
+        "titulo": "Reglamento General de Vehículos: normas generales. Categorías de vehículos. Inspección técnica de vehículos: ámbito de aplicación. Frecuencia de las inspecciones. Actuación policial en caso de irregularidad. Definición de seguro obligatorio de responsabilidad civil."
+      },
+      {
+        "numero": 40,
+        "bloque": "V",
+        "titulo": "Transportes: clases de transportes. Transporte de viajeros, de mercancías y mixto. El servicio privado. Transporte escolar y de menores: características y requisitos. Transporte de mercancías peligrosas por carretera."
+      },
+      {
+        "numero": 41,
+        "bloque": "V",
+        "titulo": "Bebidas alcohólicas y drogas en la conducción. El marco jurídico de las sustancias psicoactivas en la legislación de tráfico. La regulación específica de las drogas. Normas sobre estupefacientes, psicotrópicos, estimulantes y otras sustancias análogas. Las pruebas para la detección de drogas en la saliva. Los instrumentos y aparatos para la realización de las pruebas. Aspectos farmacológicos y toxicológicos de las drogas de abuso. Sus efectos en la conducción de vehículos."
+      },
+      {
+        "numero": 42,
+        "bloque": "V",
+        "titulo": "Las infracciones de tráfico y seguridad vial. Clasificación de las infracciones. Aplicación Codipol. Las sanciones de tráfico. Procedimiento sancionador en materia de tráfico. Las personas responsables de las infracciones. Competencia sancionadora. Medidas provisionales y otras medidas. Ejecución de las sanciones."
+      },
+      {
+        "numero": 43,
+        "bloque": "V",
+        "titulo": "Accidentes de tráfico: concepto y consideraciones previas. Clasificación y causas de los siniestros viales. Fases en el abordaje de los siniestros: Precepción, decisión y conflicto. Causas de los siniestros."
+      },
+      {
+        "numero": 44,
+        "bloque": "V",
+        "titulo": "Deontología policial. Normas que la establecen. La dignidad de la persona. Sentido ético de la prevención y la represión. Declaración del Consejo de Europa sobre la Policía. Código de conducta para funcionarios encargados de hacer cumplir la Ley de la Asamblea General de las Naciones Unidas. Código Europeo de Ética de la Policía. Principios básicos de actuación policial desde la perspectiva deontológica."
+      },
+      {
+        "numero": 45,
+        "bloque": "V",
+        "titulo": "El principio de igualdad entre hombres y mujeres y la tutela contra la discriminación. Políticas públicas para la igualdad. Integración de la perspectiva de género en las políticas públicas en Andalucía. El principio de igualdad en el empleo público."
+      }
+    ]
   }
 ]

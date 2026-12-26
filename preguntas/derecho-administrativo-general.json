@@ -21,7 +21,8 @@
         "admin-age": 16,
         "agente-aeat": 8,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 3
       }
     },
     {
@@ -44,7 +45,8 @@
         "admin-age": 16,
         "agente-aeat": 8,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 3
       }
     },
     {
@@ -67,7 +69,8 @@
         "admin-age": 16,
         "agente-aeat": 8,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 3
       }
     },
     {
@@ -90,7 +93,8 @@
         "admin-age": 16,
         "agente-aeat": 8,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 3
       }
     },
     {
@@ -113,7 +117,8 @@
         "admin-age": 16,
         "agente-aeat": 8,
         "policia-nacional": 3,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 3
       }
     },
     {
@@ -179,7 +184,8 @@
       "temas": {
         "admin-age": 16,
         "agente-aeat": 8,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 10
       }
     },
     {
@@ -201,7 +207,8 @@
       "temas": {
         "admin-age": 16,
         "agente-aeat": 8,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 10
       }
     },
     {
@@ -223,7 +230,8 @@
       "temas": {
         "admin-age": 16,
         "agente-aeat": 8,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 10
       }
     },
     {
@@ -245,7 +253,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -267,7 +276,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -289,7 +299,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -311,7 +322,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -333,7 +345,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -355,7 +368,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -377,7 +391,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -399,7 +414,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -421,7 +437,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -443,7 +460,8 @@
       "temas": {
         "admin-age": 17,
         "agente-aeat": 9,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -464,7 +482,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 20,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -485,7 +504,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 20,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -506,7 +526,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 20,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -527,7 +548,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 20,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -548,7 +570,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 20,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -569,7 +592,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 20,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -589,7 +613,8 @@
       "fecha_version_boe": "2026-10-05",
       "estado": "validada",
       "temas": {
-        "admin-age": 20
+        "admin-age": 20,
+        "policia-local-andalucia": 8
       }
     },
     {
@@ -609,7 +634,8 @@
       "fecha_version_boe": "2026-10-05",
       "estado": "validada",
       "temas": {
-        "admin-age": 20
+        "admin-age": 20,
+        "policia-local-andalucia": 8
       }
     },
     {
@@ -630,7 +656,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 21,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -651,7 +678,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 21,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -672,7 +700,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 21,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -693,7 +722,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 21,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -714,7 +744,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 21,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 12
       }
     },
     {
@@ -735,7 +766,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 21,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -756,7 +788,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 21,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     },
     {
@@ -777,7 +810,8 @@
       "estado": "validada",
       "temas": {
         "admin-age": 21,
-        "guardia-civil": 10
+        "guardia-civil": 10,
+        "policia-local-andalucia": 11
       }
     }
   ]

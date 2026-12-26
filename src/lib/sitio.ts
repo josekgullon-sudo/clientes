@@ -11,7 +11,7 @@ export const SITIO = {
   lema: "Test de oposiciones con cada respuesta explicada",
   url: normalizarUrlBase(process.env.NEXT_PUBLIC_SITE_URL || URL_POR_DEFECTO),
   descripcion:
-    "Test de oposiciones para Auxiliar, Administrativo, Hacienda, Justicia, Policía y Guardia Civil. Cada respuesta, explicada con el artículo del BOE.",
+    "Test de oposiciones para Auxiliar, Administrativo, Hacienda, Justicia, Policía, Guardia Civil y Policía Local. Cada respuesta, explicada con el BOE.",
   avisoNoOficial:
     "No somos una plataforma oficial ni estamos vinculados al INAP ni a ningún organismo público.",
 } as const;
@@ -36,6 +36,7 @@ export const LANDING_OPOSICION = {
   "auxilio-judicial": "/auxilio-judicial",
   "policia-nacional": "/policia",
   "guardia-civil": "/guardia-civil",
+  "policia-local-andalucia": "/policia-local-andalucia",
 } as const;
 
 export type SlugLanding = keyof typeof LANDING_OPOSICION;
@@ -54,6 +55,7 @@ export const ENLACES_OPOSICIONES = [
   { href: LANDING_OPOSICION["auxilio-judicial"], nombre: "Auxilio Judicial", detalle: "Justicia C2" },
   { href: LANDING_OPOSICION["policia-nacional"], nombre: "Policía Nacional", detalle: "Escala Básica" },
   { href: LANDING_OPOSICION["guardia-civil"], nombre: "Guardia Civil", detalle: "Cabos y Guardias" },
+  { href: LANDING_OPOSICION["policia-local-andalucia"], nombre: "Policía Local Andalucía", detalle: "Cuerpo C1" },
 ] as const;
 
 /** Nombre corto de las páginas públicas → slug interno de la oposición. */
@@ -65,6 +67,7 @@ export const SLUG_POR_CORTO: Record<string, SlugLanding> = {
   "Auxilio Judicial": "auxilio-judicial",
   "Policía Nacional": "policia-nacional",
   "Guardia Civil": "guardia-civil",
+  "Policía Local": "policia-local-andalucia",
 };
 
 // Precios mostrados en la web. Stripe cobra 69 € al año y 9,99 € al mes
@@ -223,6 +226,27 @@ const TODAS = [
       II: { nombre: "Derecho civil, penal, procesal, administrativo, datos, extranjería y seguridad", titulo: "Derecho y seguridad" },
       III: { nombre: "Ministerios, Guardia Civil, TIC, topografía y deontología", titulo: "Cuerpo y técnica" },
       IV: { nombre: "Menores, violencia de género, armas, fiscal, inglés y lengua", titulo: "Materias específicas" },
+    },
+  },
+  {
+    slug: "policia-local-andalucia",
+    nombre: "Policía Local de Andalucía (Cuerpo de Policía Local — Subgrupo C1)",
+    corto: "Policía Local",
+    grupo: "C1",
+    detalle: "Subgrupo C1 · Policía Local de Andalucía",
+    escala: 10,
+    penalizacion: "de un tercio",
+    simulacro:
+      "Practica el cuestionario de 100 preguntas, con cuatro opciones y la penalización típica de un tercio. El caso práctico, las físicas, el psicotécnico y el reconocimiento médico no entran.",
+    ritmo: "La prueba de conocimientos dura, como mínimo, tres horas e incluye el cuestionario y el caso práctico.",
+    partes: ["Prueba de conocimientos · cuestionario", "Otras pruebas de la oposición"],
+    notaPrediccion: " El caso práctico, las físicas, el psicotécnico y el reconocimiento médico no entran en la predicción.",
+    bloques: {
+      I: { nombre: "Constitución, Andalucía, Unión Europea y entidades locales", titulo: "Estado, Andalucía y municipio" },
+      II: { nombre: "Derecho administrativo, procedimiento y empleo público", titulo: "Administración y empleo" },
+      III: { nombre: "Fuerzas y Cuerpos, seguridad, armas y policía administrativa", titulo: "Seguridad y policía local" },
+      IV: { nombre: "Derecho penal, procesal penal, víctimas y menores", titulo: "Penal y procesal" },
+      V: { nombre: "Tráfico, deontología e igualdad", titulo: "Tráfico e igualdad" },
     },
   },
 ] as const;

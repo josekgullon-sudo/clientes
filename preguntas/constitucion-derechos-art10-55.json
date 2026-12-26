@@ -24,7 +24,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -50,7 +51,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -76,7 +78,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -102,7 +105,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -128,7 +132,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -154,7 +159,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -180,7 +186,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -206,7 +213,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -232,7 +240,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -258,7 +267,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -284,7 +294,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -310,7 +321,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -336,7 +348,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -362,7 +375,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -388,7 +402,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -414,7 +429,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -440,7 +456,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -466,7 +483,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -492,7 +510,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -518,7 +537,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -544,7 +564,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -570,7 +591,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -596,7 +618,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -622,7 +645,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -648,7 +672,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -674,7 +699,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -700,7 +726,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -726,7 +753,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -752,7 +780,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     },
     {
@@ -778,7 +807,8 @@
         "tramitacion-procesal": 1,
         "policia-nacional": 2,
         "auxilio-judicial": 1,
-        "guardia-civil": 4
+        "guardia-civil": 4,
+        "policia-local-andalucia": 1
       }
     }
   ]

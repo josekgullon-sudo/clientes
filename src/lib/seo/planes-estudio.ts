@@ -207,6 +207,28 @@ export const PLANES_ESTUDIO: PlanEstudioSeo[] = [
     guia: "/guias/como-preparar-guardia-civil",
     faq: FAQ_VUELTAS("Guardia Civil", 25),
   },
+  {
+    oposicion: "policia-local-andalucia",
+    slug: "policia-local-andalucia",
+    ruta: RUTA_PLAN["policia-local-andalucia"],
+    titulo: "Plan estudio Policía Local",
+    descripcion:
+      "Plan de estudio de Policía Local de Andalucía: 45 temas en tres vueltas, calendario semanal y test públicos. Empieza gratis.",
+    keywords: [
+      "plan de estudio policía local andalucía",
+      "planning estudio policía local",
+      "cómo estudiar policía local andalucía",
+      "calendario temario policía local",
+    ],
+    h1: "Plan de estudio de",
+    h1Acento: "Policía Local",
+    entradilla:
+      "Los 45 temas del temario unificado. Elige plazo y horas. Ves las tres vueltas, las fechas reales y el test de cada tema publicado.",
+    nombreMiga: "Policía Local Andalucía",
+    landing: LANDING_OPOSICION["policia-local-andalucia"],
+    guia: "/guias/como-preparar-policia-local-andalucia",
+    faq: FAQ_VUELTAS("Policía Local de Andalucía", 45),
+  },
 ];
 
 export const FAQ_HUB_PLAN: FaqItem[] = [

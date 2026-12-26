@@ -559,7 +559,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     },
     {
@@ -580,7 +581,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     },
     {
@@ -601,7 +603,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     },
     {
@@ -622,7 +625,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     },
     {
@@ -643,7 +647,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     },
     {
@@ -664,7 +669,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 24,
-        "guardia-civil": 9
+        "guardia-civil": 9,
+        "policia-local-andalucia": 23
       }
     }
   ]
