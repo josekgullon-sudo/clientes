@@ -7,8 +7,9 @@
 "use client";
 
 import { createContext, useContext, useId } from "react";
+import type { TrajeClara } from "@/lib/traje";
 
-export type TrajeClara = "policia" | "correos";
+export type { TrajeClara };
 
 /** Traje por defecto de todas las Claras de un árbol: el área privada se viste según la oposición. */
 const TrajeContexto = createContext<TrajeClara | undefined>(undefined);
@@ -33,6 +34,50 @@ const C = {
   correos: "#003A70",
   correosOscuro: "#00264A",
   correosAmarillo: "#FFD100",
+  guardia: "#1E5631",
+  guardiaOscuro: "#143D22",
+  guardiaOro: "#E8C547",
+  local: "#0C3D6E",
+  localOscuro: "#082848",
+  localVerde: "#007A33",
+  hacienda: "#0B4F6C",
+  haciendaOscuro: "#08384C",
+  haciendaAmbar: "#F0B429",
+  justicia: "#7A1F3D",
+  justiciaOscuro: "#54152A",
+  justiciaOro: "#E8C872",
+  auxilio: "#3B2458",
+  auxilioOscuro: "#28183C",
+  auxilioCalido: "#F0A36B",
+  auxiliar: "#1B4F72",
+  auxiliarOscuro: "#12364E",
+  auxiliarTeal: "#2DD4BF",
+  admin: "#1E3A5F",
+  adminOscuro: "#14283F",
+  adminAmbar: "#FBBF24",
+};
+
+type EstiloTraje = {
+  gorra: string;
+  gorraOscura: string;
+  banda: string;
+  uniforme: string;
+  uniformeOscuro: string;
+  cuello: string;
+  detalle: "placa" | "sobre" | "damero" | "moneda" | "balanza" | "mazo" | "carpeta" | "sello";
+  bandolera?: boolean;
+};
+
+const ESTILO: Record<TrajeClara, EstiloTraje> = {
+  policia: { gorra: C.azul, gorraOscura: C.azulOscuro, banda: C.azulOscuro, uniforme: C.azul, uniformeOscuro: C.azulOscuro, cuello: "#fff", detalle: "placa" },
+  correos: { gorra: C.correos, gorraOscura: C.correosOscuro, banda: C.correosAmarillo, uniforme: C.correos, uniformeOscuro: C.correosOscuro, cuello: C.correosAmarillo, detalle: "sobre", bandolera: true },
+  guardia: { gorra: C.guardia, gorraOscura: C.guardiaOscuro, banda: C.guardiaOro, uniforme: C.guardia, uniformeOscuro: C.guardiaOscuro, cuello: "#F4E8C1", detalle: "placa" },
+  "policia-local": { gorra: C.local, gorraOscura: C.localOscuro, banda: C.localVerde, uniforme: C.local, uniformeOscuro: C.localOscuro, cuello: "#fff", detalle: "damero" },
+  hacienda: { gorra: C.hacienda, gorraOscura: C.haciendaOscuro, banda: C.haciendaAmbar, uniforme: C.hacienda, uniformeOscuro: C.haciendaOscuro, cuello: "#F8FAFC", detalle: "moneda" },
+  tramitacion: { gorra: C.justicia, gorraOscura: C.justiciaOscuro, banda: C.justiciaOro, uniforme: C.justicia, uniformeOscuro: C.justiciaOscuro, cuello: "#F8EDEF", detalle: "balanza" },
+  auxilio: { gorra: C.auxilio, gorraOscura: C.auxilioOscuro, banda: C.auxilioCalido, uniforme: C.auxilio, uniformeOscuro: C.auxilioOscuro, cuello: "#F3EEF8", detalle: "mazo" },
+  auxiliar: { gorra: C.auxiliar, gorraOscura: C.auxiliarOscuro, banda: C.auxiliarTeal, uniforme: C.auxiliar, uniformeOscuro: C.auxiliarOscuro, cuello: "#E6F7F4", detalle: "carpeta" },
+  administrativo: { gorra: C.admin, gorraOscura: C.adminOscuro, banda: C.adminAmbar, uniforme: C.admin, uniformeOscuro: C.adminOscuro, cuello: "#EEF3FA", detalle: "sello" },
 };
 
 type Brazo = "abajo" | "arriba" | "saluda" | "senala" | "cintura";
@@ -151,7 +196,7 @@ export function Clara({
   traje,
 }: {
   pose?: PoseClara;
-  /** Vestuario opcional. «policia»: gorra y chaleco azules. «correos»: gorra, polo y bandolera de reparto. Sin escudos ni logotipos oficiales. */
+  /** Vestuario opcional por oposición. Sin escudos ni logotipos oficiales. */
   traje?: TrajeClara;
   className?: string;
   /** Rebote al aparecer, respiración, parpadeo y saludo. Respeta prefers-reduced-motion. */
@@ -165,9 +210,8 @@ export function Clara({
   const uid = useId().replace(/:/g, "");
   const delContexto = useContext(TrajeContexto);
   const trajeActivo = traje ?? delContexto;
-  const policia = trajeActivo === "policia";
-  const correos = trajeActivo === "correos";
-  const vestida = policia || correos;
+  const estilo = trajeActivo ? ESTILO[trajeActivo] : undefined;
+  const vestida = !!estilo;
   return (
     <svg
       viewBox="0 0 120 150"
@@ -195,8 +239,8 @@ export function Clara({
 
       <g className="clara-respira">
       {/* Pies */}
-      <ellipse cx="47" cy="133" rx="9" ry="5.5" fill={C.capuchon} />
-      <ellipse cx="73" cy="133" rx="9" ry="5.5" fill={C.capuchon} />
+      <ellipse cx="47" cy="133" rx="9" ry="5.5" fill={estilo ? estilo.uniformeOscuro : C.capuchon} />
+      <ellipse cx="73" cy="133" rx="9" ry="5.5" fill={estilo ? estilo.uniformeOscuro : C.capuchon} />
 
       {trazoBrazo("izq", izq)}
       {trazoBrazo("der", der)}
@@ -206,23 +250,21 @@ export function Clara({
       <path d="M78 42 q14 6 14 26 v38 q0 22 -18 25 q12 -10 12 -30 v-34 q0 -18 -8 -25z" fill={C.sombra} opacity="0.55" />
       <rect x="36" y="52" width="7" height="46" rx="3.5" fill="#fff" opacity="0.45" />
 
-      {/* Capuchón, gorra de policía o gorra de Correos */}
-      {policia ? (
+      {/* Capuchón o gorra del traje, sin emblemas oficiales */}
+      {estilo ? (
         <g>
-          <rect x="31" y="16" width="58" height="28" rx="13" fill={C.azul} />
-          <rect x="31" y="34" width="58" height="9" fill={C.azulOscuro} />
-          <path d="M33 42 q27 13 54 0 q-4 9 -27 9 q-23 0 -27 -9z" fill={C.azulOscuro} />
-          <circle cx="60" cy="30" r="4.5" fill={C.oro} stroke="#B45309" strokeWidth="1.4" />
-          <rect x="38" y="21" width="14" height="4" rx="2" fill="#fff" opacity="0.25" />
-        </g>
-      ) : correos ? (
-        <g>
-          <rect x="31" y="16" width="58" height="28" rx="13" fill={C.correos} />
-          <rect x="31" y="32" width="58" height="6" fill={C.correosAmarillo} />
-          <rect x="31" y="38" width="58" height="5" fill={C.correosOscuro} />
-          <path d="M33 42 q27 13 54 0 q-4 9 -27 9 q-23 0 -27 -9z" fill={C.correosOscuro} />
-          <rect x="54" y="22" width="12" height="8" rx="1.4" fill={C.correosAmarillo} stroke="#C9A000" strokeWidth="1.1" />
-          <path d="M54.6 22.6 L60 27.2 L65.4 22.6" fill="none" stroke="#C9A000" strokeWidth="1.1" />
+          <rect x="31" y="16" width="58" height="28" rx="13" fill={estilo.gorra} />
+          <rect x="31" y="32" width="58" height="6" fill={estilo.banda} />
+          <rect x="31" y="38" width="58" height="5" fill={estilo.gorraOscura} />
+          <path d="M33 42 q27 13 54 0 q-4 9 -27 9 q-23 0 -27 -9z" fill={estilo.gorraOscura} />
+          {estilo.detalle === "sobre" ? (
+            <>
+              <rect x="54" y="22" width="12" height="8" rx="1.4" fill={C.correosAmarillo} stroke="#C9A000" strokeWidth="1.1" />
+              <path d="M54.6 22.6 L60 27.2 L65.4 22.6" fill="none" stroke="#C9A000" strokeWidth="1.1" />
+            </>
+          ) : (
+            <circle cx="60" cy="28" r="4.2" fill={estilo.banda} stroke={estilo.gorraOscura} strokeWidth="1.2" />
+          )}
           <rect x="38" y="21" width="14" height="4" rx="2" fill="#fff" opacity="0.25" />
         </g>
       ) : (
@@ -244,29 +286,50 @@ export function Clara({
       <ellipse cx="82" cy="85" rx="5.5" ry="3.3" fill={C.mejilla} opacity="0.55" />
       <Boca pose={pose} />
 
-      {policia ? (
-        <g clipPath={`url(#recorte-${uid})`}>
-          <rect x="26" y="98" width="68" height="36" fill={C.azul} />
-          <path d="M44 98 l16 12 l16 -12 v-4 h-32z" fill="#fff" />
-          <path d="M60 110 v24" stroke={C.azulOscuro} strokeWidth="2" />
-          <path d="M33 104 h10 v9 q0 4 -5 4 q-5 0 -5 -4z" fill={C.oro} stroke="#B45309" strokeWidth="1.2" />
-        </g>
-      ) : correos ? (
+      {estilo ? (
         <g>
           <g clipPath={`url(#recorte-${uid})`}>
-            <rect x="26" y="98" width="68" height="36" fill={C.correos} />
-            <path d="M44 98 l16 11 l16 -11 v-4 h-32z" fill={C.correosAmarillo} />
-            <path d="M60 109 v25" stroke={C.correosOscuro} strokeWidth="2" />
-            <rect x="26" y="118" width="68" height="5" fill={C.correosAmarillo} />
-            <rect x="34" y="104" width="11" height="8" rx="1.2" fill={C.correosAmarillo} stroke="#C9A000" strokeWidth="1" />
-            <path d="M34.6 104.6 L39.5 108.6 L44.4 104.6" fill="none" stroke="#C9A000" strokeWidth="1" />
+            <rect x="26" y="98" width="68" height="36" fill={estilo.uniforme} />
+            <path d="M44 98 l16 11 l16 -11 v-4 h-32z" fill={estilo.cuello} />
+            <path d="M60 109 v25" stroke={estilo.uniformeOscuro} strokeWidth="2" />
+            <rect x="26" y="118" width="68" height="5" fill={estilo.banda} />
+            {estilo.detalle === "sobre" && (
+              <>
+                <rect x="34" y="104" width="11" height="8" rx="1.2" fill={C.correosAmarillo} stroke="#C9A000" strokeWidth="1" />
+                <path d="M34.6 104.6 L39.5 108.6 L44.4 104.6" fill="none" stroke="#C9A000" strokeWidth="1" />
+              </>
+            )}
+            {estilo.detalle === "placa" && (
+              <path d="M33 104 h10 v9 q0 4 -5 4 q-5 0 -5 -4z" fill={estilo.banda} stroke={estilo.uniformeOscuro} strokeWidth="1.2" />
+            )}
+            {estilo.detalle === "damero" && (
+              <g>
+                <rect x="33" y="104" width="5" height="5" fill="#F8FAFC" />
+                <rect x="38" y="104" width="5" height="5" fill="#111827" />
+                <rect x="33" y="109" width="5" height="5" fill="#111827" />
+                <rect x="38" y="109" width="5" height="5" fill="#F8FAFC" />
+              </g>
+            )}
+            {estilo.detalle === "moneda" && <circle cx="38" cy="109" r="5" fill={estilo.banda} stroke={estilo.uniformeOscuro} strokeWidth="1.1" />}
+            {estilo.detalle === "balanza" && (
+              <g stroke={estilo.banda} strokeWidth="1.3" fill="none">
+                <path d="M38 104 v10 M34 107 h8" />
+                <path d="M34 107 l-2 4 h4 Z M42 107 l-2 4 h4 Z" fill={estilo.banda} />
+              </g>
+            )}
+            {estilo.detalle === "mazo" && <rect x="33" y="106" width="11" height="5" rx="1.2" fill={estilo.banda} transform="rotate(-24 38 108)" />}
+            {estilo.detalle === "carpeta" && <rect x="33" y="104" width="10" height="8" rx="1.2" fill={estilo.banda} />}
+            {estilo.detalle === "sello" && <rect x="33" y="104" width="10" height="8" rx="1.2" fill={estilo.banda} stroke={estilo.uniformeOscuro} strokeWidth="1" />}
           </g>
-          {/* Bandolera y paquete: fuera del recorte para que asomen por el costado. */}
-          <path d="M38 100 q18 22 46 18" fill="none" stroke={C.correosOscuro} strokeWidth="4.2" strokeLinecap="round" />
-          <path d="M38 100 q18 22 46 18" fill="none" stroke={C.correosAmarillo} strokeWidth="1.6" strokeLinecap="round" />
-          <rect x="78" y="112" width="18" height="14" rx="2.4" fill={C.correos} stroke={C.correosOscuro} strokeWidth="1.3" />
-          <rect x="78" y="112" width="18" height="4.2" rx="1.4" fill={C.correosAmarillo} />
-          <path d="M84 120 h6" stroke={C.correosAmarillo} strokeWidth="1.4" strokeLinecap="round" />
+          {estilo.bandolera && (
+            <>
+              <path d="M38 100 q18 22 46 18" fill="none" stroke={C.correosOscuro} strokeWidth="4.2" strokeLinecap="round" />
+              <path d="M38 100 q18 22 46 18" fill="none" stroke={C.correosAmarillo} strokeWidth="1.6" strokeLinecap="round" />
+              <rect x="78" y="112" width="18" height="14" rx="2.4" fill={C.correos} stroke={C.correosOscuro} strokeWidth="1.3" />
+              <rect x="78" y="112" width="18" height="4.2" rx="1.4" fill={C.correosAmarillo} />
+              <path d="M84 120 h6" stroke={C.correosAmarillo} strokeWidth="1.4" strokeLinecap="round" />
+            </>
+          )}
         </g>
       ) : (
         /* Trazo de subrayador en la barriga */

@@ -147,12 +147,6 @@ describe("landings y guías SEO", () => {
       },
       { titulo: INDICE_PLAN.titulo, descripcion: INDICE_PLAN.descripcion, ruta: INDICE_PLAN.ruta },
       ...PLANES_ESTUDIO.map((p) => ({ titulo: p.titulo, descripcion: p.descripcion, ruta: p.ruta })),
-      {
-        titulo: "Test Policía Nacional 2027",
-        descripcion:
-          "Test de Policía Nacional, Escala Básica: temario, psicotécnicos y simulacro. Cada pregunta explica la respuesta y cita el BOE.",
-        ruta: "/policia",
-      },
     ];
     const titulos = new Set<string>();
     for (const p of paginas) {

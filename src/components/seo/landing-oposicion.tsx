@@ -21,14 +21,16 @@ import { PreguntaPortada } from "@/components/inicio/pregunta-portada";
 import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
+import { EmblemaOposicion } from "@/components/seo/emblema-oposicion";
 import { detalleOposicion, paginaPublica, temasDePrograma } from "@/lib/seo/banco";
 import { enlaceRegistro } from "@/lib/seo/conversion";
 import { rutaConvocatoriaDeOposicion } from "@/lib/seo/convocatorias";
 import type { LandingOposicion as ConfigLanding } from "@/lib/seo/landings";
 import { ENLACES_LANDING } from "@/lib/seo/materias";
+import { temaDeLanding } from "@/lib/seo/tema-landing";
 import { tituloCorto } from "@/lib/tema";
 import { SITIO, datosOposicion, urlAbsoluta } from "@/lib/sitio";
-import { trajeDe } from "@/lib/traje";
+import { TITULO_CLARA, trajeDe } from "@/lib/traje";
 
 const MOTIVOS = [
   { i: BookOpenCheck, t: "Cada respuesta, explicada", d: "Sabes por qué es correcta y por qué las otras no. Y el artículo exacto de la ley al lado." },
@@ -59,10 +61,9 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
   const registro = enlaceRegistro(config.oposicion);
   const ctaTest = primero ? `/test/${primero.slug}` : registro;
   const cifras = config.cifras.map((c) => (c.real === "preguntas" ? { ...c, n: miles(preguntas) } : c));
-  const heroFondo = config.heroFondo;
-  const ctaTexto = config.ctaTexto ?? "#052e16";
+  const tema = temaDeLanding(config.oposicion);
   const traje = trajeDe(config.oposicion);
-  const tituloClara = traje === "correos" ? "Clara, con gorra y bandolera de Correos" : "Clara te da la bienvenida";
+  const tituloClara = traje ? TITULO_CLARA[traje] : "Clara te da la bienvenida";
   const micronichos = (ENLACES_LANDING[config.oposicion] ?? [])
     .map((e) => {
       const slug = e.href.replace("/test/", "");
@@ -103,25 +104,40 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
       <main className="flex-1 overflow-x-clip">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
-        <section className={`relative text-sobre-pino ${heroFondo ? "" : "bg-pino-boton"}`} style={heroFondo ? { backgroundColor: heroFondo } : undefined}>
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(55%_70%_at_85%_30%,rgba(250,204,21,0.2),transparent_70%)]" />
+        <section className="relative text-white" style={{ backgroundColor: tema.fondo }}>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0"
+            style={{ background: `radial-gradient(55% 70% at 85% 30%, ${tema.brillo}, transparent 70%)` }}
+          />
+          {tema.damero && (
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-3 opacity-80"
+              style={{
+                backgroundImage:
+                  "repeating-linear-gradient(90deg, #007A33 0 10px, #F8FAFC 10px 20px, #111827 20px 30px, #F8FAFC 30px 40px)",
+              }}
+            />
+          )}
           <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pt-10 pb-20 md:grid-cols-[1.15fr_1fr] md:pt-20 md:pb-28">
             <div className="aparecer">
               <div className="flex items-start justify-between gap-3">
                 <p className="inline-flex max-w-[calc(100%-5.5rem)] items-center gap-2 rounded-full border border-white/25 bg-black/25 px-3 py-1 text-sm font-bold text-white md:max-w-none">
-                  <Scale aria-hidden size={16} /> {config.antetitulo}
+                  <EmblemaOposicion oposicion={config.oposicion} className="size-6 shrink-0" />
+                  {config.antetitulo}
                 </p>
                 <Clara pose="hola" traje={traje} saludoInfinito className="size-20 shrink-0 md:hidden" titulo={tituloClara} />
               </div>
               <h1 className="mt-5 font-display text-[2.15rem] leading-[1.08] font-black tracking-tight md:text-[3.5rem]">
-                {config.h1} <span className="text-[#facc15]">{config.h1Acento}</span>
+                {config.h1} <span style={{ color: tema.acento }}>{config.h1Acento}</span>
               </h1>
               <p className="mt-5 max-w-xl text-lg text-white md:text-xl">{config.entradilla}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Link
                   href={ctaTest}
-                  className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-white px-6 font-extrabold tracking-wide uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8] sm:px-8"
-                  style={{ color: ctaTexto }}
+                  className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl px-6 font-extrabold tracking-wide uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:brightness-105 sm:px-8"
+                  style={{ backgroundColor: tema.ctaFondo, color: tema.ctaTexto }}
                 >
                   Probar un test gratis <ArrowRight aria-hidden size={20} />
                 </Link>
@@ -141,7 +157,11 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
               </ul>
             </div>
             <div className="aparecer relative hidden justify-center md:flex [animation-delay:120ms]">
-              <div aria-hidden="true" className="absolute top-1/2 left-1/2 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#facc15]/20 blur-3xl" />
+              <div
+                aria-hidden="true"
+                className="absolute top-1/2 left-1/2 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl"
+                style={{ backgroundColor: tema.brillo }}
+              />
               <Clara pose="hola" traje={traje} saludoInfinito className="relative size-72" titulo={tituloClara} />
             </div>
           </div>
@@ -153,7 +173,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
               const Icono = ICONO_CIFRA[i] ?? Scale;
               return (
                 <li key={c.l} className="tarjeta flex flex-col items-center p-4 text-center">
-                  <Icono aria-hidden size={22} className="text-pino" />
+                  <Icono aria-hidden size={22} style={{ color: tema.numero }} />
                   <p className="cifras mt-1 font-display text-3xl font-black">{c.n}</p>
                   <p className="text-sm font-semibold text-pizarra">{c.l}</p>
                 </li>
@@ -162,17 +182,41 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
           </ul>
         </section>
 
+        <section aria-labelledby="examen" className="px-4 pt-16">
+          <div className="mx-auto max-w-6xl">
+            <p className="antetitulo" style={{ color: tema.numero }}>
+              El examen
+            </p>
+            <h2 id="examen" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
+              {config.examenTitulo}
+            </h2>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+              {config.examenPuntos.map((p) => (
+                <li key={p} className="tarjeta flex items-start gap-3 p-4">
+                  <span
+                    className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-full text-sm font-black"
+                    style={{ backgroundColor: tema.suave, color: tema.numero }}
+                  >
+                    <Check aria-hidden size={16} strokeWidth={3} />
+                  </span>
+                  <span className="text-[0.975rem] leading-snug">{p}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         {muestra.length > 0 && (
           <section aria-labelledby="prueba" className="px-4 pt-16">
             <div className="mx-auto grid max-w-6xl items-center gap-8 md:grid-cols-[1fr_1.1fr]">
               <div>
-                <p className="antetitulo">Pruébalo aquí</p>
-                <h2 id="prueba" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
-                  Una pregunta de verdad, ahora
-                </h2>
-                <p className="mt-3 text-lg text-pizarra">
-                  Responde y mira la corrección: la explicación, el artículo y el porqué de cada fallo. Así es cada pregunta del banco.
+                <p className="antetitulo" style={{ color: tema.numero }}>
+                  Pruébalo aquí
                 </p>
+                <h2 id="prueba" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
+                  {config.pruebaTitulo}
+                </h2>
+                <p className="mt-3 text-lg text-pizarra">{config.pruebaTexto}</p>
               </div>
               <PreguntaPortada
                 preguntas={muestra}
@@ -186,14 +230,16 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
 
         <section aria-labelledby="motivos" className="bloque">
           <div className="mx-auto max-w-6xl px-4">
-            <p className="antetitulo">Hecho para opositar</p>
+            <p className="antetitulo" style={{ color: tema.numero }}>
+              Hecho para opositar
+            </p>
             <h2 id="motivos" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
-              Para aprobar no basta con hacer test: hay que entender los fallos
+              Para aprobar {op.corto} hay que entender cada fallo
             </h2>
             <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {MOTIVOS.map((m) => (
                 <li key={m.t} className="tarjeta p-5">
-                  <span className="grid size-11 place-items-center rounded-2xl bg-pino-suave text-pino">
+                  <span className="grid size-11 place-items-center rounded-2xl" style={{ backgroundColor: tema.suave, color: tema.numero }}>
                     <m.i aria-hidden size={22} />
                   </span>
                   <h3 className="mt-3 font-display text-lg font-black">{m.t}</h3>
@@ -208,20 +254,17 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
           <section aria-labelledby="micronichos" className="bloque">
             <div className="mx-auto max-w-6xl px-4">
               <h2 id="micronichos" className="font-display text-3xl leading-tight font-extrabold md:text-4xl">
-                Practica lo que más se pregunta
+                Practica lo que más se pregunta en {op.corto}
               </h2>
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                 {micronichos.map((e) => (
                   <li key={e.href}>
-                    <Link
-                      href={e.href}
-                      className="tarjeta flex min-h-16 items-center gap-3 px-4 py-3 transition hover:border-pino/50"
-                    >
+                    <Link href={e.href} className="tarjeta flex min-h-16 items-center gap-3 px-4 py-3 transition hover:border-pino/50">
                       <span className="min-w-0 flex-1">
                         <span className="block font-bold">{e.texto}</span>
                         <span className="cifras text-sm text-pizarra">{e.total} preguntas validadas</span>
                       </span>
-                      <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
+                      <ArrowRight aria-hidden size={18} className="shrink-0" style={{ color: tema.numero }} />
                     </Link>
                   </li>
                 ))}
@@ -232,13 +275,14 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
 
         <section aria-labelledby="temario" className="bloque border-y border-filete bg-superficie">
           <div className="mx-auto max-w-6xl px-4">
-            <p className="antetitulo">Temario {op.corto}</p>
-            <h2 id="temario" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
-              Test gratis por tema, con {preguntas > 0 ? `${miles(preguntas)} preguntas` : "cientos de preguntas"}
-            </h2>
-            <p className="mt-3 max-w-2xl text-lg text-pizarra">
-              Elige un tema y haz hasta tres test de diez preguntas sin registrarte. Si te gusta, sigues dentro con el banco completo.
+            <p className="antetitulo" style={{ color: tema.numero }}>
+              Temario {op.corto}
             </p>
+            <h2 id="temario" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
+              {config.temarioTitulo}
+              {preguntas > 0 ? ` · ${miles(preguntas)} preguntas` : ""}
+            </h2>
+            <p className="mt-3 max-w-2xl text-lg text-pizarra">{config.temarioTexto}</p>
             <div className="mt-8 flex flex-col gap-6">
               {bloques.map((b) => {
                 const hechos = b.temas.filter((t) => t.test).length;
@@ -246,7 +290,10 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                 return (
                   <article key={b.clave} className="rounded-3xl border-2 border-filete bg-papel p-4 md:p-6">
                     <header className="flex items-center gap-3">
-                      <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-pino-boton text-[#facc15]">
+                      <span
+                        className="grid size-11 shrink-0 place-items-center rounded-2xl text-white"
+                        style={{ backgroundColor: tema.fondo }}
+                      >
                         {psico ? <Brain aria-hidden size={22} /> : <Gavel aria-hidden size={22} />}
                       </span>
                       <div className="min-w-0">
@@ -266,13 +313,18 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                       {b.temas.map((t) => (
                         <li key={t.numero} className="border-t border-filete">
                           {t.test ? (
-                            <Link href={`/test/${t.test.slug}`} className="group flex min-h-12 items-center gap-3 py-1.5 text-[0.9375rem] hover:text-pino">
-                              <span className="cifras grid size-8 shrink-0 place-items-center rounded-lg bg-pino-suave text-sm font-black text-pino">{t.numero}</span>
+                            <Link href={`/test/${t.test.slug}`} className="group flex min-h-12 items-center gap-3 py-1.5 text-[0.9375rem] hover:opacity-80">
+                              <span
+                                className="cifras grid size-8 shrink-0 place-items-center rounded-lg text-sm font-black"
+                                style={{ backgroundColor: tema.suave, color: tema.numero }}
+                              >
+                                {t.numero}
+                              </span>
                               <span className="min-w-0 flex-1 leading-snug" title={t.titulo}>
                                 {tituloCorto(t.titulo)}
                               </span>
                               <span className="cifras shrink-0 text-xs font-bold text-pizarra">{t.test.total} preg.</span>
-                              <ArrowRight aria-hidden size={15} className="shrink-0 text-pino transition group-hover:translate-x-0.5" />
+                              <ArrowRight aria-hidden size={15} className="shrink-0 transition group-hover:translate-x-0.5" style={{ color: tema.numero }} />
                             </Link>
                           ) : (
                             <div className="flex min-h-12 items-center gap-3 py-1.5 text-[0.9375rem] text-pizarra">
@@ -281,7 +333,11 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                                 {tituloCorto(t.titulo)}
                               </span>
                               {psico ? (
-                                <Link href="/test/psicotecnicos" className="shrink-0 rounded-full bg-pino-suave px-2 py-0.5 text-xs font-bold text-pino">
+                                <Link
+                                  href={config.oposicion === "policia-nacional" ? "/test/psicotecnicos-policia-nacional" : "/test/psicotecnicos"}
+                                  className="shrink-0 rounded-full px-2 py-0.5 text-xs font-bold"
+                                  style={{ backgroundColor: tema.suave, color: tema.numero }}
+                                >
                                   Test gratis
                                 </Link>
                               ) : (
@@ -302,16 +358,17 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
         <section aria-labelledby="como" className="bloque">
           <div className="mx-auto max-w-6xl px-4">
             <h2 id="como" className="font-display text-3xl leading-tight font-extrabold md:text-4xl">
-              Así preparas {op.corto} en tres pasos
+              {config.comoTitulo}
             </h2>
             <ol className="mt-8 grid gap-4 md:grid-cols-3">
-              {[
-                { t: "Haz tu test del día", d: "Diez preguntas de un tema. Con la explicación y el artículo al corregir." },
-                { t: "Repasa lo que fallas", d: "Tus errores vuelven en el momento justo para que se queden." },
-                { t: "Mide tu nivel con el simulacro", d: "El cuestionario con reloj y nota con penalización, como el examen." },
-              ].map((p, i) => (
+              {config.pasos.map((p, i) => (
                 <li key={p.t} className="tarjeta p-5">
-                  <span className="grid size-10 place-items-center rounded-full bg-pino-boton font-display text-lg font-black text-[#facc15]">{i + 1}</span>
+                  <span
+                    className="grid size-10 place-items-center rounded-full font-display text-lg font-black text-white"
+                    style={{ backgroundColor: tema.fondo }}
+                  >
+                    {i + 1}
+                  </span>
                   <h3 className="mt-3 font-display text-lg font-black">{p.t}</h3>
                   <p className="mt-1 text-pizarra">{p.d}</p>
                 </li>
@@ -365,16 +422,16 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
 
         <section className="px-4 pb-16">
           <div
-            className={`mx-auto flex max-w-4xl flex-col items-center gap-4 rounded-[2rem] px-6 py-10 text-center text-white ${heroFondo ? "" : "bg-pino-boton"}`}
-            style={heroFondo ? { backgroundColor: heroFondo } : undefined}
+            className="mx-auto flex max-w-4xl flex-col items-center gap-4 rounded-[2rem] px-6 py-10 text-center text-white"
+            style={{ backgroundColor: tema.fondo }}
           >
             <Clara pose="celebra" traje={traje} className="size-28" />
-            <h2 className="font-display text-3xl font-black md:text-4xl">Tu primer test, en cinco minutos</h2>
+            <h2 className="font-display text-3xl font-black md:text-4xl">{config.cierreTitulo}</h2>
             <p className="max-w-md text-white">Sin tarjeta. Si no te gusta, no pierdes nada.</p>
             <Link
               href={ctaTest}
-              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-white px-6 font-extrabold tracking-wide uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8]"
-              style={{ color: ctaTexto }}
+              className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl px-6 font-extrabold tracking-wide uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:brightness-105"
+              style={{ backgroundColor: tema.ctaFondo, color: tema.ctaTexto }}
             >
               Hacer un test gratis <ArrowRight aria-hidden size={20} />
             </Link>

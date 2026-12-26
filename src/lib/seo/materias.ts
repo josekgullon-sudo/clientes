@@ -292,17 +292,19 @@ export const ENLACES_LANDING: Record<string, { href: string; texto: string }[]> 
     { href: "/test/trebep", texto: "TREBEP" },
   ],
   "agente-aeat": [
+    { href: "/test/ley-58-2003", texto: "Ley General Tributaria" },
     { href: "/test/constitucion", texto: "Constitución" },
     { href: "/test/ley-39-2015", texto: "Ley 39/2015" },
     { href: "/test/ley-40-2015", texto: "Ley 40/2015" },
     { href: "/test/trebep", texto: "TREBEP" },
   ],
   "tramitacion-procesal": [
+    { href: "/test/lo-6-1985", texto: "LOPJ" },
+    { href: "/test/ley-1-2000", texto: "LEC" },
+    { href: "/test/lecrim", texto: "LECrim" },
     { href: "/test/constitucion", texto: "Constitución" },
     { href: "/test/windows-11", texto: "Windows 11" },
     { href: "/test/ofimatica", texto: "Ofimática" },
-    { href: "/test/ley-39-2015", texto: "Ley 39/2015" },
-    { href: "/test/trebep", texto: "TREBEP" },
   ],
   "auxilio-judicial": [
     { href: "/test/constitucion", texto: "Constitución" },
