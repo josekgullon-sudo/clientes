@@ -52,6 +52,13 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
   appleWebApp: { capable: true, title: "OpoClaras", statusBarStyle: "default" },
   icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48", type: "image/x-icon" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/iconos/icono-48.png", sizes: "48x48", type: "image/png" },
+      { url: "/iconos/icono-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
 };
