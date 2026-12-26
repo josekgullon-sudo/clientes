@@ -1283,4 +1283,281 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       "TREBEP, titulación del subgrupo C1.",
     ],
   },
+  {
+    slug: "como-preparar-correos",
+    ruta: "/guias/como-preparar-correos",
+    titulo: "Cómo preparar Correos",
+    descripcion:
+      "Cómo preparar Correos, personal laboral fijo: 12 temas, test de 100 preguntas, psicotécnicos y un plan de estudio por bloques.",
+    keywords: [
+      "cómo preparar correos",
+      "estudiar correos personal laboral fijo",
+      "temario correos oposiciones",
+      "examen correos 100 preguntas",
+    ],
+    h1: "Cómo preparar Correos (personal laboral fijo)",
+    entradilla:
+      "El examen junta 90 preguntas del temario y 10 psicotécnicas en 110 minutos. Aquí tienes el mapa de los 12 temas y cómo entrenar el test.",
+    oposicion: "correos",
+    landing: LANDING_OPOSICION.correos,
+    nombreLanding: "Correos",
+    grupo: "Correos",
+    relacionadas: [
+      { href: "/guias/temario-examen-correos", texto: "Temario y examen de Correos" },
+      { href: "/guias/baremo-meritos-correos", texto: "Baremo de méritos de Correos" },
+      { href: "/plan-estudio/correos", texto: "Plan de estudio de Correos" },
+    ],
+    examen: [
+      { n: "100", l: "preguntas: 90 de temario y 10 psicotécnicas" },
+      { n: "110 min", l: "para el cuestionario" },
+      { n: "12", l: "temas del programa oficial" },
+      { n: "0", l: "resta cada error en la última convocatoria" },
+    ],
+    bloques: [
+      {
+        titulo: "Marco postal y personas",
+        texto: "Ley 43/2010, reglamento postal, Grupo Correos, igualdad y prevención. Empieza por el servicio postal universal: se pregunta con artículo.",
+        temas: "Temas 1 y 2",
+      },
+      {
+        titulo: "Productos y herramientas",
+        texto: "Cartas, paquetería, Citypaq, oficinas, Correos Frío e IRIS, SGIE y PDA. Un producto, un test corto y a por el siguiente.",
+        temas: "Temas 3 a 6",
+      },
+      {
+        titulo: "Procesos operativos",
+        texto: "Admisión, tratamiento, transporte y entrega. Es el oficio. Practica el orden del envío, de la ventanilla al buzón.",
+        temas: "Temas 7 a 9",
+      },
+      {
+        titulo: "Cliente, aduanas y cumplimiento",
+        texto: "Atención al cliente, envíos internacionales, datos, blanqueo y ciberseguridad. Cierra con psicotécnicos tres días por semana.",
+        temas: "Temas 10 a 15",
+      },
+    ],
+    errores: [
+      { t: "Estudiar solo el temario de 2022", d: "El reglamento postal vigente es el Real Decreto 437/2024. La Ley 43/2010 sigue siendo la norma base." },
+      { t: "Dejar los productos para el final", d: "Cartas, Paq, Citypaq y burofax se preguntan con detalle. Un test por producto fija más que releer." },
+      { t: "Olvidar los psicotécnicos", d: "Son 10 de las 100 preguntas. Quince minutos, tres días por semana, bastan para no perder ritmo." },
+      { t: "Ignorar el baremo", d: "La fase de méritos puede decidir la plaza. Guarda contratos, cursos y permisos con fecha." },
+    ],
+    plan: [
+      { t: "Semanas 1 a 3", d: "Temas 1 y 2: ley postal, igualdad y prevención. Un tema y diez preguntas al acabar." },
+      { t: "Semanas 4 a 7", d: "Productos, oficinas y herramientas. Alterna test de Citypaq, IRIS y SGIE." },
+      { t: "Semanas 8 a 10", d: "Admisión, tratamiento y entrega. Un simulacro corto cada semana." },
+      { t: "Último mes", d: "Cliente, aduanas, cumplimiento y psicotécnicos. Repasa fallos, no abras temas nuevos la última semana." },
+    ],
+    tests: [
+      { oposicion: "correos", numero: 1, texto: "Tema 1 · Marco postal" },
+      { oposicion: "correos", numero: 3, texto: "Tema 3 · Comunicación y paquetería" },
+      { oposicion: "correos", numero: 7, texto: "Tema 7 · Admisión" },
+      { oposicion: "correos", numero: 9, texto: "Tema 9 · Entrega" },
+    ],
+    faq: [
+      {
+        q: "¿El error resta en Correos?",
+        a: "En la última convocatoria, no. Cada acierto valía 0,60 y el blanco no sumaba. La convocatoria nueva puede cambiarlo: mira las bases cuando salgan.",
+      },
+      {
+        q: "¿Hay dos exámenes distintos?",
+        a: "Sí. Una prueba para Reparto y Agente de Clasificación, y otra para Atención al Cliente. El temario de 12 temas es el mismo.",
+      },
+      {
+        q: "¿Qué título piden?",
+        a: "La última convocatoria pidió ESO o equivalente. Lo concreta cada convocatoria en el portal de empleo de Correos.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: nota("correos"),
+      },
+    ],
+    fuentes: [
+      "Primer desarrollo de bases de Correos, 14 de octubre de 2022, Anexo III.",
+      "Ley 43/2010, del servicio postal universal.",
+      "Real Decreto 437/2024, Reglamento de los servicios postales.",
+    ],
+  },
+  {
+    slug: "temario-examen-correos",
+    ruta: "/guias/temario-examen-correos",
+    titulo: "Temario y examen de Correos",
+    descripcion:
+      "Temario y examen de Correos: 12 temas oficiales, 100 preguntas, 110 minutos y psicotécnicos. Qué entra y cómo se puntúa el test.",
+    keywords: [
+      "temario correos",
+      "examen correos 2026",
+      "12 temas correos",
+      "preguntas examen correos",
+    ],
+    h1: "Temario y examen de Correos",
+    entradilla:
+      "El programa oficial tiene 12 temas. El examen de la última convocatoria fue un test de 100 preguntas en 110 minutos, sin penalización.",
+    oposicion: "correos",
+    landing: LANDING_OPOSICION.correos,
+    nombreLanding: "Correos",
+    grupo: "Correos",
+    relacionadas: [
+      { href: "/guias/como-preparar-correos", texto: "Cómo preparar Correos" },
+      { href: "/guias/baremo-meritos-correos", texto: "Baremo de méritos de Correos" },
+      { href: "/correos", texto: "Test de Correos" },
+    ],
+    examen: [
+      { n: "12", l: "temas del Anexo III" },
+      { n: "90", l: "preguntas de temario" },
+      { n: "10", l: "preguntas psicotécnicas" },
+      { n: "110 min", l: "de tiempo máximo" },
+    ],
+    bloques: [
+      {
+        titulo: "Temas 1 y 2",
+        texto: "Marco normativo postal, Grupo Correos, igualdad, prevención, sostenibilidad e innovación.",
+        temas: "Bloque de base",
+      },
+      {
+        titulo: "Temas 3 a 6",
+        texto: "Comunicación, paquetería, Citypaq, oficinas, nuevas líneas de negocio y herramientas.",
+        temas: "Productos y sistemas",
+      },
+      {
+        titulo: "Temas 7 a 9",
+        texto: "Admisión, tratamiento y transporte, distribución y entrega.",
+        temas: "Procesos operativos",
+      },
+      {
+        titulo: "Temas 10 a 12",
+        texto: "Atención al cliente, internacionalización, aduanas, datos, blanqueo y ciberseguridad.",
+        temas: "Cliente y cumplimiento",
+      },
+    ],
+    errores: [
+      { t: "Memorizar solo títulos", d: "El examen pregunta productos, plazos y herramientas. Baja al detalle de cada tema." },
+      { t: "Usar el reglamento derogado", d: "El Real Decreto 1829/1999 quedó sustituido, salvo un resto de notificaciones. Estudia el de 2024." },
+      { t: "Saltarte el tema 6", d: "IRIS, SGIE, SIE y la PDA salen en el cuestionario. Aprende para qué sirve cada una." },
+      { t: "No mirar las dos pruebas", d: "Reparto y Atención al Cliente comparten temario, pero el corte de la última convocatoria no fue el mismo." },
+    ],
+    plan: [
+      { t: "Primera vuelta", d: "Lee el epígrafe oficial y haz el test del tema. Marca los artículos de la Ley 43/2010." },
+      { t: "Segunda vuelta", d: "Repite los temas de productos y procesos. Ahí se decide gran parte de la nota." },
+      { t: "Tercera vuelta", d: "Simulacros de 100 preguntas con reloj. Cierra con psicotécnicos." },
+      { t: "Antes del examen", d: "Repasa fallos, citas y herramientas. No abras un tema nuevo la víspera." },
+    ],
+    tests: [
+      { oposicion: "correos", numero: 1, texto: "Tema 1 · Marco postal" },
+      { oposicion: "correos", numero: 6, texto: "Tema 6 · Herramientas" },
+      { oposicion: "correos", numero: 12, texto: "Tema 12 · Cumplimiento" },
+    ],
+    faq: [
+      {
+        q: "¿El temario está en el BOE?",
+        a: "No. Correos publicó el programa en el Anexo III del primer desarrollo de bases de 14 de octubre de 2022, en su web.",
+      },
+      {
+        q: "¿Cuántas preguntas tiene el examen?",
+        a: "En la última convocatoria, 100: 90 del temario y 10 psicotécnicas, más 10 de reserva. El tiempo fue de 110 minutos.",
+      },
+      {
+        q: "¿Cuál fue el corte?",
+        a: "Hacía falta 55 aciertos en Reparto y Agente, y 60 en Atención al Cliente. El corte de una convocatoria nueva puede cambiar.",
+      },
+      {
+        q: "¿Puedo practicar el temario ahora?",
+        a: "Sí. En la landing de Correos eliges un tema y haces hasta tres test de diez sin registrarte.",
+      },
+    ],
+    fuentes: [
+      "Anexo III del primer desarrollo de bases de 14 de octubre de 2022.",
+      "Cuestionario oficial de Reparto y Agente de 7 de mayo de 2023.",
+    ],
+  },
+  {
+    slug: "baremo-meritos-correos",
+    ruta: "/guias/baremo-meritos-correos",
+    titulo: "Baremo de méritos de Correos",
+    descripcion:
+      "Baremo de méritos de Correos: experiencia, formación, idiomas y permisos. Qué se valoró en la última convocatoria y cómo preparar la fase.",
+    keywords: [
+      "baremo méritos correos",
+      "concurso correos personal laboral",
+      "méritos correos experiencia",
+      "fase de concurso correos",
+    ],
+    h1: "Baremo de méritos de Correos",
+    entradilla:
+      "Tras el test viene el concurso. En la última convocatoria se valoraron servicios prestados, formación, idiomas y permisos. La nueva puede cambiar el peso.",
+    oposicion: "correos",
+    landing: LANDING_OPOSICION.correos,
+    nombreLanding: "Correos",
+    grupo: "Correos",
+    relacionadas: [
+      { href: "/guias/como-preparar-correos", texto: "Cómo preparar Correos" },
+      { href: "/guias/temario-examen-correos", texto: "Temario y examen de Correos" },
+      { href: "/convocatorias/correos", texto: "Convocatoria de Correos" },
+    ],
+    examen: [
+      { n: "60", l: "puntos máximos del test" },
+      { n: "40", l: "puntos máximos de méritos, referencia 2022" },
+      { n: "12", l: "temas del programa" },
+      { n: "ESO", l: "requisito, no mérito" },
+    ],
+    bloques: [
+      {
+        titulo: "Experiencia",
+        texto: "Los servicios prestados en Correos y, en su caso, en el Grupo, suelen pesar más que un curso suelto. Guarda vida laboral y certificados.",
+        temas: "Fase de concurso",
+      },
+      {
+        titulo: "Formación",
+        texto: "Cursos relacionados con el puesto, con horas y fecha. Un título que ya es requisito de acceso no se puntúa otra vez como mérito.",
+        temas: "Fase de concurso",
+      },
+      {
+        titulo: "Idiomas y permisos",
+        texto: "La última convocatoria valoró idiomas y permisos de conducir, sobre todo para Reparto motorizado. Mira la tabla de la convocatoria vigente.",
+        temas: "Fase de concurso",
+      },
+      {
+        titulo: "Qué no inventar",
+        texto: "No uses el baremo de 2022 como si fuera el de la próxima convocatoria. Cuando Correos publique las bases, esa tabla manda.",
+        temas: "Bases oficiales",
+      },
+    ],
+    errores: [
+      { t: "Dejar los méritos para el final", d: "Pide certificados mientras estudias. Algunos tardan semanas." },
+      { t: "Contar la ESO como mérito", d: "En la última convocatoria la titulación de acceso era requisito, no puntuaba." },
+      { t: "Olvidar la fecha de corte", d: "Solo cuentan los méritos obtenidos hasta la fecha que fijen las bases." },
+      { t: "No pasar el test", d: "Sin superar la prueba no se valoran los méritos. Primero el cuestionario." },
+    ],
+    plan: [
+      { t: "Esta semana", d: "Haz una lista de contratos, cursos, idiomas y permisos. Marca lo que aún no tienes en papel." },
+      { t: "Mientras estudias", d: "Pide la vida laboral y los certificados de empresa. Guarda copias legibles." },
+      { t: "Cuando salgan las bases", d: "Cruza tu lista con el baremo nuevo. No copies el de 2022 sin mirar." },
+      { t: "Tras el examen", d: "Si superas el corte, presenta los méritos en el plazo. Un documento tarde no entra." },
+    ],
+    tests: [
+      { oposicion: "correos", numero: 1, texto: "Tema 1 · Marco postal" },
+      { oposicion: "correos", numero: 2, texto: "Tema 2 · Personas e igualdad" },
+    ],
+    faq: [
+      {
+        q: "¿Cuánto pesa el concurso?",
+        a: "En la convocatoria de 2022 el test llegaba a 60 puntos y los méritos a 40. La próxima convocatoria puede cambiar esas cifras.",
+      },
+      {
+        q: "¿La experiencia en Correos cuenta?",
+        a: "En la última convocatoria, sí: los servicios prestados eran un mérito principal. El detalle lo fijan las bases vigentes.",
+      },
+      {
+        q: "¿Hace falta carnet para Reparto 1?",
+        a: "Sí. El puesto motorizado pedía el permiso de conducción del vehículo. En otros puestos no era requisito.",
+      },
+      {
+        q: "¿Dónde miro el baremo oficial?",
+        a: "En las bases que publique Correos en su portal de empleo. Hasta entonces, usa la última convocatoria solo como referencia.",
+      },
+    ],
+    fuentes: [
+      "Primer desarrollo de bases de 14 de octubre de 2022, fase de valoración de méritos.",
+      "Bases generales de 27 de mayo de 2022.",
+    ],
+  },
 ];

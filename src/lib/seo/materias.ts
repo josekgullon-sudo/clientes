@@ -325,4 +325,11 @@ export const ENLACES_LANDING: Record<string, { href: string; texto: string }[]> 
     { href: "/test/lecrim", texto: "LECrim" },
     { href: "/test/ley-39-2015", texto: "Ley 39/2015" },
   ],
+  correos: [
+    { href: "/test/psicotecnicos", texto: "Psicotécnicos" },
+    { href: "/test/ley-43-2010", texto: "Ley 43/2010" },
+    { href: "/test/lo-3-2018", texto: "Protección de datos" },
+    { href: "/test/lo-3-2007", texto: "Igualdad" },
+    { href: "/test/ley-31-1995", texto: "PRL" },
+  ],
 };

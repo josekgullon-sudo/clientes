@@ -135,6 +135,21 @@ export const PRESETS_CALCULADORA: PresetCalculadora[] = [
     fuente: "Decreto 8/2026, art. 20.2.b. 100 preguntas, cuatro opciones, nota de 0 a 10. Penalización típica de un tercio.",
   },
   {
+    id: "correos",
+    nombre: "Correos",
+    preguntas: 100,
+    opciones: 4,
+    penalizacion: 0,
+    etiquetaPenalizacion: "0",
+    escala: 60,
+    etiquetaEscala: "sobre 60",
+    landing: LANDING_OPOSICION.correos,
+    oposicion: "correos",
+    notaAjuste:
+      "Aquí calculas las 100 preguntas: 90 de temario y 10 psicotécnicas. En la última convocatoria el error no restaba y cada acierto valía 0,60. Ajusta si tu convocatoria cambia.",
+    fuente: "Primer desarrollo de bases de 14 de octubre de 2022. 100 preguntas, 110 minutos, sin penalización. Nota de 0 a 60.",
+  },
+  {
     id: "personalizada",
     nombre: "Personalizada",
     preguntas: 100,
@@ -176,7 +191,7 @@ export const FAQ_CALCULADORA = [
 export const INDICE_CALCULADORA = {
   titulo: "Calculadora nota oposición",
   descripcion:
-    "Calculadora de nota: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia, Policía, Guardia Civil y Policía Local.",
+    "Calculadora de nota: aciertos, fallos y penalización de Auxiliar, Administrativo, Hacienda, Justicia, Policía, Guardia Civil, Policía Local y Correos.",
   ruta: "/calculadora-nota",
 };
 

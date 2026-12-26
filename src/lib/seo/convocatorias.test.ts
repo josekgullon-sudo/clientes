@@ -23,11 +23,12 @@ const SLUGS = [
   "policia-nacional",
   "guardia-civil",
   "policia-local-andalucia",
+  "correos",
 ] as const;
 
 describe("bloque SEO de convocatorias", () => {
-  it("cubre las 8 fichas con slugs limpios y datos oficiales, sin fechas inventadas de corte", () => {
-    expect(FICHAS_CONVOCATORIA).toHaveLength(8);
+  it("cubre las 9 fichas con slugs limpios y datos oficiales, sin fechas inventadas de corte", () => {
+    expect(FICHAS_CONVOCATORIA).toHaveLength(9);
     expect(SLUGS_CONVOCATORIA).toEqual([...SLUGS]);
     for (const slug of SLUGS) {
       const ficha = fichaConvocatoriaPorSlug(slug);
@@ -64,7 +65,7 @@ describe("bloque SEO de convocatorias", () => {
     }
   });
 
-  it("publica el hub y las 8 URLs en el sitemap, sin dobles barras", () => {
+  it("publica el hub y las 9 URLs en el sitemap, sin dobles barras", () => {
     const urls = sitemap().map((e) => e.url);
     expect(urls).toContain(urlAbsoluta("/convocatorias"));
     for (const slug of SLUGS) {

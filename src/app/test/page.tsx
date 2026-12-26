@@ -69,7 +69,7 @@ const ICONO_MATERIA: Record<string, LucideIcon> = {
 export const metadata: Metadata = metadatosPublicos({
   titulo: "Test de oposiciones por ley",
   descripcion:
-    "Test gratis por ley y por tema: Auxiliar, Administrativo, Hacienda, Justicia, Policía, Guardia Civil y Policía Local. Con el BOE.",
+    "Test gratis por ley y por tema: Auxiliar, Administrativo, Hacienda, Justicia, Policía, Guardia Civil, Policía Local y Correos.",
   ruta: "/test",
 });
 

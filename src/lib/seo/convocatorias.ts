@@ -5,8 +5,8 @@ import { RUTA_PLAN } from "./plan-estudio";
 export const REVISION_CONVOCATORIAS = "26 de diciembre de 2026";
 export const RUTA_HUB_CONVOCATORIAS = "/convocatorias";
 
-export type AmbitoConvocatoria = "Estado" | "Justicia" | "Fuerzas y Cuerpos";
-export type GrupoFiltro = "C1" | "C2" | "Escala Básica";
+export type AmbitoConvocatoria = "Estado" | "Justicia" | "Fuerzas y Cuerpos" | "Sociedad estatal";
+export type GrupoFiltro = "C1" | "C2" | "Escala Básica" | "Laboral";
 
 export type FaseConvocatoria = {
   nombre: string;
@@ -59,7 +59,7 @@ export const INDICE_CONVOCATORIAS = {
   ruta: RUTA_HUB_CONVOCATORIAS,
   titulo: "Convocatorias y notas de corte",
   descripcion:
-    "Convocatorias, fechas de examen y notas de corte de 8 oposiciones. Datos del BOE, BOJA y sedes oficiales. Sin cifras inventadas.",
+    "Convocatorias, fechas de examen y notas de corte de las 9 oposiciones. Datos oficiales de cada sede. Sin cifras inventadas.",
   h1: "Convocatorias, fechas de examen",
   h1Acento: "y notas de corte",
   entradilla:
@@ -952,6 +952,112 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       {
         q: "¿Dónde consulto las bases oficiales?",
         a: "En el Boletín Oficial de la Provincia de tu ayuntamiento. El anuncio sale también en el BOE y en el BOJA. El temario común está en el anexo III del Decreto 8/2026.",
+      },
+    ],
+  },
+  {
+    oposicion: "correos",
+    slug: "correos",
+    ruta: "/convocatorias/correos",
+    titulo: "Convocatoria Correos laboral fijo",
+    descripcion:
+      "Convocatoria de Correos: a 26 de diciembre de 2026 no hay bases nuevas. La referencia es el proceso de 2022 y el examen de mayo de 2023.",
+    keywords: [
+      "convocatoria correos",
+      "oposiciones correos 2026",
+      "examen correos fecha",
+      "plazas correos personal laboral",
+    ],
+    h1: "Convocatoria y examen de",
+    h1Acento: "Correos",
+    entradilla:
+      "Correos publica el ingreso en su portal de empleo, no como oposición del BOE. A 26 de diciembre de 2026 no hay bases nuevas ni fecha de examen.",
+    nombreMiga: "Correos",
+    nombreCorto: "Correos",
+    grupo: "Laboral",
+    grupoFiltro: "Laboral",
+    ambito: "Sociedad estatal",
+    sistema: "Concurso-oposición, personal laboral fijo, Grupo IV",
+    organismo: "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+    tipoExamen: "Test de 100 preguntas: 90 de temario y 10 psicotécnicas, 110 minutos",
+    penalizacion: "En la última convocatoria el error no restaba. El blanco no suma.",
+    comoCorte:
+      "En la convocatoria de 2022 hacía falta 55 aciertos en Reparto y Agente de Clasificación, y 60 en Atención al Cliente. Cada acierto valía 0,60, hasta 60 puntos. Después se sumaban hasta 40 puntos de méritos. La convocatoria nueva puede cambiar el corte: no copies esas cifras como si fueran las de 2027.",
+    comoCorteCorto: "Referencia 2022: 55 o 60 aciertos, según la prueba.",
+    estado: "No hay convocatoria nueva publicada. La referencia es el proceso de 7.757 puestos de 2022.",
+    estadoCorto: "Sin bases nuevas publicadas",
+    plazas: "No hay cifra oficial de una convocatoria nueva. La de 2022 ofertó 7.757 puestos de personal laboral fijo.",
+    plazasCorto: "Sin plazas nuevas publicadas",
+    boeCorto: "Portal de empleo de Correos",
+    ventanaHabitual: "Correos publica bases y examen en su portal. No hay un día fijo en el BOE.",
+    fechaExamen: "La fecha la publica Correos. El último examen de ingreso fue el 7 de mayo de 2023.",
+    convocatoriaRef: "Bases de 27 de mayo de 2022 y primer desarrollo de 14 de octubre de 2022.",
+    ciclo:
+      "El ciclo de la última convocatoria fue: bases generales, primer desarrollo con el temario, segundo desarrollo con plazas y plazo, listas, examen y fase de méritos. La convocatoria nueva seguirá el portal de empleo de Correos.",
+    fases: [
+      {
+        nombre: "Acuerdo de empleo",
+        detalle: "El Acuerdo Marco 2025-2028 prevé procesos de ingreso por concurso-oposición. No fija plazas ni fecha.",
+        estado: "hecho",
+      },
+      {
+        nombre: "Bases de la convocatoria",
+        detalle: "Correos tiene que publicar bases, temario y plazo en su portal de empleo.",
+        estado: "ahora",
+      },
+      {
+        nombre: "Plazo de solicitudes",
+        detalle: "Cuando salgan las bases, el plazo y la forma de inscripción vendrán en ese documento.",
+        estado: "pendiente",
+      },
+      {
+        nombre: "Listas de admitidos",
+        detalle: "Se publican en el portal de Correos. Habrá plazo para corregir datos.",
+        estado: "pendiente",
+      },
+      {
+        nombre: "Fecha de examen",
+        detalle: "La fija Correos. No uses la fecha de 2023 como si fuera la próxima.",
+        estado: "pendiente",
+      },
+    ],
+    oficiales: [
+      { href: "https://www.correos.com/personas-y-talento/", texto: "Personas y talento de Correos" },
+      { href: "https://www.correos.com/wp-content/uploads/2022/10/Publicacion-Primer-Desarrollo-Bases-Ingreso-141022.pdf", texto: "Primer desarrollo de bases de 2022" },
+      { href: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-20139", texto: "Ley 43/2010 en el BOE" },
+    ],
+    fuentes: [
+      "Primer desarrollo de bases de Correos, 14 de octubre de 2022.",
+      "Portal de empleo y página Personas y talento de Correos, revisados el 26 de diciembre de 2026.",
+      "Ley 43/2010, disposición adicional primera.",
+    ],
+    landing: LANDING_OPOSICION.correos,
+    plan: RUTA_PLAN.correos,
+    guias: [
+      { href: "/guias/como-preparar-correos", texto: "Cómo preparar Correos" },
+      { href: "/guias/temario-examen-correos", texto: "Temario y examen de Correos" },
+      { href: "/guias/baremo-meritos-correos", texto: "Baremo de méritos de Correos" },
+    ],
+    faq: [
+      {
+        q: "¿Hay convocatoria de Correos abierta?",
+        a: "A 26 de diciembre de 2026, no. No hay bases nuevas, ni plazas oficiales, ni fecha de examen. Las campañas temporales no son el ingreso fijo.",
+      },
+      {
+        q: "¿Dónde se publica?",
+        a: "En el portal de empleo de Correos y en administracion.gob.es. No esperes una oposición del BOE como las de la AGE.",
+      },
+      {
+        q: "¿Cuál fue el corte la última vez?",
+        a: "55 aciertos en Reparto y Agente, y 60 en Atención al Cliente. El error no restaba. La convocatoria nueva puede cambiarlo.",
+      },
+      {
+        q: "¿Cuántas plazas habrá?",
+        a: "No hay cifra oficial. La convocatoria de 2022 ofertó 7.757 puestos. No uses estimaciones de academias como dato.",
+      },
+      {
+        q: "¿Puedo practicar el temario ya?",
+        a: "Sí. En la landing de Correos eliges un tema y haces hasta tres test de diez, con la explicación, sin registrarte.",
       },
     ],
   },

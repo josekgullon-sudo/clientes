@@ -1,0 +1,485 @@
+{
+  "descripcion": "Correos, tema 1. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t01-001",
+      "ley": "ley-43-2010",
+      "articulo": "1.1",
+      "enunciado": "El objeto de la Ley 43/2010 es:",
+      "opciones": [
+        "Regular los servicios postales y garantizar el servicio postal universal",
+        "Regular solo el giro postal internacional",
+        "Crear el monopolio postal de las comunidades autónomas",
+        "Sustituir el Código Civil en materia de contratos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1.1 dice: «la regulación de los servicios postales con el fin de garantizar la prestación del servicio postal universal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-002",
+      "ley": "ley-43-2010",
+      "articulo": "2",
+      "enunciado": "Según la Ley 43/2010, los servicios postales son:",
+      "opciones": [
+        "Servicios reservados en exclusiva a Correos",
+        "Servicios de interés económico general en libre competencia",
+        "Servicios municipales de carácter voluntario",
+        "Servicios privados sin interés general"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2 dice: «Los servicios postales son servicios de interés económico general que se prestan en régimen de libre competencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-003",
+      "ley": "ley-43-2010",
+      "articulo": "3.1",
+      "enunciado": "Los servicios postales consisten en:",
+      "opciones": [
+        "Solo la venta de sellos en estancos",
+        "Únicamente el transporte aéreo de mercancías",
+        "Recogida, admisión, clasificación, transporte",
+        "La gestión tributaria de envíos comerciales"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3.1 dice: «cualesquiera servicios consistentes en la recogida, la admisión, la clasificación, el transporte, la distribución y la entrega de envíos postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-004",
+      "ley": "ley-43-2010",
+      "articulo": "3.3",
+      "enunciado": "Un envío de correspondencia es:",
+      "opciones": [
+        "Cualquier paquete con mercancía comercial",
+        "La publicidad directa sin dirección",
+        "Un libro o un catálogo comercial",
+        "Una comunicación escrita sobre un soporte físico"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 3.3 dice: «la comunicación materializada en forma escrita sobre un soporte físico de cualquier naturaleza».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-005",
+      "ley": "ley-43-2010",
+      "articulo": "3.4",
+      "enunciado": "El envío certificado comporta:",
+      "opciones": [
+        "Una garantía fija contra pérdida, robo o deterioro",
+        "La entrega siempre en menos de dos horas",
+        "La exención de cualquier franqueo",
+        "La apertura del envío en destino"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 3.4 dice: «comporta una garantía fija contra los riesgos de pérdida, robo o deterioro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-006",
+      "ley": "ley-43-2010",
+      "articulo": "3.9",
+      "enunciado": "El operador designado es:",
+      "opciones": [
+        "Cualquier empresa con autorización singular",
+        "El operador al que el Estado encomienda el",
+        "El ayuntamiento que reparte notificaciones",
+        "La empresa de mensajería con más oficinas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.9 dice: «el operador al que el Estado ha encomendado la prestación del servicio postal universal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-007",
+      "ley": "ley-43-2010",
+      "articulo": "5",
+      "enunciado": "Los operadores postales deben garantizar:",
+      "opciones": [
+        "La apertura de todos los envíos en admisión",
+        "La publicación de los datos del destinatario",
+        "El secreto de las comunicaciones postales",
+        "La entrega solo si el envío va abierto"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 5 dice: «plena garantía del secreto de las comunicaciones postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-008",
+      "ley": "ley-43-2010",
+      "articulo": "6.2",
+      "enunciado": "Un envío postal solo puede abrirse, como regla:",
+      "opciones": [
+        "Por decisión del cartero en ruta",
+        "Si el remitente lo pide por teléfono",
+        "Cuando el destinatario no está en casa",
+        "Por resolución motivada de la autoridad judicial"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 6.2 dice: «sólo podrán ser detenidos o interceptados y, en su caso, abiertos por resolución motivada de la autoridad judicial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-009",
+      "ley": "ley-43-2010",
+      "articulo": "8",
+      "enunciado": "El usuario tiene derecho a un servicio postal universal:",
+      "opciones": [
+        "De calidad, permanente",
+        "Solo en capitales de provincia",
+        "Gratuito para cualquier peso",
+        "Limitado a envíos urgentes"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 8 dice: «un servicio postal universal de calidad prestado de forma permanente, en todo el territorio nacional y a precios asequibles».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-010",
+      "ley": "ley-43-2010",
+      "articulo": "10.2",
+      "enunciado": "Las reclamaciones postales deben resolverse en un plazo máximo de:",
+      "opciones": [
+        "Diez días naturales",
+        "Un mes desde su presentación",
+        "Tres meses desde la admisión",
+        "Seis meses desde la entrega"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 10.2 dice: «las reclamaciones deberán ser resueltas conforme a derecho y notificadas a los interesados en el plazo máximo de un mes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-011",
+      "ley": "ley-43-2010",
+      "articulo": "13",
+      "enunciado": "A efectos postales, el envío es del remitente:",
+      "opciones": [
+        "Solo hasta que sale de la oficina de origen",
+        "Hasta que se clasifica en el centro de tratamiento",
+        "Hasta que llega a poder del destinatario",
+        "De forma indefinida, aunque se entregue"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 13 dice: «Los envíos postales serán de titularidad del remitente a efectos postales en tanto no lleguen a poder del destinatario».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-012",
+      "ley": "ley-43-2010",
+      "articulo": "20",
+      "enunciado": "El servicio postal universal se presta:",
+      "opciones": [
+        "Solo en días laborables de grandes ciudades",
+        "Únicamente para empresas con contrato",
+        "A precio libre fijado por cada oficina",
+        "De forma permanente, en todo el territorio y a precio asequible"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 20 dice: «prestados en régimen ordinario y permanente en todo el territorio nacional y a precio asequible para todos los usuarios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-013",
+      "ley": "ley-43-2010",
+      "articulo": "21.1.a",
+      "enunciado": "En el servicio postal universal, las cartas llegan hasta:",
+      "opciones": [
+        "Dos kilogramos de peso",
+        "Veinte kilogramos de peso",
+        "Cien gramos de peso",
+        "Diez kilogramos de peso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 21.1.a dice: «Cartas y tarjetas postales que contengan comunicaciones escritas en cualquier tipo de soporte de hasta dos kilogramos de peso».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-014",
+      "ley": "ley-43-2010",
+      "articulo": "21.1.b",
+      "enunciado": "En el servicio postal universal, los paquetes llegan hasta:",
+      "opciones": [
+        "Dos kilogramos de peso",
+        "Veinte kilogramos de peso",
+        "Cincuenta kilogramos de peso",
+        "Cinco kilogramos de peso"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 21.1.b dice: «Paquetes postales, con o sin valor comercial, de hasta veinte kilogramos de peso».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-015",
+      "ley": "ley-43-2010",
+      "articulo": "22.1.a",
+      "enunciado": "El principio de equidad en el servicio postal universal significa:",
+      "opciones": [
+        "Priorizar siempre a las empresas grandes",
+        "Cobrar más en zonas rurales",
+        "El mismo trato a usuarios en condiciones similares",
+        "Entregar antes a quien pague en metálico"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 22.1.a dice: «ofrecer a los usuarios que estén en condiciones similares el mismo tratamiento y prestaciones idénticas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-016",
+      "ley": "ley-43-2010",
+      "articulo": "23.a",
+      "enunciado": "El operador designado debe recoger envíos, al menos:",
+      "opciones": [
+        "Una vez a la semana en zonas rurales",
+        "Solo cuando haya más de cien envíos",
+        "Únicamente en oficinas de capitales",
+        "Una vez al día laborable, de lunes a viernes"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23.a dice: «Realizar, al menos, una recogida en los puntos de acceso a la red postal todos los días laborables, de lunes a viernes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-017",
+      "ley": "ley-43-2010",
+      "articulo": "24",
+      "enunciado": "La entrega del servicio postal universal se hace, al menos:",
+      "opciones": [
+        "Todos los días laborables, de lunes a viernes",
+        "Solo los martes y jueves",
+        "Una vez al mes en cada domicilio",
+        "Únicamente si el destinatario está en casa"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 24 dice: «Las entregas se practicarán, al menos, todos los días laborables, de lunes a viernes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-018",
+      "ley": "ley-43-2010",
+      "articulo": "24",
+      "enunciado": "Puede recibir un envío en el domicilio:",
+      "opciones": [
+        "Solo el destinatario, sin excepción",
+        "Cualquier persona que esté allí, se identifique y se haga cargo",
+        "Cualquier vecino, aunque no se identifique",
+        "Únicamente un empleado de Correos en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 24 dice: «cualquier persona que se encuentre en el mismo, haga constar su identidad y se haga cargo de ellos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-019",
+      "ley": "ley-43-2010",
+      "articulo": "DA1",
+      "enunciado": "La Ley 43/2010 designó operador del servicio postal universal a:",
+      "opciones": [
+        "Cualquier operador con autorización singular",
+        "La Comisión Nacional del Sector Postal",
+        "La Sociedad Estatal Correos y Telégrafos",
+        "El Ministerio de Hacienda, de forma directa"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo DA1 dice: «La Sociedad Estatal Correos y Telégrafos, S.A., S.M.E., tiene la condición de operador designado por el Estado para prestar el servicio postal universal por un período de 20 años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-020",
+      "ley": "rd-437-2024",
+      "articulo": "1",
+      "enunciado": "El Reglamento de 2024 desarrolla:",
+      "opciones": [
+        "El régimen disciplinario de Correos",
+        "Las tarifas eléctricas de las oficinas",
+        "El convenio colectivo del personal laboral",
+        "La prestación de servicios postales y las garantías de uso"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 1 dice: «desarrollar la regulación en materia de prestación de servicios postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-021",
+      "ley": "rd-437-2024",
+      "articulo": "16",
+      "enunciado": "La admisión de envíos postales se regula en el reglamento vigente en:",
+      "opciones": [
+        "El artículo 16 del Real Decreto 437/2024",
+        "El artículo 1 de la Constitución",
+        "El artículo 90 de la Ley 43/2010",
+        "El artículo 3 del Estatuto de los Trabajadores"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 16 dice: «Artículo 16. Admisión de envíos postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-022",
+      "ley": "rd-437-2024",
+      "articulo": "17",
+      "enunciado": "La entrega de los envíos postales se regula en:",
+      "opciones": [
+        "El artículo 2 de la Ley de Economía Sostenible",
+        "El artículo 17 del Reglamento de 2024",
+        "El artículo 80 de la Ley 43/2010",
+        "El artículo 1 del Código Civil"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 17 dice: «Artículo 17. Entrega de los envíos postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-023",
+      "ley": "rd-437-2024",
+      "articulo": "24",
+      "enunciado": "Los objetos prohibidos para circular como envío postal se recogen en:",
+      "opciones": [
+        "El artículo 3 de la Ley 10/2010",
+        "El artículo 90 de la Ley 43/2010",
+        "El artículo 24 del Real Decreto 437/2024",
+        "El artículo 1 del TREBEP"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 24 dice: «Artículo 24. Objetos prohibidos para circular como envíos postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-t01-024",
+      "ley": "ley-40-2015",
+      "articulo": "117.4",
+      "enunciado": "Según la Ley 40/2015, el personal de las sociedades mercantiles estatales:",
+      "opciones": [
+        "Es siempre funcionario de carrera",
+        "Es personal eventual de confianza",
+        "Se rige solo por el convenio postal",
+        "Se rige por el Derecho laboral"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 117.4 dice: «El personal de las sociedades mercantiles estatales, incluido el que tenga condición de directivo, se regirá por el Derecho laboral».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    }
+  ]
+}

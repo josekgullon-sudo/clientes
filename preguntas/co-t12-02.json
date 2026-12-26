@@ -1,0 +1,485 @@
+{
+  "descripcion": "Correos, tema 12. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-blan-013",
+      "ley": "ley-10-2010",
+      "articulo": "12",
+      "enunciado": "Según el artículo 12 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "En todo caso, en el plazo de un mes desde el establecimiento de la relación de negocio",
+        "Los sujetos obligados aplicarán las medidas reforzadas de diligencia debida previstas en este artículo en las",
+        "Reglamentariamente, podrán determinarse operaciones que serán en todo caso objeto de examen especial por los sujetos",
+        "De no existir operaciones susceptibles de comunicación los sujetos obligados comunicarán esta circunstancia al Servicio"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 12 dispone: «En todo caso, en el plazo de un mes desde el establecimiento de la relación de negocio, los sujetos obligados deberán obtener de estos clientes una copia de los».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-014",
+      "ley": "ley-10-2010",
+      "articulo": "13",
+      "enunciado": "Según el artículo 13 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los datos contenidos en los ficheros creados por los sujetos obligados únicamente podrán ser utilizados para el",
+        "Asimismo, dichas entidades adoptarán medidas adecuadas para asegurar que no entablan o mantienen relaciones de",
+        "Las comunicaciones a que se refiere el apartado precedente se efectuarán sin dilación de conformidad con los",
+        "Los requerimientos precisarán la documentación que haya de ser aportada o los extremos que hayan de ser informados e"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 13 dispone: «Asimismo, dichas entidades adoptarán medidas adecuadas para asegurar que no entablan o mantienen relaciones de corresponsalía con un banco del que se conoce que».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-015",
+      "ley": "ley-10-2010",
+      "articulo": "14",
+      "enunciado": "Según el artículo 14 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Productos u operaciones propicias al anonimato y nuevos desarrollos tecnológicos",
+        "Para ello, y sin perjuicio de lo dispuesto en el artículo 24",
+        "Los sujetos obligados aplicarán las medidas reforzadas de diligencia debida previstas en este artículo en las",
+        "Sin perjuicio de lo establecido en la presente Ley en todo caso"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14 dispone: «Los sujetos obligados aplicarán las medidas reforzadas de diligencia debida previstas en este artículo en las relaciones de negocio u operaciones de personas con».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-016",
+      "ley": "ley-10-2010",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Reglamentariamente, podrán determinarse operaciones que serán en todo caso objeto de examen especial por los sujetos",
+        "De no existir operaciones susceptibles de comunicación los sujetos obligados comunicarán esta circunstancia al Servicio",
+        "Cuando los sujetos obligados a que se refieren las letras m) en todo caso",
+        "Los datos contenidos en los ficheros creados por los sujetos obligados únicamente podrán ser utilizados para el"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15 dispone: «Los datos contenidos en los ficheros creados por los sujetos obligados únicamente podrán ser utilizados para el cumplimiento de las medidas reforzadas de diligencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-017",
+      "ley": "ley-10-2010",
+      "articulo": "16",
+      "enunciado": "Según el artículo 16 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Productos u operaciones propicias al anonimato y nuevos desarrollos tecnológicos",
+        "Las comunicaciones a que se refiere el apartado precedente se efectuarán sin dilación de conformidad con los",
+        "Los requerimientos precisarán la documentación que haya de ser aportada o los extremos que hayan de ser informados e",
+        "Los sujetos obligados conservarán durante un período de diez años la documentación en que se formalice el cumplimiento"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 16 dispone: «Productos u operaciones propicias al anonimato y nuevos desarrollos tecnológicos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-018",
+      "ley": "ley-10-2010",
+      "articulo": "17",
+      "enunciado": "Según el artículo 17 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Para ello, y sin perjuicio de lo dispuesto en el artículo 24",
+        "Reglamentariamente",
+        "Sin perjuicio de lo establecido en la presente Ley",
+        "Para el ejercicio de su función de supervisión e inspección"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 17 dispone: «Reglamentariamente, podrán determinarse operaciones que serán en todo caso objeto de examen especial por los sujetos obligados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-019",
+      "ley": "ley-10-2010",
+      "articulo": "18",
+      "enunciado": "Según el artículo 18 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "De no existir operaciones susceptibles de comunicación los sujetos obligados comunicarán esta circunstancia al Servicio",
+        "Cuando los sujetos obligados a que se refieren las letras m)",
+        "Las comunicaciones a que se refiere el apartado precedente se efectuarán sin dilación de conformidad con los",
+        "Será de aplicación a estos sistemas y procedimientos lo dispuesto en la normativa de protección de datos de carácter"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 18 dispone: «Las comunicaciones a que se refiere el apartado precedente se efectuarán sin dilación de conformidad con los procedimientos correspondientes según el artículo 26 y».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-020",
+      "ley": "ley-10-2010",
+      "articulo": "19",
+      "enunciado": "Según el artículo 19 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los requerimientos precisarán la documentación que haya de ser aportada o los extremos que hayan de ser informados e",
+        "Los sujetos obligados conservarán durante un período de diez años la documentación en que se formalice el cumplimiento",
+        "Los sujetos obligados que operen en España en régimen de libre prestación de servicios deberán asimismo designar un",
+        "Para ello, y sin perjuicio de lo dispuesto en el artículo 24"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 19 dispone: «Para ello, y sin perjuicio de lo dispuesto en el artículo 24, el notario recabará del cliente los datos precisos para valorar la concurrencia de tales indicadores o».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-021",
+      "ley": "ley-10-2010",
+      "articulo": "20",
+      "enunciado": "Según el artículo 20 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "De no existir operaciones susceptibles de comunicación los sujetos obligados comunicarán esta circunstancia al Servicio",
+        "Sin perjuicio de lo establecido en la presente Ley en todo caso sin excepción",
+        "Para el ejercicio de su función de supervisión e inspección en todo caso",
+        "Mediante orden del Ministro Economía y Empresa podrá acordarse la constitución de órganos centralizados de prevención"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 20 dispone: «De no existir operaciones susceptibles de comunicación los sujetos obligados comunicarán esta circunstancia al Servicio Ejecutivo de la Comisión con la periodicidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-022",
+      "ley": "ley-10-2010",
+      "articulo": "21",
+      "enunciado": "Según el artículo 21 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Cuando los sujetos obligados a que se refieren las letras m) en todo caso",
+        "Los requerimientos precisarán la documentación que haya de ser aportada o los extremos que hayan de ser informados e",
+        "Será de aplicación a estos sistemas y procedimientos lo dispuesto en la normativa de protección de datos de carácter",
+        "El informe estará en todo caso a disposición de la Comisión de Prevención del Blanqueo de Capitales e Infracciones"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 21 dispone: «Los requerimientos precisarán la documentación que haya de ser aportada o los extremos que hayan de ser informados e indicarán expresamente el plazo en que deban ser».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-023",
+      "ley": "ley-10-2010",
+      "articulo": "22",
+      "enunciado": "Según el artículo 22 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los sujetos obligados conservarán durante un período de diez años la documentación en que se formalice el cumplimiento",
+        "Los sujetos obligados que operen en España en régimen de libre prestación de servicios deberán asimismo designar un",
+        "Sin perjuicio de lo establecido en la presente Ley",
+        "Las acciones formativas serán objeto de un plan anual que"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 22 dispone: «Sin perjuicio de lo establecido en la presente Ley, los abogados guardarán el deber de secreto profesional de conformidad con la legislación vigente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-024",
+      "ley": "ley-10-2010",
+      "articulo": "24",
+      "enunciado": "Según el artículo 24 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Para el ejercicio de su función de supervisión e inspección",
+        "Mediante orden del Ministro Economía y Empresa podrá acordarse la constitución de órganos centralizados de prevención",
+        "Los sujetos obligados establecerán por escrito y aplicarán políticas",
+        "Cuando los sujetos obligados a que se refieren las letras m)"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 24 dispone: «Cuando los sujetos obligados a que se refieren las letras m) y ñ) del artículo 2.1 intenten disuadir a un cliente de una actividad ilegal, ello no constituirá».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-025",
+      "ley": "ley-10-2010",
+      "articulo": "25",
+      "enunciado": "Según el artículo 25 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los sujetos obligados conservarán durante un período de diez años la documentación en que se formalice el cumplimiento",
+        "Será de aplicación a estos sistemas y procedimientos lo dispuesto en la normativa de protección de datos de carácter",
+        "El informe estará en todo caso a disposición de la Comisión de Prevención del Blanqueo de Capitales e Infracciones",
+        "El Servicio Ejecutivo de la Comisión podrá supervisar la idoneidad de tales medidas"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 25 dispone: «Los sujetos obligados conservarán durante un período de diez años la documentación en que se formalice el cumplimiento de las obligaciones establecidas en la presente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-026",
+      "ley": "ley-10-2010",
+      "articulo": "26",
+      "enunciado": "Según el artículo 26 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los sujetos obligados que operen en España en régimen de libre prestación de servicios deberán asimismo designar un",
+        "Para el ejercicio de su función de supervisión e inspección",
+        "Las acciones formativas serán objeto de un plan anual que",
+        "Los órganos centralizados de prevención a los que se refiere el artículo 27 tendrán la condición de encargados del"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 26 dispone: «Para el ejercicio de su función de supervisión e inspección, el manual estará a disposición del Servicio Ejecutivo de la Comisión y, en caso de convenio, de los».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-027",
+      "ley": "ley-10-2010",
+      "articulo": "26bis",
+      "enunciado": "Según el artículo 26bis de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Mediante orden del Ministro Economía y Empresa podrá acordarse la constitución de órganos centralizados de prevención",
+        "Los sujetos obligados establecerán por escrito y aplicarán políticas",
+        "Será de aplicación a estos sistemas y procedimientos lo dispuesto en la normativa de protección de datos de carácter",
+        "Dichas medidas deberán en todo caso garantizar la trazabilidad de los accesos y comunicaciones de los datos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 26bis dispone: «Será de aplicación a estos sistemas y procedimientos lo dispuesto en la normativa de protección de datos de carácter personal para los sistemas de información de».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-028",
+      "ley": "ley-10-2010",
+      "articulo": "26ter",
+      "enunciado": "Según el artículo 26ter de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "El informe estará en todo caso a disposición de la Comisión de Prevención del Blanqueo de Capitales e Infracciones",
+        "El Servicio Ejecutivo de la Comisión podrá supervisar la idoneidad de tales medidas",
+        "En todo caso, los interesados deberán ser informados acerca de la comunicación de los datos al sistema",
+        "Los sujetos obligados que operen en España en régimen de libre prestación de servicios deberán asimismo designar un"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 26ter dispone: «Los sujetos obligados que operen en España en régimen de libre prestación de servicios deberán asimismo designar un representante ante el Servicio Ejecutivo de la».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-029",
+      "ley": "ley-10-2010",
+      "articulo": "27",
+      "enunciado": "Según el artículo 27 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Mediante orden del Ministro Economía y Empresa podrá acordarse la constitución de órganos centralizados de prevención",
+        "Las acciones formativas serán objeto de un plan anual que en todo caso",
+        "Los órganos centralizados de prevención a los que se refiere el artículo 27 tendrán la condición de encargados del",
+        "Asimismo, de conformidad con el artículo 23 del Reglamento (UE) 2016/679"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 27 dispone: «Mediante orden del Ministro Economía y Empresa podrá acordarse la constitución de órganos centralizados de prevención de las profesiones colegiadas sujetas a la».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-030",
+      "ley": "ley-10-2010",
+      "articulo": "28",
+      "enunciado": "Según el artículo 28 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los sujetos obligados establecerán por escrito y aplicarán políticas",
+        "El informe estará en todo caso a disposición de la Comisión de Prevención del Blanqueo de Capitales e Infracciones",
+        "Dichas medidas deberán en todo caso garantizar la trazabilidad de los accesos y comunicaciones de los datos",
+        "Cuando los medios de pago sean transportados por menores de edad no acompañados"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 28 dispone: «El informe estará en todo caso a disposición de la Comisión de Prevención del Blanqueo de Capitales e Infracciones Monetarias o de sus órganos de apoyo durante los».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-031",
+      "ley": "ley-10-2010",
+      "articulo": "29",
+      "enunciado": "Según el artículo 29 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "El Servicio Ejecutivo de la Comisión podrá supervisar la idoneidad de tales medidas",
+        "En todo caso, los interesados deberán ser informados acerca de la comunicación de los datos al sistema",
+        "Las acciones formativas serán objeto de un plan anual que",
+        "D) Cuando los medios de pago no se pongan a disposición de las autoridades para su control en los términos previstos en"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 29 dispone: «Las acciones formativas serán objeto de un plan anual que, diseñado en función de los riesgos del sector de negocio del sujeto obligado, será aprobado por el órgano».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-032",
+      "ley": "ley-10-2010",
+      "articulo": "30",
+      "enunciado": "Según el artículo 30 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los órganos centralizados de prevención a los que se refiere el artículo 27 tendrán la condición de encargados del",
+        "Asimismo, de conformidad con el artículo 23 del Reglamento (UE) 2016/679",
+        "La Administración tributaria y las Fuerzas",
+        "Los sujetos obligados establecerán por escrito y aplicarán políticas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 30 dispone: «Los sujetos obligados establecerán por escrito y aplicarán políticas y procedimientos adecuados para asegurar altos estándares éticos en la contratación de empleados,».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-033",
+      "ley": "ley-10-2010",
+      "articulo": "31",
+      "enunciado": "Según el artículo 31 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "El Servicio Ejecutivo de la Comisión podrá supervisar la idoneidad de tales medidas",
+        "Dichas medidas deberán en todo caso garantizar la trazabilidad de los accesos y comunicaciones de los datos",
+        "Cuando los medios de pago sean transportados por menores de edad no acompañados",
+        "La información obtenida a partir de la declaración establecida en el artículo 34 o de los controles a que se refiere el"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 31 dispone: «El Servicio Ejecutivo de la Comisión podrá supervisar la idoneidad de tales medidas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-034",
+      "ley": "ley-10-2010",
+      "articulo": "32",
+      "enunciado": "Según el artículo 32 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "En todo caso, los interesados deberán ser informados acerca de la comunicación de los datos al sistema",
+        "Los órganos centralizados de prevención a los que se refiere el artículo 27 tendrán la condición de encargados del",
+        "D) Cuando los medios de pago no se pongan a disposición de las autoridades para su control en los términos previstos en",
+        "En función de un análisis del riesgo podrán extenderse reglamentariamente respecto de las referidas transacciones todas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 32 dispone: «Los órganos centralizados de prevención a los que se refiere el artículo 27 tendrán la condición de encargados del tratamiento a los efectos previstos en la normativa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-035",
+      "ley": "ley-10-2010",
+      "articulo": "32bis",
+      "enunciado": "Según el artículo 32bis de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Asimismo, de conformidad con el artículo 23 del Reglamento (UE) 2016/679",
+        "La Administración tributaria y las Fuerzas en todo caso sin excepción",
+        "Dichas medidas deberán en todo caso garantizar la trazabilidad de los accesos y comunicaciones de los datos",
+        "Atendiendo a los riesgos a que se encuentre expuesto el sector"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 32bis dispone: «Dichas medidas deberán en todo caso garantizar la trazabilidad de los accesos y comunicaciones de los datos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-036",
+      "ley": "ley-10-2010",
+      "articulo": "32ter",
+      "enunciado": "Según el artículo 32ter de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Cuando los medios de pago sean transportados por menores de edad no acompañados",
+        "La información obtenida a partir de la declaración establecida en el artículo 34 o de los controles a que se refiere el",
+        "En todo caso, el abono a los corresponsales que paguen a los beneficiarios de las transferencias se hará necesariamente",
+        "En todo caso, los interesados deberán ser informados acerca de la comunicación de los datos al sistema"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 32ter dispone: «En todo caso, los interesados deberán ser informados acerca de la comunicación de los datos al sistema, así como del acceso que pretendiese llevarse a cabo con».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    }
+  ]
+}

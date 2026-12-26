@@ -1,0 +1,580 @@
+{
+  "descripcion": "Correos, tema 3. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t03-048",
+      "ley": "rd-437-2024",
+      "articulo": "2.3.a",
+      "enunciado": "Según el reglamento postal, una carta es:",
+      "opciones": [
+        "Un paquete con mercancía comercial, siempre",
+        "Una tarjeta postal que circula al descubierto",
+        "Un envío de publicidad directa con mensaje idéntico",
+        "Un envío cerrado cuyo contenido no se indica ni puede conocerse"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.3.a dice: «todo envío cerrado cuyo contenido no se indique ni pueda conocerse».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-t03-049",
+      "ley": "rd-437-2024",
+      "articulo": "2.3.c",
+      "enunciado": "Un paquete postal es:",
+      "opciones": [
+        "Un envío con cualquier objeto",
+        "Solo una carta certificada",
+        "Únicamente un giro postal",
+        "Un telegrama urgente"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.3.c dice: «todo envío que contenga cualquier objeto, producto o materia, con o sin valor comercial, cuya circulación por la red postal no esté prohibida».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-t03-050",
+      "ley": "rd-437-2024",
+      "articulo": "2.3.d",
+      "enunciado": "La publicidad directa debe, entre otros requisitos:",
+      "opciones": [
+        "Ir siempre en sobre cerrado e inviolable",
+        "Remitirse a una pluralidad de destinatarios",
+        "Pescar menos de 20 gramos, sin más",
+        "Llevar un mensaje distinto para cada persona"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.3.d dice: «Que se remita a una pluralidad de destinatarios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-t03-051",
+      "ley": "ley-43-2010",
+      "articulo": "3.2",
+      "enunciado": "No se considera envío postal:",
+      "opciones": [
+        "Cualquier paquete con mercancía",
+        "Una carta de hasta dos kilos",
+        "El que contiene objetos prohibidos o delictivos",
+        "Un libro enviado por una editorial"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3.2 dice: «No se considerarán envío postal ni se podrán admitir como tales los envíos que contengan objetos cuyo tráfico o circulación esté prohibido o sea delito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-t03-078",
+      "ley": "ley-43-2010",
+      "articulo": "3.1",
+      "enunciado": "Entre los servicios postales está:",
+      "opciones": [
+        "Solo la venta de prensa en todo caso",
+        "La recogida, admisión, clasificación, transporte",
+        "Únicamente el giro internacional",
+        "La gestión de multas de tráfico"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.1 dice: «la recogida, la admisión, la clasificación, el transporte, la distribución y la entrega de envíos postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-t03-215",
+      "ley": null,
+      "articulo": "2kg",
+      "enunciado": "La carta ordinaria admite envíos de hasta:",
+      "opciones": [
+        "20 kg en todo caso",
+        "100 g en todo caso",
+        "2 kg",
+        "30 kg en todo caso"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «envíos de hasta 2 kg con entrega de entre 2 y 4 días».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t03-216",
+      "ley": null,
+      "articulo": "norm",
+      "enunciado": "El envío normalizado de carta ordinaria tiene un peso máximo de:",
+      "opciones": [
+        "2 kg en todo caso",
+        "500 g en todo caso",
+        "100 g en todo caso",
+        "20 g"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Peso: 20 g máximo».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t03-217",
+      "ley": null,
+      "articulo": "medidas",
+      "enunciado": "El sobre normalizado de carta ordinaria mide como máximo:",
+      "opciones": [
+        "23,5 x 12 cm",
+        "14 x 9 cm en todo caso",
+        "60 x 60 cm en todo caso",
+        "90 x 90 cm en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «máximas de 23,5 x 12 cm».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t03-218",
+      "ley": null,
+      "articulo": "andorra",
+      "enunciado": "El ámbito nacional de la carta ordinaria incluye:",
+      "opciones": [
+        "Solo la península, sin islas",
+        "Todo el territorio nacional, incluido Andorra",
+        "Únicamente capitales de provincia",
+        "Solo destinos urbanos en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «todo el territorio nacional incluido Andorra».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t03-219",
+      "ley": null,
+      "articulo": "da1",
+      "enunciado": "Las cartas comerciales a Andorra, Canarias, Ceuta y Melilla llevan:",
+      "opciones": [
+        "Un certificado de empadronamiento",
+        "Una autorización judicial",
+        "El impreso DA 1 cumplimentado",
+        "El sello de la CNMC"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Las cartas con contenido comercial destinadas a Andorra, Canarias, Ceuta y Melilla llevarán el impreso DA 1 cumplimentado».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t03-220",
+      "ley": null,
+      "articulo": "paq-est",
+      "enunciado": "Paq Estándar está pensado para:",
+      "opciones": [
+        "Solo documentos urgentes en dos horas",
+        "Únicamente envíos en frío",
+        "Maletas de viaje, en exclusiva",
+        "Envíos que no son urgentes"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Para aquellos envíos que no son urgentes».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales"
+    },
+    {
+      "id": "co-t03-221",
+      "ley": null,
+      "articulo": "paq-prem",
+      "enunciado": "Paq Premium se presenta como:",
+      "opciones": [
+        "Envío adaptado, dónde y cuándo lo necesites",
+        "El envío más lento y económico",
+        "Un servicio solo internacional",
+        "Un giro postal urgente en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Envío adaptado a ti, dónde y cuándo lo necesites».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales"
+    },
+    {
+      "id": "co-t03-222",
+      "ley": null,
+      "articulo": "azul",
+      "enunciado": "El Paquete Azul es:",
+      "opciones": [
+        "Una carta ordinaria normalizada",
+        "Envío de paquetería con entrega en domicilio",
+        "Un burofax con acuse en todo caso",
+        "Un apartado postal en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Envío de paquetería con entrega en domicilio».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales"
+    },
+    {
+      "id": "co-t03-223",
+      "ley": null,
+      "articulo": "citypaq",
+      "enunciado": "Citypaq sirve para:",
+      "opciones": [
+        "Enviar solo cartas ordinarias",
+        "Cobrar giros internacionales",
+        "Recoger",
+        "Presentar escritos a la Administración"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «recoger, enviar o devolver tus paquetes a través de nuestras taquillas inteligentes».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq"
+    },
+    {
+      "id": "co-t03-224",
+      "ley": null,
+      "articulo": "paq",
+      "enunciado": "Para enviar desde Citypaq, el tipo de entrega disponible es:",
+      "opciones": [
+        "Solo carta ordinaria",
+        "Solo burofax",
+        "Cualquier producto postal",
+        "Solo la entrega con Paq"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «para Citypaq solo está disponible la entrega con Paq».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq"
+    },
+    {
+      "id": "co-t03-225",
+      "ley": null,
+      "articulo": "codigo",
+      "enunciado": "El código de Citypaq para depositar un envío está activo durante:",
+      "opciones": [
+        "24 horas",
+        "Una semana en todo caso",
+        "Una hora en todo caso",
+        "Un mes en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «un código de Citypaq que estará activo durante 24h».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq"
+    },
+    {
+      "id": "co-t03-226",
+      "ley": null,
+      "articulo": "ceuta",
+      "enunciado": "En Citypaq, Ceuta y Melilla quedan excluidas por:",
+      "opciones": [
+        "Falta de taquillas en la península",
+        "La existencia de trámites aduaneros",
+        "El peso máximo de 20 g",
+        "La prohibición de paquetería"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Ceuta y Melilla quedan excluidas por la existencia de trámites aduaneros».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq"
+    },
+    {
+      "id": "co-t03-227",
+      "ley": null,
+      "articulo": "productos",
+      "enunciado": "Entre los productos de Correos del módulo de ecommerce está:",
+      "opciones": [
+        "Solo el giro UPU",
+        "El telegrama urgente",
+        "Paq Premium Domicilio",
+        "El apartado postal"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Paq Premium Domicilio».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/empresas/ecommerce/agiliza-la-gestion-de-tus-pedidos/prestashop"
+    },
+    {
+      "id": "co-t03-228",
+      "ley": null,
+      "articulo": "retorno",
+      "enunciado": "Paq Retorno sirve para:",
+      "opciones": [
+        "Enviar solo cartas certificadas",
+        "Cobrar un giro inmediato",
+        "Abrir un apartado postal",
+        "Facilitar las devoluciones a los clientes"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Envíos devueltos sanos y salvos, sin que a tus clientes les cueste nada».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://www.correos.es/es/es/empresas/ecommerce"
+    },
+    {
+      "id": "co-t03-229",
+      "ley": null,
+      "articulo": "citypaq-def",
+      "enunciado": "En el cuestionario oficial, Citypaq se describe como un proyecto de:",
+      "opciones": [
+        "Taquillas para recoger y enviar paquetes",
+        "Investigación internacional de rutas",
+        "Clasificación óptica de cartas",
+        "Giros postales urgentes"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Citypaq».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-pro-001",
+      "ley": "rd-437-2024",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "En todo caso, se considerarán envíos postales aquellos indicados en el artículo 2.3 de la presente disposición",
+        "Con carácter general los envíos postales se entregarán al destinatario o persona autorizada en la dirección que figure",
+        "El apartado de envíos postales se realizará en el interior de las oficinas o dependencias cuando",
+        "Se considerarán objetos prohibidos para circular como envíos postales aquellos cuya circulación no se permita por"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 15 dispone: «En todo caso, se considerarán envíos postales aquellos indicados en el artículo 2.3 de la presente disposición y definidos como tales en el artículo 3.2 de la Ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-pro-002",
+      "ley": "rd-437-2024",
+      "articulo": "16",
+      "enunciado": "Según el artículo 16 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "La entrega se efectuará, con carácter general en todo caso sin excepción",
+        "Se entenderá que un envío está debidamente acondicionado cuando se presente en la forma definitiva en la cual debe ser",
+        "Se entregarán también en oficina, en dependencias propias o en las designadas por los operadores postales",
+        "Los casilleros domiciliarios deberán estar ordenados, a partir del casillero de devoluciones"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 16 dispone: «Se entenderá que un envío está debidamente acondicionado cuando se presente en la forma definitiva en la cual debe ser recogido, transportado y entregado, incluyendo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-pro-003",
+      "ley": "rd-437-2024",
+      "articulo": "17",
+      "enunciado": "Según el artículo 17 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Si el destinatario de un envío certificado, o la persona autorizada, no pudieran o no supieran firmar",
+        "El aviso de llegada en casillero podrá ser sustituido, si así lo acuerdan las partes",
+        "Con carácter general los envíos postales se entregarán al destinatario o persona autorizada en la dirección que figure",
+        "Los casilleros concentrados pluridomiciliarios que se instalen en los entornos especiales deberán reunir las"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 17 dispone: «Con carácter general los envíos postales se entregarán al destinatario o persona autorizada en la dirección que figure en la cubierta del envío postal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-pro-004",
+      "ley": "rd-437-2024",
+      "articulo": "19",
+      "enunciado": "Según el artículo 19 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "El apartado de envíos postales se realizará en el interior de las oficinas o dependencias cuando",
+        "Se considerarán objetos prohibidos para circular como envíos postales aquellos cuya circulación no se permita por",
+        "Admisión de solicitudes, escritos y comunicaciones que los ciudadanos o entidades dirijan a los órganos de las",
+        "La entrega se efectuará, con carácter general"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 19 dispone: «La entrega se efectuará, con carácter general, en el domicilio del destinatario o en la dirección postal o punto de entrega autorizado por éste, en los términos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-pro-005",
+      "ley": "rd-437-2024",
+      "articulo": "20",
+      "enunciado": "Según el artículo 20 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Si el destinatario de un envío certificado, o la persona autorizada, no pudieran o no supieran firmar",
+        "Se entregarán también en oficina, en dependencias propias o en las designadas por los operadores postales",
+        "Los casilleros domiciliarios deberán estar ordenados, a partir del casillero de devoluciones",
+        "A los efectos de aplicación del presente artículo, de acuerdo con lo establecido en el artículo 24 de la Ley 43/2010"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 20 dispone: «Si el destinatario de un envío certificado, o la persona autorizada, no pudieran o no supieran firmar, lo hará en su lugar un testigo, debidamente identificado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-pro-006",
+      "ley": "rd-437-2024",
+      "articulo": "21",
+      "enunciado": "Según el artículo 21 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "El aviso de llegada en casillero podrá ser sustituido, si así lo acuerdan las partes",
+        "El apartado de envíos postales se realizará en el interior de las oficinas o dependencias cuando",
+        "Los casilleros concentrados pluridomiciliarios que se instalen en los entornos especiales deberán reunir las",
+        "A) Los envíos postales dirigidos a personas fallecidas, con carácter general"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 21 dispone: «El apartado de envíos postales se realizará en el interior de las oficinas o dependencias cuando, por razones de volumen, densidad o naturaleza de los mismos no sea».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-pro-007",
+      "ley": "rd-437-2024",
+      "articulo": "22",
+      "enunciado": "Según el artículo 22 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Se considerarán objetos prohibidos para circular como envíos postales aquellos cuya circulación no se permita por",
+        "Admisión de solicitudes, escritos y comunicaciones que los ciudadanos o entidades dirijan a los órganos de las",
+        "Se entregarán también en oficina, en dependencias propias o en las designadas por los operadores postales",
+        "Se exceptúan aquellos envíos en que el remitente así lo autorice de forma expresa en la cubierta de los mismos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 22 dispone: «Se entregarán también en oficina, en dependencias propias o en las designadas por los operadores postales, en las condiciones contractuales pactadas, aquellos envíos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    },
+    {
+      "id": "co-pro-008",
+      "ley": "rd-437-2024",
+      "articulo": "23",
+      "enunciado": "Según el artículo 23 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Los casilleros domiciliarios deberán estar ordenados, a partir del casillero de devoluciones",
+        "A los efectos de aplicación del presente artículo, de acuerdo con lo establecido en el artículo 24 de la Ley 43/2010",
+        "Los operadores postales consignarán en el reverso de los envíos, cualquiera que sea su clase o modalidad",
+        "El aviso de llegada en casillero podrá ser sustituido, si así lo acuerdan las partes"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23 dispone: «El aviso de llegada en casillero podrá ser sustituido, si así lo acuerdan las partes, por la comunicación al destinatario, por cualquier medio electrónico pactado, de».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 3
+      }
+    }
+  ]
+}

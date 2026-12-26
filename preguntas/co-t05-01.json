@@ -1,0 +1,592 @@
+{
+  "descripcion": "Correos, tema 5. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t05-242",
+      "ley": null,
+      "articulo": "logistica",
+      "enunciado": "Correos Logística se encarga de:",
+      "opciones": [
+        "El transporte a temperatura controlada, en exclusiva",
+        "La gestión de la cadena de suministro para empresas",
+        "Las telecomunicaciones del Grupo",
+        "La paquetería urgente de Correos Express"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «la gestión de la cadena de suministro para las empresas que contraten el servicio».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t05-243",
+      "ley": null,
+      "articulo": "frio",
+      "enunciado": "El envío en frío de Correos controla:",
+      "opciones": [
+        "Solo el peso volumétrico",
+        "Únicamente el código postal",
+        "A tiempo real la cadena de frío",
+        "La firma del destinatario, sin más"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «controlamos a tiempo real la cadena de frío de tu envío».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales"
+    },
+    {
+      "id": "co-t05-244",
+      "ley": null,
+      "articulo": "cold",
+      "enunciado": "El servicio Cold Chain de Correos Frío para farmacia usa:",
+      "opciones": [
+        "Solo vehículos frigoríficos",
+        "Únicamente vehículos isotermos",
+        "Contenedores abiertos",
+        "Cajas isotérmicas"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Cajas isotérmicas».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t05-245",
+      "ley": null,
+      "articulo": "frio-sect",
+      "enunciado": "Correos Frío ofrece soluciones específicas para:",
+      "opciones": [
+        "Alimentación y farmacia",
+        "Solo filatelia",
+        "Únicamente giros",
+        "Trámites de extranjería"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Alimentación y Farmacia».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      },
+      "fuente": "https://www.correos.es/es/es/particulares"
+    },
+    {
+      "id": "co-t05-246",
+      "ley": null,
+      "articulo": "maleta",
+      "enunciado": "Paq Maleta permite:",
+      "opciones": [
+        "Facturar maletas en el aeropuerto",
+        "Enviar el equipaje sin cargarlo uno mismo",
+        "Guardar maletas en Citypaq, solo",
+        "Enviar cartas de 20 g en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Ahora con Correos tus maletas van directas a las vacaciones».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales"
+    },
+    {
+      "id": "co-t05-247",
+      "ley": null,
+      "articulo": "bici",
+      "enunciado": "Paq Bicicleta está pensado para:",
+      "opciones": [
+        "Alquilar bicicletas en oficinas",
+        "Reparar bicis en el CTA",
+        "Llevar la bici con embalajes especializados",
+        "Enviar solo ruedas sueltas"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Paq Bicicleta».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales"
+    },
+    {
+      "id": "co-t05-248",
+      "ley": null,
+      "articulo": "nexea",
+      "enunciado": "En 2023 Correos absorbió la actividad de:",
+      "opciones": [
+        "Correos Express Portugal",
+        "Correos Telecom",
+        "La CNMC en todo caso",
+        "Nexea, de gestión documental"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «En 2023 Correos absorbió la actividad de su filial Nexea».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-neg-001",
+      "ley": "rd-437-2024",
+      "articulo": "31",
+      "enunciado": "Según el artículo 31 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "A los efectos de aplicación del presente artículo, de acuerdo con lo establecido en el artículo 24 de la Ley 43/2010",
+        "Se exceptúan aquellos envíos en que el remitente así lo autorice de forma expresa en la cubierta de los mismos",
+        "Análogo procedimiento se seguirá, en cuanto sea posible, con los objetos depositados en los buzones",
+        "C) Observar la máxima corrección con los ciudadanos y demás personal adscrito a las instalaciones"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 31 dispone: «A los efectos de aplicación del presente artículo, de acuerdo con lo establecido en el artículo 24 de la Ley 43/2010, de 30 de diciembre, las zonas con muy baja».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-002",
+      "ley": "rd-437-2024",
+      "articulo": "32",
+      "enunciado": "Según el artículo 32 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Los operadores postales consignarán en el reverso de los envíos, cualquiera que sea su clase o modalidad",
+        "A) Los envíos postales dirigidos a personas fallecidas, con carácter general",
+        "El operador postal que haya procedido con objetos de circulación prohibida en cualquiera de las formas señaladas en el",
+        "Los funcionarios de la inspección postal documentarán sus actuaciones mediante comunicaciones, requerimientos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 32 dispone: «a) Los envíos postales dirigidos a personas fallecidas, con carácter general, serán entregados a sus herederos o a aquellos que tengan la administración de la».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-003",
+      "ley": "rd-437-2024",
+      "articulo": "33",
+      "enunciado": "Según el artículo 33 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Los objetos de valor contenidos en los envíos postales caducados mencionados en los párrafos anteriores de este",
+        "A estos efectos, deberán acondicionarse dichos envíos en todo caso",
+        "Se exceptúan aquellos envíos en que el remitente así lo autorice de forma expresa en la cubierta de los mismos",
+        "C) Las actuaciones que deban llevarse a cabo por el inspeccionado en el marco de las actuaciones inspectoras con el fin"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 33 dispone: «Se exceptúan aquellos envíos en que el remitente así lo autorice de forma expresa en la cubierta de los mismos, en la forma que tenga establecida el operador postal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-004",
+      "ley": "rd-437-2024",
+      "articulo": "34",
+      "enunciado": "Según el artículo 34 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Análogo procedimiento se seguirá, en cuanto sea posible, con los objetos depositados en los buzones",
+        "C) Observar la máxima corrección con los ciudadanos y demás personal adscrito a las instalaciones",
+        "En particular, constará en una diligencia el consentimiento del interesado para el acceso",
+        "Los operadores postales consignarán en el reverso de los envíos, cualquiera que sea su clase o modalidad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 34 dispone: «Los operadores postales consignarán en el reverso de los envíos, cualquiera que sea su clase o modalidad, la causa de la imposibilidad de la entrega».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-005",
+      "ley": "rd-437-2024",
+      "articulo": "35",
+      "enunciado": "Según el artículo 35 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Los objetos de valor contenidos en los envíos postales caducados mencionados en los párrafos anteriores de este",
+        "El operador postal que haya procedido con objetos de circulación prohibida en cualquiera de las formas señaladas en el",
+        "Los funcionarios de la inspección postal documentarán sus actuaciones mediante comunicaciones, requerimientos",
+        "C) Cuando las actuaciones de comprobación e investigación revistan una especial complejidad o exijan un especial"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 35 dispone: «Los objetos de valor contenidos en los envíos postales caducados mencionados en los párrafos anteriores de este apartado podrán ser donados o proceder a cualquier».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-006",
+      "ley": "rd-437-2024",
+      "articulo": "36",
+      "enunciado": "Según el artículo 36 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "A estos efectos, deberán acondicionarse dichos envíos en todo caso",
+        "Análogo procedimiento se seguirá, en cuanto sea posible, con los objetos depositados en los buzones",
+        "C) Las actuaciones que deban llevarse a cabo por el inspeccionado en el marco de las actuaciones inspectoras con el fin",
+        "E) En su caso, las posibles medidas que deberá adoptar el inspeccionado para subsanar los incumplimientos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 36 dispone: «Análogo procedimiento se seguirá, en cuanto sea posible, con los objetos depositados en los buzones».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-007",
+      "ley": "rd-437-2024",
+      "articulo": "37",
+      "enunciado": "Según el artículo 37 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "C) Observar la máxima corrección con los ciudadanos y demás personal adscrito a las instalaciones",
+        "En particular, constará en una diligencia el consentimiento del interesado para el acceso",
+        "El operador postal que haya procedido con objetos de circulación prohibida en cualquiera de las formas señaladas en el",
+        "El Registro General de Empresas Prestadoras de Servicios Postales dependerá de la Subdirección General de Régimen"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 37 dispone: «El operador postal que haya procedido con objetos de circulación prohibida en cualquiera de las formas señaladas en el apartado anterior, informará, si procede, al».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-008",
+      "ley": "rd-437-2024",
+      "articulo": "38",
+      "enunciado": "Según el artículo 38 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Los funcionarios de la inspección postal documentarán sus actuaciones mediante comunicaciones, requerimientos",
+        "C) Cuando las actuaciones de comprobación e investigación revistan una especial complejidad o exijan un especial",
+        "En la sección B se inscribirá la información relativa a los operadores que presten servicios postales incluidos en el",
+        "A estos efectos, deberán acondicionarse dichos envíos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 38 dispone: «A estos efectos, deberán acondicionarse dichos envíos, de tal forma que sea posible su apertura y cierre para facilitar la inspección de su contenido».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-009",
+      "ley": "rd-437-2024",
+      "articulo": "39",
+      "enunciado": "Según el artículo 39 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "C) Observar la máxima corrección con los ciudadanos y demás personal adscrito a las instalaciones",
+        "C) Las actuaciones que deban llevarse a cabo por el inspeccionado en el marco de las actuaciones inspectoras con el fin",
+        "E) En su caso, las posibles medidas que deberá adoptar el inspeccionado para subsanar los incumplimientos",
+        "La primera inscripción se practicará de oficio una vez otorgada la autorización administrativa singular o recibida la"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 39 dispone: «c) Observar la máxima corrección con los ciudadanos y demás personal adscrito a las instalaciones y servicios inspeccionados y procurar, en la medida de lo posible,».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-neg-010",
+      "ley": "rd-437-2024",
+      "articulo": "40",
+      "enunciado": "Según el artículo 40 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "En particular, constará en una diligencia el consentimiento del interesado para el acceso",
+        "Los funcionarios de la inspección postal documentarán sus actuaciones mediante comunicaciones, requerimientos",
+        "El Registro General de Empresas Prestadoras de Servicios Postales dependerá de la Subdirección General de Régimen",
+        "La certificación de la primera inscripción registral en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 40 dispone: «Los funcionarios de la inspección postal documentarán sus actuaciones mediante comunicaciones, requerimientos, informes, diligencias y actas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-001",
+      "ley": "ley-40-2015",
+      "articulo": "113",
+      "enunciado": "Según el artículo 113 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "En ningún caso podrán disponer de facultades que impliquen el ejercicio de autoridad pública",
+        "La responsabilidad que le corresponda al empleado público como miembro del consejo de administración será directamente",
+        "Los consorcios se regirán por lo establecido en esta Ley, en la normativa autonómica de desarrollo y sus estatutos",
+        "Mediante Ley, podrán modificarse los límites anteriores cuando la estructura"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 113 dispone: «En ningún caso podrán disponer de facultades que impliquen el ejercicio de autoridad pública, sin perjuicio de que excepcionalmente la ley pueda atribuirle el».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-002",
+      "ley": "ley-40-2015",
+      "articulo": "114",
+      "enunciado": "Según el artículo 114 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "Las sociedades mercantiles estatales elaborarán anualmente un presupuesto de explotación y capital",
+        "B) Un análisis que justifique que la forma jurídica propuesta resulta más eficiente frente a la creación de un",
+        "Los estatutos de cada consorcio determinarán la Administración Pública a la que estará adscrito de conformidad con lo",
+        "En los consorcios en los que participe la Administración General del Estado o sus organismos públicos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 114 dispone: «b) Un análisis que justifique que la forma jurídica propuesta resulta más eficiente frente a la creación de un organismo público u otras alternativas de organización».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-003",
+      "ley": "ley-40-2015",
+      "articulo": "115",
+      "enunciado": "Según el artículo 115 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "Los consorcios podrán realizar actividades de fomento en todo caso",
+        "Se modifica por la disposición final 23.1 de la Ley 31/2022, de 23 de diciembre",
+        "La responsabilidad que le corresponda al empleado público como miembro del consejo de administración será directamente",
+        "C) Órganos de gobiernos y administración, así como su composición y funcionamiento"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 115 dispone: «La responsabilidad que le corresponda al empleado público como miembro del consejo de administración será directamente asumida por la Administración General del».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-004",
+      "ley": "ley-40-2015",
+      "articulo": "117",
+      "enunciado": "Según el artículo 117 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "Los consorcios se regirán por lo establecido en esta Ley, en la normativa autonómica de desarrollo y sus estatutos",
+        "Mediante Ley, podrán modificarse los límites anteriores cuando la estructura",
+        "El derecho de separación habrá de ejercitarse mediante escrito notificado al máximo órgano de gobierno del consorcio",
+        "Las sociedades mercantiles estatales elaborarán anualmente un presupuesto de explotación y capital"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 117 dispone: «Las sociedades mercantiles estatales elaborarán anualmente un presupuesto de explotación y capital y un plan de actuación que forma parte del Programa Plurianual, que».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-005",
+      "ley": "ley-40-2015",
+      "articulo": "118",
+      "enunciado": "Según el artículo 118 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "Los consorcios podrán realizar actividades de fomento",
+        "Los estatutos de cada consorcio determinarán la Administración Pública a la que estará adscrito de conformidad con lo",
+        "En los consorcios en los que participe la Administración General del Estado o sus organismos públicos",
+        "La efectiva separación del consorcio se producirá una vez determinada la cuota de separación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 118 dispone: «Los consorcios podrán realizar actividades de fomento, prestacionales o de gestión común de servicios públicos y cuantas otras estén previstas en las leyes».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-006",
+      "ley": "ley-40-2015",
+      "articulo": "119",
+      "enunciado": "Según el artículo 119 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "Se modifica por la disposición final 23.1 de la Ley 31/2022, de 23 de diciembre",
+        "Los consorcios se regirán por lo establecido en esta Ley, en la normativa autonómica de desarrollo y sus estatutos",
+        "C) Órganos de gobiernos y administración, así como su composición y funcionamiento",
+        "A falta de previsión estatutaria, se tendrán en cuenta tanto el porcentaje de las aportaciones que haya efectuado cada"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 119 dispone: «Los consorcios se regirán por lo establecido en esta Ley, en la normativa autonómica de desarrollo y sus estatutos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-007",
+      "ley": "ley-40-2015",
+      "articulo": "120",
+      "enunciado": "Según el artículo 120 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "Mediante Ley, podrán modificarse los límites anteriores cuando la estructura",
+        "El derecho de separación habrá de ejercitarse mediante escrito notificado al máximo órgano de gobierno del consorcio",
+        "Los estatutos de cada consorcio determinarán la Administración Pública a la que estará adscrito de conformidad con lo",
+        "C) La mayoría de derechos de voto en su patronato corresponda a representantes de la Administración General del Estado"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 120 dispone: «Los estatutos de cada consorcio determinarán la Administración Pública a la que estará adscrito de conformidad con lo previsto en este artículo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-008",
+      "ley": "ley-40-2015",
+      "articulo": "121",
+      "enunciado": "Según el artículo 121 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "En los consorcios en los que participe la Administración General del Estado o sus organismos públicos",
+        "La efectiva separación del consorcio se producirá una vez determinada la cuota de separación",
+        "G) Si la aplicación de los anteriores no resultara determinante, se adscribirá a la Administración General del Estado",
+        "Se modifica por la disposición final 23.1 de la Ley 31/2022, de 23 de diciembre"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 121 dispone: «Se modifica por la disposición final 23.1 de la Ley 31/2022, de 23 de diciembre».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-009",
+      "ley": "ley-40-2015",
+      "articulo": "122",
+      "enunciado": "Según el artículo 122 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "Mediante Ley, podrán modificarse los límites anteriores cuando la estructura",
+        "C) Órganos de gobiernos y administración, así como su composición y funcionamiento",
+        "A falta de previsión estatutaria, se tendrán en cuenta tanto el porcentaje de las aportaciones que haya efectuado cada",
+        "La contratación de las fundaciones del sector público estatal se ajustará a lo dispuesto en la legislación sobre"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 122 dispone: «Mediante Ley, podrán modificarse los límites anteriores cuando la estructura y composición de los consorcios adscritos a una administración así lo requiera».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-010",
+      "ley": "ley-40-2015",
+      "articulo": "123",
+      "enunciado": "Según el artículo 123 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "El derecho de separación habrá de ejercitarse mediante escrito notificado al máximo órgano de gobierno del consorcio",
+        "En los consorcios en los que participe la Administración General del Estado o sus organismos públicos",
+        "C) La mayoría de derechos de voto en su patronato corresponda a representantes de la Administración General del Estado",
+        "Régimen presupuestario, de contabilidad, de control económico-financiero y de personal"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 123 dispone: «En los consorcios en los que participe la Administración General del Estado o sus organismos públicos y entidades vinculados o dependientes se requerirá:».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-011",
+      "ley": "ley-40-2015",
+      "articulo": "124",
+      "enunciado": "Según el artículo 124 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "La efectiva separación del consorcio se producirá una vez determinada la cuota de separación",
+        "G) Si la aplicación de los anteriores no resultara determinante, se adscribirá a la Administración General del Estado",
+        "C) Órganos de gobiernos y administración, así como su composición y funcionamiento",
+        "No obstante, por Acuerdo del Consejo de Ministros podrá modificarse el Ministerio al que se adscriba inicialmente la"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 124 dispone: «c) Órganos de gobiernos y administración, así como su composición y funcionamiento, con indicación expresa del régimen de adopción de acuerdos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    },
+    {
+      "id": "co-soc-012",
+      "ley": "ley-40-2015",
+      "articulo": "125",
+      "enunciado": "Según el artículo 125 de la Ley 40/2015, ¿qué se dispone?",
+      "opciones": [
+        "A falta de previsión estatutaria, se tendrán en cuenta tanto el porcentaje de las aportaciones que haya efectuado cada",
+        "La contratación de las fundaciones del sector público estatal se ajustará a lo dispuesto en la legislación sobre",
+        "La responsabilidad que le corresponda al empleado público como miembro del patronato será directamente asumida por la",
+        "El derecho de separación habrá de ejercitarse mediante escrito notificado al máximo órgano de gobierno del consorcio"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 125 dispone: «El derecho de separación habrá de ejercitarse mediante escrito notificado al máximo órgano de gobierno del consorcio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 5
+      }
+    }
+  ]
+}

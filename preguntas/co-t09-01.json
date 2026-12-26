@@ -1,0 +1,374 @@
+{
+  "descripcion": "Correos, tema 9. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t09-041",
+      "ley": "rd-437-2024",
+      "articulo": "20",
+      "enunciado": "La entrega de envíos certificados se regula en el reglamento en:",
+      "opciones": [
+        "El artículo 20",
+        "El artículo 1",
+        "El artículo 56",
+        "El artículo 3 de la Ley 10/2010"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 20 dice: «Artículo 20. Entrega de los envíos certificados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-042",
+      "ley": "rd-437-2024",
+      "articulo": "23",
+      "enunciado": "Los avisos de llegada se regulan en:",
+      "opciones": [
+        "El artículo 5 de la Ley 43/2010",
+        "El artículo 23 del Real Decreto 437/2024",
+        "El artículo 2 de la LO 3/2018",
+        "El artículo 90 del Código Civil"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 23 dice: «Artículo 23. Avisos de llegada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-043",
+      "ley": "rd-437-2024",
+      "articulo": "33",
+      "enunciado": "Los envíos rehusados se regulan en:",
+      "opciones": [
+        "El artículo 1 de la Ley 19/2013",
+        "El artículo 8 de la LO 3/2007",
+        "El artículo 33 del reglamento postal vigente",
+        "El artículo 100 de la Ley 43/2010"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 33 dice: «Artículo 33. Envíos rehusados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-063",
+      "ley": "rd-437-2024",
+      "articulo": "17",
+      "enunciado": "Los envíos se entregan, como regla:",
+      "opciones": [
+        "A cualquier vecino, sin identificarse",
+        "Solo en la oficina de origen",
+        "Al destinatario o persona autorizada en la",
+        "Únicamente si el envío va abierto"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 17 dice: «los envíos postales se entregarán al destinatario o persona autorizada en la dirección que figure en la cubierta del envío postal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-064",
+      "ley": "rd-437-2024",
+      "articulo": "18",
+      "enunciado": "Para recibir un envío, la persona autorizada debe:",
+      "opciones": [
+        "Firmar sin mostrar documento, siempre",
+        "Pagar de nuevo el franqueo en todo caso",
+        "Abrir el envío delante del cartero",
+        "Identificarse, salvo notorio conocimiento del empleado"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 18 dice: «tendrá que identificarse ante el empleado del operador postal que efectúe la entrega».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-065",
+      "ley": "rd-437-2024",
+      "articulo": "2.2.e",
+      "enunciado": "La distribución es:",
+      "opciones": [
+        "La operación en el local de destino",
+        "La recogida en el buzón de origen",
+        "La venta del producto en oficina",
+        "El alta del cliente en la web"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.2.e dice: «cualquier operación realizada en los locales de destino del operador postal a donde ha sido transportado el envío postal de forma inmediatamente previa a su entrega final».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-066",
+      "ley": "ley-43-2010",
+      "articulo": "17",
+      "enunciado": "El destinatario puede rehusar un envío:",
+      "opciones": [
+        "Solo después de abrirlo y usarlo",
+        "Antes de abrirlo, y el operador deja constancia",
+        "Únicamente si el remitente lo autoriza por teléfono",
+        "Nunca, si el envío ya salió a reparto"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 17 dice: «podrá rehusarlos antes de abrirlos, de lo que el operador dejará constancia por escrito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-071",
+      "ley": "rd-437-2024",
+      "articulo": "23",
+      "enunciado": "Si no se puede entregar en el acto, el reglamento regula:",
+      "opciones": [
+        "La venta de sellos",
+        "El alta en el registro de operadores",
+        "Los avisos de llegada",
+        "La emisión de moneda"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 23 dice: «Artículo 23. Avisos de llegada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-072",
+      "ley": "rd-437-2024",
+      "articulo": "33",
+      "enunciado": "Si el destinatario rechaza el envío, se trata de:",
+      "opciones": [
+        "Un envío nunca admitido",
+        "Un giro postal",
+        "Una carta ordinaria sin dirección",
+        "Un envío rehusado"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 33 dice: «Artículo 33. Envíos rehusados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      }
+    },
+    {
+      "id": "co-t09-275",
+      "ley": null,
+      "articulo": "oficina",
+      "enunciado": "Los envíos con entrega en oficina se cursan:",
+      "opciones": [
+        "A domicilio, con el resto del reparto",
+        "Mezclados con los envíos avisados",
+        "A la oficina, en el primer enlace",
+        "De vuelta al remitente, siempre"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Se cursan a la oficina correspondiente en el primer enlace disponible, diferenciados de los avisados».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t09-276",
+      "ley": null,
+      "articulo": "cert-intentos",
+      "enunciado": "Una carta certificada nacional consta, con carácter general, de:",
+      "opciones": [
+        "Un solo intento",
+        "Tres intentos, siempre",
+        "Cinco intentos",
+        "Dos intentos de entrega"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Consta de 2 intentos de entrega, antes de devolvérsela al remitente».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t09-277",
+      "ley": null,
+      "articulo": "colectivo",
+      "enunciado": "En una unidad de distribución, no es tarea colectiva:",
+      "opciones": [
+        "El embarriado",
+        "La descarga en todo caso",
+        "La apertura en todo caso",
+        "La clasificación por códigos"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «El embarriado».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t09-278",
+      "ley": null,
+      "articulo": "firma",
+      "enunciado": "No es obligatorio recoger firma en la PDA, en entrega registrada, para:",
+      "opciones": [
+        "El burofax en todo caso",
+        "El telegrama",
+        "El Paq estándar",
+        "Las notificaciones"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Telegrama».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t09-279",
+      "ley": null,
+      "articulo": "prioridad",
+      "enunciado": "Si hay que priorizar registrados, un orden correcto empieza por:",
+      "opciones": [
+        "Paq estándar, antes que la valija",
+        "Depósitos del día anterior, en primer lugar",
+        "Valija y paquete azul, antes que paq estándar",
+        "Paquete azul, después de paq estándar"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Valija, paquete azul, depósitos del día anterior, paq estándar».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t09-280",
+      "ley": null,
+      "articulo": "alcance",
+      "enunciado": "En el embarriado, la bolsa de alcance:",
+      "opciones": [
+        "Nunca se prioriza en todo caso",
+        "Da igual el orden en todo caso",
+        "Solo se prioriza si hay certificados",
+        "Se prioriza sobre el carro o el cofre de moto"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Sí, se prioriza el contenido de la bolsa de alcance».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t09-281",
+      "ley": null,
+      "articulo": "estacion",
+      "enunciado": "No es causa de estacionamiento por asignación directa:",
+      "opciones": [
+        "El destinatario ausente",
+        "La rotura en todo caso",
+        "El código postal incorrecto",
+        "Otras incidencias de admisión en unidad"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Destinatario ausente».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t09-282",
+      "ley": null,
+      "articulo": "modify",
+      "enunciado": "Correos Modify permite:",
+      "opciones": [
+        "Cambiar el peso del envío ya admitido",
+        "Gestionar la entrega si no vas a estar en casa",
+        "Anular el franqueo pagado",
+        "Abrir el paquete en ruta en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «ahora puedes gestionar la entrega de tu envío».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir"
+    },
+    {
+      "id": "co-t09-283",
+      "ley": null,
+      "articulo": "pin",
+      "enunciado": "Si no llega el PIN de Citypaq, se puede:",
+      "opciones": [
+        "Abrir la taquilla con el DNI, sin más",
+        "Recogerlo en cualquier comercio",
+        "Pedir el reenvío del PIN",
+        "Anular el envío en el acto"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Reenvío de PIN».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 9
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq"
+    }
+  ]
+}

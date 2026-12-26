@@ -50,7 +50,8 @@ describe("landings de oposiciones", () => {
     expect(landingDeOposicion("policia-nacional")).toBe("/policia");
     expect(landingDeOposicion("guardia-civil")).toBe("/guardia-civil");
     expect(landingDeOposicion("policia-local-andalucia")).toBe("/policia-local-andalucia");
-    expect(ENLACES_OPOSICIONES).toHaveLength(8);
+    expect(landingDeOposicion("correos")).toBe("/correos");
+    expect(ENLACES_OPOSICIONES).toHaveLength(9);
   });
 });
 

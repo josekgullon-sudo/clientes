@@ -1,0 +1,489 @@
+{
+  "descripcion": "Correos, tema 12. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t12-034",
+      "ley": "lo-3-2018",
+      "articulo": "1.a",
+      "enunciado": "La LO 3/2018 tiene por objeto, entre otros:",
+      "opciones": [
+        "Regular solo el mercado postal",
+        "Adaptar el ordenamiento español al Reglamento 2016/679",
+        "Crear el servicio postal universal",
+        "Fijar el baremo de méritos de Correos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 1.a dice: «Adaptar el ordenamiento jurídico español al Reglamento (UE) 2016/679 del Parlamento Europeo y el Consejo, de 27 de abril de 2016».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-t12-035",
+      "ley": "ley-10-2010",
+      "articulo": "1.1",
+      "enunciado": "La Ley 10/2010 tiene por objeto:",
+      "opciones": [
+        "La regulación del servicio postal universal",
+        "La creación de Citypaq en todo caso",
+        "La protección de la integridad del sistema",
+        "El régimen de sellos de correos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 1.1 dice: «La presente Ley tiene por objeto la protección de la integridad del sistema financiero y de otros sectores de actividad económica mediante el establecimiento de obligaciones de prevención del blanqueo de capitales y de la financiación del terrorismo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-t12-036",
+      "ley": "ley-10-2010",
+      "articulo": "2.1.j",
+      "enunciado": "Son sujetos obligados de la Ley 10/2010:",
+      "opciones": [
+        "Solo los bancos, nunca Correos",
+        "Únicamente las notarías",
+        "Los clientes particulares, en todo caso",
+        "Los servicios postales respecto de las"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.1.j dice: «Los servicios postales respecto de las actividades de giro o transferencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-t12-037",
+      "ley": "ley-10-2010",
+      "articulo": "3.1",
+      "enunciado": "Los sujetos obligados identificarán a quienes pretendan:",
+      "opciones": [
+        "Establecer relaciones de negocio o intervenir en operaciones",
+        "Solo abrir una cuenta corriente bancaria",
+        "Únicamente comprar sellos de menos de un euro",
+        "Consultar un código postal en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 3.1 dice: «Los sujetos obligados identificarán a cuantas personas físicas o jurídicas pretendan establecer relaciones de negocio o intervenir en cualesquiera operaciones».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-t12-038",
+      "ley": "ley-19-2013",
+      "articulo": "1",
+      "enunciado": "La Ley 19/2013 regula, entre otras materias:",
+      "opciones": [
+        "El franqueo de cartas ordinarias",
+        "La transparencia de la actividad pública",
+        "Los intentos de entrega de un certificado",
+        "Las tallas de los casilleros domiciliarios"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 1 dice: «ampliar y reforzar la transparencia de la actividad pública».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-t12-039",
+      "ley": "ley-43-2010",
+      "articulo": "7.2",
+      "enunciado": "La protección de datos en el sector postal incluye:",
+      "opciones": [
+        "La publicación de remitentes en la web",
+        "La apertura de envíos para control comercial",
+        "El secreto, la confidencialidad y la intimidad",
+        "La cesión libre de direcciones a terceros"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 7.2 dice: «el deber de secreto de los de carácter personal, la confidencialidad de la información transmitida o almacenada y la protección de la intimidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-t12-046",
+      "ley": "ley-10-2010",
+      "articulo": "18.1",
+      "enunciado": "Si hay indicio de blanqueo, el sujeto obligado debe:",
+      "opciones": [
+        "Esperar a que lo pida el cliente",
+        "Comunicarlo por iniciativa propia al",
+        "Avisar primero al interesado",
+        "Archivarlo sin más trámite"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 18.1 dice: «Los sujetos obligados comunicarán, por iniciativa propia, al Servicio Ejecutivo de la Comisión de Prevención del Blanqueo de Capitales e Infracciones Monetarias (en adelante, el Servicio Ejecutivo de la Comisión) cualquier hecho u operación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-t12-047",
+      "ley": "ley-10-2010",
+      "articulo": "24.1",
+      "enunciado": "Los sujetos obligados no revelarán al cliente:",
+      "opciones": [
+        "El precio del giro postal",
+        "El horario de la oficina",
+        "Que se ha comunicado información",
+        "El código de seguimiento"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 24.1 dice: «Los sujetos obligados y sus directivos o empleados no revelarán al cliente ni a terceros que se ha comunicado información al Servicio Ejecutivo de la Comisión».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-t12-300",
+      "ley": null,
+      "articulo": "blanqueo-dir",
+      "enunciado": "En prevención de blanqueo, el máximo órgano de dirección de Correos es:",
+      "opciones": [
+        "El Consejo de Dirección",
+        "La Comisión de Control",
+        "El representante ante el SEPBLAC, solo",
+        "El Consejo de Administración"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «El Consejo de Administración».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t12-301",
+      "ley": null,
+      "articulo": "wifi",
+      "enunciado": "Conectarse a una wifi pública abierta:",
+      "opciones": [
+        "Expone datos, tráfico e identidad",
+        "No tiene ningún riesgo",
+        "Solo afecta a la velocidad",
+        "Es seguro si el móvil es de marca"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Se exponen los datos personales, el tráfico y la identidad de forma casi total».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t12-302",
+      "ley": null,
+      "articulo": "sepblac",
+      "enunciado": "Los empleados de oficina o unidad, en blanqueo, deben entre otras cosas:",
+      "opciones": [
+        "Presentar ellos el borrador de la DMO a la Comisión",
+        "Identificar al cliente y comunicar indicios",
+        "Archivar solo las operaciones de más de un millón",
+        "Ignorar operaciones en efectivo"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «prevención del blanqueo de capitales».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t12-303",
+      "ley": null,
+      "articulo": "datos-conv",
+      "enunciado": "La convocatoria se publica respetando, entre otras normas:",
+      "opciones": [
+        "Solo el convenio de filatelia",
+        "Únicamente normas internas no publicadas",
+        "La normativa de protección de datos",
+        "El reglamento de armas"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «a la normativa de Protección de Datos».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      },
+      "fuente": "https://www.correos.com/wp-content/uploads/2022/10/Publicacion-Primer-Desarrollo-Bases-Ingreso-141022.pdf"
+    },
+    {
+      "id": "co-blan-001",
+      "ley": "ley-10-2010",
+      "articulo": "1",
+      "enunciado": "Según el artículo 1 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "La Secretaría General del Tesoro y Financiación Internacional mantendrá en su página web una lista actualizada de los",
+        "Con carácter previo al establecimiento de la relación de negocios o a la ejecución de cualesquiera operaciones",
+        "C) Tipo y número de documento identificativo (en el caso de nacionales españoles o residentes en España se incluirá",
+        "El recurso a terceros para la aplicación de las medidas de diligencia debida exigirá la previa conclusión de un acuerdo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1 dispone: «La Secretaría General del Tesoro y Financiación Internacional mantendrá en su página web una lista actualizada de los Estados, territorios o jurisdicciones que gocen».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-002",
+      "ley": "ley-10-2010",
+      "articulo": "2",
+      "enunciado": "Según el artículo 2 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los sujetos obligados no establecerán o mantendrán relaciones de negocio con personas jurídicas",
+        "U) Las personas responsables de la gestión",
+        "Tales medidas consistirán en el establecimiento",
+        "Se modifica por la disposición final 6.3 de la Ley 19/2013, de 9 de diciembre"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2 dispone: «u) Las personas responsables de la gestión, explotación y comercialización de loterías u otros juegos de azar presenciales o por medios electrónicos, informáticos,».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-003",
+      "ley": "ley-10-2010",
+      "articulo": "3",
+      "enunciado": "Según el artículo 3 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "La información de los titulares reales se conservará por un plazo de 10 años a contar desde el cese de su condición de",
+        "Cuando se aprecie la imposibilidad en el curso de la relación de negocios",
+        "Con carácter previo al establecimiento de la relación de negocios o a la ejecución de cualesquiera operaciones",
+        "C) Los sujetos obligados mantendrán en todo caso un seguimiento continuo suficiente para detectar operaciones"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3 dispone: «Con carácter previo al establecimiento de la relación de negocios o a la ejecución de cualesquiera operaciones, los sujetos obligados comprobarán la identidad de los».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-004",
+      "ley": "ley-10-2010",
+      "articulo": "4",
+      "enunciado": "Según el artículo 4 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "C) Tipo y número de documento identificativo (en el caso de nacionales españoles o residentes en España se incluirá",
+        "El recurso a terceros para la aplicación de las medidas de diligencia debida exigirá la previa conclusión de un acuerdo",
+        "En todo caso, tendrán esta consideración la actividad de banca privada y las operaciones de envío de dinero",
+        "Los sujetos obligados no establecerán o mantendrán relaciones de negocio con personas jurídicas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4 dispone: «Los sujetos obligados no establecerán o mantendrán relaciones de negocio con personas jurídicas, o estructuras jurídicas sin personalidad, cuya estructura de».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-005",
+      "ley": "ley-10-2010",
+      "articulo": "4bis",
+      "enunciado": "Según el artículo 4bis de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "La información de los titulares reales se conservará por un plazo de 10 años a contar desde el cese de su condición de",
+        "Tales medidas consistirán en el establecimiento en todo caso sin excepción",
+        "Se modifica por la disposición final 6.3 de la Ley 19/2013, de 9 de diciembre",
+        "En todo caso, en el plazo de un mes desde el establecimiento de la relación de negocio"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 4bis dispone: «La información de los titulares reales se conservará por un plazo de 10 años a contar desde el cese de su condición de titular real en los términos establecidos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-006",
+      "ley": "ley-10-2010",
+      "articulo": "4ter",
+      "enunciado": "Según el artículo 4ter de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Cuando se aprecie la imposibilidad en el curso de la relación de negocios",
+        "C) Tipo y número de documento identificativo (en el caso de nacionales españoles o residentes en España se incluirá",
+        "C) Los sujetos obligados mantendrán en todo caso un seguimiento continuo suficiente para detectar operaciones",
+        "Asimismo, dichas entidades adoptarán medidas adecuadas para asegurar que no entablan o mantienen relaciones de"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 4ter dispone: «c) Tipo y número de documento identificativo (en el caso de nacionales españoles o residentes en España se incluirá siempre el documento expedido en España)».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-007",
+      "ley": "ley-10-2010",
+      "articulo": "5",
+      "enunciado": "Según el artículo 5 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "El recurso a terceros para la aplicación de las medidas de diligencia debida exigirá la previa conclusión de un acuerdo",
+        "En todo caso, tendrán esta consideración la actividad de banca privada y las operaciones de envío de dinero",
+        "Tales medidas consistirán en el establecimiento",
+        "Los sujetos obligados aplicarán las medidas reforzadas de diligencia debida previstas en este artículo en las"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 5 dispone: «Tales medidas consistirán en el establecimiento y aplicación de procedimientos de verificación de las actividades declaradas por los clientes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-008",
+      "ley": "ley-10-2010",
+      "articulo": "7",
+      "enunciado": "Según el artículo 7 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Se modifica por la disposición final 6.3 de la Ley 19/2013, de 9 de diciembre",
+        "En todo caso, en el plazo de un mes desde el establecimiento de la relación de negocio",
+        "Los datos contenidos en los ficheros creados por los sujetos obligados únicamente podrán ser utilizados para el",
+        "Cuando se aprecie la imposibilidad en el curso de la relación de negocios"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 7 dispone: «Cuando se aprecie la imposibilidad en el curso de la relación de negocios, los sujetos obligados pondrán fin a la misma, procediendo a realizar el examen especial a».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-009",
+      "ley": "ley-10-2010",
+      "articulo": "8",
+      "enunciado": "Según el artículo 8 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "El recurso a terceros para la aplicación de las medidas de diligencia debida exigirá la previa conclusión de un acuerdo",
+        "C) Los sujetos obligados mantendrán en todo caso un seguimiento continuo suficiente para detectar operaciones",
+        "Asimismo, dichas entidades adoptarán medidas adecuadas para asegurar que no entablan o mantienen relaciones de",
+        "Productos u operaciones propicias al anonimato y nuevos desarrollos tecnológicos"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 8 dispone: «El recurso a terceros para la aplicación de las medidas de diligencia debida exigirá la previa conclusión de un acuerdo escrito entre el sujeto obligado y el tercero,».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-010",
+      "ley": "ley-10-2010",
+      "articulo": "9",
+      "enunciado": "Según el artículo 9 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "En todo caso, tendrán esta consideración la actividad de banca privada y las operaciones de envío de dinero",
+        "Se modifica por la disposición final 6.3 de la Ley 19/2013, de 9 de diciembre",
+        "Los sujetos obligados aplicarán las medidas reforzadas de diligencia debida previstas en este artículo en las",
+        "Reglamentariamente, podrán determinarse operaciones que serán en todo caso objeto de examen especial por los sujetos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 9 dispone: «Se modifica por la disposición final 6.3 de la Ley 19/2013, de 9 de diciembre».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-011",
+      "ley": "ley-10-2010",
+      "articulo": "10",
+      "enunciado": "Según el artículo 10 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "En todo caso, en el plazo de un mes desde el establecimiento de la relación de negocio",
+        "Los datos contenidos en los ficheros creados por los sujetos obligados únicamente podrán ser utilizados para el",
+        "C) Los sujetos obligados mantendrán en todo caso un seguimiento continuo suficiente para detectar operaciones",
+        "Las comunicaciones a que se refiere el apartado precedente se efectuarán sin dilación de conformidad con los"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 10 dispone: «c) Los sujetos obligados mantendrán en todo caso un seguimiento continuo suficiente para detectar operaciones susceptibles de examen especial de conformidad con lo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-blan-012",
+      "ley": "ley-10-2010",
+      "articulo": "11",
+      "enunciado": "Según el artículo 11 de la Ley 10/2010, ¿qué se dispone?",
+      "opciones": [
+        "Asimismo, dichas entidades adoptarán medidas adecuadas para asegurar que no entablan o mantienen relaciones de",
+        "Productos u operaciones propicias al anonimato y nuevos desarrollos tecnológicos",
+        "Para ello, y sin perjuicio de lo dispuesto en el artículo 24",
+        "En todo caso, tendrán esta consideración la actividad de banca privada y las operaciones de envío de dinero"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 11 dispone: «En todo caso, tendrán esta consideración la actividad de banca privada y las operaciones de envío de dinero y de cambio de moneda extranjera que superen los umbrales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-26",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    }
+  ]
+}

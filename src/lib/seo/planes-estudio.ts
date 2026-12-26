@@ -229,6 +229,28 @@ export const PLANES_ESTUDIO: PlanEstudioSeo[] = [
     guia: "/guias/como-preparar-policia-local-andalucia",
     faq: FAQ_VUELTAS("Policía Local de Andalucía", 45),
   },
+  {
+    oposicion: "correos",
+    slug: "correos",
+    ruta: RUTA_PLAN.correos,
+    titulo: "Plan de estudio Correos",
+    descripcion:
+      "Plan de estudio de Correos: 12 temas y psicotécnicos en tres vueltas, calendario semanal y test públicos. Empieza gratis.",
+    keywords: [
+      "plan de estudio correos",
+      "planning estudio correos laboral fijo",
+      "cómo estudiar correos reparto",
+      "calendario temario correos",
+    ],
+    h1: "Plan de estudio de",
+    h1Acento: "Correos",
+    entradilla:
+      "Los 12 temas oficiales y los psicotécnicos. Elige plazo y horas. Ves las tres vueltas, las fechas reales y el test de cada tema.",
+    nombreMiga: "Correos",
+    landing: LANDING_OPOSICION.correos,
+    guia: "/guias/como-preparar-correos",
+    faq: FAQ_VUELTAS("Correos", 15),
+  },
 ];
 
 export const FAQ_HUB_PLAN: FaqItem[] = [

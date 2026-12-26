@@ -1,0 +1,295 @@
+{
+  "descripcion": "Correos, tema 11. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t11-032",
+      "ley": "reg-ue-952-2013",
+      "articulo": "18.1",
+      "enunciado": "En la representación aduanera directa, el representante:",
+      "opciones": [
+        "Actúa en su propio nombre y por cuenta propia",
+        "Actúa solo como transportista",
+        "No puede actuar ante la aduana",
+        "Actúa en nombre y por cuenta de otra persona"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 18.1 dice: «el representante aduanero actuará en nombre y por cuenta de otra persona».",
+      "dificultad": 1,
+      "fecha_version_boe": "2013-10-10",
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      }
+    },
+    {
+      "id": "co-t11-033",
+      "ley": "ley-43-2010",
+      "articulo": "3.6",
+      "enunciado": "El correo transfronterizo es:",
+      "opciones": [
+        "Correo con origen o destino en otro Estado o país tercero",
+        "Solo el correo entre islas españolas",
+        "El correo interno de una misma ciudad",
+        "El correo sin dirección postal en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 3.6 dice: «correo con origen o destino en otro Estado miembro de la Unión Europea o un país tercero».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      }
+    },
+    {
+      "id": "co-t11-070",
+      "ley": "ley-43-2010",
+      "articulo": "21.1",
+      "enunciado": "El servicio postal universal incluye envíos:",
+      "opciones": [
+        "Solo urbanos de una provincia",
+        "Nacionales y transfronterizos en régimen ordinario",
+        "Únicamente urgentes de menos de 100 gramos",
+        "Exclusivamente internos de Correos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 21.1 dice: «envíos postales nacionales y transfronterizos en régimen ordinario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      }
+    },
+    {
+      "id": "co-t11-079",
+      "ley": "reg-ue-952-2013",
+      "articulo": "18.1",
+      "enunciado": "La representación aduanera puede ser:",
+      "opciones": [
+        "Solo verbal en todo caso",
+        "Únicamente judicial",
+        "Directa o indirecta",
+        "Exclusiva del destinatario"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 18.1 dice: «Esta representación podrá ser directa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2013-10-10",
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      }
+    },
+    {
+      "id": "co-t11-290",
+      "ley": null,
+      "articulo": "zona1",
+      "enunciado": "En carta ordinaria internacional, la zona 1 es:",
+      "opciones": [
+        "Solo España y Portugal",
+        "Europa, incluida Groenlandia",
+        "Australia, Canadá y Japón",
+        "El resto de países, sin Europa"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Zona 1: Europa incluida Groenlandia».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t11-291",
+      "ley": null,
+      "articulo": "zona3",
+      "enunciado": "La zona 3 internacional incluye, entre otros:",
+      "opciones": [
+        "Solo países de la Unión Europea",
+        "Únicamente Andorra en todo caso",
+        "Australia, Canadá, Estados Unidos, Japón",
+        "Canarias, Ceuta y Melilla"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Zona 3: Australia, Canadá, Estados Unidos, Japón, Nueva Zelanda y Rusia».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t11-292",
+      "ley": null,
+      "articulo": "upu-rest",
+      "enunciado": "No es una unión restringida de la UPU:",
+      "opciones": [
+        "UPAEP en todo caso sin excepción",
+        "PUMed o EuroMed en todo caso",
+        "PostEurop en todo caso",
+        "International Post Corporation (IPC)"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «International Post Corporation (IPC)».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t11-293",
+      "ley": null,
+      "articulo": "kahala",
+      "enunciado": "Entre las redes internacionales citadas en el examen está:",
+      "opciones": [
+        "La red Kahala",
+        "Solo la red urbana de Madrid",
+        "La red de estancos",
+        "La red de metro"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «La red Kahala».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t11-294",
+      "ley": null,
+      "articulo": "portugal",
+      "enunciado": "La expansión internacional del Grupo incluye:",
+      "opciones": [
+        "Solo oficinas en capitales españolas",
+        "Correos Express Portugal, entre otras vías",
+        "Únicamente el mercado interno",
+        "La compra de aeropuertos"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «A Correos Express Portugal».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t11-295",
+      "ley": null,
+      "articulo": "iberia",
+      "enunciado": "Correos Express Portugal busca un servicio urgente para:",
+      "opciones": [
+        "Solo Lisboa en todo caso",
+        "Únicamente envíos marítimos",
+        "Todo el mercado ibérico",
+        "El mercado asiático, en exclusiva"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «ofreciendo un servicio integrado de paquetería urgente para todo el mercado ibérico».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-t11-296",
+      "ley": null,
+      "articulo": "aduanas",
+      "enunciado": "ATENEA permite gestionar:",
+      "opciones": [
+        "Solo envíos locales sin aduana",
+        "Únicamente cartas de 20 g",
+        "El padrón municipal",
+        "La documentación aduanera de envíos"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «gestionar la documentación aduanera de aquellos que lo requieran».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://www.correos.es/es/es/actualidad/2024/gestiona-grandes-volumenes-de-envio-de-una-forma-mas-comoda-con-"
+    },
+    {
+      "id": "co-t11-297",
+      "ley": null,
+      "articulo": "fuera-ue",
+      "enunciado": "Las compras por internet fuera de la UE:",
+      "opciones": [
+        "Pueden pagar IVA de importación y trámites aduaneros",
+        "Nunca pasan por aduana en todo caso",
+        "Solo pagan el franqueo de origen",
+        "Están exentas si pesan menos de 2 kg"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «todas las mercancías , incluso las compradas por internet, pueden estar sujetas a restricciones».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir"
+    },
+    {
+      "id": "co-t11-298",
+      "ley": null,
+      "articulo": "cex-int",
+      "enunciado": "Entre los productos de Correos Express está:",
+      "opciones": [
+        "Solo carta ordinaria",
+        "Internacional Express",
+        "El telegrama nacional",
+        "El apartado postal"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Internacional Express».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://www.correos.es/es/es/empresas/ecommerce/agiliza-la-gestion-de-tus-pedidos/prestashop"
+    },
+    {
+      "id": "co-t11-299",
+      "ley": null,
+      "articulo": "europa-plazo",
+      "enunciado": "El plazo orientativo de carta ordinaria a Europa es:",
+      "opciones": [
+        "El mismo día",
+        "De 15 a 20 días",
+        "De 2 a 4 días",
+        "Un mes en todo caso"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Europa: 2 a 4 días».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 11
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    }
+  ]
+}

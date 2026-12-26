@@ -1,0 +1,485 @@
+{
+  "descripcion": "Correos, tema 2. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-rsp-014",
+      "ley": "rd-39-1997",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "D) Asumir directamente el desarrollo de las funciones señaladas en el artículo 31.3 de la Ley 31/1995",
+        "Las actividades de los integrantes del servicio de prevención se coordinarán con arreglo a protocolos u otros medios",
+        "Dichas actuaciones serán desarrolladas de acuerdo con la planificación de la actividad preventiva",
+        "En ambos casos, la forma de llevar a cabo la presencia de los recursos preventivos quedará determinada en la"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 15 dispone: «Las actividades de los integrantes del servicio de prevención se coordinarán con arreglo a protocolos u otros medios existentes que establezcan los objetivos, los».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-015",
+      "ley": "rd-39-1997",
+      "articulo": "16",
+      "enunciado": "Según el artículo 16 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "A) Contar con las especialidades o disciplinas preventivas de medicina del trabajo, seguridad en el trabajo",
+        "En cuanto a los recursos materiales, se tomará como referencia los que se establecen para los servicios de prevención",
+        "C) Que se haya producido una asunción parcial de la actividad preventiva en los términos previstos en el apartado 2 del",
+        "E) Identificación de las instalaciones, de los medios instrumentales y de su respectiva ubicación"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 16 dispone: «c) Que se haya producido una asunción parcial de la actividad preventiva en los términos previstos en el apartado 2 del artículo 11 y en el apartado 4 del artículo 15».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-016",
+      "ley": "rd-39-1997",
+      "articulo": "17",
+      "enunciado": "Según el artículo 17 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "A) Subcontratar los servicios de otros profesionales o entidades cuando sea necesario para la realización de",
+        "Actuación de las Mutuas de Accidentes de Trabajo en todo caso",
+        "La acreditación otorgada será única y tendrá validez en todo el territorio español",
+        "D) Asumir directamente el desarrollo de las funciones señaladas en el artículo 31.3 de la Ley 31/1995"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 17 dispone: «d) Asumir directamente el desarrollo de las funciones señaladas en el artículo 31.3 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, que».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-017",
+      "ley": "rd-39-1997",
+      "articulo": "18",
+      "enunciado": "Según el artículo 18 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "A) Contar con las especialidades o disciplinas preventivas de medicina del trabajo, seguridad en el trabajo",
+        "Dichas actuaciones serán desarrolladas de acuerdo con la planificación de la actividad preventiva",
+        "En ambos casos, la forma de llevar a cabo la presencia de los recursos preventivos quedará determinada en la",
+        "La autoridad sanitaria competente hará lo mismo respecto de las autoridades sanitarias de las comunidades autónomas en"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 18 dispone: «a) Contar con las especialidades o disciplinas preventivas de medicina del trabajo, seguridad en el trabajo, higiene industrial, y ergonomía y psicosociología aplicada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-018",
+      "ley": "rd-39-1997",
+      "articulo": "19",
+      "enunciado": "Según el artículo 19 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "En cuanto a los recursos materiales, se tomará como referencia los que se establecen para los servicios de prevención",
+        "A) Subcontratar los servicios de otros profesionales o entidades cuando sea necesario para la realización de",
+        "E) Identificación de las instalaciones, de los medios instrumentales y de su respectiva ubicación",
+        "Las entidades especializadas deberán mantener, en todo momento"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 19 dispone: «a) Subcontratar los servicios de otros profesionales o entidades cuando sea necesario para la realización de actividades que requieran conocimientos especiales o».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-019",
+      "ley": "rd-39-1997",
+      "articulo": "20",
+      "enunciado": "Según el artículo 20 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "Actuación de las Mutuas de Accidentes de Trabajo en todo caso",
+        "La acreditación otorgada será única y tendrá validez en todo el territorio español",
+        "Dichas actuaciones serán desarrolladas de acuerdo con la planificación de la actividad preventiva",
+        "La resolución se notificará en el plazo máximo de seis meses desde la fecha del acuerdo de iniciación del expediente de"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 20 dispone: «Dichas actuaciones serán desarrolladas de acuerdo con la planificación de la actividad preventiva y la programación anual propuestas por el servicio y aprobadas por».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-020",
+      "ley": "rd-39-1997",
+      "articulo": "21",
+      "enunciado": "Según el artículo 21 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "En ambos casos, la forma de llevar a cabo la presencia de los recursos preventivos quedará determinada en la",
+        "La autoridad sanitaria competente hará lo mismo respecto de las autoridades sanitarias de las comunidades autónomas en",
+        "B) Las entidades especializadas puedan cumplir sus obligaciones de comunicación de datos relativos al cumplimiento de",
+        "En cuanto a los recursos materiales, se tomará como referencia los que se establecen para los servicios de prevención"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 21 dispone: «En cuanto a los recursos materiales, se tomará como referencia los que se establecen para los servicios de prevención ajenos, con adecuación a la actividad de las».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-001",
+      "ley": "lo-3-2007",
+      "articulo": "1",
+      "enunciado": "Según el artículo 1 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "Las mujeres y los hombres son iguales en dignidad humana, e iguales en derechos y deberes",
+        "La igualdad de trato y de oportunidades entre mujeres y hombres es un principio informador del ordenamiento jurídico y",
+        "Se considerarán en todo caso discriminatorios el acoso sexual y el acoso por razón de sexo",
+        "La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1 dispone: «Las mujeres y los hombres son iguales en dignidad humana, e iguales en derechos y deberes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-002",
+      "ley": "lo-3-2007",
+      "articulo": "2",
+      "enunciado": "Según el artículo 2 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "Igualdad de trato y de oportunidades en el acceso al empleo, en la formación y en la promoción profesionales",
+        "Las obligaciones establecidas en esta Ley serán de aplicación a toda persona, física o jurídica",
+        "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o",
+        "A los efectos de lo dispuesto en el párrafo anterior, el órgano judicial, a instancia de parte, podrá recabar"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2 dispone: «Las obligaciones establecidas en esta Ley serán de aplicación a toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-003",
+      "ley": "lo-3-2007",
+      "articulo": "4",
+      "enunciado": "Según el artículo 4 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "En cualquier caso, se considera discriminatoria toda orden de discriminar, directa o indirectamente, por razón de sexo",
+        "Tales medidas, que serán aplicables en tanto subsistan dichas situaciones",
+        "La igualdad de trato y de oportunidades entre mujeres y hombres es un principio informador del ordenamiento jurídico y",
+        "La adopción de las medidas necesarias para la erradicación de la violencia de género"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4 dispone: «La igualdad de trato y de oportunidades entre mujeres y hombres es un principio informador del ordenamiento jurídico y, como tal, se integrará y observará en la».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-004",
+      "ley": "lo-3-2007",
+      "articulo": "5",
+      "enunciado": "Según el artículo 5 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "Se considerarán en todo caso discriminatorios el acoso sexual y el acoso por razón de sexo",
+        "La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo",
+        "El principio de igualdad de trato y oportunidades entre mujeres y hombres informará, con carácter transversal",
+        "Igualdad de trato y de oportunidades en el acceso al empleo, en la formación y en la promoción profesionales"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 5 dispone: «Igualdad de trato y de oportunidades en el acceso al empleo, en la formación y en la promoción profesionales, y en las condiciones de trabajo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-005",
+      "ley": "lo-3-2007",
+      "articulo": "6",
+      "enunciado": "Según el artículo 6 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "En cualquier caso, se considera discriminatoria toda orden de discriminar, directa o indirectamente, por razón de sexo",
+        "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o",
+        "A los efectos de lo dispuesto en el párrafo anterior, el órgano judicial, a instancia de parte, podrá recabar",
+        "Los Poderes Públicos procurarán atender al principio de presencia equilibrada de mujeres"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6 dispone: «En cualquier caso, se considera discriminatoria toda orden de discriminar, directa o indirectamente, por razón de sexo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-006",
+      "ley": "lo-3-2007",
+      "articulo": "7",
+      "enunciado": "Según el artículo 7 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "Tales medidas, que serán aplicables en tanto subsistan dichas situaciones",
+        "Se considerarán en todo caso discriminatorios el acoso sexual y el acoso por razón de sexo",
+        "La adopción de las medidas necesarias para la erradicación de la violencia de género",
+        "En los términos que reglamentariamente se determinen"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 7 dispone: «Se considerarán en todo caso discriminatorios el acoso sexual y el acoso por razón de sexo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-007",
+      "ley": "lo-3-2007",
+      "articulo": "8",
+      "enunciado": "Según el artículo 8 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo",
+        "El principio de igualdad de trato y oportunidades entre mujeres y hombres informará, con carácter transversal",
+        "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o",
+        "E) Explotar los datos de que disponen de modo que se puedan conocer las diferentes situaciones, condiciones"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 8 dispone: «Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-008",
+      "ley": "lo-3-2007",
+      "articulo": "11",
+      "enunciado": "Según el artículo 11 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "A los efectos de lo dispuesto en el párrafo anterior, el órgano judicial, a instancia de parte, podrá recabar",
+        "Los Poderes Públicos procurarán atender al principio de presencia equilibrada de mujeres",
+        "Las Entidades Locales integrarán el derecho de igualdad en el ejercicio de sus competencias y colaborarán",
+        "Tales medidas, que serán aplicables en tanto subsistan dichas situaciones"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 11 dispone: «Tales medidas, que serán aplicables en tanto subsistan dichas situaciones, habrán de ser razonables y proporcionadas en relación con el objetivo perseguido en cada caso».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-009",
+      "ley": "lo-3-2007",
+      "articulo": "12",
+      "enunciado": "Según el artículo 12 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo",
+        "La adopción de las medidas necesarias para la erradicación de la violencia de género",
+        "En los términos que reglamentariamente se determinen en todo caso",
+        "Con el fin de avanzar hacia un reparto equitativo de los tiempos entre mujeres y hombres"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 12 dispone: «La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-010",
+      "ley": "lo-3-2007",
+      "articulo": "13",
+      "enunciado": "Según el artículo 13 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "El principio de igualdad de trato y oportunidades entre mujeres y hombres informará, con carácter transversal",
+        "A los efectos de lo dispuesto en el párrafo anterior, el órgano judicial, a instancia de parte, podrá recabar",
+        "E) Explotar los datos de que disponen de modo que se puedan conocer las diferentes situaciones, condiciones",
+        "El sistema educativo incluirá entre sus fines la educación en el respeto de los derechos y libertades fundamentales"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 13 dispone: «A los efectos de lo dispuesto en el párrafo anterior, el órgano judicial, a instancia de parte, podrá recabar, si lo estimase útil y pertinente, informe o dictamen de».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-011",
+      "ley": "lo-3-2007",
+      "articulo": "14",
+      "enunciado": "Según el artículo 14 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "Los Poderes Públicos procurarán atender al principio de presencia equilibrada de mujeres",
+        "Las Entidades Locales integrarán el derecho de igualdad en el ejercicio de sus competencias y colaborarán",
+        "La adopción de las medidas necesarias para la erradicación de la violencia de género",
+        "C) La integración del estudio y aplicación del principio de igualdad en los cursos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14 dispone: «La adopción de las medidas necesarias para la erradicación de la violencia de género, la violencia familiar y todas las formas de acoso sexual y acoso por razón de sexo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-012",
+      "ley": "lo-3-2007",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "En los términos que reglamentariamente se determinen en todo caso",
+        "Con el fin de avanzar hacia un reparto equitativo de los tiempos entre mujeres y hombres",
+        "A) La inclusión, en los planes de estudio en que proceda, de enseñanzas en materia de igualdad entre mujeres y hombres",
+        "El principio de igualdad de trato y oportunidades entre mujeres y hombres informará, con carácter transversal"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15 dispone: «El principio de igualdad de trato y oportunidades entre mujeres y hombres informará, con carácter transversal, la actuación de todos los Poderes Públicos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-013",
+      "ley": "lo-3-2007",
+      "articulo": "16",
+      "enunciado": "Según el artículo 16 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "Los Poderes Públicos procurarán atender al principio de presencia equilibrada de mujeres",
+        "E) Explotar los datos de que disponen de modo que se puedan conocer las diferentes situaciones, condiciones",
+        "El sistema educativo incluirá entre sus fines la educación en el respeto de los derechos y libertades fundamentales",
+        "Los distintos organismos, agencias, entes en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 16 dispone: «Los Poderes Públicos procurarán atender al principio de presencia equilibrada de mujeres y hombres en los nombramientos y designaciones de los cargos de».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-014",
+      "ley": "lo-3-2007",
+      "articulo": "18",
+      "enunciado": "Según el artículo 18 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "Las Entidades Locales integrarán el derecho de igualdad en el ejercicio de sus competencias y colaborarán",
+        "En los términos que reglamentariamente se determinen",
+        "C) La integración del estudio y aplicación del principio de igualdad en los cursos",
+        "D) La integración del principio de igualdad en la formación del personal al servicio de las organizaciones sanitarias"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 18 dispone: «En los términos que reglamentariamente se determinen, el Gobierno elaborará un informe periódico sobre el conjunto de sus actuaciones en relación con la efectividad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-015",
+      "ley": "lo-3-2007",
+      "articulo": "20",
+      "enunciado": "Según el artículo 20 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "Con el fin de avanzar hacia un reparto equitativo de los tiempos entre mujeres y hombres",
+        "A) La inclusión, en los planes de estudio en que proceda, de enseñanzas en materia de igualdad entre mujeres y hombres",
+        "E) Explotar los datos de que disponen de modo que se puedan conocer las diferentes situaciones, condiciones",
+        "Todos los programas públicos de desarrollo de la Sociedad de la Información incorporarán la efectiva consideración del"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 20 dispone: «e) Explotar los datos de que disponen de modo que se puedan conocer las diferentes situaciones, condiciones, aspiraciones y necesidades de mujeres y hombres en los».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-igu-016",
+      "ley": "lo-3-2007",
+      "articulo": "21",
+      "enunciado": "Según el artículo 21 de la LO 3/2007, ¿qué se dispone?",
+      "opciones": [
+        "El sistema educativo incluirá entre sus fines la educación en el respeto de los derechos y libertades fundamentales",
+        "Los distintos organismos, agencias, entes en todo caso sin excepción",
+        "Todos los programas públicos de desarrollo del deporte incorporarán la efectiva consideración del principio de igualdad",
+        "Las Entidades Locales integrarán el derecho de igualdad en el ejercicio de sus competencias y colaborarán"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 21 dispone: «Las Entidades Locales integrarán el derecho de igualdad en el ejercicio de sus competencias y colaborarán, a tal efecto, con el resto de las Administraciones públicas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-001",
+      "ley": "ley-31-1995",
+      "articulo": "28",
+      "enunciado": "Según el artículo 28 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Los trabajadores a que se refiere el presente artículo tendrán derecho a una vigilancia periódica de su estado de",
+        "Para la realización de la actividad de prevención en todo caso",
+        "C) Cuando la necesidad de dicha presencia sea requerida por la Inspección de Trabajo y Seguridad Social",
+        "En las empresas de treinta y uno a cuarenta y nueve trabajadores habrá un Delegado de Prevención que será elegido por"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 28 dispone: «Los trabajadores a que se refiere el presente artículo tendrán derecho a una vigilancia periódica de su estado de salud, en los términos establecidos en el artículo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    }
+  ]
+}

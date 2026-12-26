@@ -15,6 +15,7 @@ import {
   Shield,
   TreePine,
   Waves,
+  Mail,
 } from "lucide-react";
 import { Cabecera } from "@/components/cabecera";
 import { Faq } from "@/components/faq";
@@ -45,6 +46,7 @@ const TARJETAS = [
   { oposicion: "policia-nacional", icono: Shield, fondo: "bg-teja-suave text-teja", detalle: "Escala Básica · 48 temas" },
   { oposicion: "guardia-civil", icono: TreePine, fondo: "bg-[#1a2e14] text-[#facc15]", detalle: "Cabos y Guardias · 25 temas" },
   { oposicion: "policia-local-andalucia", icono: Waves, fondo: "bg-[#0C4C86] text-white", detalle: "Andalucía C1 · 45 temas" },
+  { oposicion: "correos", icono: Mail, fondo: "bg-[#003a70] text-[#ffd100]", detalle: "Laboral fijo · 15 temas" },
 ] as const;
 
 export default function PaginaPlanEstudioHub() {

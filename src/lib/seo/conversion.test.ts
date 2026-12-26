@@ -22,6 +22,7 @@ describe("oposicionDeQuery", () => {
     expect(oposicionDeQuery("auxilio-judicial")).toBe("auxilio-judicial");
     expect(oposicionDeQuery("guardia-civil")).toBe("guardia-civil");
     expect(oposicionDeQuery("policia-local-andalucia")).toBe("policia-local-andalucia");
+    expect(oposicionDeQuery("correos")).toBe("correos");
     expect(oposicionDeQuery("")).toBeNull();
     expect(oposicionDeQuery(["policia-nacional"])).toBeNull();
     expect(oposicionDeQuery(undefined)).toBeNull();
@@ -37,6 +38,7 @@ describe("enlaces de conversión", () => {
     expect(enlaceRegistro("auxilio-judicial")).toContain("oposicion=auxilio-judicial");
     expect(enlaceRegistro("guardia-civil")).toContain("oposicion=guardia-civil");
     expect(enlaceRegistro("policia-local-andalucia")).toContain("oposicion=policia-local-andalucia");
+    expect(enlaceRegistro("correos")).toContain("oposicion=correos");
     expect(enlaceRegistro(null)).toBe("/entrar?registro=1");
     expect(enlaceRegistro("no-existe")).toBe("/entrar?registro=1");
   });

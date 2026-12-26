@@ -91,7 +91,7 @@ export default function PaginaConvocatorias() {
         <section aria-labelledby="comparativa" className="px-4 pb-10">
           <div className="mx-auto max-w-5xl">
             <h2 id="comparativa" className="font-display text-2xl font-extrabold text-tinta">
-              Compara las 8 oposiciones
+              Compara las 9 oposiciones
             </h2>
             <p className="mt-2 text-tinta">Filtra por grupo o por ámbito. Cada ficha muestra plazas, BOE, ventana habitual y corte.</p>
             <div className="mt-6">

@@ -12,6 +12,7 @@ import {
   Shield,
   TreePine,
   Waves,
+  Mail,
   type LucideIcon,
 } from "lucide-react";
 import type { AmbitoConvocatoria, FichaConvocatoria, GrupoFiltro } from "@/lib/seo/convocatorias";
@@ -25,6 +26,7 @@ const ICONO: Record<string, { icono: LucideIcon; caja: string }> = {
   "policia-nacional": { icono: Shield, caja: "bg-[#10234a] text-[#facc15]" },
   "guardia-civil": { icono: TreePine, caja: "bg-[#1a2e14] text-[#facc15]" },
   "policia-local-andalucia": { icono: Waves, caja: "bg-[#0C4C86] text-white" },
+  correos: { icono: Mail, caja: "bg-[#003a70] text-[#ffd100]" },
 };
 
 const GRUPOS: { id: "todas" | GrupoFiltro; texto: string }[] = [
@@ -32,6 +34,7 @@ const GRUPOS: { id: "todas" | GrupoFiltro; texto: string }[] = [
   { id: "C1", texto: "Grupo C1" },
   { id: "C2", texto: "Grupo C2" },
   { id: "Escala Básica", texto: "Escala Básica" },
+  { id: "Laboral", texto: "Personal laboral" },
 ];
 
 const AMBITOS: { id: "todas" | AmbitoConvocatoria; texto: string }[] = [
@@ -39,6 +42,7 @@ const AMBITOS: { id: "todas" | AmbitoConvocatoria; texto: string }[] = [
   { id: "Estado", texto: "Estado" },
   { id: "Justicia", texto: "Justicia" },
   { id: "Fuerzas y Cuerpos", texto: "Fuerzas y Cuerpos" },
+  { id: "Sociedad estatal", texto: "Sociedad estatal" },
 ];
 
 export function HubConvocatorias({ fichas }: { fichas: FichaConvocatoria[] }) {

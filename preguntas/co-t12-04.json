@@ -1,0 +1,485 @@
+{
+  "descripcion": "Correos, tema 12. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-dat-006",
+      "ley": "lo-3-2018",
+      "articulo": "7",
+      "enunciado": "Según el artículo 7 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "Lo dispuesto en el párrafo anterior no impedirá el tratamiento de dichos datos al amparo de los restantes supuestos",
+        "El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea",
+        "El encargado podrá tramitar, por cuenta del responsable en todo caso",
+        "El derecho de supresión se ejercerá de acuerdo con lo establecido en el artículo 17 del Reglamento (UE) 2016/679"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 7 dispone: «El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea mayor de catorce años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-007",
+      "ley": "lo-3-2018",
+      "articulo": "8",
+      "enunciado": "Según el artículo 8 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "TÍTULO III Derechos de las personas CAPÍTULO I Transparencia e información",
+        "No obstante, el interesado podrá solicitar del responsable la información referida a los extremos previstos en el",
+        "Dicha norma podrá igualmente imponer condiciones especiales al tratamiento",
+        "El hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 8 dispone: «Dicha norma podrá igualmente imponer condiciones especiales al tratamiento, tales como la adopción de medidas adicionales de seguridad u otras establecidas en el».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-008",
+      "ley": "lo-3-2018",
+      "articulo": "9",
+      "enunciado": "Según el artículo 9 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "Si los datos obtenidos del afectado fueran a ser tratados para la elaboración de perfiles",
+        "Al ejercer el derecho de rectificación reconocido en el artículo 16 del Reglamento (UE) 2016/679",
+        "El derecho a la portabilidad se ejercerá de acuerdo con lo establecido en el artículo 20 del Reglamento (UE) 2016/679",
+        "Lo dispuesto en el párrafo anterior no impedirá el tratamiento de dichos datos al amparo de los restantes supuestos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9 dispone: «Lo dispuesto en el párrafo anterior no impedirá el tratamiento de dichos datos al amparo de los restantes supuestos contemplados en el artículo 9.2 del Reglamento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-009",
+      "ley": "lo-3-2018",
+      "articulo": "10",
+      "enunciado": "Según el artículo 10 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "TÍTULO III Derechos de las personas CAPÍTULO I Transparencia e información",
+        "El encargado podrá tramitar, por cuenta del responsable",
+        "El derecho de supresión se ejercerá de acuerdo con lo establecido en el artículo 17 del Reglamento (UE) 2016/679",
+        "B) Que la finalidad del tratamiento sea únicamente mantener relaciones de cualquier índole con la persona jurídica en"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 10 dispone: «TÍTULO III Derechos de las personas CAPÍTULO I Transparencia e información».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-010",
+      "ley": "lo-3-2018",
+      "articulo": "11",
+      "enunciado": "Según el artículo 11 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "No obstante, el interesado podrá solicitar del responsable la información referida a los extremos previstos en el",
+        "Si los datos obtenidos del afectado fueran a ser tratados para la elaboración de perfiles",
+        "El hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de",
+        "D) Que los datos únicamente se mantengan en el sistema mientras persista el incumplimiento"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 11 dispone: «Si los datos obtenidos del afectado fueran a ser tratados para la elaboración de perfiles, la información básica comprenderá asimismo esta circunstancia».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-011",
+      "ley": "lo-3-2018",
+      "articulo": "12",
+      "enunciado": "Según el artículo 12 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "Al ejercer el derecho de rectificación reconocido en el artículo 16 del Reglamento (UE) 2016/679",
+        "El derecho a la portabilidad se ejercerá de acuerdo con lo establecido en el artículo 20 del Reglamento (UE) 2016/679",
+        "El encargado podrá tramitar, por cuenta del responsable",
+        "Tratamientos relacionados con la realización de determinadas operaciones mercantiles"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 12 dispone: «El encargado podrá tramitar, por cuenta del responsable, las solicitudes de ejercicio formuladas por los afectados de sus derechos si así se estableciere en el».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-012",
+      "ley": "lo-3-2018",
+      "articulo": "13",
+      "enunciado": "Según el artículo 13 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "El derecho de supresión se ejercerá de acuerdo con lo establecido en el artículo 17 del Reglamento (UE) 2016/679",
+        "B) Que la finalidad del tratamiento sea únicamente mantener relaciones de cualquier índole con la persona jurídica en",
+        "Al amparo del artículo 2.2.c) del Reglamento (UE) 2016/679 en todo caso",
+        "No obstante, el interesado podrá solicitar del responsable la información referida a los extremos previstos en el"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 13 dispone: «No obstante, el interesado podrá solicitar del responsable la información referida a los extremos previstos en el artículo 15.1 del Reglamento (UE) 2016/679 que no se».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-013",
+      "ley": "lo-3-2018",
+      "articulo": "14",
+      "enunciado": "Según el artículo 14 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "Al ejercer el derecho de rectificación reconocido en el artículo 16 del Reglamento (UE) 2016/679",
+        "El hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de",
+        "D) Que los datos únicamente se mantengan en el sistema mientras persista el incumplimiento",
+        "La autoridad de control competente hará pública en su sede electrónica una relación de los sistemas de esta naturaleza"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 14 dispone: «Al ejercer el derecho de rectificación reconocido en el artículo 16 del Reglamento (UE) 2016/679, el afectado deberá indicar en su solicitud a qué datos se refiere y».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-014",
+      "ley": "lo-3-2018",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "El derecho a la portabilidad se ejercerá de acuerdo con lo establecido en el artículo 20 del Reglamento (UE) 2016/679",
+        "El derecho de supresión se ejercerá de acuerdo con lo establecido en el artículo 17 del Reglamento (UE) 2016/679",
+        "Tratamientos relacionados con la realización de determinadas operaciones mercantiles",
+        "Serán lícitos los tratamientos de datos personales necesarios para garantizar la protección de las personas que"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 15 dispone: «El derecho de supresión se ejercerá de acuerdo con lo establecido en el artículo 17 del Reglamento (UE) 2016/679».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-015",
+      "ley": "lo-3-2018",
+      "articulo": "16",
+      "enunciado": "Según el artículo 16 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "B) Que la finalidad del tratamiento sea únicamente mantener relaciones de cualquier índole con la persona jurídica en",
+        "Al amparo del artículo 2.2.c) del Reglamento (UE) 2016/679 en todo caso",
+        "El hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de",
+        "Tratamiento de datos con fines de archivo en interés público por parte de las Administraciones Públicas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 16 dispone: «El hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de información del responsable».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-016",
+      "ley": "lo-3-2018",
+      "articulo": "17",
+      "enunciado": "Según el artículo 17 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "D) Que los datos únicamente se mantengan en el sistema mientras persista el incumplimiento",
+        "La autoridad de control competente hará pública en su sede electrónica una relación de los sistemas de esta naturaleza",
+        "A los efectos del artículo 86 del Reglamento (UE) 2016/679 en todo caso",
+        "El derecho a la portabilidad se ejercerá de acuerdo con lo establecido en el artículo 20 del Reglamento (UE) 2016/679"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 17 dispone: «El derecho a la portabilidad se ejercerá de acuerdo con lo establecido en el artículo 20 del Reglamento (UE) 2016/679».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-017",
+      "ley": "lo-3-2018",
+      "articulo": "19",
+      "enunciado": "Según el artículo 19 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "B) Que la finalidad del tratamiento sea únicamente mantener relaciones de cualquier índole con la persona jurídica en",
+        "Tratamientos relacionados con la realización de determinadas operaciones mercantiles",
+        "Serán lícitos los tratamientos de datos personales necesarios para garantizar la protección de las personas que",
+        "G) Cuando los datos personales fuesen a ser objeto de transferencia, con carácter habitual"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 19 dispone: «b) Que la finalidad del tratamiento sea únicamente mantener relaciones de cualquier índole con la persona jurídica en la que el afectado preste sus servicios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-018",
+      "ley": "lo-3-2018",
+      "articulo": "20",
+      "enunciado": "Según el artículo 20 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "Al amparo del artículo 2.2.c) del Reglamento (UE) 2016/679",
+        "D) Que los datos únicamente se mantengan en el sistema mientras persista el incumplimiento",
+        "Tratamiento de datos con fines de archivo en interés público por parte de las Administraciones Públicas",
+        "Representantes de los responsables o encargados del tratamiento no establecidos en la Unión Europea"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 20 dispone: «d) Que los datos únicamente se mantengan en el sistema mientras persista el incumplimiento, con el límite máximo de cinco años desde la fecha de vencimiento de la».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-019",
+      "ley": "lo-3-2018",
+      "articulo": "21",
+      "enunciado": "Según el artículo 21 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "La autoridad de control competente hará pública en su sede electrónica una relación de los sistemas de esta naturaleza",
+        "A los efectos del artículo 86 del Reglamento (UE) 2016/679",
+        "Tratamientos relacionados con la realización de determinadas operaciones mercantiles",
+        "Cuando el responsable o el encargado del tratamiento hubieran designado un delegado de protección de datos deberán"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 21 dispone: «Tratamientos relacionados con la realización de determinadas operaciones mercantiles».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-020",
+      "ley": "lo-3-2018",
+      "articulo": "22",
+      "enunciado": "Según el artículo 22 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "Serán lícitos los tratamientos de datos personales necesarios para garantizar la protección de las personas que",
+        "G) Cuando los datos personales fuesen a ser objeto de transferencia, con carácter habitual",
+        "Los datos bloqueados no podrán ser tratados para ninguna finalidad distinta de la señalada en el apartado anterior",
+        "Al amparo del artículo 2.2.c) del Reglamento (UE) 2016/679"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 22 dispone: «Al amparo del artículo 2.2.c) del Reglamento (UE) 2016/679, se considera excluido de su ámbito de aplicación el tratamiento por una persona física de imágenes que».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-021",
+      "ley": "lo-3-2018",
+      "articulo": "23",
+      "enunciado": "Según el artículo 23 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "La autoridad de control competente hará pública en su sede electrónica una relación de los sistemas de esta naturaleza",
+        "Tratamiento de datos con fines de archivo en interés público por parte de las Administraciones Públicas",
+        "Representantes de los responsables o encargados del tratamiento no establecidos en la Unión Europea",
+        "El encargado del tratamiento podrá conservar, debidamente bloqueados"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 23 dispone: «La autoridad de control competente hará pública en su sede electrónica una relación de los sistemas de esta naturaleza que le fueran comunicados, incorporando la».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-022",
+      "ley": "lo-3-2018",
+      "articulo": "24",
+      "enunciado": "Según el artículo 24 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "A los efectos del artículo 86 del Reglamento (UE) 2016/679 en todo caso",
+        "Serán lícitos los tratamientos de datos personales necesarios para garantizar la protección de las personas que",
+        "Cuando el responsable o el encargado del tratamiento hubieran designado un delegado de protección de datos deberán",
+        "C) Las entidades que exploten redes y presten servicios de comunicaciones electrónicas conforme a lo dispuesto en su"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 24 dispone: «Serán lícitos los tratamientos de datos personales necesarios para garantizar la protección de las personas que informen sobre infracciones normativas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-023",
+      "ley": "lo-3-2018",
+      "articulo": "26",
+      "enunciado": "Según el artículo 26 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "G) Cuando los datos personales fuesen a ser objeto de transferencia, con carácter habitual",
+        "Los datos bloqueados no podrán ser tratados para ninguna finalidad distinta de la señalada en el apartado anterior",
+        "Tratamiento de datos con fines de archivo en interés público por parte de las Administraciones Públicas",
+        "El delegado de protección de datos actuará como interlocutor del responsable o encargado del tratamiento ante la"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 26 dispone: «Tratamiento de datos con fines de archivo en interés público por parte de las Administraciones Públicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-024",
+      "ley": "lo-3-2018",
+      "articulo": "27",
+      "enunciado": "Según el artículo 27 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "Representantes de los responsables o encargados del tratamiento no establecidos en la Unión Europea",
+        "El encargado del tratamiento podrá conservar, debidamente bloqueados",
+        "En este caso, el delegado de protección de datos comunicará al afectado la decisión que se hubiera adoptado en el plazo",
+        "A los efectos del artículo 86 del Reglamento (UE) 2016/679"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 27 dispone: «A los efectos del artículo 86 del Reglamento (UE) 2016/679, el tratamiento de datos relativos a infracciones y sanciones administrativas, incluido el mantenimiento de».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-025",
+      "ley": "lo-3-2018",
+      "articulo": "28",
+      "enunciado": "Según el artículo 28 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "G) Cuando los datos personales fuesen a ser objeto de transferencia, con carácter habitual",
+        "Cuando el responsable o el encargado del tratamiento hubieran designado un delegado de protección de datos deberán",
+        "C) Las entidades que exploten redes y presten servicios de comunicaciones electrónicas conforme a lo dispuesto en su",
+        "Asimismo, podrán ser promovidos por los organismos o entidades que asuman las funciones de supervisión"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 28 dispone: «g) Cuando los datos personales fuesen a ser objeto de transferencia, con carácter habitual, a terceros Estados u organizaciones internacionales respecto de los que no».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-026",
+      "ley": "lo-3-2018",
+      "articulo": "30",
+      "enunciado": "Según el artículo 30 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "Los datos bloqueados no podrán ser tratados para ninguna finalidad distinta de la señalada en el apartado anterior",
+        "Representantes de los responsables o encargados del tratamiento no establecidos en la Unión Europea",
+        "El delegado de protección de datos actuará como interlocutor del responsable o encargado del tratamiento ante la",
+        "En todo caso se aplicarán a los tratamientos en que consista la propia transferencia las disposiciones contenidas en"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 30 dispone: «Representantes de los responsables o encargados del tratamiento no establecidos en la Unión Europea».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-027",
+      "ley": "lo-3-2018",
+      "articulo": "31",
+      "enunciado": "Según el artículo 31 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "El encargado del tratamiento podrá conservar, debidamente bloqueados",
+        "En este caso, el delegado de protección de datos comunicará al afectado la decisión que se hubiera adoptado en el plazo",
+        "Cuando el responsable o el encargado del tratamiento hubieran designado un delegado de protección de datos deberán",
+        "La Agencia Española de Protección de Datos en todo caso sin excepción"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 31 dispone: «Cuando el responsable o el encargado del tratamiento hubieran designado un delegado de protección de datos deberán comunicarle cualquier adición, modificación o».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-028",
+      "ley": "lo-3-2018",
+      "articulo": "32",
+      "enunciado": "Según el artículo 32 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "C) Las entidades que exploten redes y presten servicios de comunicaciones electrónicas conforme a lo dispuesto en su",
+        "Asimismo, podrán ser promovidos por los organismos o entidades que asuman las funciones de supervisión",
+        "La autorización quedará sometida a la emisión por el Comité Europeo de Protección de Datos del dictamen al que se",
+        "Los datos bloqueados no podrán ser tratados para ninguna finalidad distinta de la señalada en el apartado anterior"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 32 dispone: «Los datos bloqueados no podrán ser tratados para ninguna finalidad distinta de la señalada en el apartado anterior».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-dat-029",
+      "ley": "lo-3-2018",
+      "articulo": "33",
+      "enunciado": "Según el artículo 33 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "El encargado del tratamiento podrá conservar, debidamente bloqueados",
+        "El delegado de protección de datos actuará como interlocutor del responsable o encargado del tratamiento ante la",
+        "En todo caso se aplicarán a los tratamientos en que consista la propia transferencia las disposiciones contenidas en",
+        "Lo dispuesto en este artículo no será de aplicación a las actividades llevadas a cabo por las autoridades públicas en"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 33 dispone: «El encargado del tratamiento podrá conservar, debidamente bloqueados, los datos en tanto pudieran derivarse responsabilidades de su relación con el responsable del».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    }
+  ]
+}

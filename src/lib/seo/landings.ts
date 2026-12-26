@@ -490,6 +490,68 @@ export const LANDINGS: LandingOposicion[] = [
     heroFondo: "#0C4C86",
     ctaTexto: "#083056",
   },
+  {
+    oposicion: "correos",
+    ruta: LANDING_OPOSICION.correos,
+    titulo: "Test Correos laboral fijo",
+    descripcion:
+      "Test de Correos, personal laboral fijo: 12 temas oficiales, psicotécnicos y test por tema. Cada pregunta explica la respuesta.",
+    keywords: [
+      "test correos",
+      "oposiciones correos personal laboral fijo",
+      "temario correos 12 temas",
+      "examen correos reparto",
+      "test atención al cliente correos",
+    ],
+    antetitulo: "Oposiciones Correos · Personal laboral fijo",
+    h1: "Test de Correos que",
+    h1Acento: "te explican cada respuesta",
+    entradilla:
+      "Los 12 temas del programa oficial, más psicotécnicos. Cada pregunta cita la norma o la fuente oficial y tus fallos vuelven hasta que los dominas.",
+    nombreMiga: "Correos",
+    cifras: [
+      { n: "12", l: "temas oficiales" },
+      { n: "", l: "preguntas validadas disponibles", real: "preguntas" },
+      { n: "3", l: "tests gratis sin registro" },
+      { n: "ESO", l: "titulación de acceso habitual" },
+    ],
+    faq: [
+      {
+        q: "¿Cómo es el examen de Correos?",
+        a: "En la última convocatoria hubo dos pruebas: Reparto y Agente de Clasificación, y Atención al Cliente. Cada una tenía 90 preguntas del temario y 10 psicotécnicas, en 110 minutos. El acierto valía 0,60 y el error no restaba. Después viene la fase de méritos.",
+      },
+      {
+        q: "¿Cuántos temas tiene el temario?",
+        a: "Son 12 temas del Anexo III del primer desarrollo de bases de 14 de octubre de 2022. Aquí practicas esos 12 y, aparte, los psicotécnicos.",
+      },
+      {
+        q: "¿Qué título piden?",
+        a: "La última convocatoria pidió ESO, Graduado Escolar o equivalente, o experiencia equivalente según el convenio. Lo concreta cada convocatoria en el portal de empleo de Correos.",
+      },
+      {
+        q: "¿Cuándo es el próximo examen?",
+        a: `La última convocatoria de referencia es ${convocatoria("correos")}. ${notaExamen("correos")}`,
+      },
+      {
+        q: "¿Dónde se publica la convocatoria?",
+        a: "Correos es una sociedad estatal. Sus procesos de ingreso no salen como oposición del BOE: se publican en el portal de empleo de Correos y en administracion.gob.es.",
+      },
+      ...FAQ_COMUN("Correos"),
+    ],
+    guia: "/guias/como-preparar-correos",
+    guias: [
+      { href: "/guias/como-preparar-correos", texto: "Cómo preparar Correos" },
+      { href: "/guias/temario-examen-correos", texto: "Temario y examen de Correos" },
+      { href: "/guias/baremo-meritos-correos", texto: "Baremo de méritos de Correos" },
+      { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
+      { href: "/plan-estudio/correos", texto: "Plan de estudio de Correos" },
+    ],
+    aviso:
+      "Web independiente. No pertenece a Correos ni al Grupo SEPI. La convocatoria oficial se publica en el portal de empleo de Correos.",
+    psicotecnicosEnApp: true,
+    heroFondo: "#003a70",
+    ctaTexto: "#003a70",
+  },
 ];
 
 export function landingPorOposicion(slug: string): LandingOposicion | undefined {

@@ -20,6 +20,9 @@ export function temasParaPlan(oposicion: string): TemaPlan[] {
     if (oposicion === "policia-nacional" && t.bloque === "IV") {
       return { ...t, hrefTest: hrefPublico("psicotecnicos-policia-nacional") ?? hrefPublico("psicotecnicos") };
     }
+    if (oposicion === "correos" && t.bloque === "V") {
+      return { ...t, hrefTest: hrefPublico("psicotecnicos") };
+    }
     return { ...t, hrefTest: null };
   });
 }

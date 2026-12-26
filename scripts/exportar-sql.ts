@@ -8,9 +8,10 @@
  *   npm run preguntas:sql -- --solo auxilio-judicial
  *   npm run preguntas:sql -- --solo guardia-civil
  *   npm run preguntas:sql -- --solo policia-local-andalucia
+ *   npm run preguntas:sql -- --solo correos
  *       # solo lo que añade esa oposición: catálogo, sus preguntas nuevas (id con prefijo propio) y los temas
  *       # que asigna a preguntas que ya estaban en producción. Escribe 03-<oposición>.sql,
- *       # 05-guardia-civil.sql o 06-policia-local-andalucia.sql, porque 04-lote.sql ya existe.
+ *       # 05-guardia-civil.sql, 06-policia-local-andalucia.sql o 08-correos-NN.sql.
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -56,7 +57,7 @@ const preguntas = cargarPreguntas().filter(
   (p) => (p.estado === "validada" || p.estado === "retirada") && (!solo || solo in p.temas) && (!prefijosIds || prefijosIds.some((x) => p.id.startsWith(x))),
 );
 // Con --solo, las preguntas que ya estaban en producción (ids sin el prefijo de la oposición) solo reciben su tema.
-const esNueva = (id: string) => !solo || id.startsWith("pn-");
+const esNueva = (id: string) => !solo || (solo === "correos" ? true : id.startsWith("pn-"));
 for (const p of preguntas) {
   if (esNueva(p.id)) out.push(
     `insert into preguntas (id, ley_id, articulo, enunciado, opciones, correcta, explicacion, dificultad, fecha_version_boe, estado, actualizada_en) values (` +
@@ -92,17 +93,57 @@ out.push("", "commit;", "");
 
 const dir = join(RAIZ, "supabase", "produccion");
 mkdirSync(dir, { recursive: true });
-const destino = join(
-  dir,
-  prefijosIds
-    ? "04-lote.sql"
-    : solo === "guardia-civil"
-      ? "05-guardia-civil.sql"
-      : solo === "policia-local-andalucia"
-        ? "06-policia-local-andalucia.sql"
-        : solo
-          ? `03-${solo}.sql`
-          : "02-preguntas.sql",
-);
-writeFileSync(destino, out.join("\n"));
-console.log(`${subidas.size} preguntas validadas y ${publicas} públicas en ${destino}`);
+
+function partirSql(lineas: string[], tope: number): string[][] {
+  const bloques: string[][] = [];
+  let actual: string[] = ["begin;", ""];
+  let bytes = Buffer.byteLength(actual.join("\n"), "utf8");
+  for (const linea of lineas) {
+    if (linea === "begin;" || linea === "commit;" || linea === "") continue;
+    const extra = Buffer.byteLength(linea + "\n", "utf8");
+    if (bytes + extra > tope && actual.length > 2) {
+      actual.push("", "commit;", "");
+      bloques.push(actual);
+      actual = ["begin;", ""];
+      bytes = Buffer.byteLength(actual.join("\n"), "utf8");
+    }
+    actual.push(linea);
+    bytes += extra;
+  }
+  actual.push("", "commit;", "");
+  bloques.push(actual);
+  return bloques;
+}
+
+if (solo === "correos") {
+  const cuerpo = out.filter((l) => l !== "begin;" && l !== "commit;");
+  const partes = partirSql(cuerpo, 190_000);
+  partes.forEach((parte, i) => {
+    const n = String(i + 1).padStart(2, "0");
+    const destino = join(dir, `08-correos-${n}.sql`);
+    const cabecera = [
+      `-- Correos: catálogo, temas y preguntas validadas. Parte ${i + 1} de ${partes.length}.`,
+      "-- Se puede ejecutar varias veces: actualiza lo que ya existe.",
+      "-- Cada pregunta se inserta antes de asignarla a preguntas_oposiciones.",
+      "",
+    ];
+    writeFileSync(destino, [...cabecera, ...parte].join("\n"));
+    console.log(`${destino} (${Buffer.byteLength([...cabecera, ...parte].join("\n"), "utf8")} bytes)`);
+  });
+  console.log(`${subidas.size} preguntas validadas de Correos en ${partes.length} archivos`);
+} else {
+  const destino = join(
+    dir,
+    prefijosIds
+      ? "04-lote.sql"
+      : solo === "guardia-civil"
+        ? "05-guardia-civil.sql"
+        : solo === "policia-local-andalucia"
+          ? "06-policia-local-andalucia.sql"
+          : solo
+            ? `03-${solo}.sql`
+            : "02-preguntas.sql",
+  );
+  writeFileSync(destino, out.join("\n"));
+  console.log(`${subidas.size} preguntas validadas y ${publicas} públicas en ${destino}`);
+}

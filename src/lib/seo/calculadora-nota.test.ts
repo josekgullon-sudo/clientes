@@ -52,7 +52,7 @@ describe("fórmula de la calculadora de nota", () => {
 });
 
 describe("presets de la calculadora", () => {
-  it("carga las ocho oposiciones y la opción personalizada", () => {
+  it("carga las nueve oposiciones y la opción personalizada", () => {
     expect(PRESETS_CALCULADORA.map((p) => p.id)).toEqual([
       "aux-age",
       "admin-age",
@@ -62,6 +62,7 @@ describe("presets de la calculadora", () => {
       "policia-nacional",
       "guardia-civil",
       "policia-local-andalucia",
+      "correos",
       "personalizada",
     ]);
     expect(presetPorId("agente-aeat").preguntas).toBe(80);
@@ -76,6 +77,9 @@ describe("presets de la calculadora", () => {
     expect(presetPorId("policia-local-andalucia").opciones).toBe(4);
     expect(presetPorId("policia-local-andalucia").penalizacion).toBeCloseTo(1 / 3, 5);
     expect(presetPorId("policia-local-andalucia").escala).toBe(10);
+    expect(presetPorId("correos").preguntas).toBe(100);
+    expect(presetPorId("correos").penalizacion).toBe(0);
+    expect(presetPorId("correos").escala).toBe(60);
     expect(presetPorId("no-existe").id).toBe("aux-age");
   });
 });

@@ -1,0 +1,496 @@
+{
+  "descripcion": "Correos, tema 1. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t01-200",
+      "ley": null,
+      "articulo": "grupo",
+      "enunciado": "El Grupo Correos está integrado, además de por Correos, por:",
+      "opciones": [
+        "Solo Correos Express Portugal",
+        "Únicamente Correos Market",
+        "Renfe y Aena, como filiales postales",
+        "Correos Express"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «El Grupo Correos está integrado por Correos y las filiales Correos Express, Correos Express Portugal Correos Telecom».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-t01-201",
+      "ley": null,
+      "articulo": "sepi",
+      "enunciado": "Correos pertenece a:",
+      "opciones": [
+        "El Grupo SEPI",
+        "El Banco de España",
+        "La CNMV, como empresa cotizada",
+        "Un consorcio municipal"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Correos pertenece al GRUPO SEPI».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-t01-202",
+      "ley": null,
+      "articulo": "spu",
+      "enunciado": "Correos es el operador designado por ley para:",
+      "opciones": [
+        "Gestionar solo la paquetería urgente",
+        "Prestar el servicio postal universal en",
+        "Emitir moneda de curso legal",
+        "Regular el mercado postal"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Es también el operador designado por ley para prestar el servicio postal universal en todo el territorio».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-t01-203",
+      "ley": null,
+      "articulo": "express",
+      "enunciado": "Correos Express es la empresa del Grupo especializada en:",
+      "opciones": [
+        "Solo filatelia y sellos",
+        "Servicios de banca minorista",
+        "Entrega de paquetería urgente",
+        "Televisión pública"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Correos Express es la empresa especializada en entrega de paquetería urgente del Grupo Correos».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-t01-204",
+      "ley": null,
+      "articulo": "telecom",
+      "enunciado": "Correos Telecom gestiona:",
+      "opciones": [
+        "Solo el reparto a pie en todo caso",
+        "Las aduanas de exportación",
+        "El convenio colectivo postal",
+        "La red de telecomunicaciones del Grupo Correos"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Correos Telecom gestiona la red de telecomunicaciones del Grupo Correos».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-t01-205",
+      "ley": null,
+      "articulo": "cnmc",
+      "enunciado": "La CNMC, en materia postal, debe entre otras cosas:",
+      "opciones": [
+        "Velar por que se garantice el servicio",
+        "Fijar el sueldo de los carteros",
+        "Imprimir los sellos de correos",
+        "Dirigir las oficinas rurales"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Velar por que se garantice el servicio postal universal».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.cnmc.es/ambitos-de-actuacion/postal"
+    },
+    {
+      "id": "co-t01-206",
+      "ley": null,
+      "articulo": "temario",
+      "enunciado": "El programa oficial de la prueba de Correos se recoge en:",
+      "opciones": [
+        "El BOE de la oferta de empleo público",
+        "El Anexo III del primer desarrollo de bases",
+        "Un temario comercial obligatorio",
+        "La intranet de cada oficina"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «El programa para la preparación de las pruebas respectivas según los puestos de trabajo se encuentra en el Anexo III».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.correos.com/wp-content/uploads/2022/10/Publicacion-Primer-Desarrollo-Bases-Ingreso-141022.pdf"
+    },
+    {
+      "id": "co-t01-207",
+      "ley": null,
+      "articulo": "pruebas",
+      "enunciado": "Hay dos pruebas diferenciadas para:",
+      "opciones": [
+        "Solo personal de oficinas centrales",
+        "Conductores y personal de limpieza",
+        "Reparto/Agente de Clasificación y Atención al Cliente",
+        "Técnicos de prevención y médicos"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Prueba Reparto/Agente de Clasificación».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.correos.com/wp-content/uploads/2022/10/Publicacion-Primer-Desarrollo-Bases-Ingreso-141022.pdf"
+    },
+    {
+      "id": "co-t01-208",
+      "ley": null,
+      "articulo": "examen",
+      "enunciado": "En la última convocatoria, cada prueba tenía, además de las de temario:",
+      "opciones": [
+        "40 preguntas de inglés",
+        "Un caso práctico oral",
+        "Una prueba física eliminatoria",
+        "10 preguntas psicotécnicas"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «10 preguntas psicotécnicas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://www.correos.com/wp-content/uploads/2022/10/Publicacion-Primer-Desarrollo-Bases-Ingreso-141022.pdf"
+    },
+    {
+      "id": "co-t01-209",
+      "ley": null,
+      "articulo": "penal",
+      "enunciado": "En el cuestionario oficial de 2023, las contestaciones erróneas:",
+      "opciones": [
+        "No serán penalizadas",
+        "Restan un tercio",
+        "Restan un cuarto",
+        "Anulan todo el examen"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Las contestaciones erróneas no serán penalizadas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t01-210",
+      "ley": null,
+      "articulo": "tiempo",
+      "enunciado": "El tiempo de aquel ejercicio oficial fue de:",
+      "opciones": [
+        "Cincuenta minutos",
+        "Ciento diez minutos",
+        "Tres horas en todo caso",
+        "Noventa minutos"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «el tiempo de realización de este ejercicio es de CIENTO DIEZ MINUTOS».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-l43-001",
+      "ley": "ley-43-2010",
+      "articulo": "1",
+      "enunciado": "Según el artículo 1 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Todos los usuarios remitentes o destinatarios de envíos postales tienen derecho a un servicio postal universal de",
+        "Todo objeto destinado a ser expedido a la dirección indicada por el remitente sobre el objeto mismo o sobre su",
+        "La obligación de protección de los datos incluirá el deber de secreto de los de carácter personal",
+        "Para la tramitación de las reclamaciones de los usuarios en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1 dispone: «Todos los usuarios remitentes o destinatarios de envíos postales tienen derecho a un servicio postal universal de calidad y a precios asequibles, conforme a la».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-002",
+      "ley": "ley-43-2010",
+      "articulo": "2",
+      "enunciado": "Según el artículo 2 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "En este último caso los servicios prestados al remitente por el tercero deberán comprender la totalidad del proceso",
+        "Los servicios postales son servicios de interés económico general que se prestan en régimen de libre competencia",
+        "Los usuarios tendrán derecho a la prestación de un servicio postal universal de calidad prestado de forma permanente",
+        "El operador designado deberá, dentro de los límites máximo o mínimo indicados"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2 dispone: «Los servicios postales son servicios de interés económico general que se prestan en régimen de libre competencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-003",
+      "ley": "ley-43-2010",
+      "articulo": "3",
+      "enunciado": "Según el artículo 3 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los operadores postales deberán cumplir con el deber de fidelidad en la custodia y gestión de los envíos postales",
+        "A petición de los usuarios de los servicios la mencionada información será facilitada",
+        "Todo objeto destinado a ser expedido a la dirección indicada por el remitente sobre el objeto mismo o sobre su",
+        "Esta presentación surtirá los mismos efectos que en el registro del órgano administrativo al que se dirijan"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3 dispone: «todo objeto destinado a ser expedido a la dirección indicada por el remitente sobre el objeto mismo o sobre su envoltorio, una vez presentado en la forma definitiva».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-004",
+      "ley": "ley-43-2010",
+      "articulo": "4",
+      "enunciado": "Según el artículo 4 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La obligación de protección de los datos incluirá el deber de secreto de los de carácter personal",
+        "Para la tramitación de las reclamaciones de los usuarios en todo caso",
+        "Los usuarios tendrán derecho a que, en la cubierta del envío en todo caso",
+        "En este último caso los servicios prestados al remitente por el tercero deberán comprender la totalidad del proceso"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4 dispone: «En este último caso los servicios prestados al remitente por el tercero deberán comprender la totalidad del proceso postal de recogida, admisión, clasificación,».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-005",
+      "ley": "ley-43-2010",
+      "articulo": "6",
+      "enunciado": "Según el artículo 6 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los operadores postales deberán cumplir con el deber de fidelidad en la custodia y gestión de los envíos postales",
+        "Los usuarios tendrán derecho a la prestación de un servicio postal universal de calidad prestado de forma permanente",
+        "El operador designado deberá, dentro de los límites máximo o mínimo indicados",
+        "El resto de los operadores, cuando de forma voluntaria ofrezcan servicios certificados a los usuarios deberán hacerlo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6 dispone: «Los operadores postales deberán cumplir con el deber de fidelidad en la custodia y gestión de los envíos postales».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-006",
+      "ley": "ley-43-2010",
+      "articulo": "7",
+      "enunciado": "Según el artículo 7 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "A petición de los usuarios de los servicios la mencionada información será facilitada",
+        "La obligación de protección de los datos incluirá el deber de secreto de los de carácter personal",
+        "Esta presentación surtirá los mismos efectos que en el registro del órgano administrativo al que se dirijan",
+        "Los derechos de reexpedición y de rehúse contemplados en este artículo no serán atendidos en los supuestos de"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 7 dispone: «La obligación de protección de los datos incluirá el deber de secreto de los de carácter personal, la confidencialidad de la información transmitida o almacenada y la».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-007",
+      "ley": "ley-43-2010",
+      "articulo": "8",
+      "enunciado": "Según el artículo 8 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Para la tramitación de las reclamaciones de los usuarios en todo caso",
+        "Los usuarios tendrán derecho a que, en la cubierta del envío en todo caso",
+        "Los usuarios tendrán derecho a la prestación de un servicio postal universal de calidad prestado de forma permanente",
+        "Tales reglas, incluirán las relativas al procedimiento de averiguación del domicilio, procedencia y destino"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 8 dispone: «Los usuarios tendrán derecho a la prestación de un servicio postal universal de calidad prestado de forma permanente, en todo el territorio nacional y a precios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-008",
+      "ley": "ley-43-2010",
+      "articulo": "9",
+      "enunciado": "Según el artículo 9 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "El operador designado deberá, dentro de los límites máximo o mínimo indicados",
+        "El resto de los operadores, cuando de forma voluntaria ofrezcan servicios certificados a los usuarios deberán hacerlo",
+        "Derechos a la información y presentación de reclamaciones, denuncias y escritos de las personas con discapacidad",
+        "A petición de los usuarios de los servicios la mencionada información será facilitada"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9 dispone: «A petición de los usuarios de los servicios la mencionada información será facilitada, por escrito o a través de cualquier otro medio que reglamentariamente se establezca».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-009",
+      "ley": "ley-43-2010",
+      "articulo": "10",
+      "enunciado": "Según el artículo 10 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Para la tramitación de las reclamaciones de los usuarios",
+        "Esta presentación surtirá los mismos efectos que en el registro del órgano administrativo al que se dirijan",
+        "Los derechos de reexpedición y de rehúse contemplados en este artículo no serán atendidos en los supuestos de",
+        "Se incluyen en el ámbito del servicio postal universal las actividades de recogida, admisión, clasificación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 10 dispone: «Para la tramitación de las reclamaciones de los usuarios, los operadores postales establecerán procedimientos sencillos, gratuitos y no discriminatorios, basados en».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-010",
+      "ley": "ley-43-2010",
+      "articulo": "12",
+      "enunciado": "Según el artículo 12 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los usuarios tendrán derecho a que, en la cubierta del envío",
+        "El operador designado deberá, dentro de los límites máximo o mínimo indicados",
+        "Tales reglas, incluirán las relativas al procedimiento de averiguación del domicilio, procedencia y destino",
+        "El operador designado por el Estado para la prestación del servicio postal universal quedará exento de los tributos que"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 12 dispone: «El operador designado deberá, dentro de los límites máximo o mínimo indicados, determinar la indemnización correspondiente para ambos supuestos, cumpliendo los».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-011",
+      "ley": "ley-43-2010",
+      "articulo": "14",
+      "enunciado": "Según el artículo 14 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "El resto de los operadores, cuando de forma voluntaria ofrezcan servicios certificados a los usuarios deberán hacerlo",
+        "Derechos a la información y presentación de reclamaciones, denuncias y escritos de las personas con discapacidad",
+        "Esta presentación surtirá los mismos efectos que en el registro del órgano administrativo al que se dirijan",
+        "Las dimensiones máximas y mínimas de los envíos postales admisibles en la red postal serán las establecidas en las"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14 dispone: «Esta presentación surtirá los mismos efectos que en el registro del órgano administrativo al que se dirijan».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-012",
+      "ley": "ley-43-2010",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los derechos de reexpedición y de rehúse contemplados en este artículo no serán atendidos en los supuestos de",
+        "Se incluyen en el ámbito del servicio postal universal las actividades de recogida, admisión, clasificación",
+        "Los envíos, según el tipo de que se trate",
+        "Los usuarios tendrán derecho a que, en la cubierta del envío"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15 dispone: «Los usuarios tendrán derecho a que, en la cubierta del envío, se identifique el operador postal que se hace cargo del mismo, así como la fecha en que se produce».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-013",
+      "ley": "ley-43-2010",
+      "articulo": "16",
+      "enunciado": "Según el artículo 16 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "El resto de los operadores, cuando de forma voluntaria ofrezcan servicios certificados a los usuarios deberán hacerlo",
+        "Tales reglas, incluirán las relativas al procedimiento de averiguación del domicilio, procedencia y destino",
+        "El operador designado por el Estado para la prestación del servicio postal universal quedará exento de los tributos que",
+        "Sin perjuicio de lo anterior, el incumplimiento en los objetivos fijados podrá ser sancionado de conformidad con lo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 16 dispone: «El resto de los operadores, cuando de forma voluntaria ofrezcan servicios certificados a los usuarios deberán hacerlo en las condiciones establecidas en el párrafo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "descripcion": "Correos, tema 4. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t04-052",
+      "ley": "ley-43-2010",
+      "articulo": "3.5",
+      "enunciado": "Un envío con valor declarado permite:",
+      "opciones": [
+        "Entregarlo sin identificar al destinatario",
+        "Abrirlo en la oficina de destino",
+        "Enviarlo sin pagar franqueo en todo caso",
+        "Asegurar el envío por el valor que declara el remitente"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 3.5 dice: «aquel que permite asegurar el envío por el valor declarado por el remitente, en caso de pérdida, robo o deterioro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-t04-053",
+      "ley": "ley-43-2010",
+      "articulo": "16",
+      "enunciado": "El operador designado debe facilitar, si se pide y se paga:",
+      "opciones": [
+        "Resguardo de admisión y de recepción del certificado",
+        "La apertura del envío en ventanilla",
+        "Un duplicado gratuito sin petición",
+        "El cambio de destinatario sin coste"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 16 dice: «resguardo acreditativo de su admisión, donde conste la fecha y hora de su presentación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-t04-054",
+      "ley": "ley-43-2010",
+      "articulo": "36",
+      "enunciado": "Los medios de franqueo acreditan:",
+      "opciones": [
+        "La identidad del destinatario",
+        "El pago de los servicios postales del",
+        "El peso exacto del paquete",
+        "La ruta del centro de tratamiento"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 36 dice: «aquellos efectos o signos que acreditan el pago de los servicios postales a los operadores postales que presten servicios incluidos en el servicio postal universal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-t04-075",
+      "ley": "ley-43-2010",
+      "articulo": "3.7",
+      "enunciado": "Los sellos de correos, como medio de franqueo:",
+      "opciones": [
+        "Puede emitirlos cualquier comercio",
+        "No acreditan el pago del servicio",
+        "Solo puede utilizarlos el operador",
+        "Sirven solo para paquetería urgente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3.7 dice: «los sellos de correos, que solo puede utilizar el operador designado con efecto liberatorio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-t04-230",
+      "ley": null,
+      "articulo": "pee",
+      "enunciado": "La prueba de entrega electrónica del burofax es:",
+      "opciones": [
+        "Un sello de caucho sin valor",
+        "Un justificante digital de la",
+        "Un aviso verbal al remitente",
+        "Una copia simple sin firma"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Justificante digital de la entrega certificada».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/burofax"
+    },
+    {
+      "id": "co-t04-231",
+      "ley": null,
+      "articulo": "acuse",
+      "enunciado": "El acuse de recibo del burofax confirma:",
+      "opciones": [
+        "Solo que el envío salió de origen",
+        "El precio pagado en ventanilla",
+        "Por escrito la entrega, con persona, fecha y hora",
+        "El código postal de destino"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Te confirmamos por escrito la entrega de tu documento telegráfico».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/burofax"
+    },
+    {
+      "id": "co-t04-232",
+      "ley": null,
+      "articulo": "contenido",
+      "enunciado": "La certificación de contenido del burofax se puede pedir hasta:",
+      "opciones": [
+        "Un mes después de la entrega",
+        "Diez días desde la imposición",
+        "Solo el mismo día del envío",
+        "Cinco años después de la admisión"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Se puede solicitar hasta cinco años después de la admisión del envío».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/burofax"
+    },
+    {
+      "id": "co-t04-233",
+      "ley": null,
+      "articulo": "custodia",
+      "enunciado": "La custodia ampliada del burofax puede llegar a:",
+      "opciones": [
+        "120 meses",
+        "12 meses en todo caso",
+        "24 meses en todo caso",
+        "6 meses en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Solicita que guardemos tu envío durante más tiempo, desde 60 a 120 meses».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/burofax"
+    },
+    {
+      "id": "co-t04-234",
+      "ley": null,
+      "articulo": "apartado",
+      "enunciado": "Entre los servicios para recibir envíos figura:",
+      "opciones": [
+        "Solo la entrega en mano al cartero",
+        "El apartado postal",
+        "Únicamente Citypaq internacional",
+        "El giro inmediato"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Apartado postal».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir"
+    },
+    {
+      "id": "co-t04-235",
+      "ley": null,
+      "articulo": "vacaciones",
+      "enunciado": "El buzón de vacaciones sirve para:",
+      "opciones": [
+        "Enviar cartas sin franqueo",
+        "Anular un certificado ya entregado",
+        "Custodiar los envíos mientras estás fuera",
+        "Cambiar el código postal de origen"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Disfruta de tus vacaciones y olvídate de tus envíos, en Correos estarán como en casa».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir"
+    },
+    {
+      "id": "co-t04-236",
+      "ley": null,
+      "articulo": "reenvio",
+      "enunciado": "El reenvío postal sirve para:",
+      "opciones": [
+        "Devolver un paquete al comercio",
+        "Pagar un giro en otra provincia",
+        "Abrir una cuenta de empresa",
+        "Cambiar de domicilio sin perder los envíos"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Cambia de domicilio sin perder ninguno de tus envíos».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir"
+    },
+    {
+      "id": "co-t04-237",
+      "ley": null,
+      "articulo": "market",
+      "enunciado": "En Correos Market se pueden encontrar, entre otros:",
+      "opciones": [
+        "Alimentación y productos españoles de origen",
+        "Solo sellos de coleccionista",
+        "Únicamente giros postales",
+        "Permisos de conducir en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Alimentación y productos españoles de origen».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares"
+    },
+    {
+      "id": "co-t04-238",
+      "ley": null,
+      "articulo": "dgt",
+      "enunciado": "Correos comercializa el distintivo ambiental:",
+      "opciones": [
+        "De cada ayuntamiento, sin homologar",
+        "Oficial de la DGT",
+        "Solo para motos eléctricas",
+        "De la Unión Postal Universal"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Distintivo ambiental DGT – Oficial».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/particulares"
+    },
+    {
+      "id": "co-t04-239",
+      "ley": null,
+      "articulo": "western",
+      "enunciado": "Un envío de dinero por Western Union a nombre de un tercero:",
+      "opciones": [
+        "Se admite con una autorización firmada",
+        "Se admite aportando el DNI del tercero",
+        "No se admite",
+        "Se admite con una videollamada"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «No se admiten envíos a nombre de un tercero».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t04-240",
+      "ley": null,
+      "articulo": "correosid",
+      "enunciado": "Para usar Correos ID hace falta:",
+      "opciones": [
+        "Un certificado de empresa, siempre",
+        "Un DNI electrónico, en todo caso",
+        "Una red social vinculada",
+        "Una cuenta o identidad en ese sistema"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Una cuenta o identidad en dicho sistema».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t04-241",
+      "ley": null,
+      "articulo": "atenea",
+      "enunciado": "ATENEA es un software de Correos para:",
+      "opciones": [
+        "Gestionar grandes volúmenes de envíos y recogidas",
+        "Clasificar cartas en el CTA",
+        "Pagar giros en unidades de reparto",
+        "Fichar la jornada laboral en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «manejar de una manera más cómoda y sencilla la gestión de grandes volúmenes de envíos y recogidas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      },
+      "fuente": "https://www.correos.es/es/es/actualidad/2024/gestiona-grandes-volumenes-de-envio-de-una-forma-mas-comoda-con-"
+    },
+    {
+      "id": "co-ofi-001",
+      "ley": "ley-43-2010",
+      "articulo": "34",
+      "enunciado": "Según el artículo 34 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "B) Los envíos a los que la Unión Postal Universal confiera tal derecho",
+        "La prestación de servicios postales se realizará en régimen de libre competencia sin más limitaciones que las",
+        "B) No perturbar, en la prestación de los servicios postales",
+        "Asimismo, para la fijación de las tarifas se ponderará el coste ocasionado al operador designado y, en su caso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 34 dispone: «b) Los envíos a los que la Unión Postal Universal confiera tal derecho, con el alcance establecido en los instrumentos internacionales que hayan sido ratificados por».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-002",
+      "ley": "ley-43-2010",
+      "articulo": "36",
+      "enunciado": "Según el artículo 36 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "El funcionamiento del Registro y el procedimiento de inscripción de altas",
+        "Además, podrá acordar con sus clientes cualesquiera otros sistemas de pago, tales como el pago diferido",
+        "Los interesados en la prestación de un servicio postal para el que se precise autorización administrativa singular",
+        "La Comisión Nacional del Sector Postal velará por la observancia de los principios de transparencia"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 36 dispone: «Además, podrá acordar con sus clientes cualesquiera otros sistemas de pago, tales como el pago diferido, el franqueo en destino y el prepago, así como cualquier otro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-003",
+      "ley": "ley-43-2010",
+      "articulo": "37",
+      "enunciado": "Según el artículo 37 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La adopción de esta resolución llevará aparejada la cancelación de la inscripción registral",
+        "La Comisión Nacional del Sector Postal podrá desarrollar los criterios para determinar las tarifas de los contratos",
+        "La prestación de servicios postales se realizará en régimen de libre competencia sin más limitaciones que las",
+        "Las multas y los gastos ocasionados tendrán la naturaleza de créditos de derecho público"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 37 dispone: «La prestación de servicios postales se realizará en régimen de libre competencia sin más limitaciones que las establecidas en esta ley y su normativa de desarrollo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-004",
+      "ley": "ley-43-2010",
+      "articulo": "39",
+      "enunciado": "Según el artículo 39 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "B) No perturbar, en la prestación de los servicios postales",
+        "Asimismo, para la fijación de las tarifas se ponderará el coste ocasionado al operador designado y, en su caso",
+        "Conflicto entre operadores no designados para la prestación del servicio postal universal",
+        "El funcionamiento del Registro y el procedimiento de inscripción de altas"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 39 dispone: «El funcionamiento del Registro y el procedimiento de inscripción de altas, bajas y variaciones se regularán reglamentariamente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-005",
+      "ley": "ley-43-2010",
+      "articulo": "41",
+      "enunciado": "Según el artículo 41 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La adopción de esta resolución llevará aparejada la cancelación de la inscripción registral",
+        "Los interesados en la prestación de un servicio postal para el que se precise autorización administrativa singular",
+        "La Comisión Nacional del Sector Postal velará por la observancia de los principios de transparencia",
+        "La Autoridad Nacional de Reglamentación decidirá, de forma motivada, sobre la información que"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 41 dispone: «La adopción de esta resolución llevará aparejada la cancelación de la inscripción registral y su publicación en la forma que la Comisión Nacional del Sector Postal».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-006",
+      "ley": "ley-43-2010",
+      "articulo": "43",
+      "enunciado": "Según el artículo 43 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La Comisión Nacional del Sector Postal podrá desarrollar los criterios para determinar las tarifas de los contratos",
+        "B) No perturbar, en la prestación de los servicios postales",
+        "Las multas y los gastos ocasionados tendrán la naturaleza de créditos de derecho público",
+        "El Consejo será presidido por el Subsecretario de Fomento o la persona en quien delegue"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 43 dispone: «b) No perturbar, en la prestación de los servicios postales, los derechos establecidos para compensar al operador designado para la prestación del servicio postal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-007",
+      "ley": "ley-43-2010",
+      "articulo": "44",
+      "enunciado": "Según el artículo 44 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Asimismo, para la fijación de las tarifas se ponderará el coste ocasionado al operador designado y, en su caso",
+        "Conflicto entre operadores no designados para la prestación del servicio postal universal",
+        "Los interesados en la prestación de un servicio postal para el que se precise autorización administrativa singular",
+        "La Comisión Nacional del Sector Postal ejercerá la competencia de inspección"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 44 dispone: «Los interesados en la prestación de un servicio postal para el que se precise autorización administrativa singular dirigirán sus solicitudes, con la documentación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-008",
+      "ley": "ley-43-2010",
+      "articulo": "45",
+      "enunciado": "Según el artículo 45 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La Comisión Nacional del Sector Postal velará por la observancia de los principios de transparencia",
+        "La Autoridad Nacional de Reglamentación decidirá, de forma motivada, sobre la información que",
+        "Las autoridades públicas prestarán la protección en todo caso sin excepción",
+        "La Comisión Nacional del Sector Postal podrá desarrollar los criterios para determinar las tarifas de los contratos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 45 dispone: «La Comisión Nacional del Sector Postal podrá desarrollar los criterios para determinar las tarifas de los contratos ateniéndose a los principios enunciados en el».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-009",
+      "ley": "ley-43-2010",
+      "articulo": "46",
+      "enunciado": "Según el artículo 46 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Asimismo, para la fijación de las tarifas se ponderará el coste ocasionado al operador designado y, en su caso",
+        "Las multas y los gastos ocasionados tendrán la naturaleza de créditos de derecho público",
+        "El Consejo será presidido por el Subsecretario de Fomento o la persona en quien delegue",
+        "Los inspectores documentarán sus actuaciones mediante actas en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 46 dispone: «Asimismo, para la fijación de las tarifas se ponderará el coste ocasionado al operador designado y, en su caso, el evitado a dicho operador».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-010",
+      "ley": "ley-43-2010",
+      "articulo": "47",
+      "enunciado": "Según el artículo 47 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Conflicto entre operadores no designados para la prestación del servicio postal universal",
+        "La Comisión Nacional del Sector Postal velará por la observancia de los principios de transparencia",
+        "La Comisión Nacional del Sector Postal ejercerá la competencia de inspección",
+        "A) En cualquier despacho, oficina o dependencia de la persona o entidad inspeccionadas o de quien la represente"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 47 dispone: «La Comisión Nacional del Sector Postal velará por la observancia de los principios de transparencia y no discriminación en dicho acceso».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-011",
+      "ley": "ley-43-2010",
+      "articulo": "48",
+      "enunciado": "Según el artículo 48 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La Autoridad Nacional de Reglamentación decidirá, de forma motivada, sobre la información que",
+        "Las autoridades públicas prestarán la protección",
+        "Las multas y los gastos ocasionados tendrán la naturaleza de créditos de derecho público",
+        "Son infracciones administrativas en el orden postal las acciones y omisiones tipificadas como tales en la presente ley"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 48 dispone: «Las multas y los gastos ocasionados tendrán la naturaleza de créditos de derecho público y serán exigibles por la vía administrativa de apremio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    },
+    {
+      "id": "co-ofi-012",
+      "ley": "ley-43-2010",
+      "articulo": "49",
+      "enunciado": "Según el artículo 49 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "El Consejo será presidido por el Subsecretario de Fomento o la persona en quien delegue",
+        "Los inspectores documentarán sus actuaciones mediante actas",
+        "Asimismo son responsables solidarios los administradores de hecho o de derecho de las personas jurídicas que no",
+        "Conflicto entre operadores no designados para la prestación del servicio postal universal"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 49 dispone: «Conflicto entre operadores no designados para la prestación del servicio postal universal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 4
+      }
+    }
+  ]
+}

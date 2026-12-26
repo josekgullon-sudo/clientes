@@ -1,0 +1,453 @@
+{
+  "descripcion": "Correos, tema 8. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t08-060",
+      "ley": "rd-437-2024",
+      "articulo": "2.2.c",
+      "enunciado": "La clasificación sirve para:",
+      "opciones": [
+        "Cobrar el franqueo en destino",
+        "Abrir los envíos para revisar el contenido",
+        "Cambiar la dirección sin petición",
+        "Ordenar los envíos y encaminarlos hasta la entrega"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 2.2.c dice: «el conjunto de operaciones cuyo fin es ordenar los envíos postales para encaminarlos desde los puntos de acceso a la red postal del operador hasta la distribución y entrega».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-061",
+      "ley": "rd-437-2024",
+      "articulo": "2.2.d",
+      "enunciado": "El transporte postal es:",
+      "opciones": [
+        "El traslado de los envíos hasta el punto",
+        "Solo la entrega en el domicilio",
+        "La venta de sellos en estanco",
+        "La atención telefónica al cliente"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.2.d dice: «el traslado por cualquier tipo de medios de los envíos postales hasta su punto de distribución final».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-062",
+      "ley": "ley-43-2010",
+      "articulo": "3.12.c",
+      "enunciado": "En la red postal, la clasificación lleva los envíos:",
+      "opciones": [
+        "Solo desde el domicilio del destinatario",
+        "Desde el punto de acceso hasta el centro de distribución",
+        "Únicamente entre oficinas de una ciudad",
+        "Desde la aduana hasta el remitente"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.12.c dice: «La clasificación de estos envíos desde el punto de acceso a la red postal hasta el centro de distribución».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-074",
+      "ley": "ley-43-2010",
+      "articulo": "3.12.d",
+      "enunciado": "El transporte de la red postal se hace:",
+      "opciones": [
+        "Solo a pie, en todo el territorio",
+        "Por cualquier tipo de medios hasta la distribución final",
+        "Únicamente en avión en todo caso",
+        "Solo entre oficinas de la misma calle"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3.12.d dice: «El transporte de los envíos postales efectuado por cualquier tipo de medios hasta su distribución final».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-t08-267",
+      "ley": null,
+      "articulo": "ocr",
+      "enunciado": "El reconocimiento óptico de caracteres se usa en:",
+      "opciones": [
+        "La rotación de cargas de transporte",
+        "La clasificación manual de incidencias",
+        "El proceso automatizado de clasificación",
+        "El cobro de giros en ruta"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Es un sistema de reconocimiento óptico de caracteres, utilizado en el proceso automatizado de clasificación de envíos».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t08-268",
+      "ley": null,
+      "articulo": "devol-bcn",
+      "enunciado": "Las devoluciones de paquetería de grandes clientes en Barcelona se hacen en:",
+      "opciones": [
+        "El CLI de Barcelona",
+        "El CTA Colón",
+        "El CTP de El Prat",
+        "El CTA de San Cugat"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «CTA San Cugat».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t08-269",
+      "ley": null,
+      "articulo": "cti",
+      "enunciado": "En Madrid, el centro internacional de exportación de correo es:",
+      "opciones": [
+        "El CTI de Barajas",
+        "El CCP de Barajas",
+        "El CI3 de Barajas",
+        "Rampa 7 en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «El CTI de Barajas».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t08-270",
+      "ley": null,
+      "articulo": "red",
+      "enunciado": "El transporte nacional de Barcelona a Sevilla usa, como red:",
+      "opciones": [
+        "Solo una red urbana de distrito",
+        "La red interzonal que corresponda al",
+        "Únicamente el transporte rural",
+        "La red de apartados postales"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «envíos postales con origen en Barcelona y destino en Sevilla».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t08-271",
+      "ley": null,
+      "articulo": "mapa",
+      "enunciado": "Un mapa de carga establece:",
+      "opciones": [
+        "El recorrido exacto del vehículo, y nada más",
+        "La firma del conductor, solo en todo caso",
+        "El orden de prioridad en la carga por productos para cada ruta",
+        "El peso máximo del cartero en todo caso"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Es el documento que establece el orden de prioridad en la carga por productos para cada ruta de transporte».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t08-272",
+      "ley": null,
+      "articulo": "picking",
+      "enunciado": "En logística, picking designa:",
+      "opciones": [
+        "La expedición de pedidos, solo",
+        "La ubicación en almacén, solo",
+        "La recepción de mercancía, solo",
+        "La preparación de pedidos"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «la estratégica tarea de preparación de pedidos».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t08-273",
+      "ley": null,
+      "articulo": "cta",
+      "enunciado": "El Grupo Correos cuenta con centros de tratamiento automatizado. Su número publicado es:",
+      "opciones": [
+        "19 centros",
+        "3 centros en todo caso",
+        "100 centros en todo caso",
+        "1 centro nacional"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «19 Centros de tratamiento automatizado».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-t08-274",
+      "ley": null,
+      "articulo": "ultima",
+      "enunciado": "La entrega de última milla llega:",
+      "opciones": [
+        "Solo entre grandes centros de clasificación",
+        "Desde que el paquete deja el punto de distribución hasta el cliente",
+        "Únicamente a oficinas postales en todo caso",
+        "Del centro de clasificación al punto de distribución"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Las acciones que transcurren desde que el paquete deja el punto de distribución, hasta llegar a las manos del cliente final».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-tra-001",
+      "ley": "ley-43-2010",
+      "articulo": "50",
+      "enunciado": "Según el artículo 50 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La Autoridad Nacional de Reglamentación decidirá, de forma motivada, sobre la información que",
+        "La Comisión Nacional del Sector Postal ejercerá la competencia de inspección",
+        "A) En cualquier despacho, oficina o dependencia de la persona o entidad inspeccionadas o de quien la represente",
+        "Las infracciones de las normas reguladoras de los servicios postales se clasifican en muy graves, graves y leves"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 50 dispone: «La Autoridad Nacional de Reglamentación decidirá, de forma motivada, sobre la información que, según la legislación vigente, quede exceptuada del secreto comercial o».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-002",
+      "ley": "ley-43-2010",
+      "articulo": "51",
+      "enunciado": "Según el artículo 51 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Las autoridades públicas prestarán la protección",
+        "El Consejo será presidido por el Subsecretario de Fomento o la persona en quien delegue",
+        "Son infracciones administrativas en el orden postal las acciones y omisiones tipificadas como tales en la presente ley",
+        "L) La aportación reiterada a la Comisión Nacional del Sector Postal de cualesquiera documentos, datos"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 51 dispone: «El Consejo será presidido por el Subsecretario de Fomento o la persona en quien delegue y tendrá atribuidas las funciones consultivas del Gobierno en materia postal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-003",
+      "ley": "ley-43-2010",
+      "articulo": "52",
+      "enunciado": "Según el artículo 52 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los inspectores documentarán sus actuaciones mediante actas",
+        "Asimismo son responsables solidarios los administradores de hecho o de derecho de las personas jurídicas que no",
+        "La Comisión Nacional del Sector Postal ejercerá la competencia de inspección",
+        "B) El incumplimiento reiterado de las obligaciones de suministro de información a la Autoridad Nacional de"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 52 dispone: «La Comisión Nacional del Sector Postal ejercerá la competencia de inspección y sanción en relación con el mercado postal de acuerdo con lo dispuesto en su normativa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-004",
+      "ley": "ley-43-2010",
+      "articulo": "53",
+      "enunciado": "Según el artículo 53 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "A) En cualquier despacho, oficina o dependencia de la persona o entidad inspeccionadas o de quien la represente",
+        "Las infracciones de las normas reguladoras de los servicios postales se clasifican en muy graves, graves y leves",
+        "B) La prestación de servicios postales no incluidos en el ámbito del servicio postal universal",
+        "Las autoridades públicas prestarán la protección"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 53 dispone: «Las autoridades públicas prestarán la protección y el auxilio necesarios a los citados funcionarios para el ejercicio de sus funciones cuando fuere requerido».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-005",
+      "ley": "ley-43-2010",
+      "articulo": "54",
+      "enunciado": "Según el artículo 54 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los inspectores documentarán sus actuaciones mediante actas",
+        "Son infracciones administrativas en el orden postal las acciones y omisiones tipificadas como tales en la presente ley",
+        "L) La aportación reiterada a la Comisión Nacional del Sector Postal de cualesquiera documentos, datos",
+        "Las infracciones muy graves, en atención a las circunstancias que concurran en su comisión"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 54 dispone: «Los inspectores documentarán sus actuaciones mediante actas, diligencias e informes conforme se determine reglamentariamente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-006",
+      "ley": "ley-43-2010",
+      "articulo": "55",
+      "enunciado": "Según el artículo 55 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Asimismo son responsables solidarios los administradores de hecho o de derecho de las personas jurídicas que no",
+        "A) En cualquier despacho, oficina o dependencia de la persona o entidad inspeccionadas o de quien la represente",
+        "B) El incumplimiento reiterado de las obligaciones de suministro de información a la Autoridad Nacional de",
+        "Para la determinación de las correspondientes sanciones, dentro de los límites indicados en el artículo anterior"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 55 dispone: «a) En cualquier despacho, oficina o dependencia de la persona o entidad inspeccionadas o de quien la represente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-007",
+      "ley": "ley-43-2010",
+      "articulo": "56",
+      "enunciado": "Según el artículo 56 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Las infracciones de las normas reguladoras de los servicios postales se clasifican en muy graves, graves y leves",
+        "B) La prestación de servicios postales no incluidos en el ámbito del servicio postal universal",
+        "Son infracciones administrativas en el orden postal las acciones y omisiones tipificadas como tales en la presente ley",
+        "El importe de la reducción practicada se exigirá sin más requisito que la notificación al interesado cuando se haya"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 56 dispone: «Son infracciones administrativas en el orden postal las acciones y omisiones tipificadas como tales en la presente ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-008",
+      "ley": "ley-43-2010",
+      "articulo": "57",
+      "enunciado": "Según el artículo 57 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "L) La aportación reiterada a la Comisión Nacional del Sector Postal de cualesquiera documentos, datos",
+        "Las infracciones muy graves, en atención a las circunstancias que concurran en su comisión",
+        "La multa coercitiva se impondrá con periodicidad mínima mensual",
+        "Asimismo son responsables solidarios los administradores de hecho o de derecho de las personas jurídicas que no"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 57 dispone: «Asimismo son responsables solidarios los administradores de hecho o de derecho de las personas jurídicas que no hubieran salvado su voto con ocasión del acuerdo que».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-009",
+      "ley": "ley-43-2010",
+      "articulo": "58",
+      "enunciado": "Según el artículo 58 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Las infracciones de las normas reguladoras de los servicios postales se clasifican en muy graves, graves y leves",
+        "B) El incumplimiento reiterado de las obligaciones de suministro de información a la Autoridad Nacional de",
+        "Para la determinación de las correspondientes sanciones, dentro de los límites indicados en el artículo anterior",
+        "Las medidas deberán ser proporcionadas, respetar el principio de mínima intervención y durar lo estrictamente necesario"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 58 dispone: «Las infracciones de las normas reguladoras de los servicios postales se clasifican en muy graves, graves y leves».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    },
+    {
+      "id": "co-tra-010",
+      "ley": "ley-43-2010",
+      "articulo": "59",
+      "enunciado": "Según el artículo 59 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "B) La prestación de servicios postales no incluidos en el ámbito del servicio postal universal",
+        "L) La aportación reiterada a la Comisión Nacional del Sector Postal de cualesquiera documentos, datos",
+        "El importe de la reducción practicada se exigirá sin más requisito que la notificación al interesado cuando se haya",
+        "La aprobación por el órgano de contratación del reequilibrio económico del contrato"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 59 dispone: «l) La aportación reiterada a la Comisión Nacional del Sector Postal de cualesquiera documentos, datos, informes o antecedentes falsos, falseados o incompletos o que».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 8
+      }
+    }
+  ]
+}

@@ -23,6 +23,7 @@ const PREFIJO_OPOSICION: Record<string, string> = {
   "policia-nacional": "policia",
   "guardia-civil": "guardia-civil",
   "policia-local-andalucia": "policia-local-andalucia",
+  correos: "correos",
 };
 
 export type OposicionPublica = {
@@ -72,9 +73,10 @@ const CORTO: Record<string, string> = {
   "policia-nacional": "Policía Nacional",
   "guardia-civil": "Guardia Civil",
   "policia-local-andalucia": "Policía Local",
+  correos: "Correos",
 };
 
-const ORDEN_OPOSICION = ["aux-age", "admin-age", "agente-aeat", "tramitacion-procesal", "auxilio-judicial", "policia-nacional", "guardia-civil", "policia-local-andalucia"];
+const ORDEN_OPOSICION = ["aux-age", "admin-age", "agente-aeat", "tramitacion-procesal", "auxilio-judicial", "policia-nacional", "guardia-civil", "policia-local-andalucia", "correos"];
 
 type Datos = {
   leyes: LeyInfo[];
@@ -188,7 +190,12 @@ function cargar() {
       slug: o.slug,
       nombre: o.nombre,
       corto: CORTO[o.slug] ?? o.nombre,
-      penalizacion: o.formato_simulacro.penalizacion === 0.25 ? "un cuarto" : "un tercio",
+      penalizacion:
+        o.formato_simulacro.penalizacion === 0
+          ? "nada"
+          : o.formato_simulacro.penalizacion === 0.25
+            ? "un cuarto"
+            : "un tercio",
       convocatoria: o.examen_estimado?.convocatoria ?? null,
     });
   }
@@ -360,7 +367,9 @@ export function detalleOposicion(slug: string) {
         ? [4, 8, 9, 15, 13, 12, 1, 25, 11]
         : slug === "policia-local-andalucia"
           ? [1, 14, 15, 22, 23, 11, 37, 8, 45]
-          : [];
+          : slug === "correos"
+            ? [1, 3, 7, 9, 6, 10, 11, 12, 2]
+            : [];
   const prio = (n: number) => (orden.includes(n) ? orden.indexOf(n) : 99);
   for (const t of [...temas].sort((a, b) => prio(a.numero) - prio(b.numero))) {
     const m = muestraDe(d.porTemaOtras.get(t.slug) ?? []);

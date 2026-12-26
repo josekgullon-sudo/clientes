@@ -1,0 +1,411 @@
+{
+  "descripcion": "Correos, tema 10. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t10-044",
+      "ley": "ley-43-2010",
+      "articulo": "9.1",
+      "enunciado": "Los operadores deben informar a los usuarios de forma:",
+      "opciones": [
+        "Solo si el usuario lo pide por escrito",
+        "Únicamente en el BOE",
+        "Verbal, sin dejar constancia",
+        "Completa, veraz y puntual"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9.1 dice: «deberán informar a los usuarios, de manera completa, veraz y puntual, de los servicios postales que presten».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-045",
+      "ley": "ley-43-2010",
+      "articulo": "15",
+      "enunciado": "El usuario tiene derecho a que en la cubierta se identifique:",
+      "opciones": [
+        "El operador postal y la fecha en que se hace cargo",
+        "Solo el nombre del cartero en todo caso",
+        "El precio interno de coste en todo caso",
+        "El número de empleados de la oficina"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 15 dice: «se identifique el operador postal que se hace cargo del mismo, así como la fecha en que se produce».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-067",
+      "ley": "ley-43-2010",
+      "articulo": "10.1",
+      "enunciado": "Los operadores deben atender reclamaciones por:",
+      "opciones": [
+        "Solo por un error en el código postal",
+        "Únicamente si el envío es internacional",
+        "Pérdida, robo, destrucción, deterioro o fallo de calidad",
+        "Cuando el cliente no tenga contrato"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 10.1 dice: «en los casos de pérdida, robo, destrucción, deterioro o incumplimiento de las normas de calidad del servicio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-068",
+      "ley": "ley-43-2010",
+      "articulo": "12.1",
+      "enunciado": "Hay derecho a indemnización, salvo fuerza mayor, si:",
+      "opciones": [
+        "El envío ordinario llega un día tarde",
+        "El destinatario cambia de domicilio",
+        "El remitente se equivoca de sello",
+        "Se pierde, roba"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 12.1 dice: «en caso de pérdida, robo, destrucción o deterioro de los envíos postales certificados o con valor declarado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-069",
+      "ley": "rd-437-2024",
+      "articulo": "10.1",
+      "enunciado": "Las reclamaciones de los usuarios deben resolverse:",
+      "opciones": [
+        "Conforme a derecho y en el plazo del reglamento",
+        "Solo si el envío es urgente",
+        "Únicamente de forma verbal",
+        "Cuando lo decida el destinatario"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 10.1 dice: «Artículo 10. Obligación de resolución de reclamaciones e indemnizaciones a los usuarios de los servicios postales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-077",
+      "ley": "ley-43-2010",
+      "articulo": "9.2",
+      "enunciado": "La información de los operadores se publica, en todo caso:",
+      "opciones": [
+        "En el sitio web de la autoridad postal competente",
+        "Solo en el tablón de un ayuntamiento",
+        "Únicamente en papel, sin web",
+        "Nunca, por secreto comercial"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 9.2 dice: «La información a la que se refiere este artículo se publicará en todo caso en el sitio web de la Comisión Nacional del Sector Postal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-t10-284",
+      "ley": null,
+      "articulo": "lema",
+      "enunciado": "El lema del modelo de atención al cliente de Correos es:",
+      "opciones": [
+        "Cercanía, calidad y compromiso",
+        "Calidad, constancia y compromiso",
+        "Cercanía, constancia y calidad",
+        "Cordialidad, cercanía y compromiso"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Cordialidad, cercanía y compromiso».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t10-285",
+      "ley": null,
+      "articulo": "iva",
+      "enunciado": "Las compras fuera de la Unión Europea pueden estar sujetas a:",
+      "opciones": [
+        "El pago del IVA de importación",
+        "Ningún impuesto, nunca",
+        "Solo un recargo municipal",
+        "El impuesto de sociedades del destinatario"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «tus compras fuera de la Unión Europea estarán sujetas al pago del IVA de importación».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir"
+    },
+    {
+      "id": "co-t10-286",
+      "ley": null,
+      "articulo": "aduana-cli",
+      "enunciado": "Un envío internacional puede estar sujeto a:",
+      "opciones": [
+        "Ningún control, si es comercio electrónico",
+        "Restricciones y pago de importes aduaneros",
+        "Solo un sello de Correos",
+        "Una tasa fija de un euro"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «pueden estar sujetas a restricciones y al pago de importes aduaneros».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir"
+    },
+    {
+      "id": "co-t10-287",
+      "ley": null,
+      "articulo": "tel",
+      "enunciado": "El teléfono de dudas de Citypaq es:",
+      "opciones": [
+        "112 en todo caso",
+        "010 en todo caso",
+        "915 197 197",
+        "060 en todo caso"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «915 197 197».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq"
+    },
+    {
+      "id": "co-t10-288",
+      "ley": null,
+      "articulo": "calidad",
+      "enunciado": "La convocatoria busca, entre otros fines:",
+      "opciones": [
+        "Reducir la red de oficinas a cero",
+        "Eliminar el servicio postal universal",
+        "Cerrar el canal rural",
+        "Mejorar la calidad de los servicios a"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «lograr una mejora de la calidad de los servicios que se prestan a los/las clientes/as y ciudadanos/as».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      },
+      "fuente": "https://www.correos.com/wp-content/uploads/2022/10/Publicacion-Primer-Desarrollo-Bases-Ingreso-141022.pdf"
+    },
+    {
+      "id": "co-t10-289",
+      "ley": null,
+      "articulo": "marketplaces",
+      "enunciado": "Las soluciones ecommerce de Correos permiten:",
+      "opciones": [
+        "Unificar pedidos y descargar",
+        "Solo vender sellos en oficinas",
+        "Gestionar nóminas de personal",
+        "Tramitar el DNI electrónico"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Unifica tus pedidos y descarga todas las etiquetas de envío de tus ventas generadas en los diferentes marketplaces».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      },
+      "fuente": "https://www.correos.es/es/es/empresas/ecommerce"
+    },
+    {
+      "id": "co-cli-001",
+      "ley": "ley-43-2010",
+      "articulo": "60",
+      "enunciado": "Según el artículo 60 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "B) El incumplimiento reiterado de las obligaciones de suministro de información a la Autoridad Nacional de",
+        "Las infracciones muy graves, en atención a las circunstancias que concurran en su comisión",
+        "La multa coercitiva se impondrá con periodicidad mínima mensual",
+        "B) La prestación de servicios postales no incluidos en el ámbito del servicio postal universal"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 60 dispone: «b) El incumplimiento reiterado de las obligaciones de suministro de información a la Autoridad Nacional de Reglamentación, ya sean exigidas por normas de carácter».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-cli-002",
+      "ley": "ley-43-2010",
+      "articulo": "61",
+      "enunciado": "Según el artículo 61 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Para la determinación de las correspondientes sanciones, dentro de los límites indicados en el artículo anterior",
+        "B) La prestación de servicios postales no incluidos en el ámbito del servicio postal universal",
+        "Las medidas deberán ser proporcionadas, respetar el principio de mínima intervención y durar lo estrictamente necesario",
+        "Las infracciones muy graves, en atención a las circunstancias que concurran en su comisión"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 61 dispone: «b) La prestación de servicios postales no incluidos en el ámbito del servicio postal universal, sin haber presentado la preceptiva declaración responsable».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-cli-003",
+      "ley": "ley-43-2010",
+      "articulo": "62",
+      "enunciado": "Según el artículo 62 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "El importe de la reducción practicada se exigirá sin más requisito que la notificación al interesado cuando se haya",
+        "La aprobación por el órgano de contratación del reequilibrio económico del contrato",
+        "Las infracciones muy graves, en atención a las circunstancias que concurran en su comisión",
+        "Para la determinación de las correspondientes sanciones, dentro de los límites indicados en el artículo anterior"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 62 dispone: «Las infracciones muy graves, en atención a las circunstancias que concurran en su comisión, podrán dar lugar a la revocación de la autorización administrativa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-cli-004",
+      "ley": "ley-43-2010",
+      "articulo": "63",
+      "enunciado": "Según el artículo 63 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La multa coercitiva se impondrá con periodicidad mínima mensual",
+        "B) El incumplimiento reiterado de las obligaciones de suministro de información a la Autoridad Nacional de",
+        "El importe de la reducción practicada se exigirá sin más requisito que la notificación al interesado cuando se haya",
+        "Para la determinación de las correspondientes sanciones, dentro de los límites indicados en el artículo anterior"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 63 dispone: «Para la determinación de las correspondientes sanciones, dentro de los límites indicados en el artículo anterior, se tendrán en cuenta las siguientes circunstancias:».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-cli-005",
+      "ley": "ley-43-2010",
+      "articulo": "64",
+      "enunciado": "Según el artículo 64 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "El importe de la reducción practicada se exigirá sin más requisito que la notificación al interesado cuando se haya",
+        "Las medidas deberán ser proporcionadas, respetar el principio de mínima intervención y durar lo estrictamente necesario",
+        "B) La prestación de servicios postales no incluidos en el ámbito del servicio postal universal",
+        "La multa coercitiva se impondrá con periodicidad mínima mensual"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 64 dispone: «El importe de la reducción practicada se exigirá sin más requisito que la notificación al interesado cuando se haya interpuesto contra la sanción recurso o reclamación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-cli-006",
+      "ley": "ley-43-2010",
+      "articulo": "66",
+      "enunciado": "Según el artículo 66 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La aprobación por el órgano de contratación del reequilibrio económico del contrato",
+        "La multa coercitiva se impondrá con periodicidad mínima mensual",
+        "Las infracciones muy graves, en atención a las circunstancias que concurran en su comisión",
+        "Las medidas deberán ser proporcionadas, respetar el principio de mínima intervención y durar lo estrictamente necesario"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 66 dispone: «La multa coercitiva se impondrá con periodicidad mínima mensual y no superará el 25 por ciento de la sanción máxima fijada para la infracción cometida».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-cli-007",
+      "ley": "ley-43-2010",
+      "articulo": "67",
+      "enunciado": "Según el artículo 67 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "B) El incumplimiento reiterado de las obligaciones de suministro de información a la Autoridad Nacional de",
+        "Para la determinación de las correspondientes sanciones, dentro de los límites indicados en el artículo anterior",
+        "Las medidas deberán ser proporcionadas, respetar el principio de mínima intervención y durar lo estrictamente necesario",
+        "La aprobación por el órgano de contratación del reequilibrio económico del contrato"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 67 dispone: «Las medidas deberán ser proporcionadas, respetar el principio de mínima intervención y durar lo estrictamente necesario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    },
+    {
+      "id": "co-cli-008",
+      "ley": "ley-43-2010",
+      "articulo": "68",
+      "enunciado": "Según el artículo 68 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "B) La prestación de servicios postales no incluidos en el ámbito del servicio postal universal",
+        "El importe de la reducción practicada se exigirá sin más requisito que la notificación al interesado cuando se haya",
+        "B) El incumplimiento reiterado de las obligaciones de suministro de información a la Autoridad Nacional de",
+        "La aprobación por el órgano de contratación del reequilibrio económico del contrato"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 68 dispone: «La aprobación por el órgano de contratación del reequilibrio económico del contrato, exigirá exclusivamente la audiencia previa al concesionario y los informes de la».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 10
+      }
+    }
+  ]
+}

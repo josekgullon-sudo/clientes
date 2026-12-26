@@ -152,7 +152,11 @@ export function parrafosTemaOposicion(input: {
     `Tema ${input.numero} del bloque ${input.bloque} de ${input.oposicion.nombre}. El epígrafe oficial de la última convocatoria${conv} dice: «${input.titulo.replace(/\.$/, "")}». Esta página es un test de práctica, no un desarrollo del tema. Cada pregunta se apoya en el texto consolidado del BOE.`,
     `Hay ${input.total} preguntas validadas. Aquí ves ${input.enPagina}, que rotan cada semana, en tandas de diez. La corrección no se queda en «la B»: explica por qué y señala el precepto, para que el repaso vuelva al texto y no a la chuleta.`,
     `Las normas que hoy alimentan este tema en el banco son: ${leyes}. ${arts} Usa el test al final de la lectura, no antes: así el fallo te dice qué párrafo no has fijado.`,
-    (/Polic/.test(input.oposicion.nombre) ? `En el examen real hay tres opciones y cada error resta la mitad de un acierto; aquí hay cuatro opciones y restamos un tercio, que es la penalización equivalente. La pregunta en blanco no resta.` : `En el examen, cada error resta ${input.oposicion.penalizacion} del acierto y la pregunta en blanco no resta.`) + `  Un tema flojo pesa, así que conviene repasar todos. Con una cuenta gratuita guardamos tus fallos y los repasas al día siguiente.`,
+    (input.oposicion.penalizacion === "nada"
+      ? `En la última convocatoria de Correos el error no restaba. La pregunta en blanco no suma.`
+      : /Polic/.test(input.oposicion.nombre)
+        ? `En el examen real hay tres opciones y cada error resta la mitad de un acierto; aquí hay cuatro opciones y restamos un tercio, que es la penalización equivalente. La pregunta en blanco no resta.`
+        : `En el examen, cada error resta ${input.oposicion.penalizacion} del acierto y la pregunta en blanco no resta.`) + `  Un tema flojo pesa, así que conviene repasar todos. Con una cuenta gratuita guardamos tus fallos y los repasas al día siguiente.`,
   ];
 }
 

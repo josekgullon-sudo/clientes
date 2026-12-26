@@ -1,0 +1,545 @@
+{
+  "descripcion": "Correos, tema 1. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-l43-014",
+      "ley": "ley-43-2010",
+      "articulo": "17",
+      "enunciado": "Según el artículo 17 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Derechos a la información y presentación de reclamaciones, denuncias y escritos de las personas con discapacidad",
+        "Los derechos de reexpedición y de rehúse contemplados en este artículo no serán atendidos en los supuestos de",
+        "Las dimensiones máximas y mínimas de los envíos postales admisibles en la red postal serán las establecidas en las",
+        "Igualmente y sin perjuicio de la actuación de la inspección tributaria la Comisión Nacional del Sector Postal podrá"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 17 dispone: «Los derechos de reexpedición y de rehúse contemplados en este artículo no serán atendidos en los supuestos de imposibilidad material».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-015",
+      "ley": "ley-43-2010",
+      "articulo": "18",
+      "enunciado": "Según el artículo 18 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Se incluyen en el ámbito del servicio postal universal las actividades de recogida, admisión, clasificación",
+        "Los envíos, según el tipo de que se trate en todo caso sin excepción",
+        "Tales reglas, incluirán las relativas al procedimiento de averiguación del domicilio, procedencia y destino",
+        "A estos efectos, el operador designado aportará cuanta información complementaria le sea requerida o considere"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 18 dispone: «Tales reglas, incluirán las relativas al procedimiento de averiguación del domicilio, procedencia y destino, audiencia o citación de los remitentes y eventual».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-016",
+      "ley": "ley-43-2010",
+      "articulo": "19",
+      "enunciado": "Según el artículo 19 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "El operador designado por el Estado para la prestación del servicio postal universal quedará exento de los tributos que",
+        "Sin perjuicio de lo anterior, el incumplimiento en los objetivos fijados podrá ser sancionado de conformidad con lo",
+        "La cuantía de la carga financiera injusta se compensará con cargo al Fondo de financiación creado en el artículo",
+        "Derechos a la información y presentación de reclamaciones, denuncias y escritos de las personas con discapacidad"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 19 dispone: «Derechos a la información y presentación de reclamaciones, denuncias y escritos de las personas con discapacidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-017",
+      "ley": "ley-43-2010",
+      "articulo": "21",
+      "enunciado": "Según el artículo 21 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Se incluyen en el ámbito del servicio postal universal las actividades de recogida, admisión, clasificación",
+        "Las dimensiones máximas y mínimas de los envíos postales admisibles en la red postal serán las establecidas en las",
+        "Igualmente y sin perjuicio de la actuación de la inspección tributaria la Comisión Nacional del Sector Postal podrá",
+        "Se crea un fondo de financiación del servicio postal universal con la finalidad de gestionar la financiación necesaria"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 21 dispone: «Se incluyen en el ámbito del servicio postal universal las actividades de recogida, admisión, clasificación, transporte, distribución y entrega de envíos postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-018",
+      "ley": "ley-43-2010",
+      "articulo": "22",
+      "enunciado": "Según el artículo 22 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Los envíos, según el tipo de que se trate en todo caso sin excepción",
+        "El operador designado por el Estado para la prestación del servicio postal universal quedará exento de los tributos que",
+        "A estos efectos, el operador designado aportará cuanta información complementaria le sea requerida o considere",
+        "Estarán exentos de esta contribución los titulares de autorizaciones administrativas singulares a los que se les"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 22 dispone: «El operador designado por el Estado para la prestación del servicio postal universal quedará exento de los tributos que graven su actividad vinculada al servicio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-019",
+      "ley": "ley-43-2010",
+      "articulo": "23",
+      "enunciado": "Según el artículo 23 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Sin perjuicio de lo anterior, el incumplimiento en los objetivos fijados podrá ser sancionado de conformidad con lo",
+        "La cuantía de la carga financiera injusta se compensará con cargo al Fondo de financiación creado en el artículo",
+        "Las dimensiones máximas y mínimas de los envíos postales admisibles en la red postal serán las establecidas en las",
+        "Constituye el hecho imponible de la tasa la concesión de autorizaciones administrativas singulares para prestar"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 23 dispone: «Las dimensiones máximas y mínimas de los envíos postales admisibles en la red postal serán las establecidas en las normas que incorporen al Derecho español las».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-020",
+      "ley": "ley-43-2010",
+      "articulo": "24",
+      "enunciado": "Según el artículo 24 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Igualmente y sin perjuicio de la actuación de la inspección tributaria la Comisión Nacional del Sector Postal podrá",
+        "Se crea un fondo de financiación del servicio postal universal con la finalidad de gestionar la financiación necesaria",
+        "D) La cesión de espacios por las entidades que gestionan la red de ferrocarriles",
+        "Los envíos, según el tipo de que se trate"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 24 dispone: «Los envíos, según el tipo de que se trate, se entregarán al destinatario o a la persona que este autorice o serán depositados en los casilleros postales o en los».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-021",
+      "ley": "ley-43-2010",
+      "articulo": "25",
+      "enunciado": "Según el artículo 25 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Sin perjuicio de lo anterior, el incumplimiento en los objetivos fijados podrá ser sancionado de conformidad con lo",
+        "A estos efectos, el operador designado aportará cuanta información complementaria le sea requerida o considere",
+        "Estarán exentos de esta contribución los titulares de autorizaciones administrativas singulares a los que se les",
+        "B) Los envíos a los que la Unión Postal Universal confiera tal derecho"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 25 dispone: «Sin perjuicio de lo anterior, el incumplimiento en los objetivos fijados podrá ser sancionado de conformidad con lo previsto en el Título VII de la presente ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-022",
+      "ley": "ley-43-2010",
+      "articulo": "26",
+      "enunciado": "Según el artículo 26 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "La cuantía de la carga financiera injusta se compensará con cargo al Fondo de financiación creado en el artículo",
+        "Igualmente y sin perjuicio de la actuación de la inspección tributaria la Comisión Nacional del Sector Postal podrá",
+        "Constituye el hecho imponible de la tasa la concesión de autorizaciones administrativas singulares para prestar",
+        "Además, podrá acordar con sus clientes cualesquiera otros sistemas de pago, tales como el pago diferido"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 26 dispone: «Igualmente y sin perjuicio de la actuación de la inspección tributaria la Comisión Nacional del Sector Postal podrá verificar la correcta aplicación de las reglas de».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-023",
+      "ley": "ley-43-2010",
+      "articulo": "27",
+      "enunciado": "Según el artículo 27 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Se crea un fondo de financiación del servicio postal universal con la finalidad de gestionar la financiación necesaria",
+        "D) La cesión de espacios por las entidades que gestionan la red de ferrocarriles",
+        "A estos efectos, el operador designado aportará cuanta información complementaria le sea requerida o considere",
+        "La prestación de servicios postales se realizará en régimen de libre competencia sin más limitaciones que las"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 27 dispone: «A estos efectos, el operador designado aportará cuanta información complementaria le sea requerida o considere conveniente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-024",
+      "ley": "ley-43-2010",
+      "articulo": "28",
+      "enunciado": "Según el artículo 28 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Estarán exentos de esta contribución los titulares de autorizaciones administrativas singulares a los que se les",
+        "B) Los envíos a los que la Unión Postal Universal confiera tal derecho",
+        "El funcionamiento del Registro y el procedimiento de inscripción de altas",
+        "La cuantía de la carga financiera injusta se compensará con cargo al Fondo de financiación creado en el artículo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 28 dispone: «La cuantía de la carga financiera injusta se compensará con cargo al Fondo de financiación creado en el artículo siguiente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-025",
+      "ley": "ley-43-2010",
+      "articulo": "29",
+      "enunciado": "Según el artículo 29 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Se crea un fondo de financiación del servicio postal universal con la finalidad de gestionar la financiación necesaria",
+        "Constituye el hecho imponible de la tasa la concesión de autorizaciones administrativas singulares para prestar",
+        "Además, podrá acordar con sus clientes cualesquiera otros sistemas de pago, tales como el pago diferido",
+        "La adopción de esta resolución llevará aparejada la cancelación de la inscripción registral"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 29 dispone: «Se crea un fondo de financiación del servicio postal universal con la finalidad de gestionar la financiación necesaria para compensar la carga financiera injusta a».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-026",
+      "ley": "ley-43-2010",
+      "articulo": "31",
+      "enunciado": "Según el artículo 31 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "D) La cesión de espacios por las entidades que gestionan la red de ferrocarriles",
+        "Estarán exentos de esta contribución los titulares de autorizaciones administrativas singulares a los que se les",
+        "La prestación de servicios postales se realizará en régimen de libre competencia sin más limitaciones que las",
+        "B) No perturbar, en la prestación de los servicios postales en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 31 dispone: «Estarán exentos de esta contribución los titulares de autorizaciones administrativas singulares a los que se les impongan obligaciones de servicio postal universal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-027",
+      "ley": "ley-43-2010",
+      "articulo": "32",
+      "enunciado": "Según el artículo 32 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "B) Los envíos a los que la Unión Postal Universal confiera tal derecho",
+        "El funcionamiento del Registro y el procedimiento de inscripción de altas",
+        "Constituye el hecho imponible de la tasa la concesión de autorizaciones administrativas singulares para prestar",
+        "Los interesados en la prestación de un servicio postal para el que se precise autorización administrativa singular"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 32 dispone: «Constituye el hecho imponible de la tasa la concesión de autorizaciones administrativas singulares para prestar servicios incluidos en el ámbito del servicio postal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-l43-028",
+      "ley": "ley-43-2010",
+      "articulo": "33",
+      "enunciado": "Según el artículo 33 de la Ley 43/2010, ¿qué se dispone?",
+      "opciones": [
+        "Además, podrá acordar con sus clientes cualesquiera otros sistemas de pago, tales como el pago diferido",
+        "La adopción de esta resolución llevará aparejada la cancelación de la inscripción registral",
+        "La Comisión Nacional del Sector Postal podrá desarrollar los criterios para determinar las tarifas de los contratos",
+        "D) La cesión de espacios por las entidades que gestionan la red de ferrocarriles"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 33 dispone: «d) La cesión de espacios por las entidades que gestionan la red de ferrocarriles, puertos y aeropuertos destinados a las actividades y prestaciones del servicio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-001",
+      "ley": "rd-437-2024",
+      "articulo": "1",
+      "enunciado": "Según el artículo 1 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Para el cumplimiento de ese mandato, se desarrolla, conforme a lo establecido en la citada ley",
+        "Este reglamento será de aplicación a todos los servicios postales",
+        "E) Declaración responsable en la que asuma la obligación de cumplir los requisitos esenciales para la prestación del",
+        "Para la tramitación de las reclamaciones de los usuarios"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1 dispone: «Para el cumplimiento de ese mandato, se desarrolla, conforme a lo establecido en la citada ley, el régimen de prestación en libre competencia de todos los servicios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-002",
+      "ley": "rd-437-2024",
+      "articulo": "2",
+      "enunciado": "Según el artículo 2 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Las personas físicas o jurídicas habilitadas para la prestación de servicios postales deberán cumplir, en todo caso",
+        "Se entenderá, a los efectos establecidos en el artículo 3, apartado 1 de la Ley 43/2010, de 30 de diciembre",
+        "En ningún caso pueden considerarse amparados por el secreto de las comunicaciones los contenedores",
+        "TÍTULO III De los servicios y envíos postales CAPÍTULO I Disposiciones generales sobre los servicios y envíos postales"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2 dispone: «Se entenderá, a los efectos establecidos en el artículo 3, apartado 1 de la Ley 43/2010, de 30 de diciembre, por servicios postales de recogida, admisión,».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-003",
+      "ley": "rd-437-2024",
+      "articulo": "3",
+      "enunciado": "Según el artículo 3 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Habilitación para la prestación de servicios postales no incluidos en el ámbito del servicio postal universal",
+        "Asimismo, facilitarán la información a través de su servicio de atención al cliente en la forma",
+        "Este reglamento será de aplicación a todos los servicios postales",
+        "Asimismo, se consideran servicios especiales aquellos servicios urgentes que se oferten con compromiso de entrega"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3 dispone: «Este reglamento será de aplicación a todos los servicios postales, de conformidad con lo establecido en el artículo anterior y de acuerdo con lo establecido en el».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-004",
+      "ley": "rd-437-2024",
+      "articulo": "4",
+      "enunciado": "Según el artículo 4 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "E) Declaración responsable en la que asuma la obligación de cumplir los requisitos esenciales para la prestación del",
+        "Para la tramitación de las reclamaciones de los usuarios en todo caso",
+        "Los operadores postales podrán acordar con sus clientes cualesquiera otras formas de pago, tales como el pago diferido",
+        "Las personas físicas o jurídicas habilitadas para la prestación de servicios postales deberán cumplir, en todo caso"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4 dispone: «Las personas físicas o jurídicas habilitadas para la prestación de servicios postales deberán cumplir, en todo caso, los requisitos esenciales para la prestación de».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-005",
+      "ley": "rd-437-2024",
+      "articulo": "5",
+      "enunciado": "Según el artículo 5 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Habilitación para la prestación de servicios postales no incluidos en el ámbito del servicio postal universal",
+        "En ningún caso pueden considerarse amparados por el secreto de las comunicaciones los contenedores",
+        "TÍTULO III De los servicios y envíos postales CAPÍTULO I Disposiciones generales sobre los servicios y envíos postales",
+        "En todo caso, se considerarán envíos postales aquellos indicados en el artículo 2.3 de la presente disposición"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5 dispone: «Habilitación para la prestación de servicios postales no incluidos en el ámbito del servicio postal universal».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-006",
+      "ley": "rd-437-2024",
+      "articulo": "6",
+      "enunciado": "Según el artículo 6 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Asimismo, facilitarán la información a través de su servicio de atención al cliente en la forma",
+        "E) Declaración responsable en la que asuma la obligación de cumplir los requisitos esenciales para la prestación del",
+        "Asimismo, se consideran servicios especiales aquellos servicios urgentes que se oferten con compromiso de entrega",
+        "Se entenderá que un envío está debidamente acondicionado cuando se presente en la forma definitiva en la cual debe ser"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6 dispone: «e) Declaración responsable en la que asuma la obligación de cumplir los requisitos esenciales para la prestación del servicio y se comprometa al pleno acatamiento de».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-007",
+      "ley": "rd-437-2024",
+      "articulo": "7",
+      "enunciado": "Según el artículo 7 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Para la tramitación de las reclamaciones de los usuarios",
+        "Los operadores postales podrán acordar con sus clientes cualesquiera otras formas de pago, tales como el pago diferido",
+        "En ningún caso pueden considerarse amparados por el secreto de las comunicaciones los contenedores",
+        "Con carácter general los envíos postales se entregarán al destinatario o persona autorizada en la dirección que figure"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 7 dispone: «En ningún caso pueden considerarse amparados por el secreto de las comunicaciones los contenedores, de cualquier naturaleza, que sirven para el transporte de los».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-008",
+      "ley": "rd-437-2024",
+      "articulo": "9",
+      "enunciado": "Según el artículo 9 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "TÍTULO III De los servicios y envíos postales CAPÍTULO I Disposiciones generales sobre los servicios y envíos postales",
+        "En todo caso, se considerarán envíos postales aquellos indicados en el artículo 2.3 de la presente disposición",
+        "La entrega se efectuará, con carácter general en todo caso",
+        "Asimismo, facilitarán la información a través de su servicio de atención al cliente en la forma"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9 dispone: «Asimismo, facilitarán la información a través de su servicio de atención al cliente en la forma y con el alcance previsto en la normativa reguladora de los derechos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-009",
+      "ley": "rd-437-2024",
+      "articulo": "10",
+      "enunciado": "Según el artículo 10 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Para la tramitación de las reclamaciones de los usuarios",
+        "Asimismo, se consideran servicios especiales aquellos servicios urgentes que se oferten con compromiso de entrega",
+        "Se entenderá que un envío está debidamente acondicionado cuando se presente en la forma definitiva en la cual debe ser",
+        "Si el destinatario de un envío certificado, o la persona autorizada, no pudieran o no supieran firmar"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 10 dispone: «Para la tramitación de las reclamaciones de los usuarios, los operadores postales establecerán procedimientos sencillos, gratuitos y no discriminatorios, basados en».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-010",
+      "ley": "rd-437-2024",
+      "articulo": "11",
+      "enunciado": "Según el artículo 11 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Los operadores postales podrán acordar con sus clientes cualesquiera otras formas de pago, tales como el pago diferido",
+        "TÍTULO III De los servicios y envíos postales CAPÍTULO I Disposiciones generales sobre los servicios y envíos postales",
+        "Con carácter general los envíos postales se entregarán al destinatario o persona autorizada en la dirección que figure",
+        "El apartado de envíos postales se realizará en el interior de las oficinas o dependencias cuando"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 11 dispone: «TÍTULO III De los servicios y envíos postales CAPÍTULO I Disposiciones generales sobre los servicios y envíos postales».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-011",
+      "ley": "rd-437-2024",
+      "articulo": "13",
+      "enunciado": "Según el artículo 13 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "En todo caso, se considerarán envíos postales aquellos indicados en el artículo 2.3 de la presente disposición",
+        "La entrega se efectuará, con carácter general en todo caso sin excepción",
+        "Asimismo, se consideran servicios especiales aquellos servicios urgentes que se oferten con compromiso de entrega",
+        "Se entregarán también en oficina, en dependencias propias o en las designadas por los operadores postales"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 13 dispone: «Asimismo, se consideran servicios especiales aquellos servicios urgentes que se oferten con compromiso de entrega y se presten con una mayor rapidez en la entrega que».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    },
+    {
+      "id": "co-r437-012",
+      "ley": "rd-437-2024",
+      "articulo": "14",
+      "enunciado": "Según el artículo 14 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Se entenderá que un envío está debidamente acondicionado cuando se presente en la forma definitiva en la cual debe ser",
+        "Si el destinatario de un envío certificado, o la persona autorizada, no pudieran o no supieran firmar",
+        "El aviso de llegada en casillero podrá ser sustituido, si así lo acuerdan las partes",
+        "Los operadores postales podrán acordar con sus clientes cualesquiera otras formas de pago, tales como el pago diferido"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 14 dispone: «Los operadores postales podrán acordar con sus clientes cualesquiera otras formas de pago, tales como el pago diferido, el franqueo en destino, el prepago o cualquier».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 1
+      }
+    }
+  ]
+}

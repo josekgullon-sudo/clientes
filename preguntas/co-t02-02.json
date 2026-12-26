@@ -1,0 +1,485 @@
+{
+  "descripcion": "Correos, tema 2. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-prl-014",
+      "ley": "ley-31-1995",
+      "articulo": "17",
+      "enunciado": "Según el artículo 17 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "La formación se podrá impartir por la empresa mediante medios propios o concertándola con servicios ajenos",
+        "Cuando la utilización de un equipo de trabajo pueda presentar un riesgo específico para la seguridad",
+        "En todo caso se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias",
+        "A tal fin, deberá tener en cuenta dichos aspectos en las evaluaciones de los riesgos y, en función de éstas"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 17 dispone: «Cuando la utilización de un equipo de trabajo pueda presentar un riesgo específico para la seguridad y la salud de los trabajadores, el empresario adoptará las».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-015",
+      "ley": "ley-31-1995",
+      "articulo": "18",
+      "enunciado": "Según el artículo 18 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "El citado personal deberá poseer la formación necesaria, ser suficiente en número y disponer del material adecuado",
+        "El empresario deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a",
+        "A fin de dar cumplimiento al deber de protección establecido en la presente Ley",
+        "El empresario deberá determinar, previa consulta con los representantes de los trabajadores"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 18 dispone: «A fin de dar cumplimiento al deber de protección establecido en la presente Ley, el empresario adoptará las medidas adecuadas para que los trabajadores reciban todas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-016",
+      "ley": "ley-31-1995",
+      "articulo": "19",
+      "enunciado": "Según el artículo 19 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "En este supuesto no podrá exigirse a los trabajadores que reanuden su actividad mientras persista el peligro",
+        "Los deberes de cooperación y de información e instrucción recogidos en los apartados 1",
+        "Teniendo en cuenta los factores anteriormente señalados en todo caso",
+        "La formación se podrá impartir por la empresa mediante medios propios o concertándola con servicios ajenos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 19 dispone: «La formación se podrá impartir por la empresa mediante medios propios o concertándola con servicios ajenos, y su coste no recaerá en ningún caso sobre los trabajadores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-017",
+      "ley": "ley-31-1995",
+      "articulo": "20",
+      "enunciado": "Según el artículo 20 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "El citado personal deberá poseer la formación necesaria, ser suficiente en número y disponer del material adecuado",
+        "En todo caso se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias",
+        "A tal fin, deberá tener en cuenta dichos aspectos en las evaluaciones de los riesgos y, en función de éstas",
+        "Los trabajadores a que se refiere el presente artículo tendrán derecho a una vigilancia periódica de su estado de"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 20 dispone: «El citado personal deberá poseer la formación necesaria, ser suficiente en número y disponer del material adecuado, en función de las circunstancias antes señaladas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-018",
+      "ley": "ley-31-1995",
+      "articulo": "21",
+      "enunciado": "Según el artículo 21 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "El empresario deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a",
+        "En este supuesto no podrá exigirse a los trabajadores que reanuden su actividad mientras persista el peligro",
+        "El empresario deberá determinar, previa consulta con los representantes de los trabajadores",
+        "6.º Cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 21 dispone: «En este supuesto no podrá exigirse a los trabajadores que reanuden su actividad mientras persista el peligro, salvo excepción debidamente justificada por razones de».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-019",
+      "ley": "ley-31-1995",
+      "articulo": "22",
+      "enunciado": "Según el artículo 22 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Los deberes de cooperación y de información e instrucción recogidos en los apartados 1",
+        "Teniendo en cuenta los factores anteriormente señalados en todo caso",
+        "En todo caso se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias",
+        "Para la realización de la actividad de prevención en todo caso sin excepción"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 22 dispone: «En todo caso se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias al trabajador y que sean proporcionales al riesgo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-020",
+      "ley": "ley-31-1995",
+      "articulo": "23",
+      "enunciado": "Según el artículo 23 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "A tal fin, deberá tener en cuenta dichos aspectos en las evaluaciones de los riesgos y, en función de éstas",
+        "Los trabajadores a que se refiere el presente artículo tendrán derecho a una vigilancia periódica de su estado de",
+        "Si la empresa no llevara a cabo las actividades preventivas con recursos propios",
+        "El empresario deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23 dispone: «El empresario deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a las obligaciones establecidas en los artículos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-021",
+      "ley": "ley-31-1995",
+      "articulo": "24",
+      "enunciado": "Según el artículo 24 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Los deberes de cooperación y de información e instrucción recogidos en los apartados 1",
+        "El empresario deberá determinar, previa consulta con los representantes de los trabajadores",
+        "6.º Cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras",
+        "Se modifica por la disposición final 1 de la Ley 35/2014, de 26 de diciembre"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 24 dispone: «Los deberes de cooperación y de información e instrucción recogidos en los apartados 1 y 2 serán de aplicación respecto de los trabajadores autónomos que desarrollen».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-022",
+      "ley": "ley-31-1995",
+      "articulo": "25",
+      "enunciado": "Según el artículo 25 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Teniendo en cuenta los factores anteriormente señalados en todo caso",
+        "A tal fin, deberá tener en cuenta dichos aspectos en las evaluaciones de los riesgos y, en función de éstas",
+        "Para la realización de la actividad de prevención en todo caso",
+        "C) Cuando la necesidad de dicha presencia sea requerida por la Inspección de Trabajo y Seguridad Social"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 25 dispone: «A tal fin, deberá tener en cuenta dichos aspectos en las evaluaciones de los riesgos y, en función de éstas, adoptará las medidas preventivas y de protección necesarias».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-023",
+      "ley": "ley-31-1995",
+      "articulo": "26",
+      "enunciado": "Según el artículo 26 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Los trabajadores a que se refiere el presente artículo tendrán derecho a una vigilancia periódica de su estado de",
+        "Si la empresa no llevara a cabo las actividades preventivas con recursos propios",
+        "El empresario deberá determinar, previa consulta con los representantes de los trabajadores",
+        "En las empresas que cuenten con representantes de los trabajadores"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 26 dispone: «El empresario deberá determinar, previa consulta con los representantes de los trabajadores, la relación de los puestos de trabajo exentos de riesgos a estos efectos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-024",
+      "ley": "ley-31-1995",
+      "articulo": "27",
+      "enunciado": "Según el artículo 27 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "6.º Cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras",
+        "Se modifica por la disposición final 1 de la Ley 35/2014, de 26 de diciembre",
+        "En las empresas o centros de trabajo que cuenten con seis o más trabajadores",
+        "Teniendo en cuenta los factores anteriormente señalados"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 27 dispone: «Teniendo en cuenta los factores anteriormente señalados, el Gobierno establecerá las limitaciones a la contratación de jóvenes menores de dieciocho años en trabajos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-001",
+      "ley": "rd-39-1997",
+      "articulo": "1",
+      "enunciado": "Según el artículo 1 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "La integración de la prevención en el conjunto de las actividades de la empresa implica que debe proyectarse en los",
+        "A) Eliminar o reducir el riesgo, mediante medidas de prevención en el origen, organizativas, de protección colectiva",
+        "D) El análisis de la situación epidemiológica según los datos aportados por el sistema de información sanitaria u otras",
+        "Los servicios de prevención tendrán carácter interdisciplinario"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1 dispone: «La integración de la prevención en el conjunto de las actividades de la empresa implica que debe proyectarse en los procesos técnicos, en la organización del trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-002",
+      "ley": "rd-39-1997",
+      "articulo": "2",
+      "enunciado": "Según el artículo 2 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "B) La posibilidad de que el trabajador que lo ocupe o vaya a ocuparlo sea especialmente sensible",
+        "E) La política, los objetivos y metas que en materia preventiva pretende alcanzar la empresa",
+        "D) La referencia de los criterios y procedimientos de evaluación y de los métodos de medición",
+        "El empresario podrá desarrollar personalmente la actividad de prevención"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2 dispone: «e) La política, los objetivos y metas que en materia preventiva pretende alcanzar la empresa, así como los recursos humanos, técnicos, materiales y económicos de los».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-003",
+      "ley": "rd-39-1997",
+      "articulo": "3",
+      "enunciado": "Según el artículo 3 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "En cualquier caso, si existiera normativa específica de aplicación",
+        "La planificación de la actividad preventiva incluirá, en todo caso, los medios humanos y materiales necesarios",
+        "A) Eliminar o reducir el riesgo, mediante medidas de prevención en el origen, organizativas, de protección colectiva",
+        "Las actividades preventivas para cuya realización no resulte suficiente la designación de uno o varios trabajadores"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3 dispone: «a) Eliminar o reducir el riesgo, mediante medidas de prevención en el origen, organizativas, de protección colectiva, de protección individual, o de formación e».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-004",
+      "ley": "rd-39-1997",
+      "articulo": "4",
+      "enunciado": "Según el artículo 4 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "D) El análisis de la situación epidemiológica según los datos aportados por el sistema de información sanitaria u otras",
+        "Los servicios de prevención tendrán carácter interdisciplinario",
+        "Para el desarrollo de la actividad preventiva en todo caso",
+        "B) La posibilidad de que el trabajador que lo ocupe o vaya a ocuparlo sea especialmente sensible"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4 dispone: «b) La posibilidad de que el trabajador que lo ocupe o vaya a ocuparlo sea especialmente sensible, por sus características personales o estado biológico conocido, a».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-005",
+      "ley": "rd-39-1997",
+      "articulo": "5",
+      "enunciado": "Según el artículo 5 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "En cualquier caso, si existiera normativa específica de aplicación",
+        "D) La referencia de los criterios y procedimientos de evaluación y de los métodos de medición",
+        "El empresario podrá desarrollar personalmente la actividad de prevención",
+        "B) Que, tratándose de empresas de entre 250 y 500 trabajadores"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5 dispone: «En cualquier caso, si existiera normativa específica de aplicación, el procedimiento de evaluación deberá ajustarse a las condiciones concretas establecidas en la misma».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-006",
+      "ley": "rd-39-1997",
+      "articulo": "6",
+      "enunciado": "Según el artículo 6 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "La planificación de la actividad preventiva incluirá, en todo caso, los medios humanos y materiales necesarios",
+        "D) El análisis de la situación epidemiológica según los datos aportados por el sistema de información sanitaria u otras",
+        "Las actividades preventivas para cuya realización no resulte suficiente la designación de uno o varios trabajadores",
+        "Las actividades de los integrantes del servicio de prevención se coordinarán con arreglo a protocolos u otros medios"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6 dispone: «d) El análisis de la situación epidemiológica según los datos aportados por el sistema de información sanitaria u otras fuentes disponibles».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-007",
+      "ley": "rd-39-1997",
+      "articulo": "7",
+      "enunciado": "Según el artículo 7 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "Los servicios de prevención tendrán carácter interdisciplinario",
+        "Para el desarrollo de la actividad preventiva en todo caso",
+        "D) La referencia de los criterios y procedimientos de evaluación y de los métodos de medición",
+        "C) Que se haya producido una asunción parcial de la actividad preventiva en los términos previstos en el apartado 2 del"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 7 dispone: «d) La referencia de los criterios y procedimientos de evaluación y de los métodos de medición, análisis o ensayo utilizados, en los casos en que sea de aplicación lo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-008",
+      "ley": "rd-39-1997",
+      "articulo": "9",
+      "enunciado": "Según el artículo 9 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "El empresario podrá desarrollar personalmente la actividad de prevención",
+        "B) Que, tratándose de empresas de entre 250 y 500 trabajadores",
+        "D) Asumir directamente el desarrollo de las funciones señaladas en el artículo 31.3 de la Ley 31/1995",
+        "La planificación de la actividad preventiva incluirá, en todo caso, los medios humanos y materiales necesarios"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9 dispone: «La planificación de la actividad preventiva incluirá, en todo caso, los medios humanos y materiales necesarios, así como la asignación de los recursos económicos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-009",
+      "ley": "rd-39-1997",
+      "articulo": "10",
+      "enunciado": "Según el artículo 10 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "Los servicios de prevención tendrán carácter interdisciplinario",
+        "Las actividades preventivas para cuya realización no resulte suficiente la designación de uno o varios trabajadores",
+        "Las actividades de los integrantes del servicio de prevención se coordinarán con arreglo a protocolos u otros medios",
+        "A) Contar con las especialidades o disciplinas preventivas de medicina del trabajo, seguridad en el trabajo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 10 dispone: «Los servicios de prevención tendrán carácter interdisciplinario, entendiendo como tal la conjunción coordinada de dos o más disciplinas técnicas o científicas en».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-010",
+      "ley": "rd-39-1997",
+      "articulo": "11",
+      "enunciado": "Según el artículo 11 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "Para el desarrollo de la actividad preventiva",
+        "El empresario podrá desarrollar personalmente la actividad de prevención",
+        "C) Que se haya producido una asunción parcial de la actividad preventiva en los términos previstos en el apartado 2 del",
+        "A) Subcontratar los servicios de otros profesionales o entidades cuando sea necesario para la realización de"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 11 dispone: «El empresario podrá desarrollar personalmente la actividad de prevención, con excepción de las actividades relativas a la vigilancia de la salud de los trabajadores,».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-011",
+      "ley": "rd-39-1997",
+      "articulo": "12",
+      "enunciado": "Según el artículo 12 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "B) Que, tratándose de empresas de entre 250 y 500 trabajadores en todo caso",
+        "D) Asumir directamente el desarrollo de las funciones señaladas en el artículo 31.3 de la Ley 31/1995",
+        "Las actividades preventivas para cuya realización no resulte suficiente la designación de uno o varios trabajadores",
+        "Dichas actuaciones serán desarrolladas de acuerdo con la planificación de la actividad preventiva"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 12 dispone: «Las actividades preventivas para cuya realización no resulte suficiente la designación de uno o varios trabajadores deberán ser desarrolladas a través de uno o más».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-012",
+      "ley": "rd-39-1997",
+      "articulo": "13",
+      "enunciado": "Según el artículo 13 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "Las actividades de los integrantes del servicio de prevención se coordinarán con arreglo a protocolos u otros medios",
+        "A) Contar con las especialidades o disciplinas preventivas de medicina del trabajo, seguridad en el trabajo",
+        "En cuanto a los recursos materiales, se tomará como referencia los que se establecen para los servicios de prevención",
+        "Para el desarrollo de la actividad preventiva"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 13 dispone: «Para el desarrollo de la actividad preventiva, los trabajadores designados deberán tener la capacidad correspondiente a las funciones a desempeñar, de acuerdo con lo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-rsp-013",
+      "ley": "rd-39-1997",
+      "articulo": "14",
+      "enunciado": "Según el artículo 14 del Real Decreto 39/1997, ¿qué se dispone?",
+      "opciones": [
+        "B) Que, tratándose de empresas de entre 250 y 500 trabajadores",
+        "C) Que se haya producido una asunción parcial de la actividad preventiva en los términos previstos en el apartado 2 del",
+        "A) Subcontratar los servicios de otros profesionales o entidades cuando sea necesario para la realización de",
+        "Actuación de las Mutuas de Accidentes de Trabajo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 14 dispone: «b) Que, tratándose de empresas de entre 250 y 500 trabajadores, desarrollen alguna de las actividades incluidas en el anexo I».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-15",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    }
+  ]
+}

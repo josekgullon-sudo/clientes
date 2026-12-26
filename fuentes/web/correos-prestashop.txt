@@ -1,0 +1,51 @@
+Módulo Prestashop Correos
+https://www.correos.es/es/es/empresas/ecommerce/agiliza-la-gestion-de-tus-pedidos/prestashop
+Descargado: 2026-12-26
+
+Descarga e instala el modulo Correos Prestashop | Correos.es
+Saltar al contenido principal
+">
+Módulo Correos PrestaShop
+Todas las ventajas para tu tienda online y de manera gratuita.
+Descarga Prestashop para Correos y Correos Express
+Esta descarga no está disponible para dispositivos móviles o tablets.
+Manual de usuario
+Módulo Correos v3.0.1 para Prestashop 9.x y 8.x
+Módulo Correos v2.8.2 para Prestashop 1.7.6
+Este módulo de Correos para Prestashop te permitirá integrar servicios de paquetería nacional e internacional tanto de Correos como de Correos Express, haciendo de la gestión de tus pedidos una tarea rápida y sencilla.
+Productos de Correos:
+Paq Premium Domicilio
+Paq Premium Oficina Elegida
+Paq Premium City Paq
+Paq Estándar Domicilio
+Paq Estándar Oficina Elegida
+Paq Estándar City Paq
+Paq Ligero
+Paq Premium Internacional
+Paq Estándar Internacional
+Paq Light Internacional
+Productos de Correos Express:
+Paq 10
+Paq 14
+Paq 24
+Paq Empresa 14
+Epaq 24
+Islas Express
+Islas Documentación
+Islas Marítimo
+Internacional Express
+Internacional Estandard
+Entrega Plus
+Campaña Cex
+Portugal Óptica
+Paquetería Óptica
+Y dispondrás de una gran variedad de funcionalidades , de manera totalmente gratuita:
+Elegir durante el proceso de compra el Citypaq u oficina de Correos donde se quiera recoger el pedido.
+Generar la etiqueta del envío y tenerla lista para imprimir y pegar al paquete.
+Solicitar la recogida de tus paquetes y que no tengas que desplazarte hasta nuestras oficinas para depositarlo.
+Conocer el estado del envío desde cada pedido.
+Realizar expediciones.
+Envíos con destino a Portugal y tramitación aduanera de los envíos que lo requieran.
+Reduce el tiempo que dedicas a la gestión de los envíos con nuestro servicio de entrega. Desde Correos nos encargamos de todo para que puedas dedicar tus esfuerzos a tu negocio.
+Si aún no eres cliente, contacta con nuestro servicio de Atención al Cliente en el 915 197 197 y te informamos.
+Aceptar todas</b> para permitir el uso de todas las cookies. También puedes rechazar todas (salvo las cookies necesarias) en el botón <b>Rechazar todas</b>, o elegir qué tipo de cookies deseas aceptar o rechazar, mediante la opción <b>Configurar Cookies</b>. Puedes obtener más información en nuestra&nbsp;<a href="/content/correos/es/es/legales/politica-de-cookies.html" target="_self">POLÍTICA DE COOKIES</a>.' text-first-button="RECHAZAR TODAS" label-first-button="Rechazar todas las cookies" text-second-button="CONFIGURAR COOKIES" label-second-button="Configurar cookies" text-third-button="ACEPTAR TODAS" label-third-button="Aceptar todas las cookies" title-modal="Configuración de Cookies" modal-id="AvisoCookies" list-cookies='[{"nameDesc":"tecnicas","subtitle":"(Cookies estrictamente necesarias)","disabled":true,"title":"Cookies técnicas","isActive":true,"desc":"Aquellas que permiten al usuario la navegación a través de una página web y la utilización de las diferentes opciones o servicios que en ella existan, incluyendo aquellas que el editor utiliza para permitir la gestión y operativa de la página web y habilitar sus funciones y servicios, como, por ejemplo, identificar la sesión, acceder a partes de acceso restringido, recordar los elementos que integran un pedido, realizar el proceso de compra gestionar el pago, utilizar elementos de seguridad durante la navegación, habilitar contenidos dinámicos (por ejemplo, animación de carga de un texto o imagen) o compartir contenidos a través de redes sociales."},{"nameDesc":"personalizacion","subtitle":"","disabled":false,"title":"Cookies de preferencia o personalización","isActive":false,"desc":"Aquellas que permiten recordar información para que el usuario acceda al servicio con determinadas características que pueden diferenciar su experiencia de la de otros usuarios, como, por ejemplo, el idioma, el número de resultados a mostrar cuando el usuario realiza una búsqueda, el aspecto o contenido del servicio en función del tipo de navegador a través del cual el usuario accede al servicio o de la región desde la que accede al servicio, etc."},{"nameDesc":"analiticas","subtitle":"","disabled":false,"title":"Cookies analíticas","isActive":false,"desc":"Aquellas que permiten al responsable de las mismas el seguimiento y análisis del comportamiento de los usuarios de los sitios web a los que están vinculadas, incluida la cuantificación de los impactos de los anuncios. La información recogida mediante este tipo de cookies se utiliza en la medición de la actividad de los sitios web, aplicación o plataforma, con el fin de introducir mejoras en función del análisis de los datos de uso que hacen los usuarios del servicio."},{"nameDesc":"publicidad","subtitle":"","disabled":false,"title":"Cookies de publicidad comportamental","isActive":false,"desc":"Aquellas que almacenan información del comportamiento de los usuarios obtenida a través de la observación continuada de sus hábitos de navegación, lo que permite desarrollar un perfil específico para mostrar publicidad en función del mismo."}]' text-modal-footer='Puedes obtener más información en nuestra <a href="/content/correos/es/es/legales/politica-de-cookies.html" target="_self">POLÍTICA DE COOKIES</a>.' text-first-button-modal="RECHAZAR TODAS" text-second-button-modal="GUARDAR CONFIGURACIÓN" text-third-button-modal="ACEPTAR TODAS" text-switch-active="Activo" text-switch-not-active="Inactivo" text-switch-obligatory="Obligatorio" show-component-contribution="false" show-component-display="true" unblock-page>

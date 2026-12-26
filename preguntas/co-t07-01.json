@@ -1,0 +1,251 @@
+{
+  "descripcion": "Correos, tema 7. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t07-040",
+      "ley": "ley-43-2010",
+      "articulo": "23.c",
+      "enunciado": "El operador designado no puede denegar la admisión si:",
+      "opciones": [
+        "El remitente no es cliente habitual",
+        "El envío va a otra provincia",
+        "El destinatario no tiene apartado",
+        "El envío reúne los requisitos y se paga el precio"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 23.c dice: «No denegar la admisión de los envíos cuando estos reúnan los requisitos reglamentarios y se satisfaga el precio correspondiente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-056",
+      "ley": "rd-437-2024",
+      "articulo": "16",
+      "enunciado": "Los operadores admiten un envío si:",
+      "opciones": [
+        "El remitente es cliente habitual",
+        "El destinatario tiene apartado",
+        "El envío pesa menos de 20 gramos",
+        "Está bien acondicionado y se paga el precio"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 16 dice: «Los operadores postales admitirán los envíos postales siempre que se presenten debidamente acondicionados y se satisfaga el precio correspondiente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-057",
+      "ley": "rd-437-2024",
+      "articulo": "2.2.b",
+      "enunciado": "La admisión es:",
+      "opciones": [
+        "La recepción del envío que el remitente confía al operador",
+        "El traslado del envío hasta el destino",
+        "La ordenación de envíos por códigos",
+        "El reparto en la dirección final"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.2.b dice: «la recepción por parte del operador postal del envío que le es confiado por el remitente para la realización del proceso postal integral».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-058",
+      "ley": "rd-437-2024",
+      "articulo": "2.2.a",
+      "enunciado": "La recogida consiste en:",
+      "opciones": [
+        "Entregar el envío al destinatario",
+        "Retirar los envíos depositados en los",
+        "Clasificar por códigos postales",
+        "Cobrar un giro en ruta"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2.2.a dice: «la retirada de los envíos postales depositados en los puntos de acceso a la red postal del operador».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-059",
+      "ley": "ley-43-2010",
+      "articulo": "23.a",
+      "enunciado": "La recogida del operador designado se hace, al menos:",
+      "opciones": [
+        "Una vez al mes en pueblos pequeños",
+        "Solo si hay más de cincuenta envíos",
+        "Una vez al día laborable, también en zonas rurales",
+        "Únicamente en oficinas urbanas"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 23.a dice: «con independencia de la densidad de población e incluso en zonas rurales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-073",
+      "ley": "rd-437-2024",
+      "articulo": "24",
+      "enunciado": "El reglamento enumera:",
+      "opciones": [
+        "Los objetos prohibidos para circular como envío postal",
+        "Los sueldos del personal de Correos",
+        "Las tarifas eléctricas de las oficinas",
+        "Los festivos locales de cada municipio"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 24 dice: «Artículo 24. Objetos prohibidos para circular como envíos postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      }
+    },
+    {
+      "id": "co-t07-261",
+      "ley": null,
+      "articulo": "plazo-ofi",
+      "enunciado": "En oficinas con turno de tarde, conviene llevar la carta antes de:",
+      "opciones": [
+        "Las 16:00",
+        "Las 20:00 en todo caso",
+        "Las 12:00 en todo caso",
+        "Las 22:00 en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «antes de las 16:00 (en oficinas con turno de tarde)».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t07-262",
+      "ley": null,
+      "articulo": "visible",
+      "enunciado": "Los datos de remitente y destinatario deben ir:",
+      "opciones": [
+        "Solo dentro del sobre",
+        "En un lugar visible sobre el embalaje",
+        "Únicamente en la factura",
+        "En un papel aparte, sin pegar"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Es importante que tus datos y los del destinatario estén en un lugar visible sobre el embalaje».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    },
+    {
+      "id": "co-t07-263",
+      "ley": null,
+      "articulo": "albaran",
+      "enunciado": "Un albarán de admisión masiva consta de:",
+      "opciones": [
+        "Solo la firma del depositante",
+        "Únicamente la fecha y el peso",
+        "Cabecera, datos del depósito",
+        "El DNI del destinatario, sin más"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Cabecera, datos del depósito, detalle de los envíos y espacio reservado para la validación».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t07-264",
+      "ley": null,
+      "articulo": "etiqueta",
+      "enunciado": "Al depositar en Citypaq, la dirección del destinatario:",
+      "opciones": [
+        "Debe ir escrita a mano, siempre",
+        "La escribe el destinatario al recoger",
+        "Solo vale si va en un sobre azul",
+        "No hace falta escribirla: la pone el cartero al recoger"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «no es necesario que escribas la dirección del destinatario en tu paquete».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq"
+    },
+    {
+      "id": "co-t07-265",
+      "ley": null,
+      "articulo": "etiquetas",
+      "enunciado": "Con ATENEA se pueden generar etiquetas:",
+      "opciones": [
+        "De forma individual o masiva con ficheros",
+        "Solo a mano, una a una",
+        "Únicamente en la oficina de origen",
+        "Sin datos del destinatario"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Generar etiquetas de envío, ya sea de forma individual o masiva con la carga de ficheros».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      },
+      "fuente": "https://www.correos.es/es/es/actualidad/2024/gestiona-grandes-volumenes-de-envio-de-una-forma-mas-comoda-con-"
+    },
+    {
+      "id": "co-t07-266",
+      "ley": null,
+      "articulo": "minimo",
+      "enunciado": "El sobre o caja de carta ordinaria mide como mínimo:",
+      "opciones": [
+        "23,5 x 12 cm",
+        "14 x 9 cm",
+        "10 x 7 cm en todo caso",
+        "90 x 60 cm en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Sobre o caja: 14 x 9 cm».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 7
+      },
+      "fuente": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+    }
+  ]
+}

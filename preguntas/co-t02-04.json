@@ -1,0 +1,185 @@
+{
+  "descripcion": "Correos, tema 2. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-prl2-002",
+      "ley": "ley-31-1995",
+      "articulo": "29",
+      "enunciado": "Según el artículo 29 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Si la empresa no llevara a cabo las actividades preventivas con recursos propios",
+        "6.º Cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras",
+        "En las empresas que cuenten con representantes de los trabajadores",
+        "La decisión negativa del empresario a la adopción de las medidas propuestas por el Delegado de Prevención a tenor de lo"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 29 dispone: «6.º Cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras y no entrañen riesgos para la seguridad y la salud de los».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-003",
+      "ley": "ley-31-1995",
+      "articulo": "30",
+      "enunciado": "Según el artículo 30 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Se modifica por la disposición final 1 de la Ley 35/2014, de 26 de diciembre",
+        "En las empresas o centros de trabajo que cuenten con seis o más trabajadores",
+        "Para la realización de la actividad de prevención",
+        "Lo previsto en el artículo 68 del Estatuto de los Trabajadores en materia de garantías será de aplicación a los"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 30 dispone: «Para la realización de la actividad de prevención, el empresario deberá facilitar a los trabajadores designados el acceso a la información y documentación a que se».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-004",
+      "ley": "ley-31-1995",
+      "articulo": "31",
+      "enunciado": "Según el artículo 31 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "C) Cuando la necesidad de dicha presencia sea requerida por la Inspección de Trabajo y Seguridad Social",
+        "En las empresas de treinta y uno a cuarenta y nueve trabajadores habrá un Delegado de Prevención que será elegido por",
+        "Las empresas que cuenten con varios centros de trabajo dotados de Comité de Seguridad",
+        "Si la empresa no llevara a cabo las actividades preventivas con recursos propios"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 31 dispone: «Si la empresa no llevara a cabo las actividades preventivas con recursos propios, la asunción de las funciones respecto de las materias descritas en este apartado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-005",
+      "ley": "ley-31-1995",
+      "articulo": "32",
+      "enunciado": "Según el artículo 32 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Se modifica por la disposición final 1 de la Ley 35/2014, de 26 de diciembre",
+        "En las empresas que cuenten con representantes de los trabajadores",
+        "La decisión negativa del empresario a la adopción de las medidas propuestas por el Delegado de Prevención a tenor de lo",
+        "B) Conocer cuantos documentos e informes relativos a las condiciones de trabajo sean necesarios para el cumplimiento de"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 32 dispone: «Se modifica por la disposición final 1 de la Ley 35/2014, de 26 de diciembre».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-006",
+      "ley": "ley-31-1995",
+      "articulo": "32bis",
+      "enunciado": "Según el artículo 32bis de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "En las empresas o centros de trabajo que cuenten con seis o más trabajadores",
+        "C) Cuando la necesidad de dicha presencia sea requerida por la Inspección de Trabajo y Seguridad Social",
+        "Lo previsto en el artículo 68 del Estatuto de los Trabajadores en materia de garantías será de aplicación a los",
+        "CAPÍTULO VI Obligaciones de los fabricantes, importadores y suministradores"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 32bis dispone: «c) Cuando la necesidad de dicha presencia sea requerida por la Inspección de Trabajo y Seguridad Social, si las circunstancias del caso así lo exigieran debido a las».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-007",
+      "ley": "ley-31-1995",
+      "articulo": "33",
+      "enunciado": "Según el artículo 33 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "En las empresas de treinta y uno a cuarenta y nueve trabajadores habrá un Delegado de Prevención que será elegido por",
+        "Las empresas que cuenten con varios centros de trabajo dotados de Comité de Seguridad",
+        "En las empresas que cuenten con representantes de los trabajadores",
+        "A tal efecto, deberán suministrar la información que indique el tipo de riesgo al que van dirigidos"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 33 dispone: «En las empresas que cuenten con representantes de los trabajadores, las consultas a que se refiere el apartado anterior se llevarán a cabo con dichos representantes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-008",
+      "ley": "ley-31-1995",
+      "articulo": "34",
+      "enunciado": "Según el artículo 34 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "La decisión negativa del empresario a la adopción de las medidas propuestas por el Delegado de Prevención a tenor de lo",
+        "B) Conocer cuantos documentos e informes relativos a las condiciones de trabajo sean necesarios para el cumplimiento de",
+        "Se derogan los apartados 2, 4 y 5 por la disposición derogatoria única.2.c) del Real Decreto Legislativo 5/2000",
+        "En las empresas o centros de trabajo que cuenten con seis o más trabajadores"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 34 dispone: «En las empresas o centros de trabajo que cuenten con seis o más trabajadores, la participación de éstos se canalizará a través de sus representantes y de la».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-009",
+      "ley": "ley-31-1995",
+      "articulo": "35",
+      "enunciado": "Según el artículo 35 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "En las empresas de treinta y uno a cuarenta y nueve trabajadores habrá un Delegado de Prevención que será elegido por",
+        "Lo previsto en el artículo 68 del Estatuto de los Trabajadores en materia de garantías será de aplicación a los",
+        "CAPÍTULO VI Obligaciones de los fabricantes, importadores y suministradores",
+        "Dicho requerimiento se pondrá, asimismo, en conocimiento de los Delegados de Prevención"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 35 dispone: «En las empresas de treinta y uno a cuarenta y nueve trabajadores habrá un Delegado de Prevención que será elegido por y entre los Delegados de Personal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl2-010",
+      "ley": "ley-31-1995",
+      "articulo": "36",
+      "enunciado": "Según el artículo 36 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Las empresas que cuenten con varios centros de trabajo dotados de Comité de Seguridad",
+        "La decisión negativa del empresario a la adopción de las medidas propuestas por el Delegado de Prevención a tenor de lo",
+        "A tal efecto, deberán suministrar la información que indique el tipo de riesgo al que van dirigidos",
+        "La empresa responsable dará cuenta al Inspector de Trabajo y Seguridad Social del cumplimiento de esta notificación"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 36 dispone: «La decisión negativa del empresario a la adopción de las medidas propuestas por el Delegado de Prevención a tenor de lo dispuesto en la letra f) del apartado 2 de».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    }
+  ]
+}

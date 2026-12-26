@@ -1,0 +1,457 @@
+{
+  "descripcion": "Correos, tema 6. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t06-055",
+      "ley": "rd-437-2024",
+      "articulo": "8",
+      "enunciado": "Los operadores deben identificar:",
+      "opciones": [
+        "Solo el nombre del cartero de ruta",
+        "Únicamente el código interno del CTA",
+        "Su condición de operador en los envíos que admiten",
+        "El convenio colectivo aplicable"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 8 dice: «Artículo 8. Obligación de identificación de los operadores postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-t06-076",
+      "ley": "rd-437-2024",
+      "articulo": "14",
+      "enunciado": "El franqueo y el pago de los servicios postales se regulan en:",
+      "opciones": [
+        "El artículo 1 de la Constitución",
+        "El artículo 90 de la Ley 43/2010",
+        "El artículo 3 del Código Civil",
+        "El artículo 14 del reglamento de 2024"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 14 dice: «Artículo 14. Franqueo y pago de los servicios postales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-t06-249",
+      "ley": null,
+      "articulo": "pec",
+      "enunciado": "La admisión de envíos de entidades colaboradoras se hace:",
+      "opciones": [
+        "Por el Portal de Entidades Colaboradoras",
+        "Directamente en IRIS, sin portal",
+        "Solo en SGIE en todo caso",
+        "En la PDA del cartero, sin más"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «A través del Portal de Entidades Colaboradoras (PEC), con acceso desde IRIS».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-250",
+      "ley": null,
+      "articulo": "pda-iris",
+      "enunciado": "En distribución, no está incluida en la PDA:",
+      "opciones": [
+        "MILLA en todo caso",
+        "IRIS",
+        "TALOS / CORE",
+        "HERA en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «IRIS».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-251",
+      "ley": null,
+      "articulo": "sgie-giro",
+      "enunciado": "Se pagan a través de SGIE:",
+      "opciones": [
+        "Solo los giros inmediatos",
+        "Únicamente los giros UPU en todo caso",
+        "Los giros avisados por las unidades de reparto",
+        "Los giros a un apartado, en exclusiva"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Giros avisados por las unidades de reparto».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-252",
+      "ley": null,
+      "articulo": "sie",
+      "enunciado": "La información estadística de Correos se consulta en:",
+      "opciones": [
+        "SGIE en todo caso",
+        "SEDI en todo caso",
+        "SGTC en todo caso",
+        "SIE"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «SIE».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-253",
+      "ley": null,
+      "articulo": "ganes",
+      "enunciado": "GANES es una herramienta virtual de Correos para:",
+      "opciones": [
+        "Generar albaranes de entrega en PDF",
+        "Entregar paquetes en oficinas",
+        "Gestionar activos inmobiliarios",
+        "Fichar la jornada en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Es una herramienta virtual de Correos para generar albaranes de entrega en formato pdf».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-254",
+      "ley": null,
+      "articulo": "sgie-func",
+      "enunciado": "No es propia de SGIE en unidades de distribución:",
+      "opciones": [
+        "La gestión de estacionados",
+        "El buzón electrónico",
+        "La asignación a reparto",
+        "La consulta de apartados"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Buzón electrónico».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-255",
+      "ley": null,
+      "articulo": "iris-func",
+      "enunciado": "No es propia de IRIS:",
+      "opciones": [
+        "La admisión de paquetería",
+        "La venta de productos",
+        "La liquidación de sección de reparto",
+        "La admisión de cartas"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «Liquidación de sección reparto».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-256",
+      "ley": null,
+      "articulo": "pda-adm",
+      "enunciado": "El personal de reparto admite envíos en la PDA con:",
+      "opciones": [
+        "MILLA en todo caso",
+        "TALOS/CORE en todo caso",
+        "TALINA en todo caso",
+        "HERA"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Hera».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-257",
+      "ley": null,
+      "articulo": "rural-pda",
+      "enunciado": "En oficinas auxiliares y servicios rurales se admite con PDA mediante:",
+      "opciones": [
+        "HERA",
+        "TORA en todo caso",
+        "IRIS, en exclusiva",
+        "SIE en todo caso"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «admitirán con PDA a través de la aplicación Hera».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-258",
+      "ley": null,
+      "articulo": "iris-albaran",
+      "enunciado": "Para modificar o cancelar un albarán se usa IRIS en:",
+      "opciones": [
+        "SGIE, en exclusiva en todo caso",
+        "El apartado correspondiente de albaranes",
+        "SIE en todo caso sin excepción",
+        "La PDA MILLA en todo caso"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «IRIS».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t06-259",
+      "ley": null,
+      "articulo": "pda-uso",
+      "enunciado": "Las PDA de Correos ayudan en:",
+      "opciones": [
+        "Solo la venta de sellos en estancos",
+        "Únicamente la atención telefónica",
+        "Clasificación de paquetería y servicios de reparto",
+        "La impresión de billetes en todo caso"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «ayudan en los procesos que se realizan en los centros de clasificación de paquetería y mejoran los servicios que se realizan durante el reparto de envíos».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://www.correos.com/sala-prensa/correos-pone-en-funcionamiento-cerca-de-22-000-dispositivos-portatiles-con-mejoras-en-prestaciones-para-su-plantilla-de-reparto/"
+    },
+    {
+      "id": "co-t06-260",
+      "ley": null,
+      "articulo": "tarjeta",
+      "enunciado": "Las nuevas PDA permiten a carteros rurales:",
+      "opciones": [
+        "Imprimir sellos en ruta",
+        "Abrir envíos certificados",
+        "Cambiar el código postal",
+        "Cobrar con tarjeta desde el dispositivo"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «permitirá a los carteros y carteras rurales de Correos ofrecer a los clientes el pago de sus servicios con tarjeta bancaria desde el propio dispositivo portátil».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      },
+      "fuente": "https://www.correos.com/sala-prensa/correos-pone-en-funcionamiento-cerca-de-22-000-dispositivos-portatiles-con-mejoras-en-prestaciones-para-su-plantilla-de-reparto/"
+    },
+    {
+      "id": "co-her-001",
+      "ley": "rd-437-2024",
+      "articulo": "41",
+      "enunciado": "Según el artículo 41 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "C) Las actuaciones que deban llevarse a cabo por el inspeccionado en el marco de las actuaciones inspectoras con el fin",
+        "C) Cuando las actuaciones de comprobación e investigación revistan una especial complejidad o exijan un especial",
+        "En la sección B se inscribirá la información relativa a los operadores que presten servicios postales incluidos en el",
+        "C) Por la pérdida de validez y eficacia de la declaración responsable o revocación de la autorización administrativa"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 41 dispone: «c) Las actuaciones que deban llevarse a cabo por el inspeccionado en el marco de las actuaciones inspectoras con el fin de lograr el buen resultado de éstas, con».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-her-002",
+      "ley": "rd-437-2024",
+      "articulo": "42",
+      "enunciado": "Según el artículo 42 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "E) En su caso, las posibles medidas que deberá adoptar el inspeccionado para subsanar los incumplimientos",
+        "En particular, constará en una diligencia el consentimiento del interesado para el acceso",
+        "La primera inscripción se practicará de oficio una vez otorgada la autorización administrativa singular o recibida la",
+        "Una vez publicada la orden ministerial de concesión del sello de excelencia se entregará por la persona titular del"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 42 dispone: «En particular, constará en una diligencia el consentimiento del interesado para el acceso y permanencia del personal funcionario inspector en su domicilio».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-her-003",
+      "ley": "rd-437-2024",
+      "articulo": "43",
+      "enunciado": "Según el artículo 43 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "El Registro General de Empresas Prestadoras de Servicios Postales dependerá de la Subdirección General de Régimen",
+        "La certificación de la primera inscripción registral en todo caso",
+        "C) Cuando las actuaciones de comprobación e investigación revistan una especial complejidad o exijan un especial",
+        "También se incorporarán de forma preminente los signos distintivos del Ministerio de Transportes y Movilidad Sostenible"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 43 dispone: «c) Cuando las actuaciones de comprobación e investigación revistan una especial complejidad o exijan un especial conocimiento o cuando varias de estas actuaciones».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-her-004",
+      "ley": "rd-437-2024",
+      "articulo": "44",
+      "enunciado": "Según el artículo 44 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "En la sección B se inscribirá la información relativa a los operadores que presten servicios postales incluidos en el",
+        "C) Por la pérdida de validez y eficacia de la declaración responsable o revocación de la autorización administrativa",
+        "El listado de operadores con la distinción figurará también en el portal internet del Departamento",
+        "E) En su caso, las posibles medidas que deberá adoptar el inspeccionado para subsanar los incumplimientos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 44 dispone: «e) En su caso, las posibles medidas que deberá adoptar el inspeccionado para subsanar los incumplimientos, así como las consecuencias jurídicas que, en su caso, se».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-her-005",
+      "ley": "rd-437-2024",
+      "articulo": "46",
+      "enunciado": "Según el artículo 46 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "El Registro General de Empresas Prestadoras de Servicios Postales dependerá de la Subdirección General de Régimen",
+        "La primera inscripción se practicará de oficio una vez otorgada la autorización administrativa singular o recibida la",
+        "Una vez publicada la orden ministerial de concesión del sello de excelencia se entregará por la persona titular del",
+        "C) Las actuaciones que deban llevarse a cabo por el inspeccionado en el marco de las actuaciones inspectoras con el fin"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 46 dispone: «El Registro General de Empresas Prestadoras de Servicios Postales dependerá de la Subdirección General de Régimen Postal del Ministerio de Transportes y Movilidad».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-her-006",
+      "ley": "rd-437-2024",
+      "articulo": "47",
+      "enunciado": "Según el artículo 47 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "La certificación de la primera inscripción registral en todo caso",
+        "En la sección B se inscribirá la información relativa a los operadores que presten servicios postales incluidos en el",
+        "También se incorporarán de forma preminente los signos distintivos del Ministerio de Transportes y Movilidad Sostenible",
+        "En particular, constará en una diligencia el consentimiento del interesado para el acceso"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 47 dispone: «En la sección B se inscribirá la información relativa a los operadores que presten servicios postales incluidos en el ámbito del servicio postal universal,».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-her-007",
+      "ley": "rd-437-2024",
+      "articulo": "48",
+      "enunciado": "Según el artículo 48 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "C) Por la pérdida de validez y eficacia de la declaración responsable o revocación de la autorización administrativa",
+        "El listado de operadores con la distinción figurará también en el portal internet del Departamento",
+        "La primera inscripción se practicará de oficio una vez otorgada la autorización administrativa singular o recibida la",
+        "C) Cuando las actuaciones de comprobación e investigación revistan una especial complejidad o exijan un especial"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 48 dispone: «La primera inscripción se practicará de oficio una vez otorgada la autorización administrativa singular o recibida la declaración responsable, según el régimen».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    },
+    {
+      "id": "co-her-008",
+      "ley": "rd-437-2024",
+      "articulo": "51",
+      "enunciado": "Según el artículo 51 del Real Decreto 437/2024, ¿qué se dispone?",
+      "opciones": [
+        "Una vez publicada la orden ministerial de concesión del sello de excelencia se entregará por la persona titular del",
+        "C) Las actuaciones que deban llevarse a cabo por el inspeccionado en el marco de las actuaciones inspectoras con el fin",
+        "E) En su caso, las posibles medidas que deberá adoptar el inspeccionado para subsanar los incumplimientos",
+        "La certificación de la primera inscripción registral"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 51 dispone: «La certificación de la primera inscripción registral y de las posteriores renovaciones anuales de la misma se expedirá de oficio y se remitirán al interesado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "correos": 6
+      }
+    }
+  ]
+}

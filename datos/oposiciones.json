@@ -1776,5 +1776,127 @@
         "titulo": "El principio de igualdad entre hombres y mujeres y la tutela contra la discriminación. Políticas públicas para la igualdad. Integración de la perspectiva de género en las políticas públicas en Andalucía. El principio de igualdad en el empleo público."
       }
     ]
+  },
+  {
+    "slug": "correos",
+    "nombre": "Correos (Personal Laboral Fijo — Reparto, Agente/Clasificación y Atención al Cliente)",
+    "activa": true,
+    "verificado": true,
+    "formato_simulacro": {
+      "minutos": 110,
+      "penalizacion": 0,
+      "escala": 60,
+      "partes": [
+        {
+          "bloque": "I",
+          "preguntas": 18,
+          "parte": 1
+        },
+        {
+          "bloque": "II",
+          "preguntas": 28,
+          "parte": 1
+        },
+        {
+          "bloque": "III",
+          "preguntas": 24,
+          "parte": 1
+        },
+        {
+          "bloque": "IV",
+          "preguntas": 20,
+          "parte": 1
+        },
+        {
+          "bloque": "V",
+          "preguntas": 10,
+          "parte": 1
+        }
+      ],
+      "nota": "Verificado con el primer desarrollo de bases de 14 de octubre de 2022 de la convocatoria de ingreso de personal laboral fijo del Grupo Profesional IV, publicada por Correos el 27 de mayo de 2022. Hay dos pruebas: Reparto/Agente de Clasificación y Atención al Cliente. Cada una tiene 90 preguntas del Anexo III y 10 psicotécnicas, más 10 de reserva, en 110 minutos. Cada acierto vale 0,60 puntos, hasta 60. Las respuestas erróneas no restan. En aquella convocatoria hacía falta 55 aciertos en Reparto/Agente y 60 en Atención al Cliente. El simulacro practica las 100 preguntas con ese tiempo y sin penalización. El baremo de méritos no entra en el simulacro. El programa oficial tiene 12 temas; aquí los psicotécnicos forman el bloque V (temas 13 a 15)."
+    },
+    "examen_estimado": {
+      "fecha": "2027-06-15",
+      "etiqueta": "cuando Correos publique la convocatoria",
+      "convocatoria": "Bases de 27 de mayo de 2022 y primer desarrollo de 14 de octubre de 2022",
+      "nota": "A 26 de diciembre de 2026 Correos no ha publicado una nueva convocatoria de ingreso de personal laboral fijo. El Acuerdo Marco 2025-2028 prevé procesos de concurso-oposición, pero no hay plazas ni fecha oficial. La referencia es la última convocatoria, cuyo examen fue el 7 de mayo de 2023. No es la fecha oficial: esa la publica Correos en su portal de empleo."
+    },
+    "temas": [
+      {
+        "numero": 1,
+        "bloque": "I",
+        "titulo": "Correos: marco normativo postal y naturaleza jurídica. Organismos reguladores nacionales e internacionales. Organizaciones postales internacionales en las que participa o tienen vinculación con Correos. Organización del Grupo Correos. Correos y su adaptación a los cambios."
+      },
+      {
+        "numero": 2,
+        "bloque": "I",
+        "titulo": "Experiencia de personas en Correos. Diversidad, Inclusión e Igualdad. Prevención de riesgos y bienestar. Responsabilidad Social Corporativa (RSC). Objetivos de Desarrollo Sostenible (ODS). Ejes de la sostenibilidad en Correos. Emprendimiento e Innovación."
+      },
+      {
+        "numero": 3,
+        "bloque": "II",
+        "titulo": "Productos y servicios: Comunicación. Paquetería de Correos y de Correos Express. Servicios e-commerce y Citypaq."
+      },
+      {
+        "numero": 4,
+        "bloque": "II",
+        "titulo": "Productos y servicios: En Oficinas. Servicios Financieros. Soluciones Digitales. Filatelia."
+      },
+      {
+        "numero": 5,
+        "bloque": "II",
+        "titulo": "Nuevas líneas de negocio: Correos Logística. Correos Frío. Otros negocios."
+      },
+      {
+        "numero": 6,
+        "bloque": "II",
+        "titulo": "Herramientas. Funciones y utilidad."
+      },
+      {
+        "numero": 7,
+        "bloque": "III",
+        "titulo": "Procesos operativos I: Admisión."
+      },
+      {
+        "numero": 8,
+        "bloque": "III",
+        "titulo": "Procesos operativos II: Tratamiento y Transporte."
+      },
+      {
+        "numero": 9,
+        "bloque": "III",
+        "titulo": "Procesos operativos III: Distribución y Entrega."
+      },
+      {
+        "numero": 10,
+        "bloque": "IV",
+        "titulo": "El cliente: Atención al cliente y calidad. Protocolos de Ventas."
+      },
+      {
+        "numero": 11,
+        "bloque": "IV",
+        "titulo": "Internacionalización y Aduanas."
+      },
+      {
+        "numero": 12,
+        "bloque": "IV",
+        "titulo": "Normas de cumplimiento: Protección de datos. Prevención de Blanqueo de Capitales. Compromiso ético y transparencia. Seguridad de la Información y Ciberseguridad."
+      },
+      {
+        "numero": 13,
+        "bloque": "V",
+        "titulo": "Psicotécnicos: aptitudes numéricas y series."
+      },
+      {
+        "numero": 14,
+        "bloque": "V",
+        "titulo": "Psicotécnicos: aptitudes verbales."
+      },
+      {
+        "numero": 15,
+        "bloque": "V",
+        "titulo": "Psicotécnicos: razonamiento lógico."
+      }
+    ]
   }
 ]

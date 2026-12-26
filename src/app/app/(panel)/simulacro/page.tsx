@@ -12,7 +12,14 @@ export default async function Simulacro() {
   const [{ suscrito }, opo] = await Promise.all([usuarioActual(), oposicionActual()]);
   const f = opo.formato_simulacro;
   const total = f.partes.reduce((s, p) => s + p.preguntas, 0);
-  const fraccion = f.penalizacion > 0.33 && f.penalizacion < 0.34 ? "−⅓" : f.penalizacion === 0.25 ? "−¼" : `−${f.penalizacion.toLocaleString("es-ES")}`;
+  const fraccion =
+    f.penalizacion === 0
+      ? "0"
+      : f.penalizacion > 0.33 && f.penalizacion < 0.34
+        ? "−⅓"
+        : f.penalizacion === 0.25
+          ? "−¼"
+          : `−${f.penalizacion.toLocaleString("es-ES")}`;
   const soloBloqueI = f.partes.length === 1 && f.partes[0].bloque === "I";
   const textos = datosOposicion(opo.slug);
   const trozos = f.partes.map((p) => {

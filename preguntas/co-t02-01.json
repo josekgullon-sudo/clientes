@@ -1,0 +1,489 @@
+{
+  "descripcion": "Correos, tema 2. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-t02-025",
+      "ley": "ley-31-1995",
+      "articulo": "2.1",
+      "enunciado": "La Ley 31/1995 tiene por objeto:",
+      "opciones": [
+        "Promover la seguridad y la salud de los trabajadores",
+        "Regular solo el servicio postal universal",
+        "Fijar las tarifas de Correos",
+        "Crear el fondo de financiación postal"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2.1 dice: «promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-t02-026",
+      "ley": "ley-31-1995",
+      "articulo": "4.1",
+      "enunciado": "Según la Ley 31/1995, la prevención es:",
+      "opciones": [
+        "El parte de accidente ya ocurrido",
+        "Medidas para evitar o disminuir los riesgos del trabajo",
+        "La sanción al trabajador que se accidenta",
+        "El reconocimiento médico anual, sin más"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 4.1 dice: «el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-t02-027",
+      "ley": "ley-31-1995",
+      "articulo": "14.1",
+      "enunciado": "Los trabajadores tienen derecho a:",
+      "opciones": [
+        "Elegir no usar nunca equipos de protección",
+        "Trabajar sin información de riesgos",
+        "Una protección eficaz en materia de seguridad y salud",
+        "Renunciar por contrato a la prevención"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14.1 dice: «Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-t02-028",
+      "ley": "lo-3-2007",
+      "articulo": "1.1",
+      "enunciado": "La LO 3/2007 busca:",
+      "opciones": [
+        "Regular solo el mercado postal",
+        "Fijar el baremo de méritos de Correos",
+        "Crear el servicio postal universal",
+        "Hacer efectivo el derecho de igualdad de"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 1.1 dice: «hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-t02-029",
+      "ley": "lo-3-2007",
+      "articulo": "3",
+      "enunciado": "La igualdad de trato supone:",
+      "opciones": [
+        "La ausencia de discriminación directa o indirecta",
+        "La prohibición de cualquier acción positiva",
+        "La igualdad salarial, y nada más",
+        "La paridad obligatoria en empresas privadas"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 3 dice: «supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-08-22",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-t02-030",
+      "ley": "ley-31-1995",
+      "articulo": "15.1.a",
+      "enunciado": "El primer principio de la acción preventiva es:",
+      "opciones": [
+        "Evaluar solo los riesgos ya materializados",
+        "Evitar los riesgos",
+        "Sustituir lo peligroso al final",
+        "Anteponer la protección individual a todo"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 15.1.a dice: «Evitar los riesgos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-t02-031",
+      "ley": "ley-31-1995",
+      "articulo": "29.1",
+      "enunciado": "Cada trabajador debe velar por su seguridad y por la de:",
+      "opciones": [
+        "Solo de sus superiores jerárquicos",
+        "Únicamente de los clientes de la oficina",
+        "Las personas a las que pueda afectar su actividad",
+        "Nadie más, solo de sí mismo"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 29.1 dice: «cada trabajador velar, según sus posibilidades y mediante el cumplimiento de las medidas de prevención que en cada caso sean adoptadas, por su propia seguridad y salud en el trabajo y por la de aquellas otras personas a las que pueda afectar su actividad profesional».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-t02-211",
+      "ley": null,
+      "articulo": "diversidad",
+      "enunciado": "La convivencia entre personas con diferencias de género, generación, discapacidad o cultura se denomina:",
+      "opciones": [
+        "Heterogeneidad, en sentido técnico",
+        "Inclusión, como único término",
+        "Diversidad",
+        "Tolerancia, y nada más"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuente oficial indica: «La convivencia e interacción entre personas con diferencias de género, generación, discapacidad, cultura, etc., que hacen a las personas únicas, se denomina».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t02-212",
+      "ley": null,
+      "articulo": "emergencia",
+      "enunciado": "Los planes de emergencia de los centros de Correos los elaboran:",
+      "opciones": [
+        "Los mandos intermedios, en exclusiva",
+        "Los delegados de prevención, solos",
+        "El personal de atención al cliente",
+        "Los técnicos de prevención de riesgos laborales"
+      ],
+      "correcta": 3,
+      "explicacion": "La fuente oficial indica: «Los técnicos de prevención de riesgos laborales (PRL)».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t02-213",
+      "ley": null,
+      "articulo": "clic",
+      "enunciado": "El programa para adquirir formación en Dirección de Oficinas y Jefaturas se llama:",
+      "opciones": [
+        "Programa Clic",
+        "Programa de Dirección",
+        "Programa Correos en femenino",
+        "Programa de Sustituciones"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuente oficial indica: «Programa Clic».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      },
+      "fuente": "https://cswetwebcorsta01.blob.core.windows.net/uploads/2023/05/Cuestionario-REP_B_07052023.pdf"
+    },
+    {
+      "id": "co-t02-214",
+      "ley": null,
+      "articulo": "1716",
+      "enunciado": "Según la web corporativa, Correos nace en:",
+      "opciones": [
+        "1978, con la Constitución",
+        "1716, como servicio público",
+        "2010, con la Ley postal",
+        "1998, con la liberalización"
+      ],
+      "correcta": 1,
+      "explicacion": "La fuente oficial indica: «Nacemos en 1716 como un servicio público de todos y para todos».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      },
+      "fuente": "https://www.correos.com/grupo-correos/"
+    },
+    {
+      "id": "co-prl-001",
+      "ley": "ley-31-1995",
+      "articulo": "2",
+      "enunciado": "Según el artículo 2 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "La presente Ley tiene por objeto promover la seguridad",
+        "D) Todas aquellas otras características del trabajo, incluidas las relativas a su organización y ordenación",
+        "C) Sancionando el incumplimiento de la normativa de prevención de riesgos laborales por los sujetos comprendidos en el",
+        "A) El establecimiento de medios adecuados para la evaluación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 2 dispone: «La presente Ley tiene por objeto promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-002",
+      "ley": "ley-31-1995",
+      "articulo": "3",
+      "enunciado": "Según el artículo 3 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "La política en materia de prevención tendrá por objeto la promoción de la mejora de las condiciones de trabajo dirigida",
+        "No obstante, esta Ley inspirará la normativa específica que se dicte para regular la protección de la seguridad",
+        "D) Colaboración con organismos internacionales y desarrollo de programas de cooperación internacional en este ámbito",
+        "La Presidencia de la Comisión corresponderá al Secretario general de Empleo y Relaciones Laborales"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 3 dispone: «No obstante, esta Ley inspirará la normativa específica que se dicte para regular la protección de la seguridad y la salud de los trabajadores que prestan sus».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-003",
+      "ley": "ley-31-1995",
+      "articulo": "4",
+      "enunciado": "Según el artículo 4 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "El Gobierno, a través de las correspondientes normas reglamentarias y previa consulta a las organizaciones sindicales",
+        "C) Elaborar los informes solicitados por los Juzgados de lo Social en las demandas deducidas ante los mismos en los",
+        "D) Todas aquellas otras características del trabajo, incluidas las relativas a su organización y ordenación",
+        "En cumplimiento del deber de protección, el empresario deberá garantizar la seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4 dispone: «d) Todas aquellas otras características del trabajo, incluidas las relativas a su organización y ordenación, que influyan en la magnitud de los riesgos a que esté».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-004",
+      "ley": "ley-31-1995",
+      "articulo": "5",
+      "enunciado": "Según el artículo 5 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "C) Sancionando el incumplimiento de la normativa de prevención de riesgos laborales por los sujetos comprendidos en el",
+        "A) El establecimiento de medios adecuados para la evaluación en todo caso",
+        "El empresario adoptará las medidas necesarias a fin de garantizar que sólo los trabajadores que hayan recibido",
+        "La política en materia de prevención tendrá por objeto la promoción de la mejora de las condiciones de trabajo dirigida"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 5 dispone: «La política en materia de prevención tendrá por objeto la promoción de la mejora de las condiciones de trabajo dirigida a elevar el nivel de protección de la».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-005",
+      "ley": "ley-31-1995",
+      "articulo": "6",
+      "enunciado": "Según el artículo 6 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "El Gobierno, a través de las correspondientes normas reglamentarias y previa consulta a las organizaciones sindicales",
+        "D) Colaboración con organismos internacionales y desarrollo de programas de cooperación internacional en este ámbito",
+        "La Presidencia de la Comisión corresponderá al Secretario general de Empleo y Relaciones Laborales",
+        "La evaluación inicial tendrá en cuenta aquellas otras actuaciones que deban desarrollarse de conformidad con lo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 6 dispone: «El Gobierno, a través de las correspondientes normas reglamentarias y previa consulta a las organizaciones sindicales y empresariales más representativas, regulará».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-006",
+      "ley": "ley-31-1995",
+      "articulo": "7",
+      "enunciado": "Según el artículo 7 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "C) Elaborar los informes solicitados por los Juzgados de lo Social en las demandas deducidas ante los mismos en los",
+        "C) Sancionando el incumplimiento de la normativa de prevención de riesgos laborales por los sujetos comprendidos en el",
+        "En cumplimiento del deber de protección, el empresario deberá garantizar la seguridad",
+        "Cuando la utilización de un equipo de trabajo pueda presentar un riesgo específico para la seguridad"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 7 dispone: «c) Sancionando el incumplimiento de la normativa de prevención de riesgos laborales por los sujetos comprendidos en el ámbito de aplicación de la presente Ley, con».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-007",
+      "ley": "ley-31-1995",
+      "articulo": "8",
+      "enunciado": "Según el artículo 8 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "A) El establecimiento de medios adecuados para la evaluación en todo caso",
+        "El empresario adoptará las medidas necesarias a fin de garantizar que sólo los trabajadores que hayan recibido",
+        "D) Colaboración con organismos internacionales y desarrollo de programas de cooperación internacional en este ámbito",
+        "A fin de dar cumplimiento al deber de protección establecido en la presente Ley"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 8 dispone: «d) Colaboración con organismos internacionales y desarrollo de programas de cooperación internacional en este ámbito, facilitando la participación de las Comunidades».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-008",
+      "ley": "ley-31-1995",
+      "articulo": "9",
+      "enunciado": "Según el artículo 9 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "La Presidencia de la Comisión corresponderá al Secretario general de Empleo y Relaciones Laborales",
+        "La evaluación inicial tendrá en cuenta aquellas otras actuaciones que deban desarrollarse de conformidad con lo",
+        "La formación se podrá impartir por la empresa mediante medios propios o concertándola con servicios ajenos",
+        "C) Elaborar los informes solicitados por los Juzgados de lo Social en las demandas deducidas ante los mismos en los"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9 dispone: «c) Elaborar los informes solicitados por los Juzgados de lo Social en las demandas deducidas ante los mismos en los procedimientos de accidentes de trabajo y».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-009",
+      "ley": "ley-31-1995",
+      "articulo": "10",
+      "enunciado": "Según el artículo 10 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "A) El establecimiento de medios adecuados para la evaluación",
+        "En cumplimiento del deber de protección, el empresario deberá garantizar la seguridad",
+        "Cuando la utilización de un equipo de trabajo pueda presentar un riesgo específico para la seguridad",
+        "El citado personal deberá poseer la formación necesaria, ser suficiente en número y disponer del material adecuado"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 10 dispone: «a) El establecimiento de medios adecuados para la evaluación y control de las actuaciones de carácter sanitario que se realicen en las empresas por los servicios de».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-010",
+      "ley": "ley-31-1995",
+      "articulo": "13",
+      "enunciado": "Según el artículo 13 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "El empresario adoptará las medidas necesarias a fin de garantizar que sólo los trabajadores que hayan recibido",
+        "La Presidencia de la Comisión corresponderá al Secretario general de Empleo y Relaciones Laborales",
+        "A fin de dar cumplimiento al deber de protección establecido en la presente Ley",
+        "En este supuesto no podrá exigirse a los trabajadores que reanuden su actividad mientras persista el peligro"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 13 dispone: «La Presidencia de la Comisión corresponderá al Secretario general de Empleo y Relaciones Laborales, recayendo la Vicepresidencia atribuida a la Administración General».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-011",
+      "ley": "ley-31-1995",
+      "articulo": "14",
+      "enunciado": "Según el artículo 14 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "La evaluación inicial tendrá en cuenta aquellas otras actuaciones que deban desarrollarse de conformidad con lo",
+        "La formación se podrá impartir por la empresa mediante medios propios o concertándola con servicios ajenos",
+        "En cumplimiento del deber de protección, el empresario deberá garantizar la seguridad",
+        "En todo caso se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 14 dispone: «En cumplimiento del deber de protección, el empresario deberá garantizar la seguridad y la salud de los trabajadores a su servicio en todos los aspectos relacionados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-012",
+      "ley": "ley-31-1995",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "Cuando la utilización de un equipo de trabajo pueda presentar un riesgo específico para la seguridad",
+        "El citado personal deberá poseer la formación necesaria, ser suficiente en número y disponer del material adecuado",
+        "El empresario deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a",
+        "El empresario adoptará las medidas necesarias a fin de garantizar que sólo los trabajadores que hayan recibido"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 15 dispone: «El empresario adoptará las medidas necesarias a fin de garantizar que sólo los trabajadores que hayan recibido información suficiente y adecuada puedan acceder a las».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    },
+    {
+      "id": "co-prl-013",
+      "ley": "ley-31-1995",
+      "articulo": "16",
+      "enunciado": "Según el artículo 16 de la Ley 31/1995, ¿qué se dispone?",
+      "opciones": [
+        "La evaluación inicial tendrá en cuenta aquellas otras actuaciones que deban desarrollarse de conformidad con lo",
+        "A fin de dar cumplimiento al deber de protección establecido en la presente Ley",
+        "En este supuesto no podrá exigirse a los trabajadores que reanuden su actividad mientras persista el peligro",
+        "Los deberes de cooperación y de información e instrucción recogidos en los apartados 1"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 16 dispone: «La evaluación inicial tendrá en cuenta aquellas otras actuaciones que deban desarrollarse de conformidad con lo dispuesto en la normativa sobre protección de riesgos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-06",
+      "estado": "validada",
+      "temas": {
+        "correos": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "descripcion": "Correos, tema 12. Preguntas validadas con cita oficial.",
+  "preguntas": [
+    {
+      "id": "co-dat-030",
+      "ley": "lo-3-2018",
+      "articulo": "34",
+      "enunciado": "Según el artículo 34 de la LO 3/2018, ¿qué se dispone?",
+      "opciones": [
+        "En este caso, el delegado de protección de datos comunicará al afectado la decisión que se hubiera adoptado en el plazo",
+        "C) Las entidades que exploten redes y presten servicios de comunicaciones electrónicas conforme a lo dispuesto en su",
+        "La Agencia Española de Protección de Datos en todo caso sin excepción",
+        "La Agencia Española de Protección de Datos tendrá la condición de representante común de las autoridades de protección"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 34 dispone: «c) Las entidades que exploten redes y presten servicios de comunicaciones electrónicas conforme a lo dispuesto en su legislación específica, cuando traten habitual y».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-28",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-001",
+      "ley": "ley-19-2013",
+      "articulo": "1",
+      "enunciado": "Según el artículo 1 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "TÍTULO I Transparencia de la actividad pública CAPÍTULO I Ámbito subjetivo de aplicación",
+        "A) Los partidos políticos, organizaciones sindicales y organizaciones empresariales",
+        "Su grado de cumplimiento y resultados deberán ser objeto de evaluación",
+        "Asimismo, se publicarán datos estadísticos sobre el porcentaje en volumen presupuestario de contratos adjudicados a"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 1 dispone: «TÍTULO I Transparencia de la actividad pública CAPÍTULO I Ámbito subjetivo de aplicación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-002",
+      "ley": "ley-19-2013",
+      "articulo": "2",
+      "enunciado": "Según el artículo 2 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "Esta obligación se extenderá a los adjudicatarios de contratos del sector público en los términos previstos en el",
+        "D) Las entidades de Derecho Público con personalidad jurídica propia",
+        "Se añade por la disposición final 11.1 de la Ley Orgánica 3/2018, de 5 de diciembre",
+        "El cumplimiento por la Administración General del Estado de las obligaciones contenidas en este capítulo será objeto de"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 2 dispone: «d) Las entidades de Derecho Público con personalidad jurídica propia, vinculadas a cualquiera de las Administraciones Públicas o dependientes de ellas, incluidas las».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-003",
+      "ley": "ley-19-2013",
+      "articulo": "3",
+      "enunciado": "Según el artículo 3 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "Se establecerán los mecanismos adecuados para facilitar la accesibilidad, la interoperabilidad",
+        "A) Las directrices, instrucciones, acuerdos en todo caso",
+        "A) Los partidos políticos, organizaciones sindicales y organizaciones empresariales",
+        "El Portal de la Transparencia incluirá, en los términos que se establezcan reglamentariamente"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3 dispone: «a) Los partidos políticos, organizaciones sindicales y organizaciones empresariales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-004",
+      "ley": "ley-19-2013",
+      "articulo": "4",
+      "enunciado": "Según el artículo 4 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "Su grado de cumplimiento y resultados deberán ser objeto de evaluación",
+        "Asimismo, se publicarán datos estadísticos sobre el porcentaje en volumen presupuestario de contratos adjudicados a",
+        "El Portal de la Transparencia contendrá información publicada de acuerdo con las prescripciones técnicas que se",
+        "Esta obligación se extenderá a los adjudicatarios de contratos del sector público en los términos previstos en el"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 4 dispone: «Esta obligación se extenderá a los adjudicatarios de contratos del sector público en los términos previstos en el respectivo contrato».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-005",
+      "ley": "ley-19-2013",
+      "articulo": "5",
+      "enunciado": "Según el artículo 5 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "Se establecerán los mecanismos adecuados para facilitar la accesibilidad, la interoperabilidad",
+        "Se añade por la disposición final 11.1 de la Ley Orgánica 3/2018, de 5 de diciembre",
+        "El cumplimiento por la Administración General del Estado de las obligaciones contenidas en este capítulo será objeto de",
+        "Todas las personas tienen derecho a acceder a la información pública"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5 dispone: «Se establecerán los mecanismos adecuados para facilitar la accesibilidad, la interoperabilidad, la calidad y la reutilización de la información publicada así como su».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-006",
+      "ley": "ley-19-2013",
+      "articulo": "6",
+      "enunciado": "Según el artículo 6 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "A) Las directrices, instrucciones, acuerdos",
+        "Su grado de cumplimiento y resultados deberán ser objeto de evaluación",
+        "El Portal de la Transparencia incluirá, en los términos que se establezcan reglamentariamente",
+        "E) La prevención, investigación y sanción de los ilícitos penales, administrativos o disciplinarios"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6 dispone: «Su grado de cumplimiento y resultados deberán ser objeto de evaluación y publicación periódica junto con los indicadores de medida y valoración, en la forma en que se».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-007",
+      "ley": "ley-19-2013",
+      "articulo": "6bis",
+      "enunciado": "Según el artículo 6bis de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "Asimismo, se publicarán datos estadísticos sobre el porcentaje en volumen presupuestario de contratos adjudicados a",
+        "El Portal de la Transparencia contendrá información publicada de acuerdo con las prescripciones técnicas que se",
+        "Se añade por la disposición final 11.1 de la Ley Orgánica 3/2018, de 5 de diciembre",
+        "B) La justificación por los solicitantes de su petición en el ejercicio de un derecho o el hecho de que tengan la"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 6bis dispone: «Se añade por la disposición final 11.1 de la Ley Orgánica 3/2018, de 5 de diciembre».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-008",
+      "ley": "ley-19-2013",
+      "articulo": "7",
+      "enunciado": "Según el artículo 7 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "El cumplimiento por la Administración General del Estado de las obligaciones contenidas en este capítulo será objeto de",
+        "Todas las personas tienen derecho a acceder a la información pública",
+        "En este caso, deberá indicarse al solicitante que parte de la información ha sido omitida",
+        "A) Las directrices, instrucciones, acuerdos"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 7 dispone: «a) Las directrices, instrucciones, acuerdos, circulares o respuestas a consultas planteadas por los particulares u otros órganos en la medida en que supongan una».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-009",
+      "ley": "ley-19-2013",
+      "articulo": "8",
+      "enunciado": "Según el artículo 8 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "Asimismo, se publicarán datos estadísticos sobre el porcentaje en volumen presupuestario de contratos adjudicados a",
+        "El Portal de la Transparencia incluirá, en los términos que se establezcan reglamentariamente",
+        "E) La prevención, investigación y sanción de los ilícitos penales, administrativos o disciplinarios",
+        "El procedimiento para el ejercicio del derecho de acceso se iniciará con la presentación de la correspondiente"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 8 dispone: «Asimismo, se publicarán datos estadísticos sobre el porcentaje en volumen presupuestario de contratos adjudicados a través de cada uno de los procedimientos previstos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-010",
+      "ley": "ley-19-2013",
+      "articulo": "9",
+      "enunciado": "Según el artículo 9 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "El Portal de la Transparencia contendrá información publicada de acuerdo con las prescripciones técnicas que se",
+        "El cumplimiento por la Administración General del Estado de las obligaciones contenidas en este capítulo será objeto de",
+        "B) La justificación por los solicitantes de su petición en el ejercicio de un derecho o el hecho de que tengan la",
+        "B) Referidas a información que tenga carácter auxiliar o de apoyo como la contenida en notas, borradores, opiniones"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 9 dispone: «El cumplimiento por la Administración General del Estado de las obligaciones contenidas en este capítulo será objeto de control por parte del Consejo de Transparencia».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-011",
+      "ley": "ley-19-2013",
+      "articulo": "10",
+      "enunciado": "Según el artículo 10 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "Todas las personas tienen derecho a acceder a la información pública",
+        "En este caso, deberá indicarse al solicitante que parte de la información ha sido omitida",
+        "El Portal de la Transparencia incluirá, en los términos que se establezcan reglamentariamente",
+        "Si la información solicitada pudiera afectar a derechos o intereses de terceros, debidamente identificados"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 10 dispone: «El Portal de la Transparencia incluirá, en los términos que se establezcan reglamentariamente, la información de la Administración General del Estado, cuyo acceso se».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-012",
+      "ley": "ley-19-2013",
+      "articulo": "11",
+      "enunciado": "Según el artículo 11 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "E) La prevención, investigación y sanción de los ilícitos penales, administrativos o disciplinarios",
+        "El procedimiento para el ejercicio del derecho de acceso se iniciará con la presentación de la correspondiente",
+        "Serán motivadas las resoluciones que denieguen el acceso en todo caso",
+        "El Portal de la Transparencia contendrá información publicada de acuerdo con las prescripciones técnicas que se"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 11 dispone: «El Portal de la Transparencia contendrá información publicada de acuerdo con las prescripciones técnicas que se establezcan reglamentariamente que deberán adecuarse a».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-013",
+      "ley": "ley-19-2013",
+      "articulo": "12",
+      "enunciado": "Según el artículo 12 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "Todas las personas tienen derecho a acceder a la información pública",
+        "B) La justificación por los solicitantes de su petición en el ejercicio de un derecho o el hecho de que tengan la",
+        "B) Referidas a información que tenga carácter auxiliar o de apoyo como la contenida en notas, borradores, opiniones",
+        "El resto de las entidades incluidas en el ámbito de aplicación de este título identificarán claramente el órgano"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 12 dispone: «Todas las personas tienen derecho a acceder a la información pública, en los términos previstos en el artículo 105.b) de la Constitución Española, desarrollados por».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-014",
+      "ley": "ley-19-2013",
+      "articulo": "14",
+      "enunciado": "Según el artículo 14 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "En este caso, deberá indicarse al solicitante que parte de la información ha sido omitida",
+        "E) La prevención, investigación y sanción de los ilícitos penales, administrativos o disciplinarios",
+        "Si la información solicitada pudiera afectar a derechos o intereses de terceros, debidamente identificados",
+        "El acceso a la información se realizará preferentemente por vía electrónica"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 14 dispone: «e) La prevención, investigación y sanción de los ilícitos penales, administrativos o disciplinarios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-015",
+      "ley": "ley-19-2013",
+      "articulo": "15",
+      "enunciado": "Según el artículo 15 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "El procedimiento para el ejercicio del derecho de acceso se iniciará con la presentación de la correspondiente",
+        "Serán motivadas las resoluciones que denieguen el acceso en todo caso",
+        "B) La justificación por los solicitantes de su petición en el ejercicio de un derecho o el hecho de que tengan la",
+        "No obstante lo dispuesto en el apartado anterior en todo caso sin excepción"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 15 dispone: «b) La justificación por los solicitantes de su petición en el ejercicio de un derecho o el hecho de que tengan la condición de investigadores y motiven el acceso en».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    },
+    {
+      "id": "co-tra3-016",
+      "ley": "ley-19-2013",
+      "articulo": "16",
+      "enunciado": "Según el artículo 16 de la Ley 19/2013, ¿qué se dispone?",
+      "opciones": [
+        "B) Referidas a información que tenga carácter auxiliar o de apoyo como la contenida en notas, borradores, opiniones",
+        "El resto de las entidades incluidas en el ámbito de aplicación de este título identificarán claramente el órgano",
+        "La reclamación se interpondrá en el plazo de un mes a contar desde el día siguiente al de la notificación del acto",
+        "En este caso, deberá indicarse al solicitante que parte de la información ha sido omitida"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 16 dispone: «En este caso, deberá indicarse al solicitante que parte de la información ha sido omitida».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-01-02",
+      "estado": "validada",
+      "temas": {
+        "correos": 12
+      }
+    }
+  ]
+}
