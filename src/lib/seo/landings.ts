@@ -686,7 +686,7 @@ export const LANDINGS: LandingOposicion[] = [
       },
       {
         q: "¿Cuántos temas tiene el temario unificado?",
-        a: "Son 45 temas del anexo III del Decreto 8/2026. El test público solo abre los temas que ya tienen preguntas validadas. El resto figura como Próximamente.",
+        a: "Son 45 temas del anexo III del Decreto 8/2026. El test público abre los 45 temas, cada uno con preguntas validadas.",
       },
       {
         q: "¿Qué título piden?",
@@ -724,7 +724,7 @@ export const LANDINGS: LandingOposicion[] = [
     pruebaTitulo: "Una pregunta de Policía Local",
     pruebaTexto: "Responde un ítem del temario andaluz. Ves la corrección con el artículo y el porqué de cada fallo.",
     temarioTitulo: "Test por tema de Policía Local",
-    temarioTexto: "Abre un tema del Decreto 8/2026. Los temas sin banco validado aparecen como Próximamente.",
+    temarioTexto: "Abre un tema del Decreto 8/2026. Los 45 temas tienen test público.",
     comoTitulo: "Así preparas Policía Local de Andalucía",
     pasos: [
       { t: "Cierra Estado y Andalucía", d: "Constitución, Estatuto y entidades locales, con la cita al lado." },

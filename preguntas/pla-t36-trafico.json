@@ -1,0 +1,525 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 36. Normas generales de tráfico.",
+  "preguntas": [
+    {
+      "id": "pla-t36-001",
+      "ley": "rdleg-6-2015",
+      "articulo": "1.1",
+      "enunciado": "La Ley de Tráfico tiene por objeto:",
+      "opciones": [
+        "Regular el tráfico, la circulación de todos los vehículos y la seguridad vial",
+        "Solo el transporte aéreo de viajeros en algunos supuestos",
+        "Únicamente el comercio interior de vehículos",
+        "Exclusivamente la función pública local"
+      ],
+      "correcta": 0,
+      "explicacion": "El objeto legal cubre tráfico, circulación y seguridad vial. La norma dice: «Esta Ley tiene por objeto regular el tráfico, la circulación de todos los vehículos y la seguridad vial».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-002",
+      "ley": "rdleg-6-2015",
+      "articulo": "2",
+      "enunciado": "Los preceptos de la Ley de Tráfico se aplican:",
+      "opciones": [
+        "Solo en vías urbanas de capitales",
+        "En todo el territorio nacional",
+        "Únicamente en Andalucía",
+        "Exclusivamente en autopistas estatales"
+      ],
+      "correcta": 1,
+      "explicacion": "El ámbito territorial es todo el Estado. La norma dice: «Los preceptos de esta ley son aplicables en todo el territorio nacional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-003",
+      "ley": "rdleg-6-2015",
+      "articulo": "3",
+      "enunciado": "Los conceptos básicos de vehículos, vías y usuarios están:",
+      "opciones": [
+        "Solo en un bando municipal",
+        "Únicamente en el Código Penal",
+        "En el anexo I de la ley",
+        "Exclusivamente en una ordenanza"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 3 remite al anexo I. La norma dice: «los conceptos básicos sobre vehículos, vías públicas y usuarios de las mismas son los previstos en su anexo I».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-004",
+      "ley": "rdleg-6-2015",
+      "articulo": "7.a",
+      "enunciado": "Corresponde a los municipios, por medio de agentes propios:",
+      "opciones": [
+        "Expedir el permiso de conducir, aunque no siempre",
+        "Matricular todos los vehículos del Estado en algunos supuestos",
+        "Cerrar las carreteras estatales cuando lo pida la norma",
+        "Regular, ordenar, gestionar, vigilar y disciplinar el tráfico en las vías urbanas de su titularidad"
+      ],
+      "correcta": 3,
+      "explicacion": "El municipio vigila el tráfico en sus vías urbanas. La norma dice: «La regulación, ordenación, gestión, vigilancia y disciplina, por medio de agentes propios, del tráfico en las vías urbanas de su titularidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-005",
+      "ley": "rdleg-6-2015",
+      "articulo": "5.a",
+      "enunciado": "Expedir y revisar permisos y licencias de conducción corresponde:",
+      "opciones": [
+        "Al Ministerio del Interior",
+        "A cada ayuntamiento",
+        "A la Policía Local, en exclusiva",
+        "A las diputaciones provinciales"
+      ],
+      "correcta": 0,
+      "explicacion": "Esa competencia es del Ministerio del Interior. La norma dice: «La expedición y revisión de los permisos y licencias para conducir vehículos a motor y ciclomotores».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-006",
+      "ley": "rdleg-6-2015",
+      "articulo": "4.a",
+      "enunciado": "Corresponde a la Administración General del Estado:",
+      "opciones": [
+        "Dictar todos los bandos municipales, aunque no siempre",
+        "Aprobar la normativa técnica básica que afecte de manera directa a la seguridad vial",
+        "Nombrar a los jefes de Policía Local",
+        "Aprobar las ordenanzas de circulación urbana"
+      ],
+      "correcta": 1,
+      "explicacion": "La normativa técnica básica es competencia estatal. La norma dice: «La aprobación de la normativa técnica básica que afecte de manera directa a la seguridad vial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-007",
+      "ley": "rdleg-6-2015",
+      "articulo": "6.1",
+      "enunciado": "El Ministerio del Interior ejerce sus competencias de tráfico a través de:",
+      "opciones": [
+        "Cada ayuntamiento",
+        "La Policía Local, en exclusiva",
+        "La Jefatura Central de Tráfico",
+        "Las diputaciones provinciales"
+      ],
+      "correcta": 2,
+      "explicacion": "El organismo autónomo competente es la Jefatura Central de Tráfico. La norma dice: «El Ministerio del Interior ejerce las competencias relacionadas en el artículo anterior a través del organismo autónomo Jefatura Central de Tráfico».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-008",
+      "ley": "rd-1428-2003",
+      "articulo": "1.1",
+      "enunciado": "El Reglamento General de Circulación se aplica:",
+      "opciones": [
+        "Solo en vías urbanas",
+        "Únicamente en Andalucía",
+        "Exclusivamente en autopistas",
+        "En todo el territorio nacional"
+      ],
+      "correcta": 3,
+      "explicacion": "El reglamento tiene el mismo ámbito territorial que la ley. La norma dice: «serán aplicables en todo el territorio nacional».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-009",
+      "ley": "rdleg-6-2015",
+      "articulo": "7.b",
+      "enunciado": "El municipio puede regular por ordenanza de circulación:",
+      "opciones": [
+        "Los usos de las vías urbanas y el estacionamiento limitado",
+        "Los límites de velocidad en autopistas estatales",
+        "La expedición de permisos de conducir",
+        "La matriculación nacional"
+      ],
+      "correcta": 0,
+      "explicacion": "La ordenanza municipal de circulación regula usos urbanos y estacionamiento. La norma dice: «La regulación mediante ordenanza municipal de circulación, de los usos de las vías urbanas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-010",
+      "ley": "rdleg-6-2015",
+      "articulo": "7.f",
+      "enunciado": "El municipio puede:",
+      "opciones": [
+        "Cerrar cualquier carretera estatal sin coordinación",
+        "Cerrar vías urbanas cuando sea necesario",
+        "Expedir permisos de conducir",
+        "Homologar vehículos"
+      ],
+      "correcta": 1,
+      "explicacion": "El cierre de vías urbanas es competencia municipal. La norma dice: «El cierre de vías urbanas cuando sea necesario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-011",
+      "ley": "rd-1428-2003",
+      "articulo": "133.1",
+      "enunciado": "El orden de preferencia entre señales empieza por:",
+      "opciones": [
+        "Las marcas viales",
+        "Los semáforos, siempre",
+        "Las señales y órdenes de los agentes de la autoridad",
+        "Las señales verticales, en todo caso"
+      ],
+      "correcta": 2,
+      "explicacion": "Los agentes prevalecen sobre el resto de señales. La norma dice: «Señales y órdenes de los agentes de la autoridad encargados de la vigilancia del tráfico».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-012",
+      "ley": "rdleg-6-2015",
+      "articulo": "10.1",
+      "enunciado": "El usuario de la vía está obligado a comportarse de forma que:",
+      "opciones": [
+        "Circule siempre por el arcén, aunque no siempre",
+        "Ignore las señales si hay prisa",
+        "Delegue la conducción en un pasajero",
+        "No entorpezca indebidamente la circulación ni cause peligro o perjuicios"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley impone deberes generales de diligencia a los usuarios. La norma dice: «El usuario de la vía está obligado a comportarse de forma que no entorpezca indebidamente la circulación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-013",
+      "ley": "rd-1428-2003",
+      "articulo": "2",
+      "enunciado": "Los usuarios de la vía están obligados a comportarse de forma que:",
+      "opciones": [
+        "No entorpezcan indebidamente la circulación ni causen peligro o perjuicios",
+        "Puedan circular por cualquier sentido en algunos supuestos",
+        "Ignoren a los agentes cuando lo pida la norma",
+        "Omitan el cinturón si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El reglamento reitera el deber de diligencia en la circulación. La norma dice: «Los usuarios de la vía están obligados a comportarse de forma que no entorpezcan indebidamente la circulación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-014",
+      "ley": "rdleg-6-2015",
+      "articulo": "5.i",
+      "enunciado": "La vigilancia del tráfico en vías interurbanas y en travesías sin policía local corresponde:",
+      "opciones": [
+        "Solo a los ayuntamientos, siempre",
+        "Al Ministerio del Interior",
+        "A las diputaciones, en exclusiva",
+        "A los particulares"
+      ],
+      "correcta": 1,
+      "explicacion": "Esa vigilancia corresponde al Ministerio del Interior. La norma dice: «La vigilancia y disciplina del tráfico en toda clase de vías interurbanas y en travesías cuando no exista policía local».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-015",
+      "ley": "rdleg-6-2015",
+      "articulo": "7.e",
+      "enunciado": "En vías urbanas, las pruebas de alcohol y drogas las realizan:",
+      "opciones": [
+        "Solo los juzgados, aunque no siempre",
+        "Únicamente las aseguradoras",
+        "Los municipios, en los términos reglamentarios",
+        "Exclusivamente los talleres"
+      ],
+      "correcta": 2,
+      "explicacion": "En vías urbanas, el municipio realiza esas pruebas. La norma dice: «La realización de las pruebas a que alude el artículo 5.o) en las vías urbanas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-016",
+      "ley": "rd-1428-2003",
+      "articulo": "132.1",
+      "enunciado": "Los usuarios están obligados a obedecer:",
+      "opciones": [
+        "Solo las indicaciones de un pasajero",
+        "Únicamente las marcas de un taller en algunos supuestos",
+        "Exclusivamente los anuncios comerciales",
+        "Las señales de circulación que establezcan una obligación o una prohibición"
+      ],
+      "correcta": 3,
+      "explicacion": "La obediencia de las señales es un deber de todos los usuarios. La norma dice: «Todos los usuarios de las vías objeto de la ley están obligados a obedecer las señales de la circulación que establezcan una obligación o una prohibición».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-017",
+      "ley": "rdleg-6-2015",
+      "articulo": "11.1.a",
+      "enunciado": "El titular del vehículo debe:",
+      "opciones": [
+        "Facilitar a la Administración la identificación del conductor cuando se cometa una infracción",
+        "Negarse siempre a identificar en algunos supuestos",
+        "Delegar esa obligación en un tercero anónimo",
+        "Solo identificar si hay accidente mortal si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El titular tiene el deber de identificar al conductor. La norma dice: «Facilitar a la Administración la identificación del conductor del vehículo en el momento de cometerse una infracción».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-018",
+      "ley": "rd-1428-2003",
+      "articulo": "3.1",
+      "enunciado": "Queda prohibido conducir:",
+      "opciones": [
+        "Con atención permanente",
+        "De modo negligente o temerario",
+        "Con diligencia y precaución",
+        "Respetando a los demás usuarios"
+      ],
+      "correcta": 1,
+      "explicacion": "La conducción negligente o temeraria está prohibida. La norma dice: «Queda terminantemente prohibido conducir de modo negligente o temerario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-019",
+      "ley": "rdleg-6-2015",
+      "articulo": "anexo I.1",
+      "enunciado": "A efectos de la Ley de Tráfico, el conductor es:",
+      "opciones": [
+        "Solo el titular registral del vehículo",
+        "Únicamente el peatón que cruza en algunos supuestos",
+        "La persona que maneja el mecanismo de dirección o va al mando de un vehículo",
+        "Exclusivamente el agente de tráfico"
+      ],
+      "correcta": 2,
+      "explicacion": "El anexo I define al conductor por el manejo o mando del vehículo. La norma dice: «Persona que, con las excepciones del párrafo segundo del punto 4 maneja el mecanismo de dirección o va al mando de un vehículo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-020",
+      "ley": "rdleg-6-2015",
+      "articulo": "anexo I.4",
+      "enunciado": "Tiene la consideración de peatón:",
+      "opciones": [
+        "Solo quien conduce un turismo, aunque no siempre",
+        "Únicamente el titular del vehículo",
+        "Exclusivamente el ciclista en calzada",
+        "La persona que, sin ser conductor, transita a pie por las vías"
+      ],
+      "correcta": 3,
+      "explicacion": "El peatón transita a pie y no es conductor. La norma dice: «Persona que, sin ser conductor, transita a pie por las vías o terrenos a que se refiere el artículo 2».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-021",
+      "ley": "rdleg-6-2015",
+      "articulo": "7.d",
+      "enunciado": "El municipio autoriza pruebas deportivas:",
+      "opciones": [
+        "Cuando discurren íntegra y exclusivamente por el casco urbano, salvo travesías",
+        "En cualquier carretera estatal en algunos supuestos",
+        "Solo fuera de Andalucía cuando lo pida la norma",
+        "Nunca si media autorización y con límites"
+      ],
+      "correcta": 0,
+      "explicacion": "Esa autorización es municipal en el casco urbano. La norma dice: «La autorización de pruebas deportivas cuando discurran íntegra y exclusivamente por el casco urbano».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-022",
+      "ley": "rd-1428-2003",
+      "articulo": "133.1.e",
+      "enunciado": "En el orden de preferencia de las señales, las marcas viales ocupan:",
+      "opciones": [
+        "El primer lugar, por delante de los agentes",
+        "El último lugar, tras las señales verticales",
+        "El mismo rango que los semáforos",
+        "Un rango superior a los agentes"
+      ],
+      "correcta": 1,
+      "explicacion": "Las marcas viales cierran el orden de preferencia. La norma dice: «Marcas viales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-023",
+      "ley": "rdleg-6-2015",
+      "articulo": "13.1",
+      "enunciado": "El conductor debe estar en todo momento:",
+      "opciones": [
+        "Distraído si conoce la vía",
+        "Usando el móvil con una mano",
+        "En condiciones de controlar su vehículo",
+        "Sin atención a otros usuarios"
+      ],
+      "correcta": 2,
+      "explicacion": "El control permanente del vehículo es un deber legal. La norma dice: «El conductor debe estar en todo momento en condiciones de controlar su vehículo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-024",
+      "ley": "rd-1428-2003",
+      "articulo": "131",
+      "enunciado": "La señalización tiene por misión:",
+      "opciones": [
+        "Sustituir siempre a los agentes",
+        "Anular las normas de circulación",
+        "Servir solo de ornato urbano cuando lo pida la norma",
+        "Advertir, informar, ordenar o reglamentar el comportamiento de los usuarios"
+      ],
+      "correcta": 3,
+      "explicacion": "La señalización informa y ordena la circulación. La norma dice: «tienen por misión advertir e informar a estos u ordenar o reglamentar su comportamiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-025",
+      "ley": "rdleg-6-2015",
+      "articulo": "7.c",
+      "enunciado": "El municipio puede inmovilizar vehículos en vías urbanas:",
+      "opciones": [
+        "Cuando no dispongan de título que habilite el estacionamiento en zonas limitadas",
+        "En cualquier carretera estatal, siempre",
+        "Solo si lo pide un particular cuando lo pida la norma",
+        "Nunca si media autorización y con límites"
+      ],
+      "correcta": 0,
+      "explicacion": "La inmovilización urbana está prevista en esos supuestos. La norma dice: «La inmovilización de los vehículos en vías urbanas cuando no dispongan de título que habilite el estacionamiento en zonas limitadas en tiempo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    },
+    {
+      "id": "pla-t36-026",
+      "ley": "rdleg-6-2015",
+      "articulo": "anexo I.6",
+      "enunciado": "A efectos de la Ley de Tráfico, un vehículo es:",
+      "opciones": [
+        "Solo un turismo matriculado",
+        "Un aparato apto para circular por las vías o terrenos de la ley",
+        "Únicamente un ciclomotor cuando lo pida la norma",
+        "Exclusivamente un vehículo oficial"
+      ],
+      "correcta": 1,
+      "explicacion": "La definición legal de vehículo es amplia. La norma dice: «Aparato apto para circular por las vías o terrenos a que se refiere el artículo 2».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 36
+      }
+    }
+  ]
+}

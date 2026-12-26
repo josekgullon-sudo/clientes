@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 29. Delitos contra la seguridad vial.",
+  "preguntas": [
+    {
+      "id": "pla-t29-001",
+      "ley": "lo-10-1995",
+      "articulo": "379.1",
+      "enunciado": "Hay delito de velocidad si se supera el límite en vía urbana en más de:",
+      "opciones": [
+        "Sesenta kilómetros por hora",
+        "Veinte kilómetros por hora",
+        "Cuarenta kilómetros por hora",
+        "Cien kilómetros por hora"
+      ],
+      "correcta": 0,
+      "explicacion": "El umbral penal en vía urbana es superar el límite en más de 60 km/h. La norma dice: «a velocidad superior en sesenta kilómetros por hora en vía urbana».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-002",
+      "ley": "lo-10-1995",
+      "articulo": "379.1",
+      "enunciado": "En vía interurbana, el exceso penal de velocidad es superior en:",
+      "opciones": [
+        "Cuarenta kilómetros por hora",
+        "Ochenta kilómetros por hora",
+        "Sesenta kilómetros por hora",
+        "Veinte kilómetros por hora"
+      ],
+      "correcta": 1,
+      "explicacion": "En vía interurbana el umbral es superar el límite en más de 80 km/h. La norma dice: «o en ochenta kilómetros por hora en vía interurbana a la permitida reglamentariamente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-003",
+      "ley": "lo-10-1995",
+      "articulo": "379.2",
+      "enunciado": "Conduce bajo influencia de alcohol o drogas quien:",
+      "opciones": [
+        "Estaciona el vehículo apagado en un garaje privado",
+        "Viaja como pasajero sin intervenir en la conducción",
+        "Conduce un vehículo de motor o ciclomotor bajo esa influencia",
+        "Empuja un vehículo averiado fuera de la calzada"
+      ],
+      "correcta": 2,
+      "explicacion": "El tipo exige conducción bajo la influencia de alcohol o drogas. La norma dice: «el que condujere un vehículo de motor o ciclomotor bajo la influencia de drogas tóxicas, estupefacientes, sustancias psicotrópicas o de bebidas alcohólicas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-004",
+      "ley": "lo-10-1995",
+      "articulo": "379.2",
+      "enunciado": "En todo caso hay delito si la tasa de alcohol en aire espirado es superior a:",
+      "opciones": [
+        "0,25 miligramos por litro",
+        "0,15 miligramos por litro",
+        "0,40 miligramos por litro",
+        "0,60 miligramos por litro"
+      ],
+      "correcta": 3,
+      "explicacion": "La tasa objetiva de 0,60 mg/l en aire espirado integra el delito. La norma dice: «tasa de alcohol en aire espirado superior a 0,60 miligramos por litro».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-005",
+      "ley": "lo-10-1995",
+      "articulo": "379.2",
+      "enunciado": "La tasa de alcohol en sangre que determina el delito en todo caso es superior a:",
+      "opciones": [
+        "1,2 gramos por litro",
+        "0,5 gramos por litro",
+        "0,3 gramos por litro",
+        "0,8 gramos por litro"
+      ],
+      "correcta": 0,
+      "explicacion": "Por encima de 1,2 g/l en sangre el Código presume el delito. La norma dice: «o con una tasa de alcohol en sangre superior a 1,2 gramos por litro».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-006",
+      "ley": "lo-10-1995",
+      "articulo": "380.1",
+      "enunciado": "La conducción temeraria del artículo 380 exige:",
+      "opciones": [
+        "Cualquier exceso leve de velocidad",
+        "Temeridad manifiesta y peligro concreto para la vida o la integridad",
+        "Circular sin la radio encendida cuando lo pida la norma",
+        "Estacionar fuera de la zona azul"
+      ],
+      "correcta": 1,
+      "explicacion": "Hacen falta temeridad manifiesta y peligro concreto. La norma dice: «con temeridad manifiesta y pusiere en concreto peligro la vida o la integridad de las personas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-007",
+      "ley": "lo-10-1995",
+      "articulo": "380.2",
+      "enunciado": "Se reputa manifiestamente temeraria la conducción en la que concurren:",
+      "opciones": [
+        "Solo circular de noche",
+        "Únicamente llevar un pasajero",
+        "Las circunstancias de velocidad excesiva y de alcohol o drogas del artículo 379",
+        "Exclusivamente usar el arcén en un adelantamiento permitido"
+      ],
+      "correcta": 2,
+      "explicacion": "La concurrencia de exceso de velocidad y tasa o influencia cualifica la temeridad. La norma dice: «se reputará manifiestamente temeraria la conducción en la que concurrieren las circunstancias previstas en el apartado primero y en el inciso segundo del apartado segundo del artículo anterior».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-008",
+      "ley": "lo-10-1995",
+      "articulo": "381.1",
+      "enunciado": "La conducción con manifiesto desprecio por la vida de los demás:",
+      "opciones": [
+        "Es siempre una infracción leve de tráfico",
+        "Queda fuera del Código Penal",
+        "Solo se sanciona si hay daños materiales",
+        "Es el tipo agravado del artículo 381"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 381 castiga la temeridad con manifiesto desprecio por la vida. La norma dice: «con manifiesto desprecio por la vida de los demás, realizare la conducta descrita en el artículo anterior».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-009",
+      "ley": "lo-10-1995",
+      "articulo": "381.2",
+      "enunciado": "Si no se ha puesto en concreto peligro la vida o la integridad, las penas del 381:",
+      "opciones": [
+        "Son de prisión de uno a dos años, multa y privación del derecho a conducir",
+        "Desaparecen por completo en algunos supuestos",
+        "Se reducen a una amonestación cuando lo pida la norma",
+        "Pasan a ser solo administrativas"
+      ],
+      "correcta": 0,
+      "explicacion": "Aun sin peligro concreto, el desprecio manifiesto sigue siendo delito, con pena menor. La norma dice: «Cuando no se hubiere puesto en concreto peligro la vida o la integridad de las personas, las penas serán de prisión de uno a dos años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-010",
+      "ley": "lo-10-1995",
+      "articulo": "382",
+      "enunciado": "Si además del riesgo hay un resultado lesivo constitutivo de delito:",
+      "opciones": [
+        "Se suman siempre todas las penas sin límite",
+        "Se aprecia solo la infracción más grave, con la pena en su mitad superior",
+        "Solo se sanciona la infracción administrativa",
+        "Se archiva la causa penal si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "El concurso se resuelve penando la infracción más grave en su mitad superior. La norma dice: «los Jueces o Tribunales apreciarán tan sólo la infracción más gravemente penada, aplicando la pena en su mitad superior».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-011",
+      "ley": "lo-10-1995",
+      "articulo": "382 bis.1",
+      "enunciado": "Abandonar el lugar del accidente tras causar muerte o lesiones graves, sin riesgo propio:",
+      "opciones": [
+        "Es solo una infracción leve de tráfico",
+        "Queda impune si el conductor vuelve al día siguiente",
+        "Es delito de abandono del lugar del accidente",
+        "Solo obliga a dejar una nota"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 382 bis tipifica el abandono del lugar del accidente. La norma dice: «abandone el lugar de los hechos tras causar un accidente en el que fallecieren una o varias personas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-012",
+      "ley": "lo-10-1995",
+      "articulo": "383",
+      "enunciado": "Negarse, requerido por un agente, a las pruebas de alcohol o drogas:",
+      "opciones": [
+        "Es un derecho absoluto sin consecuencias",
+        "Solo genera una multa de tráfico leve",
+        "Queda al criterio del conductor",
+        "Es delito del artículo 383"
+      ],
+      "correcta": 3,
+      "explicacion": "La negativa a las pruebas legalmente establecidas es delito. La norma dice: «se negare a someterse a las pruebas legalmente establecidas para la comprobación de las tasas de alcoholemia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-013",
+      "ley": "lo-10-1995",
+      "articulo": "384",
+      "enunciado": "Conducir tras la pérdida de vigencia por pérdida de todos los puntos:",
+      "opciones": [
+        "Es delito del artículo 384",
+        "Es solo una irregularidad administrativa",
+        "Está permitido durante seis meses",
+        "Solo afecta a ciclomotores"
+      ],
+      "correcta": 0,
+      "explicacion": "Conducir con el permiso sin vigencia por puntos es delito. La norma dice: «en los casos de pérdida de vigencia del permiso o licencia por pérdida total de los puntos asignados legalmente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-014",
+      "ley": "lo-10-1995",
+      "articulo": "384",
+      "enunciado": "También es delito conducir:",
+      "opciones": [
+        "Con el permiso en vigor y dentro de tasa",
+        "Sin haber obtenido nunca permiso o licencia",
+        "Con un ciclomotor siendo titular de licencia AM",
+        "Con el seguro en vigor y la ITV pasada"
+      ],
+      "correcta": 1,
+      "explicacion": "Conducir sin haber obtenido nunca el permiso es delito. La norma dice: «o ciclomotor sin haber obtenido nunca permiso o licencia de conducción».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-015",
+      "ley": "lo-10-1995",
+      "articulo": "384",
+      "enunciado": "Igualmente se castiga conducir:",
+      "opciones": [
+        "Durante el periodo de vigencia ordinaria del permiso",
+        "Con autorización temporal válida en algunos supuestos",
+        "Tras haber sido privado cautelar o definitivamente del permiso por decisión judicial",
+        "Con permiso internacional reconocido"
+      ],
+      "correcta": 2,
+      "explicacion": "La privación judicial del permiso impide conducir. La norma dice: «tras haber sido privado cautelar o definitivamente del permiso o licencia por decisión judicial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-016",
+      "ley": "lo-10-1995",
+      "articulo": "385",
+      "enunciado": "Originar un grave riesgo para la circulación colocando obstáculos imprevisibles:",
+      "opciones": [
+        "Es una infracción leve sin relevancia penal",
+        "Solo obliga a señalizar después",
+        "Queda fuera del Código Penal",
+        "Es delito contra la seguridad vial"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 385 castiga crear un grave riesgo para la circulación. La norma dice: «Colocando en la vía obstáculos imprevisibles, derramando sustancias deslizantes o inflamables».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-017",
+      "ley": "lo-10-1995",
+      "articulo": "385",
+      "enunciado": "También comete este delito quien:",
+      "opciones": [
+        "No restablece la seguridad de la vía cuando tiene obligación de hacerlo",
+        "Avisa a los servicios de emergencia",
+        "Retira el obstáculo de inmediato cuando lo pida la norma",
+        "Señaliza el peligro conforme a la norma"
+      ],
+      "correcta": 0,
+      "explicacion": "La omisión de restablecer la seguridad, cuando hay deber, también es típica. La norma dice: «No restableciendo la seguridad de la vía, cuando haya obligación de hacerlo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-018",
+      "ley": "lo-10-1995",
+      "articulo": "195.1",
+      "enunciado": "No socorrer a una persona desamparada y en peligro manifiesto y grave, pudiendo hacerlo sin riesgo:",
+      "opciones": [
+        "Es un derecho de no intervención",
+        "Es omisión del deber de socorro",
+        "Solo obliga a los sanitarios",
+        "Queda fuera del Código Penal"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 195 tipifica la omisión del deber de socorro. La norma dice: «El que no socorriere a una persona que se halle desamparada y en peligro manifiesto y grave».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-019",
+      "ley": "lo-10-1995",
+      "articulo": "195.2",
+      "enunciado": "Quien no puede socorrer debe:",
+      "opciones": [
+        "Alejarse sin avisar a nadie",
+        "Esperar a que pase el peligro",
+        "Demandar con urgencia auxilio ajeno",
+        "Limitarse a grabar la escena"
+      ],
+      "correcta": 2,
+      "explicacion": "Si no se puede socorrer, hay que pedir auxilio ajeno con urgencia. La norma dice: «el que, impedido de prestar socorro, no demande con urgencia auxilio ajeno».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-020",
+      "ley": "lo-10-1995",
+      "articulo": "379.1",
+      "enunciado": "Las penas del delito de velocidad incluyen, en cualquier caso:",
+      "opciones": [
+        "La retirada definitiva del permiso sin plazo",
+        "Solo una amonestación en algunos supuestos",
+        "La pérdida de la nacionalidad cuando lo pida la norma",
+        "La privación del derecho a conducir por tiempo superior a uno y hasta cuatro años"
+      ],
+      "correcta": 3,
+      "explicacion": "La privación del derecho a conducir acompaña siempre a este delito. La norma dice: «privación del derecho a conducir vehículos a motor y ciclomotores por tiempo superior a uno y hasta cuatro años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-021",
+      "ley": "lo-10-1995",
+      "articulo": "380.1",
+      "enunciado": "La prisión de la conducción temeraria del 380.1 es de:",
+      "opciones": [
+        "Seis meses a dos años",
+        "Tres a seis meses",
+        "Cinco a diez años",
+        "Uno a tres meses"
+      ],
+      "correcta": 0,
+      "explicacion": "La conducción temeraria del 380.1 tiene prisión de seis meses a dos años. La norma dice: «penas de prisión de seis meses a dos años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-022",
+      "ley": "lo-10-1995",
+      "articulo": "381.1",
+      "enunciado": "La prisión del tipo con manifiesto desprecio y peligro concreto es de:",
+      "opciones": [
+        "Seis meses a un año",
+        "Dos a cinco años",
+        "Uno a tres meses",
+        "Diez a quince años"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 381.1 prevé prisión de dos a cinco años. La norma dice: «penas de prisión de dos a cinco años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-023",
+      "ley": "lo-10-1995",
+      "articulo": "383",
+      "enunciado": "La prisión por negarse a las pruebas es de:",
+      "opciones": [
+        "Uno a tres meses",
+        "Tres a seis años",
+        "Seis meses a un año",
+        "Dos a cinco años"
+      ],
+      "correcta": 2,
+      "explicacion": "La negativa a las pruebas tiene prisión de seis meses a un año. La norma dice: «penas de prisión de seis meses a un año».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-024",
+      "ley": "lo-10-1995",
+      "articulo": "382 bis.2",
+      "enunciado": "Si el abandono tiene origen en una acción imprudente, la prisión es de:",
+      "opciones": [
+        "Uno a tres meses",
+        "Diez a quince años",
+        "Solo multa",
+        "Seis meses a cuatro años"
+      ],
+      "correcta": 3,
+      "explicacion": "El abandono imprudente tiene prisión de seis meses a cuatro años. La norma dice: «pena de prisión de seis meses a cuatro años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-025",
+      "ley": "lo-10-1995",
+      "articulo": "379.2",
+      "enunciado": "El delito de conducción bajo influencia puede cometerse:",
+      "opciones": [
+        "Por alcohol o por drogas tóxicas, estupefacientes o psicotrópicos",
+        "Solo por alcohol",
+        "Solo por medicamentos prescritos en dosis terapéuticas",
+        "Únicamente por cansancio"
+      ],
+      "correcta": 0,
+      "explicacion": "El tipo cubre alcohol y las drogas que menciona el precepto. La norma dice: «bajo la influencia de drogas tóxicas, estupefacientes, sustancias psicotrópicas o de bebidas alcohólicas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-026",
+      "ley": "lo-10-1995",
+      "articulo": "385",
+      "enunciado": "Mutar, sustraer o anular la señalización:",
+      "opciones": [
+        "Es siempre una conducta lícita",
+        "Puede integrar el delito de grave riesgo para la circulación",
+        "Solo afecta al titular de la vía, nunca a un particular",
+        "Queda fuera del artículo 385"
+      ],
+      "correcta": 1,
+      "explicacion": "Alterar la señalización puede crear el grave riesgo típico. La norma dice: «mutando, sustrayendo o anulando la señalización o por cualquier otro medio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-027",
+      "ley": "lo-10-1995",
+      "articulo": "382",
+      "enunciado": "En el concurso con resultado lesivo, además de la pena:",
+      "opciones": [
+        "Se extingue la responsabilidad civil",
+        "Solo cabe sanción administrativa",
+        "Se condena en todo caso al resarcimiento de la responsabilidad civil",
+        "No hay pronunciamiento civil si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 382 impone también el resarcimiento civil. La norma dice: «condenando, en todo caso, al resarcimiento de la responsabilidad civil que se hubiera originado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    },
+    {
+      "id": "pla-t29-028",
+      "ley": "lo-10-1995",
+      "articulo": "384",
+      "enunciado": "La pena alternativa del artículo 384 incluye:",
+      "opciones": [
+        "Solo inhabilitación absoluta perpetua",
+        "Únicamente el comiso del vehículo",
+        "Exclusivamente el destierro",
+        "Prisión, multa o trabajos en beneficio de la comunidad"
+      ],
+      "correcta": 3,
+      "explicacion": "El precepto prevé prisión, multa o trabajos. La norma dice: «pena de prisión de tres a seis meses o con la de multa de doce a veinticuatro meses o con la de trabajos en beneficio de la comunidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 29
+      }
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 39. Vehículos, ITV y seguro obligatorio.",
+  "preguntas": [
+    {
+      "id": "pla-t39-001",
+      "ley": "rd-2822-1998",
+      "articulo": "1.1",
+      "enunciado": "La circulación de vehículos exige:",
+      "opciones": [
+        "Obtener previamente la autorización administrativa correspondiente",
+        "Solo un contrato de compraventa",
+        "Únicamente el seguro, sin más cuando lo pida la norma",
+        "Exclusivamente el permiso de conducir"
+      ],
+      "correcta": 0,
+      "explicacion": "Sin autorización no se puede circular. La norma dice: «La circulación de vehículos exigirá que éstos obtengan previamente la correspondiente autorización administrativa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-002",
+      "ley": "rd-2822-1998",
+      "articulo": "1.1",
+      "enunciado": "Se prohíbe la circulación de vehículos que:",
+      "opciones": [
+        "Tengan ITV en vigor",
+        "No estén dotados de la autorización administrativa",
+        "Lleven placas reglamentarias",
+        "Estén asegurados si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La falta de autorización impide circular. La norma dice: «Se prohíbe la circulación de vehículos que no estén dotados de la citada autorización».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-003",
+      "ley": "rd-2822-1998",
+      "articulo": "4",
+      "enunciado": "Las definiciones, clasificación y categorías de los vehículos se ajustan a:",
+      "opciones": [
+        "Solo un bando municipal",
+        "Únicamente el Código Penal",
+        "La reglamentación de los anexos I y II",
+        "Exclusivamente una ordenanza"
+      ],
+      "correcta": 2,
+      "explicacion": "Los anexos I y II fijan definiciones y categorías. La norma dice: «se ajustarán a la reglamentación recogida en los anexos I y II».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-004",
+      "ley": "rd-2822-1998",
+      "articulo": "anexo II",
+      "enunciado": "A efectos del Reglamento General de Vehículos, un vehículo es:",
+      "opciones": [
+        "Solo un turismo, aunque no siempre y con límites",
+        "Únicamente un ciclomotor en algunos supuestos",
+        "Exclusivamente un vehículo oficial",
+        "Un aparato apto para circular por las vías o terrenos de la Ley de Tráfico"
+      ],
+      "correcta": 3,
+      "explicacion": "La definición reglamentaria coincide con la de la ley. La norma dice: «Aparato apto para circular por las vías o terrenos a que se refiere el artículo 2».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-005",
+      "ley": "rd-2822-1998",
+      "articulo": "anexo II",
+      "enunciado": "Un ciclo es un vehículo de, al menos, dos ruedas accionado por:",
+      "opciones": [
+        "El esfuerzo muscular de las personas que lo ocupan",
+        "Un motor de combustión obligatorio",
+        "Tracción animal exclusiva",
+        "Un raíl fijo"
+      ],
+      "correcta": 0,
+      "explicacion": "El ciclo se mueve por esfuerzo muscular. La norma dice: «Vehículo de dos ruedas por lo menos, accionado por el esfuerzo muscular de las personas que lo ocupan».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-006",
+      "ley": "rd-2822-1998",
+      "articulo": "anexo II",
+      "enunciado": "Una bicicleta es:",
+      "opciones": [
+        "Un ciclomotor de tres ruedas",
+        "Un ciclo de dos ruedas",
+        "Un turismo de dos plazas",
+        "Un remolque ligero"
+      ],
+      "correcta": 1,
+      "explicacion": "La bicicleta es el ciclo de dos ruedas. La norma dice: «Ciclo de dos ruedas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-007",
+      "ley": "rd-2822-1998",
+      "articulo": "anexo II",
+      "enunciado": "El ciclomotor de dos ruedas tiene una velocidad máxima por construcción no superior a:",
+      "opciones": [
+        "25 km/h",
+        "70 km/h",
+        "45 km/h",
+        "90 km/h"
+      ],
+      "correcta": 2,
+      "explicacion": "El límite constructivo del ciclomotor es 45 km/h. La norma dice: «con una velocidad máxima por construcción no superior a 45 km/h».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-008",
+      "ley": "rd-2822-1998",
+      "articulo": "5.1",
+      "enunciado": "Los vehículos de motor, remolques y semirremolques, para matricularse, deben:",
+      "opciones": [
+        "Carecer de homologación",
+        "Circular primero un año",
+        "Tener solo el seguro cuando lo pida la norma",
+        "Corresponder a tipos previamente homologados"
+      ],
+      "correcta": 3,
+      "explicacion": "La homologación de tipo es condición de matriculación. La norma dice: «deberán corresponder a tipos previamente homologados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-009",
+      "ley": "rd-2822-1998",
+      "articulo": "10.1",
+      "enunciado": "Los vehículos matriculados deben someterse a inspección técnica:",
+      "opciones": [
+        "En una estación ITV autorizada, con la periodicidad reglamentaria",
+        "Solo cuando lo pida el titular",
+        "Únicamente tras un accidente mortal",
+        "Nunca, si son nuevos si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La ITV es obligatoria en los casos y plazos reglamentarios. La norma dice: «deberán someterse a inspección técnica en una de las Estaciones de Inspección Técnica de Vehículos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-010",
+      "ley": "rd-2822-1998",
+      "articulo": "10.1",
+      "enunciado": "La inspección técnica versa, entre otras materias, sobre:",
+      "opciones": [
+        "Solo el color de la carrocería",
+        "Seguridad vial, medio ambiente, inscripciones y reformas",
+        "Únicamente el precio de venta",
+        "Exclusivamente el impuesto municipal"
+      ],
+      "correcta": 1,
+      "explicacion": "La ITV comprueba seguridad, emisiones, inscripciones y reformas. La norma dice: «versará sobre las condiciones del vehículo relativas a seguridad vial, protección del medio ambiente, inscripciones reglamentarias, reformas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-011",
+      "ley": "rd-920-2017",
+      "articulo": "1",
+      "enunciado": "El Real Decreto 920/2017 regula:",
+      "opciones": [
+        "El permiso de conducción",
+        "El seguro obligatorio, en exclusiva",
+        "La inspección técnica de vehículos",
+        "El transporte escolar, solo"
+      ],
+      "correcta": 2,
+      "explicacion": "Ese real decreto regula la ITV. La norma dice: «Este real decreto establece los requisitos mínimos del régimen de inspecciones técnicas de los vehículos que se empleen para circular por la vía pública».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-012",
+      "ley": "rd-920-2017",
+      "articulo": "2.e",
+      "enunciado": "La inspección ITV comprueba que el vehículo es apto para la vía pública por ser conforme con:",
+      "opciones": [
+        "Solo el gusto estético del titular",
+        "Únicamente el precio de mercado en algunos supuestos",
+        "Exclusivamente la marca comercial",
+        "Las características de seguridad y de protección del medio ambiente exigidas"
+      ],
+      "correcta": 3,
+      "explicacion": "La ITV verifica seguridad y protección ambiental. La norma dice: «un vehículo es apto para su utilización en la vía pública por ser conforme con las características de seguridad y de protección del medio ambiente exigidas y obligatorias».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-013",
+      "ley": "rd-920-2017",
+      "articulo": "3",
+      "enunciado": "El real decreto de ITV se aplica a:",
+      "opciones": [
+        "Las estaciones ITV y a la inspección de vehículos matriculados o que vayan a matricularse en España",
+        "Solo a vehículos agrícolas en algunos supuestos y con límites",
+        "Únicamente a ciclomotores históricos cuando lo pida la norma",
+        "Exclusivamente a vehículos militares si media autorización en ese supuesto"
+      ],
+      "correcta": 0,
+      "explicacion": "El ámbito cubre estaciones e inspecciones de vehículos en España. La norma dice: «Este real decreto se aplica a todas las estaciones ITV».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-014",
+      "ley": "rd-920-2017",
+      "articulo": "4.1",
+      "enunciado": "Para circular por las vías públicas, los vehículos matriculados deben:",
+      "opciones": [
+        "Pasar la ITV solo una vez en la vida, aunque no siempre",
+        "Someterse a inspección técnica en una estación ITV en los casos y con la periodicidad reglamentarios",
+        "Evitar la ITV si tienen seguro cuando lo pida la norma",
+        "Sustituir la ITV por el permiso de conducir si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La ITV periódica es condición para circular. La norma dice: «deberán someterse a inspección técnica en una estación ITV en los casos y con la periodicidad, requisitos y excepciones que se establecen en este real decreto».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-015",
+      "ley": "rd-920-2017",
+      "articulo": "4.2",
+      "enunciado": "El titular o arrendatario a largo plazo debe:",
+      "opciones": [
+        "Delegar siempre esa obligación en un taller",
+        "Omitir la ITV si el vehículo es nuevo de más de diez años",
+        "Someter el vehículo a las inspecciones técnicas exigibles",
+        "Pedir la ITV solo tras un siniestro"
+      ],
+      "correcta": 2,
+      "explicacion": "La obligación recae en el titular o arrendatario a largo plazo. La norma dice: «El titular o arrendatario a largo plazo del vehículo deberá someterlo a las inspecciones técnicas que le sean exigibles».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-016",
+      "ley": "rd-920-2017",
+      "articulo": "6.1",
+      "enunciado": "Un turismo M1 de más de cuatro años y hasta diez pasa la ITV:",
+      "opciones": [
+        "Cada año",
+        "Cada seis meses",
+        "Nunca",
+        "Cada dos años"
+      ],
+      "correcta": 3,
+      "explicacion": "En esa franja de antigüedad la frecuencia es bienal. La norma dice: «De más de 4 años: Bienal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-017",
+      "ley": "rd-920-2017",
+      "articulo": "6.1",
+      "enunciado": "Un turismo M1 de más de diez años pasa la ITV:",
+      "opciones": [
+        "Cada año",
+        "Cada dos años",
+        "Cada seis meses",
+        "Cada cinco años"
+      ],
+      "correcta": 0,
+      "explicacion": "A partir de diez años la ITV del turismo es anual. La norma dice: «De más de 10 años: Anual».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-018",
+      "ley": "rd-920-2017",
+      "articulo": "6.1",
+      "enunciado": "Los ciclomotores L1e están exentos de ITV:",
+      "opciones": [
+        "Hasta los diez años",
+        "Hasta los tres años",
+        "Nunca",
+        "Hasta los veinte años"
+      ],
+      "correcta": 1,
+      "explicacion": "Los ciclomotores están exentos los tres primeros años. La norma dice: «Hasta 3 años: Exento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-019",
+      "ley": "rd-920-2017",
+      "articulo": "6.1",
+      "enunciado": "Los vehículos M1 de transporte escolar y de menores, hasta cinco años, pasan la ITV:",
+      "opciones": [
+        "Cada dos años",
+        "Nunca",
+        "Cada año",
+        "Cada cinco años"
+      ],
+      "correcta": 2,
+      "explicacion": "El transporte escolar tiene una frecuencia más estricta. La norma dice: «Hasta cinco años: Anual».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-020",
+      "ley": "rd-920-2017",
+      "articulo": "9.2",
+      "enunciado": "Los defectos graves:",
+      "opciones": [
+        "Permiten circular sin límite, aunque no siempre",
+        "Solo afectan al color en algunos supuestos y con límites",
+        "No se anotan en el informe cuando lo pida la norma",
+        "Inhabilitan al vehículo para circular, salvo el traslado al taller o la regularización"
+      ],
+      "correcta": 3,
+      "explicacion": "Un defecto grave impide circular, con las excepciones de traslado. La norma dice: «Los defectos calificados como graves son defectos que inhabilitan al vehículo para circular por las vías públicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-021",
+      "ley": "rd-920-2017",
+      "articulo": "9.3",
+      "enunciado": "Si hay defectos muy graves, el traslado del vehículo desde la estación:",
+      "opciones": [
+        "Se realiza por medios ajenos al propio vehículo",
+        "Puede hacerse circulando con normalidad",
+        "Lo decide el conductor libremente",
+        "No está previsto"
+      ],
+      "correcta": 0,
+      "explicacion": "Con defectos muy graves el vehículo no puede circular ni para ir al taller. La norma dice: «el traslado del vehículo desde la estación hasta su destino se realizará por medios ajenos al propio vehículo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-022",
+      "ley": "rd-920-2017",
+      "articulo": "11.8",
+      "enunciado": "Para la primera ITV y las sucesivas tras subsanar defectos:",
+      "opciones": [
+        "Solo vale la estación del municipio de empadronamiento",
+        "Existe libertad de elección de la estación ITV",
+        "Decide la Policía Local",
+        "Hay que ir siempre a la misma estación"
+      ],
+      "correcta": 1,
+      "explicacion": "El titular puede elegir estación. La norma dice: «Existe libertad de elección de la estación ITV para efectuar tanto la primera inspección técnica como las inspecciones sucesivas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-023",
+      "ley": "rdleg-8-2004",
+      "articulo": "2.1",
+      "enunciado": "Todo propietario de un vehículo a motor con estacionamiento habitual en España debe:",
+      "opciones": [
+        "Asegurar solo si circula por autopista",
+        "Contratar el seguro únicamente tras un siniestro",
+        "Suscribir y mantener en vigor un contrato de seguro por cada vehículo",
+        "Delegar el seguro en el ayuntamiento"
+      ],
+      "correcta": 2,
+      "explicacion": "El seguro obligatorio recae en el propietario. La norma dice: «Todo propietario de vehículos a motor que tenga su estacionamiento habitual en España estará obligado a suscribir y mantener en vigor un contrato de seguro por cada vehículo de que sea titular».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-024",
+      "ley": "rdleg-8-2004",
+      "articulo": "1",
+      "enunciado": "El seguro obligatorio cubre:",
+      "opciones": [
+        "Solo los daños propios del vehículo",
+        "Únicamente el robo",
+        "Exclusivamente la asistencia en viaje",
+        "La responsabilidad civil derivada de la circulación"
+      ],
+      "correcta": 3,
+      "explicacion": "El seguro obligatorio cubre esa responsabilidad civil de la circulación. La norma dice: «El conductor de vehículos a motor es responsable, en virtud del riesgo creado por los hechos de la circulación de tales vehículos, de los daños causados a las personas o en los bienes como consecuencia de esos hechos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-02-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-025",
+      "ley": "rdleg-8-2004",
+      "articulo": "1 bis.3",
+      "enunciado": "A efectos del seguro, un hecho de la circulación es:",
+      "opciones": [
+        "Toda utilización de un vehículo a motor conforme a su función de transporte",
+        "Solo un choque en autopista en algunos supuestos",
+        "Únicamente un atropello urbano",
+        "Exclusivamente un siniestro con heridos"
+      ],
+      "correcta": 0,
+      "explicacion": "El hecho de la circulación es el uso del vehículo como medio de transporte. La norma dice: «se entiende por hecho de la circulación toda utilización de un vehículo a motor que sea conforme con la función del vehículo como medio de transporte».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-02-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-026",
+      "ley": "rd-920-2017",
+      "articulo": "5.1",
+      "enunciado": "Las inspecciones técnicas periódicas comprueban:",
+      "opciones": [
+        "Solo el precio de mercado",
+        "La aptitud del vehículo para circular por la vía pública",
+        "Únicamente el color",
+        "Exclusivamente el impuesto de circulación"
+      ],
+      "correcta": 1,
+      "explicacion": "La ITV periódica verifica la aptitud para circular. La norma dice: «inspecciones destinadas a la comprobación de la aptitud para circular por la vía pública de los vehículos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-027",
+      "ley": "rd-920-2017",
+      "articulo": "10.3",
+      "enunciado": "El informe de la última inspección puede ser requerido por:",
+      "opciones": [
+        "Solo el fabricante, aunque no siempre",
+        "Únicamente la aseguradora",
+        "Los agentes encargados de la vigilancia del tráfico",
+        "Exclusivamente un particular"
+      ],
+      "correcta": 2,
+      "explicacion": "Los agentes de tráfico pueden exigir ese informe. La norma dice: «El informe de la última inspección efectuada al vehículo podrá ser requerido por los agentes encargados de la vigilancia del tráfico».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    },
+    {
+      "id": "pla-t39-028",
+      "ley": "rd-920-2017",
+      "articulo": "6.1",
+      "enunciado": "La antigüedad del vehículo, a efectos de frecuencia de ITV, se computa desde:",
+      "opciones": [
+        "La fecha de compra de segunda mano",
+        "El día de la última multa en algunos supuestos",
+        "La fecha del permiso de conducir cuando lo pida la norma",
+        "La fecha de primera matriculación o puesta en servicio del Registro de Vehículos"
+      ],
+      "correcta": 3,
+      "explicacion": "La antigüedad parte de la primera matriculación o puesta en servicio. La norma dice: «la antigüedad del vehículo deberá ser computada a partir de la fecha de primera matriculación o puesta en servicio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 39
+      }
+    }
+  ]
+}

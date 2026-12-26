@@ -1,0 +1,445 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 31. Policía Judicial y atestado.",
+  "preguntas": [
+    {
+      "id": "pla-t31-004",
+      "ley": "lecrim",
+      "articulo": "293",
+      "enunciado": "El atestado será firmado:",
+      "opciones": [
+        "Solo por el juez",
+        "Únicamente por el detenido",
+        "Por el alcalde",
+        "Por quien lo haya extendido"
+      ],
+      "correcta": 3,
+      "explicacion": "La firma del funcionario que extiende el atestado es preceptiva. La norma dice: «El atestado será firmado por el que lo haya extendido».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-005",
+      "ley": "lecrim",
+      "articulo": "295",
+      "enunciado": "Salvo fuerza mayor, no pueden transcurrir más de:",
+      "opciones": [
+        "Veinticuatro horas sin comunicar las diligencias",
+        "Siete días naturales completos",
+        "Un mes desde el atestado",
+        "Setenta y dos horas, sin excepción alguna"
+      ],
+      "correcta": 0,
+      "explicacion": "El plazo ordinario de comunicación es de veinticuatro horas. La norma dice: «más de veinticuatro horas sin dar conocimiento a la autoridad judicial o al Ministerio Fiscal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-006",
+      "ley": "lecrim",
+      "articulo": "297",
+      "enunciado": "Los atestados de la Policía Judicial se consideran:",
+      "opciones": [
+        "Sentencias firmes",
+        "Denuncias a efectos legales",
+        "Autos de procesamiento",
+        "Prueba plena tasada"
+      ],
+      "correcta": 1,
+      "explicacion": "El atestado tiene valor de denuncia. La norma dice: «se considerarán denuncias para los efectos legales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-007",
+      "ley": "lecrim",
+      "articulo": "297",
+      "enunciado": "Las declaraciones de los funcionarios sobre hechos de conocimiento propio tienen valor de:",
+      "opciones": [
+        "Confesión del acusado",
+        "Prueba pericial tasada",
+        "Declaraciones testificales",
+        "Documento notarial"
+      ],
+      "correcta": 2,
+      "explicacion": "Esas manifestaciones valen como testimonio sobre hechos propios. La norma dice: «tendrán el valor de declaraciones testificales en cuanto se refieran a hechos de conocimiento propio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-008",
+      "ley": "lecrim",
+      "articulo": "297",
+      "enunciado": "Los funcionarios de Policía Judicial deben:",
+      "opciones": [
+        "Emplear cualquier medio, aunque la ley no lo autorice",
+        "Omitir las formalidades si hay urgencia informal",
+        "Delegar el atestado en un particular",
+        "Observar las formalidades legales y no usar medios de averiguación no autorizados"
+      ],
+      "correcta": 3,
+      "explicacion": "La investigación policial se sujeta a las formalidades y medios legales. La norma dice: «se abstendrán bajo su responsabilidad de usar medios de averiguación que la Ley no autorice».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-009",
+      "ley": "lo-2-1986",
+      "articulo": "29.1",
+      "enunciado": "Las funciones de Policía Judicial del artículo 126 de la Constitución las ejercen:",
+      "opciones": [
+        "Las Fuerzas y Cuerpos de Seguridad del Estado, a través de sus unidades",
+        "Solo los jueces de paz en algunos supuestos",
+        "Únicamente los ayuntamientos cuando lo pida la norma",
+        "Exclusivamente el Gobierno autonómico"
+      ],
+      "correcta": 0,
+      "explicacion": "La función se ejerce por las Fuerzas y Cuerpos de Seguridad del Estado mediante unidades específicas. La norma dice: «serán ejercidas por las Fuerzas y Cuerpos de Seguridad del Estado, a través de las Unidades que se regulan en el presente capítulo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-010",
+      "ley": "lo-2-1986",
+      "articulo": "29.2",
+      "enunciado": "La Policía de las corporaciones locales, en esta función:",
+      "opciones": [
+        "Sustituye siempre a la Policía Judicial estatal",
+        "Tiene carácter colaborador de las Fuerzas y Cuerpos de Seguridad del Estado",
+        "No puede intervenir nunca",
+        "Dirige a jueces y fiscales"
+      ],
+      "correcta": 1,
+      "explicacion": "La Policía Local colabora en la función de Policía Judicial. La norma dice: «tendrán carácter colaborador de las Fuerzas y Cuerpos de Seguridad del Estado el personal de Policía de las Comunidades Autónomas y de las Corporaciones Locales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-011",
+      "ley": "lo-2-1986",
+      "articulo": "30.1",
+      "enunciado": "Las Unidades de Policía Judicial se organizan:",
+      "opciones": [
+        "Por cada ayuntamiento, sin especialización",
+        "Por el Consejo de Ministros de la UE",
+        "Por el Ministerio del Interior, con funcionarios de formación especializada",
+        "Por los colegios de abogados si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El Ministerio del Interior organiza esas unidades especializadas. La norma dice: «El Ministerio del Interior organizará con funcionarios de las Fuerzas y Cuerpos de Seguridad del Estado que cuenten con la adecuada formación especializada, Unidades de Policía Judicial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-012",
+      "ley": "lo-2-1986",
+      "articulo": "31.1",
+      "enunciado": "Los funcionarios de Unidades de Policía Judicial dependen funcionalmente:",
+      "opciones": [
+        "Solo del alcalde, aunque no siempre",
+        "Únicamente del denunciante en algunos supuestos",
+        "Del Congreso de los Diputados",
+        "De los jueces, tribunales o Ministerio Fiscal que conozcan del asunto"
+      ],
+      "correcta": 3,
+      "explicacion": "La dependencia funcional es judicial o fiscal; la orgánica, del Ministerio del Interior. La norma dice: «funcionalmente de los Jueces, Tribunales o Ministerio Fiscal que estén conociendo del asunto objeto de su investigación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-013",
+      "ley": "lo-2-1986",
+      "articulo": "32",
+      "enunciado": "Para ocupar puestos en Unidades de Policía Judicial es requisito:",
+      "opciones": [
+        "Poseer el diploma correspondiente",
+        "Tener solo el permiso de conducir",
+        "Haber sido concejal",
+        "Residir en la capital de provincia"
+      ],
+      "correcta": 0,
+      "explicacion": "El diploma de especialización es requisito de acceso a esas unidades. La norma dice: «La posesión del diploma correspondiente será requisito necesario para ocupar puestos en las Unidades de Policía Judicial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-014",
+      "ley": "lo-2-1986",
+      "articulo": "53.1.c",
+      "enunciado": "Entre las funciones de la Policía Local está:",
+      "opciones": [
+        "Juzgar los delitos de tráfico",
+        "Instruir atestados por accidentes de circulación dentro del casco urbano",
+        "Dictar sentencias civiles cuando lo pida la norma",
+        "Nombrar jueces si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La Policía Local instruye atestados de accidentes en el casco urbano. La norma dice: «Instruir atestados por accidentes de circulación dentro del casco urbano.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-015",
+      "ley": "lo-2-1986",
+      "articulo": "53.1.e",
+      "enunciado": "La Policía Local participa en funciones de Policía Judicial:",
+      "opciones": [
+        "Con plena independencia de jueces y fiscales",
+        "Solo si lo pide un particular",
+        "En la forma establecida en el artículo 29.2 de la LO 2/1986",
+        "Nunca, porque es función exclusiva estatal sin colaboración"
+      ],
+      "correcta": 2,
+      "explicacion": "La participación es de colaboración, según el artículo 29.2. La norma dice: «Participar en las funciones de Policía Judicial, en la forma establecida en el artículo 29.2 de esta Ley».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-016",
+      "ley": "lo-2-1986",
+      "articulo": "53.2",
+      "enunciado": "Las actuaciones de la Policía Local en atestados de accidentes urbanos:",
+      "opciones": [
+        "Quedan reservadas y no se comunican",
+        "Solo se comunican al denunciante en algunos supuestos",
+        "Se remiten únicamente a la diputación",
+        "Deben comunicarse a las Fuerzas y Cuerpos de Seguridad del Estado competentes"
+      ],
+      "correcta": 3,
+      "explicacion": "Esas actuaciones se comunican a las Fuerzas y Cuerpos de Seguridad del Estado. La norma dice: «deberán ser comunicadas a las Fuerzas y Cuerpos de Seguridad del Estado competentes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-017",
+      "ley": "lecrim",
+      "articulo": "282",
+      "enunciado": "Si el delito solo puede perseguirse a instancia de parte:",
+      "opciones": [
+        "La Policía Judicial tiene la misma obligación si se le requiere",
+        "No puede practicar ninguna diligencia, aunque se le requiera",
+        "Debe archivar de oficio",
+        "Debe dictar sentencia"
+      ],
+      "correcta": 0,
+      "explicacion": "En delitos privados o semiprivados, la obligación nace del requerimiento. La norma dice: «tendrán la misma obligación expresada en el párrafo anterior, si se les requiere al efecto».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-018",
+      "ley": "lecrim",
+      "articulo": "294",
+      "enunciado": "Si no puede redactarse el atestado en forma ordinaria:",
+      "opciones": [
+        "Se omite toda constancia, aunque no siempre y con límites",
+        "Se sustituye por una relación verbal circunstanciada que se reduce a escrito de modo fehaciente",
+        "Basta una llamada telefónica sin reflejo escrito",
+        "Se espera al juicio oral si media autorización y con límites"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley prevé una relación verbal que luego se documenta. La norma dice: «se sustituirá por una relación verbal circunstanciada, que reducirá a escrito de un modo fehaciente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-019",
+      "ley": "lo-2-1986",
+      "articulo": "31.1",
+      "enunciado": "Orgánicamente, los funcionarios de Unidades de Policía Judicial dependen:",
+      "opciones": [
+        "Del juez instructor, en exclusiva",
+        "Del ayuntamiento del lugar del delito",
+        "Del Ministerio del Interior",
+        "Del Consejo General del Poder Judicial"
+      ],
+      "correcta": 2,
+      "explicacion": "La dependencia orgánica es del Ministerio del Interior. La norma dice: «dependen orgánicamente del Ministerio del Interior».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-020",
+      "ley": "lecrim",
+      "articulo": "296",
+      "enunciado": "Si las diligencias se practican por orden judicial o fiscal:",
+      "opciones": [
+        "No hay plazo alguno, aunque no siempre",
+        "Solo se comunica al terminar el juicio",
+        "Se comunica únicamente al denunciado cuando lo pida la norma",
+        "El resultado se comunica en los plazos fijados en la orden o el requerimiento"
+      ],
+      "correcta": 3,
+      "explicacion": "Cuando hay orden o requerimiento, rigen los plazos allí fijados. La norma dice: «comunicarán el resultado obtenido en los plazos que en la orden o en el requerimiento se hubiesen fijado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-021",
+      "ley": "lo-2-1986",
+      "articulo": "29.2",
+      "enunciado": "El carácter colaborador alcanza a:",
+      "opciones": [
+        "La Policía de las comunidades autónomas y de las corporaciones locales",
+        "Solo a la Policía Nacional en algunos supuestos",
+        "Únicamente a la Guardia Civil",
+        "Exclusivamente a la seguridad privada"
+      ],
+      "correcta": 0,
+      "explicacion": "Ambas policías territoriales colaboran con las Fuerzas y Cuerpos de Seguridad del Estado. La norma dice: «el personal de Policía de las Comunidades Autónomas y de las Corporaciones Locales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-022",
+      "ley": "lecrim",
+      "articulo": "292",
+      "enunciado": "El atestado puede extenderse:",
+      "opciones": [
+        "Solo en soporte notarial",
+        "En papel sellado o en papel común",
+        "Únicamente de palabra",
+        "Exclusivamente en el libro de actas del pleno"
+      ],
+      "correcta": 1,
+      "explicacion": "La LECrim admite papel sellado o común. La norma dice: «bien en papel sellado, bien en papel común».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-023",
+      "ley": "lecrim",
+      "articulo": "282",
+      "enunciado": "La Policía Judicial debe recoger efectos, instrumentos o pruebas:",
+      "opciones": [
+        "Solo si lo pide el sospechoso",
+        "Únicamente después de la sentencia",
+        "Cuando haya peligro de que desaparezcan, y ponerlos a disposición judicial",
+        "Nunca, porque esa función es judicial exclusiva"
+      ],
+      "correcta": 2,
+      "explicacion": "La recogida urgente de pruebas forma parte de su función. La norma dice: «recoger todos los efectos, instrumentos o pruebas del delito de cuya desaparición hubiere peligro».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-024",
+      "ley": "lo-2-1986",
+      "articulo": "53.1.g",
+      "enunciado": "La Policía Local también debe:",
+      "opciones": [
+        "Dictar autos de prisión provisional",
+        "Celebrar el juicio oral penal",
+        "Resolver recursos de apelación",
+        "Hacer diligencias de prevención delictiva"
+      ],
+      "correcta": 3,
+      "explicacion": "La prevención delictiva entra en sus funciones, en colaboración. La norma dice: «Efectuar diligencias de prevención y cuantas actuaciones tiendan a evitar la comisión de actos delictivos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-025",
+      "ley": "lecrim",
+      "articulo": "297",
+      "enunciado": "En todo caso, la Policía Judicial está obligada a:",
+      "opciones": [
+        "Observar estrictamente las formalidades legales en las diligencias que practique",
+        "Prescindir de formalidades si el hecho es grave",
+        "Delegar la firma del atestado en el detenido",
+        "No informar nunca a la autoridad judicial si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Las formalidades legales son exigibles en todas las diligencias. La norma dice: «están obligados a observar estrictamente las formalidades legales en cuantas diligencias practiquen».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    }
+  ]
+}

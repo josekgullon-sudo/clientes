@@ -1,0 +1,570 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 19. Espectáculos, ocio, tabaco, juego y deporte.",
+  "preguntas": [
+    {
+      "id": "pla-t19-001",
+      "ley": "ley-13-1999",
+      "articulo": "1.1",
+      "enunciado": "La Ley 13/1999 regula:",
+      "opciones": [
+        "Los espectáculos públicos, las actividades recreativas y los establecimientos públicos",
+        "Solo el tráfico urbano en algunos supuestos",
+        "Únicamente el comercio mayorista cuando lo pida la norma",
+        "Exclusivamente la función pública"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley andaluza ordena espectáculos, actividades recreativas y sus establecimientos. La norma dice: «la regulación de todas las actividades relativas a la organización y celebración de los espectáculos públicos y actividades recreativas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-002",
+      "ley": "ley-13-1999",
+      "articulo": "1.2",
+      "enunciado": "Un espectáculo público es:",
+      "opciones": [
+        "Una reunión privada familiar, aunque no siempre",
+        "Una función o distracción ofrecida públicamente para diversión o contemplación",
+        "Un acto de trámite administrativo cuando lo pida la norma",
+        "Una diligencia policial si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley define el espectáculo público por su ofrecimiento al público. La norma dice: «se entiende por espectáculo público toda función o distracción que se ofrezca públicamente para la diversión o contemplación intelectual».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-003",
+      "ley": "ley-13-1999",
+      "articulo": "1.4",
+      "enunciado": "Quedan fuera de la ley, sin perjuicio del orden público:",
+      "opciones": [
+        "Todos los espectáculos en establecimientos abiertos",
+        "Cualquier actividad en la vía pública",
+        "Las celebraciones estrictamente privadas o familiares",
+        "Los locales con licencia"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo estrictamente privado o familiar queda excluido, con el límite de la seguridad. La norma dice: «quedan excluidas del ámbito de aplicación de la presente ley las celebraciones de carácter estrictamente privado o familiar».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-004",
+      "ley": "ley-13-1999",
+      "articulo": "2.8",
+      "enunciado": "Celebrar un espectáculo sin el medio de intervención exigido:",
+      "opciones": [
+        "No tiene consecuencia alguna, aunque no siempre",
+        "Solo obliga a pagar una tasa voluntaria",
+        "Permite continuar si hay público",
+        "Da lugar a su inmediata suspensión, sin perjuicio de la sanción"
+      ],
+      "correcta": 3,
+      "explicacion": "La falta de intervención administrativa permite suspender de inmediato. La norma dice: «dará lugar a su inmediata suspensión, sin perjuicio de la imposición, en su caso, de las sanciones que fueran procedentes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-005",
+      "ley": null,
+      "articulo": "1.1",
+      "enunciado": "Según la Ley 7/2006, la actividad de ocio en espacios abiertos es:",
+      "opciones": [
+        "La permanencia y concentración de personas para relacionarse consumiendo bebidas",
+        "Cualquier paseo individual sin concentración",
+        "Una manifestación comunicada cuando lo pida la norma",
+        "Un espectáculo con entrada si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley antibotellón define así la actividad de ocio. La norma dice: «se entiende por actividad de ocio toda distracción que consista en la permanencia y concentración de personas en espacios abiertos».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      },
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-20849"
+    },
+    {
+      "id": "pla-t19-006",
+      "ley": null,
+      "articulo": "3.a",
+      "enunciado": "En esos espacios abiertos queda prohibido, fuera de las zonas permitidas:",
+      "opciones": [
+        "Pasear sin consumir nada, aunque no siempre",
+        "Permanecer y concentrarse consumiendo bebidas si se pone en peligro la convivencia",
+        "Esperar un autobús cuando lo pida la norma",
+        "Entrar en un establecimiento autorizado si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La prohibición alcanza la concentración con consumo fuera de las zonas permitidas. La norma dice: «La permanencia y concentración de personas que se encuentren consumiendo bebidas».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      },
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-20849"
+    },
+    {
+      "id": "pla-t19-007",
+      "ley": "ley-28-2005",
+      "articulo": "1",
+      "enunciado": "La Ley 28/2005 tiene por objeto, entre otros:",
+      "opciones": [
+        "Regular solo el tráfico de mercancías",
+        "Ordenar el juego online estatal en algunos supuestos",
+        "Prevenir el tabaquismo y regular venta, suministro, consumo y publicidad del tabaco",
+        "Fijar los horarios comerciales andaluces"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley estatal aborda la prevención del tabaquismo y el régimen del tabaco. La norma dice: «Artículo 1».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-008",
+      "ley": "ley-28-2005",
+      "articulo": "7",
+      "enunciado": "Como regla, se prohíbe fumar:",
+      "opciones": [
+        "Solo en el domicilio particular",
+        "Únicamente en vías interurbanas",
+        "Exclusivamente en vehículos privados sin menores",
+        "En los lugares que la ley declara libres de humo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 7 enumera los espacios donde está prohibido fumar. La norma dice: «Artículo 7».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-009",
+      "ley": "ley-13-2011",
+      "articulo": "1",
+      "enunciado": "La Ley 13/2011 regula:",
+      "opciones": [
+        "El juego de ámbito estatal",
+        "Solo el comercio ambulante andaluz",
+        "Únicamente el tráfico urbano",
+        "Exclusivamente los espectáculos taurinos"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley estatal ordena el juego de ámbito estatal. La norma dice: «Artículo 1».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-010",
+      "ley": "ley-19-2007",
+      "articulo": "1",
+      "enunciado": "La Ley 19/2007 combate:",
+      "opciones": [
+        "Solo las infracciones de tráfico",
+        "La violencia, el racismo, la xenofobia y la intolerancia en el deporte",
+        "Únicamente el dopaje laboral cuando lo pida la norma",
+        "Exclusivamente el comercio minorista"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley deportiva estatal tiene ese objeto. La norma dice: «Artículo 1».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-011",
+      "ley": "ley-13-1999",
+      "articulo": "1.2",
+      "enunciado": "Una actividad recreativa es:",
+      "opciones": [
+        "Una diligencia de atestado, aunque no siempre",
+        "Un acto de nombramiento funcionarial",
+        "Un conjunto de operaciones para ofrecer ocio, diversión o consumición",
+        "Una ordenanza fiscal si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley define la actividad recreativa por su finalidad de ocio o consumición. La norma dice: «se entenderá por actividad recreativa el conjunto de operaciones desarrolladas por una persona natural o jurídica».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-012",
+      "ley": "ley-13-1999",
+      "articulo": "1.2",
+      "enunciado": "Son establecimientos públicos:",
+      "opciones": [
+        "Solo las viviendas particulares, aunque no siempre y con límites",
+        "Únicamente los despachos administrativos en algunos supuestos en ese supuesto",
+        "Exclusivamente los vehículos policiales cuando lo pida la norma",
+        "Locales, recintos o instalaciones de pública concurrencia donde se celebran espectáculos o actividades recreativas"
+      ],
+      "correcta": 3,
+      "explicacion": "El establecimiento público es el espacio de pública concurrencia donde se desarrolla la actividad. La norma dice: «se entenderá por establecimientos públicos aquellos locales, recintos o instalaciones de pública concurrencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-013",
+      "ley": "ley-13-1999",
+      "articulo": "2.1",
+      "enunciado": "La celebración de espectáculos en Andalucía:",
+      "opciones": [
+        "Está sujeta a los medios de intervención de la Administración competente",
+        "Es libre sin ningún control en algunos supuestos",
+        "Solo requiere un aviso verbal",
+        "Depende del criterio del público"
+      ],
+      "correcta": 0,
+      "explicacion": "La actividad queda sujeta a intervención administrativa. La norma dice: «estará sujeta a los medios de intervención por parte de la Administración competente previstas en esta ley».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-014",
+      "ley": null,
+      "articulo": "1.3",
+      "enunciado": "A efectos de la Ley 7/2006, espacio abierto es:",
+      "opciones": [
+        "Solo el interior de un domicilio, aunque no siempre",
+        "Toda vía pública o área al aire libre de dominio público o patrimonial",
+        "Únicamente un local con licencia de bar",
+        "Exclusivamente un vehículo particular"
+      ],
+      "correcta": 1,
+      "explicacion": "El espacio abierto es la vía o área al aire libre definida por la ley. La norma dice: «se entenderá, a efectos de esta Ley, por espacio abierto toda vía pública, zona o área al aire libre».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      },
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-20849"
+    },
+    {
+      "id": "pla-t19-015",
+      "ley": "ley-13-1999",
+      "articulo": "2.9",
+      "enunciado": "Si vence el plazo para resolver una autorización sin resolución expresa:",
+      "opciones": [
+        "Se entiende estimada siempre",
+        "Queda en suspenso un año",
+        "La solicitud se entiende desestimada",
+        "Pasa al Congreso"
+      ],
+      "correcta": 2,
+      "explicacion": "El silencio en estas autorizaciones es desestimatorio. La norma dice: «se entenderán desestimadas las solicitudes de autorización cuando hubiese transcurrido el plazo establecido reglamentariamente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-016",
+      "ley": "ley-28-2005",
+      "articulo": "2",
+      "enunciado": "La ley del tabaco se aplica, entre otros ámbitos:",
+      "opciones": [
+        "Solo a la exportación de armas",
+        "Únicamente al padrón municipal",
+        "Exclusivamente al régimen electoral",
+        "A la venta, suministro y consumo de productos del tabaco"
+      ],
+      "correcta": 3,
+      "explicacion": "El ámbito de la ley incluye venta, suministro y consumo. La norma dice: «Artículo 2».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-017",
+      "ley": "ley-19-2007",
+      "articulo": "2",
+      "enunciado": "La ley contra la violencia en el deporte se aplica a:",
+      "opciones": [
+        "Las competiciones y espectáculos deportivos que ella delimita",
+        "Solo a los entrenamientos privados sin público",
+        "Únicamente a las clases escolares",
+        "Exclusivamente al tráfico urbano"
+      ],
+      "correcta": 0,
+      "explicacion": "El ámbito material es el de las competiciones y espectáculos que la ley delimita. La norma dice: «Artículo 2».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-018",
+      "ley": "ley-13-2011",
+      "articulo": "2",
+      "enunciado": "Quedan sujetos a la Ley 13/2011:",
+      "opciones": [
+        "Todas las rifas benéficas locales sin excepción",
+        "Los juegos de ámbito estatal que la propia ley delimita",
+        "Solo el comercio de alimentación",
+        "Únicamente los espectáculos taurinos"
+      ],
+      "correcta": 1,
+      "explicacion": "El ámbito de aplicación es el juego estatal delimitado por la ley. La norma dice: «Artículo 2».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-019",
+      "ley": "ley-13-1999",
+      "articulo": "1.3",
+      "enunciado": "La ley se aplica a espectáculos en establecimientos públicos:",
+      "opciones": [
+        "Solo si están en un local cerrado",
+        "Únicamente en suelo urbano consolidado",
+        "Aunque se sitúen en espacios abiertos, vía pública o dominio público",
+        "Exclusivamente si son gratuitos si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El lugar abierto o de dominio público no excluye la aplicación de la ley. La norma dice: «aun cuando estos se encuentren situados en espacios abiertos, en la vía pública, en zonas marítimo-terrestres o portuarias».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-020",
+      "ley": null,
+      "articulo": "2",
+      "enunciado": "Quedan fuera de la Ley 7/2006, entre otros:",
+      "opciones": [
+        "Cualquier consumo en la vía pública a cualquier hora",
+        "Toda concentración no autorizada",
+        "El botellón en cualquier plaza",
+        "Las terrazas en horario permitido y las fiestas reconocidas por el ayuntamiento"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley excluye terrazas en horario y fiestas reconocidas. La norma dice: «La permanencia durante el horario establecido normativamente de personas en espacios abiertos del núcleo urbano destinados a terrazas y veladores».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      },
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-20849"
+    },
+    {
+      "id": "pla-t19-021",
+      "ley": "ley-13-1999",
+      "articulo": "2.4",
+      "enunciado": "Las autorizaciones de espectáculos:",
+      "opciones": [
+        "Son transmisibles previa comunicación, si se mantienen los requisitos",
+        "No pueden transmitirse nunca",
+        "Se transmiten sin comunicarlo",
+        "Caducan al día siguiente si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La transmisión es posible con comunicación y mantenimiento de requisitos. La norma dice: «Las autorizaciones administrativas concedidas para la celebración de espectáculos o realización de actividades recreativas serán transmisibles».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-022",
+      "ley": "ley-28-2005",
+      "articulo": "3",
+      "enunciado": "A efectos de la ley del tabaco, fumar incluye:",
+      "opciones": [
+        "Solo vender tabaco, aunque no siempre",
+        "Consumir productos del tabaco en la forma que la ley define",
+        "Únicamente cultivar plantas",
+        "Exclusivamente publicitar marcas"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley define el consumo y las conductas asimiladas. La norma dice: «Artículo 3».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-023",
+      "ley": "ley-19-2007",
+      "articulo": "3",
+      "enunciado": "Entre los objetivos de la ley deportiva está:",
+      "opciones": [
+        "Organizar el calendario de liga, aunque no siempre",
+        "Fijar los precios de las entradas",
+        "Prevenir y reprimir la violencia, el racismo y la intolerancia en el deporte",
+        "Regular el dopaje laboral si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley persigue prevenir y reprimir esas conductas en el deporte. La norma dice: «Artículo 3».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-024",
+      "ley": "ley-13-1999",
+      "articulo": "2.3",
+      "enunciado": "Si se exige autorización, esta debe señalar:",
+      "opciones": [
+        "Solo el nombre del titular, sin aforo",
+        "Únicamente el precio de la entrada",
+        "Exclusivamente el horario de apertura comercial",
+        "El tiempo, el establecimiento y el aforo permitido"
+      ],
+      "correcta": 3,
+      "explicacion": "La autorización concreta tiempo, lugar y aforo. La norma dice: «el tiempo por el que se conceden los espectáculos públicos o actividades recreativas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-025",
+      "ley": "ley-13-1999",
+      "articulo": "11",
+      "enunciado": "La inspección y control de espectáculos corresponde:",
+      "opciones": [
+        "A las administraciones competentes, en los términos de la ley",
+        "Solo al público asistente",
+        "Únicamente a las empresas organizadoras",
+        "Exclusivamente a los medios de comunicación"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley atribuye la inspección y el control a las administraciones competentes. La norma dice: «Artículo 11. Inspección y control».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-026",
+      "ley": null,
+      "articulo": "1.1",
+      "enunciado": "La Ley 7/2006 busca:",
+      "opciones": [
+        "Prohibir toda reunión vecinal, aunque no siempre",
+        "Garantizar la convivencia y corregir actividades incívicas en espacios abiertos",
+        "Regular el tráfico interurbano cuando lo pida la norma",
+        "Ordenar el padrón municipal si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La finalidad es la convivencia en los espacios abiertos municipales. La norma dice: «al objeto de garantizar el normal desenvolvimiento de la convivencia ciudadana».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      },
+      "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-20849"
+    },
+    {
+      "id": "pla-t19-027",
+      "ley": "ley-13-2011",
+      "articulo": "3",
+      "enunciado": "La ley del juego distingue actividades:",
+      "opciones": [
+        "Solo por el color de la ficha",
+        "Únicamente por el municipio en algunos supuestos",
+        "Según su ámbito y modalidad, en los términos que ella fija",
+        "Exclusivamente por la edad del local"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley clasifica las actividades de juego que regula. La norma dice: «Artículo 3».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    },
+    {
+      "id": "pla-t19-028",
+      "ley": "ley-13-1999",
+      "articulo": "1.1",
+      "enunciado": "La ley también regula:",
+      "opciones": [
+        "Solo el precio de las consumiciones",
+        "Únicamente la publicidad electoral en algunos supuestos",
+        "Exclusivamente el régimen de personal",
+        "Las condiciones técnicas y de seguridad de los establecimientos públicos"
+      ],
+      "correcta": 3,
+      "explicacion": "La seguridad de los locales forma parte del objeto de la ley. La norma dice: «así como la regulación de las condiciones técnicas y de seguridad que deben reunir los establecimientos públicos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 19
+      }
+    }
+  ]
+}

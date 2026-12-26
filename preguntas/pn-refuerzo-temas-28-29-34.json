@@ -1,0 +1,425 @@
+{
+  "descripcion": "Refuerzo de Policía Nacional, temas 28, 29 y 34.",
+  "preguntas": [
+    {
+      "id": "pn-t28-r01",
+      "ley": null,
+      "articulo": "I. Introduction",
+      "enunciado": "Según el FMI, la globalización ofrece:",
+      "opciones": [
+        "Amplias oportunidades de desarrollo mundial, aunque no avanza de manera uniforme",
+        "Solo riesgos, sin ninguna ventaja en algunos supuestos",
+        "Un avance idéntico en todos los países",
+        "La desaparición inmediata de la pobreza"
+      ],
+      "correcta": 0,
+      "explicacion": "El FMI ve oportunidades reales, con un avance desigual. La norma dice: «Globalization offers extensive opportunities for truly worldwide development but it is not progressing evenly».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 28
+      },
+      "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm"
+    },
+    {
+      "id": "pn-t28-r02",
+      "ley": null,
+      "articulo": "I. Introduction",
+      "enunciado": "Según el FMI, los países que han logrado integrarse en la economía global:",
+      "opciones": [
+        "Ven estancar siempre sus economías",
+        "Crecen más rápido y reducen la pobreza",
+        "Pierden todo el comercio exterior",
+        "Dejan de crecer por definición"
+      ],
+      "correcta": 1,
+      "explicacion": "La integración se asocia a más crecimiento y menos pobreza. La norma dice: «Countries that have been able to integrate are seeing faster growth and reduced poverty».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 28
+      },
+      "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm"
+    },
+    {
+      "id": "pn-t28-r03",
+      "ley": null,
+      "articulo": "I. Introduction",
+      "enunciado": "El FMI señala que las oportunidades de la globalización:",
+      "opciones": [
+        "Carecen de cualquier riesgo, aunque no siempre",
+        "Solo afectan al comercio de bienes",
+        "No llegan sin riesgos, como los movimientos volátiles de capital",
+        "Eliminan toda inestabilidad financiera"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay riesgos, entre ellos la volatilidad de capitales. La norma dice: «the opportunities of globalization do not come without risks».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 28
+      },
+      "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm"
+    },
+    {
+      "id": "pn-t28-r04",
+      "ley": null,
+      "articulo": "II. What is Globalization?",
+      "enunciado": "El FMI describe la globalización económica como:",
+      "opciones": [
+        "Un fenómeno solo cultural, aunque no siempre",
+        "Una decisión de un único Estado en algunos supuestos",
+        "Un proceso ajeno a la tecnología",
+        "Un proceso histórico, resultado de la innovación humana y del progreso tecnológico"
+      ],
+      "correcta": 3,
+      "explicacion": "La globalización económica es un proceso histórico y tecnológico. La norma dice: «Economic \"globalization\" is a historical process, the result of human innovation and technological progress».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 28
+      },
+      "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm"
+    },
+    {
+      "id": "pn-t28-r05",
+      "ley": null,
+      "articulo": "II. What is Globalization?",
+      "enunciado": "El término globalización se usa comúnmente desde:",
+      "opciones": [
+        "La década de 1980",
+        "El siglo XIX",
+        "El año 2008",
+        "La posguerra inmediata"
+      ],
+      "correcta": 0,
+      "explicacion": "El uso común del término arranca en los años ochenta. La norma dice: «The term has come into common usage since the 1980s».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 28
+      },
+      "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm"
+    },
+    {
+      "id": "pn-t28-r06",
+      "ley": null,
+      "articulo": "II. What is Globalization?",
+      "enunciado": "Según el FMI, los mercados promueven la eficiencia mediante:",
+      "opciones": [
+        "El aislamiento comercial",
+        "La competencia y la división del trabajo",
+        "La fijación estatal de todos los precios",
+        "La prohibición de especializarse"
+      ],
+      "correcta": 1,
+      "explicacion": "Competencia y especialización son el mecanismo de eficiencia. La norma dice: «Markets promote efficiency through competition and the division of labor».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 28
+      },
+      "fuente": "https://www.imf.org/external/np/exr/ib/2000/041200to.htm"
+    },
+    {
+      "id": "pn-t28-r07",
+      "ley": null,
+      "articulo": "Principio 1",
+      "enunciado": "Según su Carta, el Foro Social Mundial es:",
+      "opciones": [
+        "Un partido político internacional, aunque no siempre",
+        "Un organismo de la ONU en algunos supuestos",
+        "Un espacio abierto de encuentro para reflexionar, debatir y articular acciones",
+        "Una cumbre exclusiva de Gobiernos"
+      ],
+      "correcta": 2,
+      "explicacion": "El Foro se define como espacio abierto de la sociedad civil. La norma dice: «El Foro Social Mundial es un espacio abierto de encuentro para: intensificar la reflexión, realizar un debate democrático de ideas, elaborar propuestas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 28
+      },
+      "fuente": "https://www.pressenza.com/wp-content/uploads/2021/01/FSM-Carta-es.pdf"
+    },
+    {
+      "id": "pn-t28-r08",
+      "ley": null,
+      "articulo": "Principio 2",
+      "enunciado": "La Carta del Foro Social Mundial recoge la proclamación de que:",
+      "opciones": [
+        "El mercado se basta solo",
+        "Los Estados deben desaparecer",
+        "La globalización es irreversible",
+        "Otro mundo es posible"
+      ],
+      "correcta": 3,
+      "explicacion": "Esa proclamación orienta la continuidad del Foro. La norma dice: «otro mundo es posible».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 28
+      },
+      "fuente": "https://www.pressenza.com/wp-content/uploads/2021/01/FSM-Carta-es.pdf"
+    },
+    {
+      "id": "pn-t29-r01",
+      "ley": null,
+      "articulo": "Definición",
+      "enunciado": "Según Eiser, una actitud es:",
+      "opciones": [
+        "Una predisposición aprendida a responder de un modo consistente a un objeto social",
+        "Un reflejo innato e inmutable en algunos supuestos",
+        "Una conducta solo motora cuando lo pida la norma",
+        "Un rasgo exclusivamente genético si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Eiser define la actitud como predisposición aprendida. La norma dice: «predisposición aprendida a responder de un modo consistente a un objeto social».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 29
+      },
+      "fuente": "https://es.wikipedia.org/wiki/Actitud"
+    },
+    {
+      "id": "pn-t29-r02",
+      "ley": null,
+      "articulo": "Definición",
+      "enunciado": "Las actitudes se consideran variables intercurrentes porque:",
+      "opciones": [
+        "Se miden siempre de forma directa",
+        "No son observables directamente, pero se infieren de conductas observables",
+        "Son innatas y visibles cuando lo pida la norma",
+        "No influyen en la conducta si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La actitud se infiere; no se observa de forma directa. La norma dice: «Las actitudes son consideradas variables intercurrentes, al no ser observables directamente pero sujetas a inferencias observables».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 29
+      },
+      "fuente": "https://es.wikipedia.org/wiki/Actitud"
+    },
+    {
+      "id": "pn-t29-r03",
+      "ley": null,
+      "articulo": "Otras definiciones",
+      "enunciado": "Allport define la actitud como:",
+      "opciones": [
+        "Un instinto hereditario, aunque no siempre",
+        "Una emoción momentánea en algunos supuestos",
+        "Una disposición mental y neurológica organizada a partir de la experiencia",
+        "Una norma jurídica si media autorización y con límites"
+      ],
+      "correcta": 2,
+      "explicacion": "Allport subraya la disposición organizada por la experiencia. La norma dice: «Una actitud es una disposición mental y neurológica, que se organiza a partir de la experiencia».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 29
+      },
+      "fuente": "https://es.wikipedia.org/wiki/Actitud"
+    },
+    {
+      "id": "pn-t29-r04",
+      "ley": null,
+      "articulo": "Estereotipo",
+      "enunciado": "Un estereotipo es:",
+      "opciones": [
+        "Una conducta de ayuda, aunque no siempre",
+        "Una norma legal en algunos supuestos y con límites",
+        "Un rasgo solo individual cuando lo pida la norma",
+        "Una percepción o creencia generalizada sobre un grupo o categoría de personas"
+      ],
+      "correcta": 3,
+      "explicacion": "El estereotipo generaliza atributos de un grupo. La norma dice: «la percepción o creencias generalizadas, que se tiene sobre un determinado grupo o categoría de personas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 29
+      },
+      "fuente": "https://es.wikipedia.org/wiki/Estereotipo"
+    },
+    {
+      "id": "pn-t29-r05",
+      "ley": null,
+      "articulo": "Estereotipo",
+      "enunciado": "Representar a alguien con ciertas características remite a un estereotipo; llevar adelante acciones sobre la base de prejuicios supone:",
+      "opciones": [
+        "Una discriminación",
+        "Una actitud neutra",
+        "Un grupo de referencia",
+        "Una norma de cortesía"
+      ],
+      "correcta": 0,
+      "explicacion": "La discriminación es la conducta basada en el prejuicio. La norma dice: «llevar adelante acciones sobre la base de esos prejuicios supone una discriminación».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 29
+      },
+      "fuente": "https://es.wikipedia.org/wiki/Estereotipo"
+    },
+    {
+      "id": "pn-t29-r06",
+      "ley": null,
+      "articulo": "Definición",
+      "enunciado": "Un grupo social es:",
+      "opciones": [
+        "Cualquier reunión casual en una parada",
+        "Un conjunto de individuos que desempeñan un rol social dentro de una sociedad",
+        "Solo una familia nuclear cuando lo pida la norma",
+        "Únicamente un partido político si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "El grupo social implica roles y pertenencia. La norma dice: «Un grupo social es un conjunto de individuos (dos o más personas) que desempeñan un rol social dentro de una sociedad».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 29
+      },
+      "fuente": "https://es.wikipedia.org/wiki/Grupo_social"
+    },
+    {
+      "id": "pn-t34-r01",
+      "ley": null,
+      "articulo": "Overview",
+      "enunciado": "Según la OMS, el uso de drogas psicoactivas sin supervisión médica:",
+      "opciones": [
+        "Carece de cualquier riesgo, aunque no siempre",
+        "Solo afecta al sueño en algunos supuestos y con límites",
+        "Se asocia a riesgos importantes para la salud y puede llevar a trastornos por consumo",
+        "Es siempre terapéutico si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El uso no supervisado entraña riesgos y posibles trastornos. La norma dice: «The use of psychoactive drugs without medical supervision is associated with significant health risks and can lead to the development of drug use disorders».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 34
+      },
+      "fuente": "https://www.who.int/health-topics/drugs-psychoactive"
+    },
+    {
+      "id": "pn-t34-r02",
+      "ley": null,
+      "articulo": "Overview",
+      "enunciado": "La OMS indica que la producción, distribución, venta o uso no médico de muchas drogas psicoactivas:",
+      "opciones": [
+        "Es libre en todos los países",
+        "Solo depende del precio en algunos supuestos",
+        "Carece de regulación internacional",
+        "Está controlada o prohibida fuera de los cauces legales"
+      ],
+      "correcta": 3,
+      "explicacion": "Muchas de esas sustancias están sometidas a control legal. La norma dice: «Production, distribution, sale or non-medical use of many psychoactive drugs is either controlled or prohibited outside legally sanctioned channels by law».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 34
+      },
+      "fuente": "https://www.who.int/health-topics/drugs-psychoactive"
+    },
+    {
+      "id": "pn-t34-r03",
+      "ley": null,
+      "articulo": "Glosario",
+      "enunciado": "La sensibilización a una droga, o tolerancia inversa, es:",
+      "opciones": [
+        "El efecto creciente de una droga tras su administración repetida a una dosis dada",
+        "La disminución del efecto tras el uso repetido",
+        "La ausencia total de efecto cuando lo pida la norma",
+        "Un síndrome de abstinencia si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La tolerancia inversa aumenta el efecto con la repetición. La norma dice: «drug sensitization or reverse tolerance – the escalating effect of a drug resulting from repeated administration at a given dose».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 34
+      },
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance"
+    },
+    {
+      "id": "pn-t34-r04",
+      "ley": null,
+      "articulo": "Glosario",
+      "enunciado": "El síndrome de abstinencia son los síntomas que aparecen:",
+      "opciones": [
+        "Solo en la primera dosis",
+        "Al cesar el consumo repetido de una droga",
+        "Únicamente durante el consumo",
+        "Exclusivamente por tolerancia"
+      ],
+      "correcta": 1,
+      "explicacion": "La abstinencia aparece al interrumpir el consumo repetido. La norma dice: «drug withdrawal – symptoms that occur upon cessation of repeated drug use».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 34
+      },
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance"
+    },
+    {
+      "id": "pn-t34-r05",
+      "ley": null,
+      "articulo": "Clasificación",
+      "enunciado": "Una droga psicoactiva es una sustancia química que:",
+      "opciones": [
+        "Solo actúa sobre el aparato digestivo",
+        "Carece de efecto mental",
+        "Altera el funcionamiento del cerebro",
+        "Solo modifica la temperatura corporal"
+      ],
+      "correcta": 2,
+      "explicacion": "La definición parte de la alteración de la función cerebral. La norma dice: «Chemical substance that alters brain function».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 34
+      },
+      "fuente": "https://en.wikipedia.org/wiki/Psychoactive_drug"
+    },
+    {
+      "id": "pn-t34-r06",
+      "ley": null,
+      "articulo": "Glosario",
+      "enunciado": "Un trastorno por consumo de sustancias es una condición en la que el uso:",
+      "opciones": [
+        "Carece de consecuencias",
+        "Mejora siempre el rendimiento",
+        "Solo afecta al apetito cuando lo pida la norma",
+        "Produce un deterioro o malestar clínicamente significativo"
+      ],
+      "correcta": 3,
+      "explicacion": "El trastorno implica deterioro o malestar significativo. La norma dice: «substance use disorder – a condition in which the use of substances leads to clinically and functionally significant impairment or distress».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-nacional": 34
+      },
+      "fuente": "https://en.wikipedia.org/wiki/Drug_tolerance"
+    }
+  ]
+}

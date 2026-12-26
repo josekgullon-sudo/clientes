@@ -1,0 +1,545 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 42. Infracciones y sanciones de tráfico.",
+  "preguntas": [
+    {
+      "id": "pla-t42-001",
+      "ley": "rdleg-6-2015",
+      "articulo": "74.1",
+      "enunciado": "Las acciones u omisiones contrarias a la Ley de Tráfico tienen el carácter de:",
+      "opciones": [
+        "Infracciones administrativas",
+        "Solo faltas penales",
+        "Únicamente ilícitos civiles",
+        "Exclusivamente infracciones tributarias"
+      ],
+      "correcta": 0,
+      "explicacion": "El incumplimiento se sanciona como infracción administrativa. La norma dice: «Las acciones u omisiones contrarias a esta ley tendrán el carácter de infracciones administrativas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-002",
+      "ley": "rdleg-6-2015",
+      "articulo": "74.3",
+      "enunciado": "Las infracciones de tráfico se clasifican en:",
+      "opciones": [
+        "Solo leves y graves",
+        "Leves, graves y muy graves",
+        "Únicamente penales y civiles",
+        "Exclusivamente municipales y estatales"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley distingue tres grados. La norma dice: «Las infracciones se clasifican en leves, graves y muy graves».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-003",
+      "ley": "rdleg-6-2015",
+      "articulo": "75.a",
+      "enunciado": "Es infracción leve circular en bicicleta:",
+      "opciones": [
+        "Con casco homologado",
+        "Respetando los semáforos",
+        "Sin hacer uso del alumbrado reglamentario",
+        "Por el carril bici si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "Circular en bici sin alumbrado es infracción leve. La norma dice: «Circular en una bicicleta sin hacer uso del alumbrado reglamentario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-004",
+      "ley": "rdleg-6-2015",
+      "articulo": "76.c",
+      "enunciado": "Es infracción grave, si no es delito, incumplir las normas de:",
+      "opciones": [
+        "Solo el color del vehículo, aunque no siempre",
+        "Únicamente el impuesto municipal en algunos supuestos",
+        "Exclusivamente el empadronamiento",
+        "Preferencia de paso, adelantamientos, cambios de dirección o sentido y marcha atrás"
+      ],
+      "correcta": 3,
+      "explicacion": "Esas vulneraciones de circulación son graves. La norma dice: «Incumplir las disposiciones de esta ley en materia de preferencia de paso, adelantamientos, cambios de dirección o sentido y marcha atrás».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-005",
+      "ley": "rdleg-6-2015",
+      "articulo": "76.f",
+      "enunciado": "Es infracción grave conducir utilizando:",
+      "opciones": [
+        "Cascos de audio o auriculares que disminuyan la atención permanente",
+        "El cinturón de seguridad en algunos supuestos",
+        "El casco homologado en moto",
+        "Las luces reglamentarias"
+      ],
+      "correcta": 0,
+      "explicacion": "Esos dispositivos que restan atención son infracción grave. La norma dice: «Conducir utilizando cualquier tipo de casco de audio o auricular conectado a aparatos receptores o reproductores de sonido u otros dispositivos que disminuyan la atención permanente a la conducción».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-006",
+      "ley": "rdleg-6-2015",
+      "articulo": "76.g",
+      "enunciado": "Es infracción grave utilizar, sujetándolo con la mano, mientras se conduce:",
+      "opciones": [
+        "El volante, aunque no siempre",
+        "Dispositivos de telefonía móvil",
+        "El intermitente",
+        "El cinturón"
+      ],
+      "correcta": 1,
+      "explicacion": "El uso manual del móvil al conducir es infracción grave. La norma dice: «Utilizar, sujetándolo con la mano, o manteniéndolo ajustado entre el casco y la cabeza del usuario, dispositivos de telefonía móvil mientras se conduce».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-007",
+      "ley": "rdleg-6-2015",
+      "articulo": "77.c",
+      "enunciado": "Es infracción muy grave, si no es delito:",
+      "opciones": [
+        "Circular con luces de día, aunque no siempre en ese supuesto",
+        "Usar el cinturón en algunos supuestos y con límites",
+        "Conducir con tasas de alcohol superiores a las reglamentarias o con presencia de drogas",
+        "Respetar un stop si media autorización en ese supuesto"
+      ],
+      "correcta": 2,
+      "explicacion": "Alcohol por encima de tasa o drogas son infracción muy grave. La norma dice: «Conducir con tasas de alcohol superiores a las que reglamentariamente se establezcan, o con presencia en el organismo de drogas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-008",
+      "ley": "rdleg-6-2015",
+      "articulo": "77.d",
+      "enunciado": "También es muy grave incumplir la obligación de:",
+      "opciones": [
+        "Llevar el permiso en el bolsillo",
+        "Usar gafas de sol",
+        "Circular de día",
+        "Someterse a las pruebas de alcohol o drogas"
+      ],
+      "correcta": 3,
+      "explicacion": "Negarse a esas pruebas es infracción muy grave. La norma dice: «de someterse a las pruebas que se establezcan para la detección de alcohol o de la presencia de drogas en el organismo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-009",
+      "ley": "rdleg-6-2015",
+      "articulo": "77.e",
+      "enunciado": "La conducción temeraria, si no es delito, es infracción:",
+      "opciones": [
+        "Muy grave",
+        "Leve",
+        "Grave, siempre",
+        "Sin sanción"
+      ],
+      "correcta": 0,
+      "explicacion": "La conducción temeraria es muy grave. La norma dice: «Conducción temeraria».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-010",
+      "ley": "rdleg-6-2015",
+      "articulo": "77.f",
+      "enunciado": "Circular en sentido contrario al establecido es infracción:",
+      "opciones": [
+        "Leve",
+        "Muy grave",
+        "Grave, en todo caso",
+        "Sin calificación"
+      ],
+      "correcta": 1,
+      "explicacion": "El sentido contrario es infracción muy grave. La norma dice: «Circular en sentido contrario al establecido».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-011",
+      "ley": "rdleg-6-2015",
+      "articulo": "77.k",
+      "enunciado": "Conducir un vehículo careciendo del permiso o licencia correspondiente es infracción:",
+      "opciones": [
+        "Leve",
+        "Grave, siempre",
+        "Muy grave",
+        "Sin sanción administrativa"
+      ],
+      "correcta": 2,
+      "explicacion": "Conducir sin el permiso o licencia exigido es muy grave. La norma dice: «Conducir un vehículo careciendo del permiso o licencia de conducción correspondiente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-012",
+      "ley": "rdleg-6-2015",
+      "articulo": "80.1",
+      "enunciado": "Las infracciones leves se sancionan con multa de:",
+      "opciones": [
+        "200 euros fijos",
+        "500 euros fijos",
+        "1.000 euros",
+        "Hasta 100 euros"
+      ],
+      "correcta": 3,
+      "explicacion": "La leve llega hasta 100 euros. La norma dice: «Las infracciones leves serán sancionadas con multa de hasta 100 euros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-013",
+      "ley": "rdleg-6-2015",
+      "articulo": "80.1",
+      "enunciado": "Las infracciones graves se sancionan con multa de:",
+      "opciones": [
+        "200 euros",
+        "Hasta 100 euros",
+        "500 euros",
+        "1.000 euros"
+      ],
+      "correcta": 0,
+      "explicacion": "La grave tiene multa de 200 euros. La norma dice: «las graves, con multa de 200 euros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-014",
+      "ley": "rdleg-6-2015",
+      "articulo": "80.1",
+      "enunciado": "Las infracciones muy graves se sancionan, como regla, con multa de:",
+      "opciones": [
+        "100 euros",
+        "500 euros",
+        "200 euros",
+        "50 euros"
+      ],
+      "correcta": 1,
+      "explicacion": "La muy grave tiene, como regla, multa de 500 euros. La norma dice: «y las muy graves, con multa de 500 euros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-015",
+      "ley": "rdleg-6-2015",
+      "articulo": "80.2.a",
+      "enunciado": "Las infracciones de alcohol por encima de tasa o presencia de drogas, y la negativa a las pruebas, se sancionan con multa de:",
+      "opciones": [
+        "100 euros",
+        "200 euros",
+        "1.000 euros",
+        "500 euros"
+      ],
+      "correcta": 2,
+      "explicacion": "Esas infracciones tienen multa de 1.000 euros. La norma dice: «Las infracciones previstas en el artículo 77. c) y d) serán sancionadas con multa de 1.000 euros».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-016",
+      "ley": "rdleg-6-2015",
+      "articulo": "84.1",
+      "enunciado": "La competencia para sancionar infracciones en vías interurbanas y travesías corresponde:",
+      "opciones": [
+        "Siempre al alcalde, aunque no siempre",
+        "A la Policía Local, en exclusiva",
+        "Al titular del vehículo cuando lo pida la norma",
+        "Al Jefe de Tráfico de la provincia en que se haya cometido el hecho"
+      ],
+      "correcta": 3,
+      "explicacion": "En interurbano y travesía sanciona el Jefe de Tráfico. La norma dice: «La competencia para sancionar las infracciones cometidas en vías interurbanas y travesías corresponde al Jefe de Tráfico de la provincia en que se haya cometido el hecho».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-017",
+      "ley": "rdleg-6-2015",
+      "articulo": "84.4",
+      "enunciado": "La sanción por infracciones de circulación en vías urbanas corresponde:",
+      "opciones": [
+        "A los respectivos alcaldes",
+        "Siempre al Jefe Provincial de Tráfico",
+        "A la aseguradora",
+        "Al titular del vehículo"
+      ],
+      "correcta": 0,
+      "explicacion": "En vía urbana sanciona el alcalde. La norma dice: «La sanción por infracción a normas de circulación cometidas en vías urbanas corresponderá a los respectivos Alcaldes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-018",
+      "ley": "rdleg-6-2015",
+      "articulo": "84.4",
+      "enunciado": "Quedan excluidas de la competencia sancionadora municipal las infracciones relativas a:",
+      "opciones": [
+        "El estacionamiento en zona azul",
+        "Las condiciones técnicas de los vehículos y al seguro obligatorio",
+        "La velocidad urbana cuando lo pida la norma",
+        "El uso del casco en ciudad"
+      ],
+      "correcta": 1,
+      "explicacion": "ITV y seguro no los sanciona el municipio. La norma dice: «Quedan excluidas de la competencia sancionadora municipal las infracciones a los preceptos del título IV, incluyendo las relativas a las condiciones técnicas de los vehículos y al seguro obligatorio».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-019",
+      "ley": "rdleg-6-2015",
+      "articulo": "87.1",
+      "enunciado": "Los agentes de la autoridad encargados de la vigilancia del tráfico deben:",
+      "opciones": [
+        "Omitir la denuncia si no hay heridos",
+        "Delegar siempre en un particular",
+        "Denunciar las infracciones que observen cuando ejerzan esas funciones",
+        "Sancionar solo de noche si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El agente tiene el deber de denunciar lo que observe. La norma dice: «deberán denunciar las infracciones que observen cuando ejerzan funciones de esa naturaleza».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-020",
+      "ley": "rdleg-6-2015",
+      "articulo": "87.2",
+      "enunciado": "En las denuncias por hechos de circulación debe constar, entre otros datos:",
+      "opciones": [
+        "Solo el color del vehículo, aunque no siempre",
+        "Únicamente el nombre del taller",
+        "Exclusivamente el número de póliza",
+        "La identificación del vehículo y una descripción sucinta del hecho"
+      ],
+      "correcta": 3,
+      "explicacion": "La denuncia identifica el vehículo y describe el hecho. La norma dice: «La identificación del vehículo con el que se haya cometido la presunta infracción».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-021",
+      "ley": "rdleg-6-2015",
+      "articulo": "85.1",
+      "enunciado": "Si en un procedimiento sancionador aparecen indicios de delito perseguible de oficio:",
+      "opciones": [
+        "Se pone en conocimiento del Ministerio Fiscal y se suspenden las actuaciones",
+        "Se sigue sancionando y se ignora el delito",
+        "Se archiva sin comunicar nada cuando lo pida la norma",
+        "Se multa el doble si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El posible delito paraliza el expediente y se comunica al Fiscal. La norma dice: «la autoridad administrativa lo pondrá en conocimiento del Ministerio Fiscal, por si procede el ejercicio de la acción penal, y acordará la suspensión de las actuaciones».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-022",
+      "ley": "rdleg-6-2015",
+      "articulo": "85.1",
+      "enunciado": "Cuando se produzca un accidente de tráfico con lesión o muerte:",
+      "opciones": [
+        "Solo se tramita una multa leve, aunque no siempre en ese supuesto",
+        "La autoridad administrativa lo pone en conocimiento de la autoridad judicial, con el atestado",
+        "Se archiva sin diligencias cuando lo pida la norma",
+        "Decide la aseguradora si media autorización y con límites"
+      ],
+      "correcta": 1,
+      "explicacion": "El accidente con lesión o muerte se comunica al juez con atestado. La norma dice: «cuando se produzca un accidente de tráfico con resultado de lesión o muerte, la autoridad administrativa lo pondrá en conocimiento de la autoridad judicial, acompañando la comunicación del oportuno atestado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-023",
+      "ley": "rdleg-6-2015",
+      "articulo": "104.1.a",
+      "enunciado": "Los agentes pueden inmovilizar el vehículo cuando:",
+      "opciones": [
+        "Tenga la ITV en vigor, aunque no siempre",
+        "Lleve el seguro obligatorio",
+        "Carezca de autorización administrativa para circular",
+        "Circule con el permiso exigido"
+      ],
+      "correcta": 2,
+      "explicacion": "Sin autorización, el vehículo puede inmovilizarse. La norma dice: «El vehículo carezca de autorización administrativa para circular».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-024",
+      "ley": "rdleg-6-2015",
+      "articulo": "104.1.b",
+      "enunciado": "También puede inmovilizarse el vehículo si:",
+      "opciones": [
+        "Está recién lavado, aunque no siempre y con límites",
+        "Tiene menos de un año en algunos supuestos en ese supuesto",
+        "Lleva distintivo ambiental cuando lo pida la norma",
+        "Presenta deficiencias que constituyan un riesgo especialmente grave para la seguridad vial"
+      ],
+      "correcta": 3,
+      "explicacion": "Un riesgo especialmente grave permite inmovilizar. La norma dice: «El vehículo presente deficiencias que constituyan un riesgo especialmente grave para la seguridad vial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-025",
+      "ley": "rdleg-6-2015",
+      "articulo": "74.2",
+      "enunciado": "Si las acciones u omisiones pueden ser constitutivas de delito:",
+      "opciones": [
+        "Se estará a lo dispuesto en el artículo 85",
+        "Se impone solo una multa leve",
+        "Se archiva el hecho",
+        "Decide el titular del vehículo"
+      ],
+      "correcta": 0,
+      "explicacion": "El posible delito remite al artículo 85. La norma dice: «Cuando las acciones u omisiones puedan ser constitutivas de delitos tipificados en las leyes penales, se estará a lo dispuesto en el artículo 85».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-026",
+      "ley": "rdleg-6-2015",
+      "articulo": "80.1",
+      "enunciado": "Las infracciones por no respetar los límites de velocidad se sancionan:",
+      "opciones": [
+        "Siempre con 100 euros",
+        "En la cuantía prevista en el anexo IV",
+        "Siempre con 1.000 euros",
+        "Sin multa si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La velocidad tiene su propio cuadro sancionador. La norma dice: «las infracciones consistentes en no respetar los límites de velocidad se sancionarán en la cuantía prevista en el anexo IV».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    },
+    {
+      "id": "pla-t42-027",
+      "ley": "rdleg-6-2015",
+      "articulo": "84.4",
+      "enunciado": "Los alcaldes pueden delegar la competencia sancionadora urbana:",
+      "opciones": [
+        "Nunca",
+        "Solo en la aseguradora",
+        "De acuerdo con la normativa aplicable",
+        "Únicamente en el titular del vehículo"
+      ],
+      "correcta": 2,
+      "explicacion": "La delegación municipal es posible según la normativa. La norma dice: «los cuales podrán delegar esta competencia de acuerdo con la normativa aplicable».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 42
+      }
+    }
+  ]
+}

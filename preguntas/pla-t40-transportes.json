@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 40. Transportes.",
+  "preguntas": [
+    {
+      "id": "pla-t40-001",
+      "ley": "ley-16-1987",
+      "articulo": "1.1.1",
+      "enunciado": "Se rigen por la Ley de Ordenación de los Transportes Terrestres, entre otros:",
+      "opciones": [
+        "Los transportes por carretera en vehículos de motor sin camino de rodadura fijo",
+        "Solo el transporte aéreo en algunos supuestos",
+        "Únicamente el marítimo de cabotaje",
+        "Exclusivamente el postal urbano si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley cubre el transporte por carretera. La norma dice: «Los transportes por carretera, considerándose como tales aquellos que se realicen en vehículos de motor o conjuntos de vehículos que circulen sin camino de rodadura fijo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-002",
+      "ley": "ley-16-1987",
+      "articulo": "62.1",
+      "enunciado": "Según su naturaleza, los transportes por carretera se clasifican en:",
+      "opciones": [
+        "Solo urbanos y rurales",
+        "Públicos y privados",
+        "Únicamente diurnos y nocturnos",
+        "Exclusivamente escolares y laborales"
+      ],
+      "correcta": 1,
+      "explicacion": "La primera clasificación es público o privado. La norma dice: «Los transportes por carretera se clasifican, según su naturaleza, en públicos y privados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-003",
+      "ley": "ley-16-1987",
+      "articulo": "62.2",
+      "enunciado": "Son transportes públicos aquellos que se llevan a cabo:",
+      "opciones": [
+        "Por cuenta propia sin retribución",
+        "Solo para uso doméstico",
+        "Por cuenta ajena mediante retribución económica",
+        "Únicamente por la Administración"
+      ],
+      "correcta": 2,
+      "explicacion": "El transporte público es por cuenta ajena y retribuido. La norma dice: «Son transportes públicos aquellos que se llevan a cabo por cuenta ajena mediante retribución económica».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-004",
+      "ley": "ley-16-1987",
+      "articulo": "62.3",
+      "enunciado": "Son transportes privados aquellos que se llevan a cabo:",
+      "opciones": [
+        "Siempre por cuenta ajena y con precio",
+        "Solo con autorización de taxi",
+        "Únicamente en autobús urbano",
+        "Por cuenta propia"
+      ],
+      "correcta": 3,
+      "explicacion": "El transporte privado se realiza por cuenta propia. La norma dice: «Son transportes privados aquellos que se llevan a cabo por cuenta propia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-005",
+      "ley": "ley-16-1987",
+      "articulo": "63.1.a",
+      "enunciado": "El transporte de viajeros está dedicado a:",
+      "opciones": [
+        "Los desplazamientos de las personas y, en su caso, sus animales de compañía y equipajes",
+        "Solo el traslado de mercancías en algunos supuestos",
+        "Únicamente el correo postal cuando lo pida la norma",
+        "Exclusivamente residuos si media autorización y con límites"
+      ],
+      "correcta": 0,
+      "explicacion": "El objeto del transporte de viajeros son las personas. La norma dice: «De viajeros, cuando estén dedicados a realizar los desplazamientos de las personas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-006",
+      "ley": "ley-16-1987",
+      "articulo": "63.1.b",
+      "enunciado": "El transporte de mercancías está dedicado a:",
+      "opciones": [
+        "Solo el traslado de personas, aunque no siempre",
+        "Los desplazamientos de mercancías en vehículos construidos para tal fin",
+        "Únicamente el transporte escolar",
+        "Exclusivamente el taxi si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "Ese transporte mueve mercancías. La norma dice: «De mercancías, cuando estén dedicados a realizar desplazamientos de mercancías».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-007",
+      "ley": "ley-16-1987",
+      "articulo": "64.1",
+      "enunciado": "Los transportes públicos de viajeros por carretera pueden ser:",
+      "opciones": [
+        "Solo privados particulares",
+        "Únicamente funerarios",
+        "Regulares, discrecionales y a demanda",
+        "Exclusivamente militares"
+      ],
+      "correcta": 2,
+      "explicacion": "Esa es la clasificación de los viajeros públicos. La norma dice: «Los transportes públicos de viajeros por carretera pueden ser regulares, discrecionales y a demanda».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-008",
+      "ley": "ley-16-1987",
+      "articulo": "64.1",
+      "enunciado": "Son transportes regulares los que se efectúan:",
+      "opciones": [
+        "Sin itinerario ni horario, aunque no siempre",
+        "Solo a petición de un usuario aislado en algunos supuestos",
+        "Únicamente de noche cuando lo pida la norma",
+        "Dentro de itinerarios preestablecidos y con calendarios y horarios prefijados"
+      ],
+      "correcta": 3,
+      "explicacion": "El regular tiene itinerario, calendario y horario. La norma dice: «Son transportes regulares los que se efectúan dentro de itinerarios preestablecidos, y con sujeción a calendarios y horarios prefijados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-009",
+      "ley": "ley-16-1987",
+      "articulo": "64.1",
+      "enunciado": "Son transportes discrecionales los que se llevan a cabo:",
+      "opciones": [
+        "Sin sujeción a itinerario, calendario ni horario preestablecido",
+        "Siempre con horario fijo de línea",
+        "Solo en ferrocarril cuando lo pida la norma",
+        "Únicamente con concesión urbana"
+      ],
+      "correcta": 0,
+      "explicacion": "El discrecional no tiene itinerario ni horario prefijado. La norma dice: «Son transportes discrecionales los que se llevan a cabo sin sujeción a itinerario, calendario ni horario preestablecido».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-010",
+      "ley": "ley-16-1987",
+      "articulo": "64.2",
+      "enunciado": "Los transportes públicos de mercancías por carretera tienen en todo caso la consideración de:",
+      "opciones": [
+        "Regulares de uso general",
+        "Discrecionales",
+        "Privados particulares",
+        "A demanda, siempre"
+      ],
+      "correcta": 1,
+      "explicacion": "Las mercancías públicas son siempre discrecionales. La norma dice: «Los transportes públicos de mercancías por carretera tendrán en todo caso la consideración de discrecionales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-011",
+      "ley": "ley-16-1987",
+      "articulo": "65.1",
+      "enunciado": "Según el ámbito, los transportes se clasifican en:",
+      "opciones": [
+        "Solo urbanos y rurales",
+        "Únicamente diurnos y nocturnos",
+        "Interiores e internacionales",
+        "Exclusivamente públicos y privados"
+      ],
+      "correcta": 2,
+      "explicacion": "El ámbito distingue interior e internacional. La norma dice: «Los transportes se clasifican según el ámbito en que se realicen, en interiores e internacionales».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-012",
+      "ley": "ley-16-1987",
+      "articulo": "65.2",
+      "enunciado": "Son transportes interiores los que:",
+      "opciones": [
+        "Discurren siempre por el extranjero",
+        "Solo cruzan un puerto",
+        "Únicamente usan avión",
+        "Tienen origen y destino dentro del territorio español"
+      ],
+      "correcta": 3,
+      "explicacion": "El interior empieza y termina en España. La norma dice: «Son transportes interiores los que tienen su origen y destino dentro del territorio del Estado español».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-013",
+      "ley": "ley-16-1987",
+      "articulo": "66.1",
+      "enunciado": "Por su objeto y régimen jurídico, los transportes se clasifican en:",
+      "opciones": [
+        "Ordinarios y especiales",
+        "Solo públicos y privados",
+        "Únicamente regulares y discrecionales",
+        "Exclusivamente urbanos e interurbanos"
+      ],
+      "correcta": 0,
+      "explicacion": "Esa clasificación atiende a la especialidad del objeto. La norma dice: «los transportes se clasifican en ordinarios y especiales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-014",
+      "ley": "ley-16-1987",
+      "articulo": "66.2",
+      "enunciado": "Se consideran transportes especiales, en todo caso:",
+      "opciones": [
+        "Solo el taxi urbano, aunque no siempre y con límites en ese supuesto",
+        "El de mercancías peligrosas, perecederos a temperatura dirigida, personas enfermas o accidentadas y el funerario",
+        "Únicamente el autobús escolar cuando lo pida la norma en ese supuesto",
+        "Exclusivamente el vehículo particular si media autorización en ese supuesto"
+      ],
+      "correcta": 1,
+      "explicacion": "Esos transportes son especiales por su régimen. La norma dice: «En todo caso se considerarán transportes especiales el de mercancías peligrosas, productos perecederos cuyo transporte haya de ser realizado en vehículos bajo temperatura dirigida, el de personas enfermas o accidentadas y el funerario».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-015",
+      "ley": "ley-16-1987",
+      "articulo": "67.b",
+      "enunciado": "Los transportes públicos regulares de viajeros pueden ser, por su utilización:",
+      "opciones": [
+        "Solo internacionales",
+        "Únicamente privados",
+        "De uso general o de uso especial",
+        "Exclusivamente funerarios"
+      ],
+      "correcta": 2,
+      "explicacion": "El regular se divide en uso general y uso especial. La norma dice: «Por su utilización, de uso general o de uso especial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-016",
+      "ley": "ley-16-1987",
+      "articulo": "67",
+      "enunciado": "Son transportes de uso general los que:",
+      "opciones": [
+        "Sirven solo a un grupo cerrado",
+        "Carecen de itinerario",
+        "Son siempre privados cuando lo pida la norma",
+        "Satisfacen una demanda general y pueden usarlos cualquier interesado"
+      ],
+      "correcta": 3,
+      "explicacion": "El uso general está abierto a cualquier interesado. La norma dice: «Son transportes públicos regulares de uso general los que van dirigidos a satisfacer una demanda general, siendo utilizables por cualquier interesado».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-017",
+      "ley": "ley-16-1987",
+      "articulo": "67",
+      "enunciado": "Son transportes de uso especial los destinados a:",
+      "opciones": [
+        "Un grupo específico de usuarios, como escolares o trabajadores",
+        "Cualquier persona, sin distinción",
+        "Solo mercancías peligrosas cuando lo pida la norma",
+        "Únicamente vehículos oficiales"
+      ],
+      "correcta": 0,
+      "explicacion": "El uso especial atiende a un grupo concreto. La norma dice: «Son transportes públicos regulares de uso especial los que están destinados a servir, exclusivamente, a un grupo específico de usuarios tales como escolares, trabajadores, militares, o grupos homogéneos similares».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-018",
+      "ley": "ley-16-1987",
+      "articulo": "100",
+      "enunciado": "Los transportes privados pueden revestir:",
+      "opciones": [
+        "Solo la de uso general",
+        "Las modalidades de particulares y complementarios",
+        "Únicamente la de taxi",
+        "Exclusivamente la de mercancías peligrosas"
+      ],
+      "correcta": 1,
+      "explicacion": "El privado se divide en particular y complementario. La norma dice: «Los transportes privados pueden revestir las dos siguientes modalidades».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-019",
+      "ley": "ley-16-1987",
+      "articulo": "101.1.a",
+      "enunciado": "El transporte privado particular satisface:",
+      "opciones": [
+        "Una demanda general retribuida",
+        "Un servicio público de línea en algunos supuestos",
+        "Necesidades de desplazamiento personal o doméstico del titular y sus allegados",
+        "Un contrato de mercancías ajenas"
+      ],
+      "correcta": 2,
+      "explicacion": "El particular cubre desplazamientos personales o domésticos. La norma dice: «Estar dedicados a satisfacer las necesidades de desplazamiento de carácter personal o doméstico del titular del vehículo y sus allegados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-020",
+      "ley": "ley-16-1987",
+      "articulo": "101.2",
+      "enunciado": "Los transportes privados particulares:",
+      "opciones": [
+        "Exigen siempre concesión de línea",
+        "Requieren autorización de taxi",
+        "Solo pueden hacerlos empresas públicas",
+        "No están sujetos a autorización administrativa"
+      ],
+      "correcta": 3,
+      "explicacion": "El particular no necesita autorización de transporte. La norma dice: «Los transportes privados particulares no están sujetos a autorización administrativa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-021",
+      "ley": "ley-16-1987",
+      "articulo": "102.1",
+      "enunciado": "Son transportes privados complementarios los que realizan empresas cuyo objeto:",
+      "opciones": [
+        "No es transportar, como complemento de su actividad principal",
+        "Es exclusivamente el transporte público",
+        "Es solo el taxi",
+        "Es únicamente el ferrocarril"
+      ],
+      "correcta": 0,
+      "explicacion": "El complementario sirve a otra actividad principal. La norma dice: «Son transportes privados complementarios los que llevan a cabo empresas u otras entidades cuyo objeto no es transportar».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-022",
+      "ley": "ley-16-1987",
+      "articulo": "99.3",
+      "enunciado": "Los transportes discrecionales de viajeros se contratan, como regla general:",
+      "opciones": [
+        "Siempre plaza a plaza",
+        "Por toda la capacidad del vehículo",
+        "Solo por peso de equipaje",
+        "Únicamente por kilómetros sin vehículo"
+      ],
+      "correcta": 1,
+      "explicacion": "El discrecional de viajeros se contrata por capacidad completa. La norma dice: «Los transportes discrecionales de viajeros deberán ser contratados, como regla general, por toda la capacidad del vehículo utilizado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-023",
+      "ley": "rdleg-6-2015",
+      "articulo": "4.i",
+      "enunciado": "A efectos de seguridad vial, corresponde al Estado regular:",
+      "opciones": [
+        "Solo el padrón municipal, aunque no siempre",
+        "Únicamente las ordenanzas de terrazas",
+        "El transporte de personas y, especialmente, el escolar y de menores",
+        "Exclusivamente el comercio ambulante"
+      ],
+      "correcta": 2,
+      "explicacion": "La seguridad vial del transporte escolar es competencia estatal. La norma dice: «La regulación del transporte de personas y, especialmente, el transporte escolar y de menores, a los efectos relacionados con la seguridad vial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-024",
+      "ley": "rdleg-6-2015",
+      "articulo": "4.j",
+      "enunciado": "También corresponde al Estado, a efectos de seguridad vial, regular:",
+      "opciones": [
+        "Solo el comercio minorista",
+        "Únicamente los espectáculos",
+        "Exclusivamente el padrón cuando lo pida la norma",
+        "El transporte de mercancías, especialmente el de mercancías peligrosas"
+      ],
+      "correcta": 3,
+      "explicacion": "Las mercancías peligrosas tienen regulación estatal de seguridad vial. La norma dice: «La regulación del transporte de mercancías, especialmente, el de mercancías peligrosas, perecederas y contenedores».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-025",
+      "ley": "ley-16-1987",
+      "articulo": "62.3",
+      "enunciado": "Los servicios de movilidad colaborativa no onerosos, salvo gastos compartidos, se consideran:",
+      "opciones": [
+        "Transportes privados particulares",
+        "Transportes públicos regulares",
+        "Concesiones de línea",
+        "Taxis obligatorios"
+      ],
+      "correcta": 0,
+      "explicacion": "Esa movilidad compartida es transporte privado particular. La norma dice: «se consideran transportes privados particulares».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-026",
+      "ley": "ley-16-1987",
+      "articulo": "64.1",
+      "enunciado": "Los transportes a la demanda se prestan:",
+      "opciones": [
+        "Siempre con horario fijo de línea, sin solicitud",
+        "Previa solicitud del usuario",
+        "Solo en ferrocarril",
+        "Únicamente de oficio por el ayuntamiento"
+      ],
+      "correcta": 1,
+      "explicacion": "El transporte a demanda nace de la solicitud del usuario. La norma dice: «Son transportes a la demanda los que se prestan previa solicitud del usuario».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-027",
+      "ley": "rd-920-2017",
+      "articulo": "5.8",
+      "enunciado": "Hay inspecciones técnicas previas para la idoneidad de vehículos destinados a:",
+      "opciones": [
+        "Solo el uso particular",
+        "Únicamente el taxi de una plaza",
+        "El transporte escolar y de menores",
+        "Exclusivamente el vehículo histórico"
+      ],
+      "correcta": 2,
+      "explicacion": "El transporte escolar exige esa inspección de idoneidad. La norma dice: «Inspecciones técnicas previas para la calificación de idoneidad de vehículos destinados al transporte escolar y de menores».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    },
+    {
+      "id": "pla-t40-028",
+      "ley": "ley-16-1987",
+      "articulo": "66.2",
+      "enunciado": "Los transportes especiales pueden exigir:",
+      "opciones": [
+        "Ningún título administrativo",
+        "Solo el permiso de conducir AM",
+        "Únicamente el empadronamiento",
+        "Una autorización específica"
+      ],
+      "correcta": 3,
+      "explicacion": "El transporte especial puede requerir autorización específica. La norma dice: «pudiendo exigirse para su prestación conforme a lo previsto en el artículo 90 una autorización específica».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-11-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 40
+      }
+    }
+  ]
+}

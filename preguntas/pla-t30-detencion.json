@@ -1,0 +1,405 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 30. Detención y habeas corpus.",
+  "preguntas": [
+    {
+      "id": "pla-t30-001",
+      "ley": "constitucion",
+      "articulo": "17.2",
+      "enunciado": "La detención preventiva no puede durar más del tiempo estrictamente necesario y, en todo caso, el máximo es:",
+      "opciones": [
+        "Setenta y dos horas",
+        "Veinticuatro horas",
+        "Cuarenta y ocho horas",
+        "Siete días"
+      ],
+      "correcta": 0,
+      "explicacion": "La Constitución fija un máximo de setenta y dos horas. La norma dice: «en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-002",
+      "ley": "constitucion",
+      "articulo": "17.3",
+      "enunciado": "Toda persona detenida debe ser informada de forma inmediata:",
+      "opciones": [
+        "Solo del nombre del agente, sin más datos",
+        "De sus derechos y de las razones de su detención, sin poder ser obligada a declarar",
+        "Únicamente después de prestar declaración",
+        "Exclusivamente si lo pide por escrito si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La información de derechos y motivos debe ser inmediata y comprensible. La norma dice: «Toda persona detenida debe ser informada de forma inmediata, y de modo que le sea comprensible, de sus derechos y de las razones de su detención».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-003",
+      "ley": "lecrim",
+      "articulo": "520.1",
+      "enunciado": "La detención debe practicarse:",
+      "opciones": [
+        "Con la máxima publicidad posible, aunque no siempre",
+        "Sin informar de los derechos hasta el juicio en algunos supuestos",
+        "En la forma que menos perjudique al detenido en su persona, reputación y patrimonio",
+        "Solo de noche si media autorización y con límites"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley exige la forma menos lesiva para la persona, reputación y patrimonio. La norma dice: «deberán practicarse en la forma que menos perjudique al detenido o preso en su persona, reputación y patrimonio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-004",
+      "ley": "lecrim",
+      "articulo": "520.2",
+      "enunciado": "La información de derechos al detenido se facilita:",
+      "opciones": [
+        "Solo de palabra y en todo caso en castellano",
+        "Únicamente al abogado, no al detenido",
+        "Después de la primera declaración",
+        "Por escrito, en lenguaje sencillo y en una lengua que comprenda"
+      ],
+      "correcta": 3,
+      "explicacion": "La información es escrita, clara y en lengua comprensible. La norma dice: «Toda persona detenida o presa será informada por escrito, en un lenguaje sencillo y accesible, en una lengua que comprenda».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-005",
+      "ley": "lecrim",
+      "articulo": "520.2.a",
+      "enunciado": "Entre los derechos del detenido figura:",
+      "opciones": [
+        "Guardar silencio y no declarar si no quiere",
+        "Negarse a ser identificado en todo caso",
+        "Impedir cualquier diligencia judicial",
+        "Elegir el centro penitenciario"
+      ],
+      "correcta": 0,
+      "explicacion": "El detenido puede guardar silencio. La norma dice: «Derecho a guardar silencio no declarando si no quiere».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-006",
+      "ley": "lecrim",
+      "articulo": "520.2.c",
+      "enunciado": "El detenido tiene derecho:",
+      "opciones": [
+        "A declarar sin abogado aunque lo pida",
+        "A designar abogado y a ser asistido por él sin demora injustificada",
+        "A que el abogado solo intervenga en el juicio oral",
+        "A renunciar siempre a la asistencia letrada en delitos graves"
+      ],
+      "correcta": 1,
+      "explicacion": "La asistencia letrada forma parte de los derechos del detenido. La norma dice: «Derecho a designar abogado».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-007",
+      "ley": "lecrim",
+      "articulo": "496",
+      "enunciado": "Quien detiene a una persona debe ponerla en libertad o entregarla al juez más próximo:",
+      "opciones": [
+        "En el plazo de siete días",
+        "Cuando lo decida el detenido",
+        "Dentro de las veinticuatro horas siguientes",
+        "Solo si hay denuncia escrita"
+      ],
+      "correcta": 2,
+      "explicacion": "La LECrim fija un primer plazo de veinticuatro horas para la entrega al juez. La norma dice: «dentro de las veinticuatro horas siguientes al acto de la misma».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-008",
+      "ley": "lecrim",
+      "articulo": "495",
+      "enunciado": "La detención por delitos leves, como regla:",
+      "opciones": [
+        "Es siempre obligatoria, aunque no siempre",
+        "Depende solo de la hora en algunos supuestos",
+        "Queda al libre criterio del denunciante",
+        "No procede, salvo falta de domicilio conocido o de fianza bastante"
+      ],
+      "correcta": 3,
+      "explicacion": "La detención por delito leve es excepcional. La norma dice: «No se podrá detener por la presunta comisión de delitos leves».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-009",
+      "ley": "lo-6-1984",
+      "articulo": "1",
+      "enunciado": "El habeas corpus sirve para:",
+      "opciones": [
+        "Poner de inmediato a disposición judicial a quien esté detenido ilegalmente",
+        "Revisar una sentencia firme ya ejecutada",
+        "Impugnar una multa de tráfico leve",
+        "Solicitar un indulto al Gobierno si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El procedimiento protege frente a detenciones ilegales. La norma dice: «se podrá obtener la inmediata puesta a disposición de la Autoridad judicial competente, de cualquier persona detenida ilegalmente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-16",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-010",
+      "ley": "lo-6-1984",
+      "articulo": "1.a",
+      "enunciado": "Se considera ilegalmente detenida la persona:",
+      "opciones": [
+        "Que cumple una pena de prisión firme",
+        "Detenida sin que concurran los supuestos legales o sin las formalidades exigidas",
+        "Que está en libertad provisional",
+        "Que ha sido citada como testigo si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La detención ilegal incluye la falta de supuesto legal o de formalidades. La norma dice: «sin que concurran los supuestos legales, o sin haberse cumplido las formalidades prevenidas y requisitos exigidos por las leyes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-16",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-011",
+      "ley": "lo-6-1984",
+      "articulo": "2",
+      "enunciado": "Es competente para el habeas corpus:",
+      "opciones": [
+        "El alcalde del municipio, aunque no siempre",
+        "El jefe de la Policía Local en algunos supuestos",
+        "El juez de instrucción del lugar donde se encuentre la persona privada de libertad",
+        "El Tribunal Constitucional en todo caso si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La competencia ordinaria es del juez de instrucción del lugar de custodia. La norma dice: «el Juez de Instrucción del lugar en que se encuentre la persona privada de libertad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-16",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-012",
+      "ley": "lo-6-1984",
+      "articulo": "3",
+      "enunciado": "Puede instar el habeas corpus, entre otros:",
+      "opciones": [
+        "Solo el Gobierno, aunque no siempre",
+        "Únicamente el denunciante anónimo en algunos supuestos",
+        "Exclusivamente el director del centro",
+        "El privado de libertad, el Ministerio Fiscal, el Defensor del Pueblo y su abogado"
+      ],
+      "correcta": 3,
+      "explicacion": "La legitimación es amplia e incluye al propio detenido y a instituciones de garantía. La norma dice: «El privado de libertad, su cónyuge o persona unida por análoga relación de afectividad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-16",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-013",
+      "ley": "lo-6-1984",
+      "articulo": "7",
+      "enunciado": "Incoado el procedimiento, el juez debe practicar las actuaciones y resolver en:",
+      "opciones": [
+        "Veinticuatro horas desde el auto de incoación",
+        "Treinta días",
+        "Siete días cuando lo pida la norma",
+        "Tres meses"
+      ],
+      "correcta": 0,
+      "explicacion": "El juez tiene veinticuatro horas para actuar y resolver. La norma dice: «En el plazo de veinticuatro horas, contadas desde que sea dictado el auto de incoación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-16",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-014",
+      "ley": "lo-5-2000",
+      "articulo": "17.4",
+      "enunciado": "La detención policial de un menor no puede superar, como máximo:",
+      "opciones": [
+        "Setenta y dos horas, como los adultos, sin excepción",
+        "Veinticuatro horas, debiendo quedar libre o a disposición del Ministerio Fiscal",
+        "Siete días",
+        "Un mes"
+      ],
+      "correcta": 1,
+      "explicacion": "El plazo máximo de detención policial del menor es de veinticuatro horas. La norma dice: «dentro del plazo máximo de veinticuatro horas, el menor detenido deberá ser puesto en libertad o a disposición del Ministerio Fiscal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-015",
+      "ley": "lo-5-2000",
+      "articulo": "17.3",
+      "enunciado": "Durante la detención, los menores deben estar:",
+      "opciones": [
+        "En las mismas celdas que los adultos",
+        "Sin asistencia médica en algunos supuestos",
+        "En dependencias adecuadas y separadas de las de los mayores de edad",
+        "Incomunicados siempre"
+      ],
+      "correcta": 2,
+      "explicacion": "La custodia del menor exige separación respecto de los mayores. La norma dice: «los menores deberán hallarse custodiados en dependencias adecuadas y separadas de las que se utilicen para los mayores de edad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-016",
+      "ley": "lo-5-2000",
+      "articulo": "17.1",
+      "enunciado": "La detención del menor debe notificarse inmediatamente:",
+      "opciones": [
+        "Solo al centro escolar",
+        "Únicamente al ayuntamiento",
+        "A ningún tercero cuando lo pida la norma",
+        "A sus representantes legales y al Ministerio Fiscal"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley exige notificar la detención a representantes legales y al Fiscal. La norma dice: «También deberán notificar inmediatamente el hecho de la detención y el lugar de la custodia a los representantes legales del menor y al Ministerio Fiscal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t30-017",
+      "ley": "constitucion",
+      "articulo": "17.4",
+      "enunciado": "La Constitución remite a la ley:",
+      "opciones": [
+        "El procedimiento de habeas corpus",
+        "La creación de tribunales de honor",
+        "La suspensión permanente de derechos",
+        "La pena de muerte en tiempo de paz"
+      ],
+      "correcta": 0,
+      "explicacion": "El habeas corpus tiene anclaje constitucional y desarrollo legal. La norma dice: «La ley regulará un procedimiento de «habeas corpus»».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 30
+      }
+    },
+    {
+      "id": "pla-t31-001",
+      "ley": "lecrim",
+      "articulo": "282",
+      "enunciado": "La Policía Judicial tiene por objeto:",
+      "opciones": [
+        "Averiguar delitos públicos y asegurar pruebas",
+        "Dictar sentencias condenatorias firmes",
+        "Imponer penas de prisión",
+        "Sustituir al fiscal en la acusación"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 282 define el objeto y la obligación de la Policía Judicial. La norma dice: «averiguar los delitos públicos que se cometieren en su territorio o demarcación».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-002",
+      "ley": "lecrim",
+      "articulo": "282",
+      "enunciado": "Cuando las víctimas contactan con la Policía Judicial, esta debe:",
+      "opciones": [
+        "Archivar siempre la denuncia, aunque no siempre",
+        "Cumplir los deberes de información y valorar provisionalmente medidas de protección",
+        "Imponer la pena cuando lo pida la norma y con límites",
+        "Celebrar el juicio si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La Policía Judicial informa a la víctima y valora su protección provisional. La norma dice: «cumplirá con los deberes de información que prevé la legislación vigente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    },
+    {
+      "id": "pla-t31-003",
+      "ley": "lecrim",
+      "articulo": "292",
+      "enunciado": "El atestado debe especificar:",
+      "opciones": [
+        "Solo el nombre del instructor",
+        "Únicamente la hora de inicio",
+        "Con la mayor exactitud los hechos averiguados, declaraciones e indicios",
+        "Exclusivamente la opinión personal del agente"
+      ],
+      "correcta": 2,
+      "explicacion": "El atestado recoge hechos, declaraciones e indicios. La norma dice: «especificarán con la mayor exactitud los hechos por ellos averiguados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-04-09",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 31
+      }
+    }
+  ]
+}

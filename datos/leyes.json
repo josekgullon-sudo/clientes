@@ -670,5 +670,152 @@
     "nombre_corto": "RD 1545/2007 (cartografía)",
     "fecha_version_boe": "2025-12-19",
     "fuente": "rd-1545-2007.txt"
+  },
+  {
+    "slug": "ley-6-2023",
+    "nombre": "Ley 6/2023, de 7 de julio, de Policías Locales de Andalucía",
+    "nombre_corto": "Ley 6/2023",
+    "fecha_version_boe": "2025-12-20",
+    "fuente": "ley-6-2023.txt"
+  },
+  {
+    "slug": "lo-2-2007",
+    "nombre": "Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía",
+    "nombre_corto": "Estatuto de Andalucía",
+    "fecha_version_boe": "2026-12-15",
+    "fuente": "lo-2-2007.txt"
+  },
+  {
+    "slug": "ley-5-2010",
+    "nombre": "Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía",
+    "nombre_corto": "Ley 5/2010",
+    "fecha_version_boe": "2026-06-22",
+    "fuente": "ley-5-2010.txt"
+  },
+  {
+    "slug": "ley-2-2002",
+    "nombre": "Ley 2/2002, de 11 de noviembre, de Gestión de Emergencias en Andalucía",
+    "nombre_corto": "Ley 2/2002",
+    "fecha_version_boe": "2025-12-18",
+    "fuente": "ley-2-2002.txt"
+  },
+  {
+    "slug": "rd-818-2009",
+    "nombre": "Real Decreto 818/2009, de 8 de mayo, por el que se aprueba el Reglamento General de Conductores",
+    "nombre_corto": "Reglamento General de Conductores",
+    "fecha_version_boe": "2025-12-19",
+    "fuente": "rd-818-2009.txt"
+  },
+  {
+    "slug": "rd-2822-1998",
+    "nombre": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+    "nombre_corto": "Reglamento General de Vehículos",
+    "fecha_version_boe": "2026-12-09",
+    "fuente": "rd-2822-1998.txt"
+  },
+  {
+    "slug": "ley-16-1987",
+    "nombre": "Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres",
+    "nombre_corto": "LOTT",
+    "fecha_version_boe": "2026-11-05",
+    "fuente": "ley-16-1987.txt"
+  },
+  {
+    "slug": "lo-6-1984",
+    "nombre": "Ley Orgánica 6/1984, de 24 de mayo, reguladora del procedimiento de habeas corpus",
+    "nombre_corto": "LO 6/1984",
+    "fecha_version_boe": "2025-12-16",
+    "fuente": "lo-6-1984.txt"
+  },
+  {
+    "slug": "rdleg-8-2004",
+    "nombre": "Real Decreto Legislativo 8/2004, de 29 de octubre, por el que se aprueba el texto refundido de la Ley sobre responsabilidad civil y seguro en la circulación de vehículos a motor",
+    "nombre_corto": "Ley del seguro obligatorio",
+    "fecha_version_boe": "2026-02-18",
+    "fuente": "rdleg-8-2004.txt"
+  },
+  {
+    "slug": "rd-920-2017",
+    "nombre": "Real Decreto 920/2017, de 23 de octubre, por el que se regula la inspección técnica de vehículos",
+    "nombre_corto": "RD 920/2017 (ITV)",
+    "fecha_version_boe": "2025-12-19",
+    "fuente": "rd-920-2017.txt"
+  },
+  {
+    "slug": "ley-13-1999",
+    "nombre": "Ley 13/1999, de 15 de diciembre, de Espectáculos Públicos y Actividades Recreativas de Andalucía",
+    "nombre_corto": "Ley 13/1999",
+    "fecha_version_boe": "2025-12-18",
+    "fuente": "ley-13-1999.txt"
+  },
+  {
+    "slug": "ley-13-2003",
+    "nombre": "Ley 13/2003, de 17 de diciembre, de Defensa y Protección de los Consumidores y Usuarios de Andalucía",
+    "nombre_corto": "Ley 13/2003",
+    "fecha_version_boe": "2025-12-18",
+    "fuente": "ley-13-2003.txt"
+  },
+  {
+    "slug": "ley-2-2026",
+    "nombre": "Ley 2/2026, de 12 de marzo, para la Gestión Ambiental de Andalucía",
+    "nombre_corto": "Ley 2/2026",
+    "fecha_version_boe": "2026-07-28",
+    "fuente": "ley-2-2026.txt"
+  },
+  {
+    "slug": "ley-11-2003",
+    "nombre": "Ley 11/2003, de 24 de noviembre, de protección de los animales",
+    "nombre_corto": "Ley 11/2003",
+    "fecha_version_boe": "2025-12-18",
+    "fuente": "ley-11-2003.txt"
+  },
+  {
+    "slug": "ley-50-1999",
+    "nombre": "Ley 50/1999, de 23 de diciembre, sobre el Régimen Jurídico de la Tenencia de Animales Potencialmente Peligrosos",
+    "nombre_corto": "Ley 50/1999",
+    "fecha_version_boe": "2025-12-18",
+    "fuente": "ley-50-1999.txt"
+  },
+  {
+    "slug": "lista-7-2021",
+    "nombre": "Ley 7/2021, de 1 de diciembre, de impulso para la sostenibilidad del territorio de Andalucía",
+    "nombre_corto": "LISTA",
+    "fecha_version_boe": "2026-05-06",
+    "fuente": "lista-7-2021.txt"
+  },
+  {
+    "slug": "dl-1-2012",
+    "nombre": "Decreto Legislativo 1/2012, de 20 de marzo, por el que se aprueba el texto refundido de la Ley del Comercio Interior de Andalucía",
+    "nombre_corto": "DL 1/2012",
+    "fecha_version_boe": "2026-03-23",
+    "fuente": "dl-1-2012.txt"
+  },
+  {
+    "slug": "ley-14-2007",
+    "nombre": "Ley 14/2007, de 26 de noviembre, del Patrimonio Histórico de Andalucía",
+    "nombre_corto": "Ley 14/2007",
+    "fecha_version_boe": "2026-05-06",
+    "fuente": "ley-14-2007.txt"
+  },
+  {
+    "slug": "ley-28-2005",
+    "nombre": "Ley 28/2005, de 26 de diciembre, de medidas sanitarias frente al tabaquismo y reguladora de la venta, el suministro, el consumo y la publicidad de los productos del tabaco",
+    "nombre_corto": "Ley 28/2005",
+    "fecha_version_boe": "2025-12-18",
+    "fuente": "ley-28-2005.txt"
+  },
+  {
+    "slug": "ley-13-2011",
+    "nombre": "Ley 13/2011, de 27 de mayo, de regulación del juego",
+    "nombre_corto": "Ley 13/2011",
+    "fecha_version_boe": "2026-11-13",
+    "fuente": "ley-13-2011.txt"
+  },
+  {
+    "slug": "ley-19-2007",
+    "nombre": "Ley 19/2007, de 11 de julio, contra la violencia, el racismo, la xenofobia y la intolerancia en el deporte",
+    "nombre_corto": "Ley 19/2007",
+    "fecha_version_boe": "2025-12-19",
+    "fuente": "ley-19-2007.txt"
   }
 ]

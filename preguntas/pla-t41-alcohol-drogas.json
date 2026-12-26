@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 41. Alcohol y drogas en la conducción.",
+  "preguntas": [
+    {
+      "id": "pla-t41-001",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.1",
+      "enunciado": "No puede circular el conductor de cualquier vehículo:",
+      "opciones": [
+        "Con tasas de alcohol superiores a las reglamentarias",
+        "Solo si supera 2 gramos por litro",
+        "Únicamente de noche",
+        "Exclusivamente en vía urbana"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley prohíbe circular por encima de las tasas reglamentarias. La norma dice: «No puede circular por las vías objeto de esta Ley el conductor de cualquier vehículo con tasas de alcohol superiores a las que reglamentariamente se determine».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-002",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.1",
+      "enunciado": "El conductor menor de edad no puede circular con una tasa de alcohol en sangre superior a:",
+      "opciones": [
+        "0,5 gramos por litro",
+        "0 gramos por litro",
+        "0,3 gramos por litro",
+        "0,15 gramos por litro"
+      ],
+      "correcta": 1,
+      "explicacion": "Para el menor de edad la tasa máxima es cero. La norma dice: «En ningún caso el conductor menor de edad podrá circular por las vías con una tasa de alcohol en sangre superior a 0 gramos por litro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-003",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.1",
+      "enunciado": "Tampoco puede circular el conductor:",
+      "opciones": [
+        "Solo si ha tomado un café, aunque no siempre y con límites",
+        "Únicamente si lleva gafas en algunos supuestos",
+        "Con presencia de drogas en el organismo, salvo uso terapéutico prescrito y con diligencia",
+        "Exclusivamente si es novel si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La presencia de drogas impide circular, con la salvedad terapéutica. La norma dice: «Tampoco puede hacerlo el conductor de cualquier vehículo con presencia de drogas en el organismo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-004",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.2",
+      "enunciado": "El conductor está obligado a someterse a las pruebas de:",
+      "opciones": [
+        "Solo de visión nocturna",
+        "Únicamente de audición en algunos supuestos",
+        "Exclusivamente de velocidad",
+        "Detección de alcohol o de presencia de drogas"
+      ],
+      "correcta": 3,
+      "explicacion": "La obligación de someterse a esas pruebas es legal. La norma dice: «El conductor de un vehículo está obligado a someterse a las pruebas para la detección de alcohol o de la presencia de drogas en el organismo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-005",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.2",
+      "enunciado": "También quedan obligados a esas pruebas los demás usuarios cuando:",
+      "opciones": [
+        "Estén implicados en un accidente o hayan cometido una infracción",
+        "Solo si lo pide un particular",
+        "Únicamente de día cuando lo pida la norma",
+        "Exclusivamente si son peatones menores"
+      ],
+      "correcta": 0,
+      "explicacion": "La implicación en accidente o la infracción extiende la obligación. La norma dice: «Igualmente quedan obligados los demás usuarios de la vía cuando se hallen implicados en un accidente de tráfico o hayan cometido una infracción».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-006",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.3",
+      "enunciado": "Las pruebas de alcohol consisten en:",
+      "opciones": [
+        "Solo un análisis de orina obligatorio",
+        "La verificación del aire espirado mediante dispositivos autorizados",
+        "Únicamente un test de saliva cuando lo pida la norma",
+        "Exclusivamente una declaración jurada"
+      ],
+      "correcta": 1,
+      "explicacion": "El alcohol se detecta, de ordinario, en aire espirado. La norma dice: «Las pruebas para la detección de alcohol consistirán en la verificación del aire espirado mediante dispositivos autorizados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-007",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.3",
+      "enunciado": "Las pruebas de drogas consisten en:",
+      "opciones": [
+        "Solo un test de alcoholemia, aunque no siempre y con límites",
+        "Únicamente un análisis de cabello en algunos supuestos",
+        "Una prueba salival con dispositivo autorizado y un posterior análisis de una muestra salival",
+        "Exclusivamente una entrevista si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La droga se detecta en saliva, con prueba y análisis posterior. La norma dice: «y para la detección de la presencia de drogas en el organismo, en una prueba salival mediante un dispositivo autorizado y en un posterior análisis de una muestra salival en cantidad suficiente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-008",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.5",
+      "enunciado": "A efectos de contraste, a petición del interesado, las pruebas pueden repetirse y consistirán preferentemente en:",
+      "opciones": [
+        "Una nueva declaración",
+        "Un test de visión",
+        "Una prueba de esfuerzo",
+        "Análisis de sangre"
+      ],
+      "correcta": 3,
+      "explicacion": "El contraste preferente es el análisis de sangre. La norma dice: «A efectos de contraste, a petición del interesado, se podrán repetir las pruebas para la detección de alcohol o de drogas, que consistirán preferentemente en análisis de sangre».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-009",
+      "ley": "rd-1428-2003",
+      "articulo": "20",
+      "enunciado": "La tasa general de alcohol en sangre para conductores no puede superar:",
+      "opciones": [
+        "0,5 gramos por litro",
+        "0,8 gramos por litro",
+        "1 gramo por litro",
+        "0 gramos, para todos"
+      ],
+      "correcta": 0,
+      "explicacion": "La tasa general es 0,5 gramos por litro de sangre. La norma dice: «con una tasa de alcohol en sangre superior a 0,5 gramos por litro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-010",
+      "ley": "rd-1428-2003",
+      "articulo": "20",
+      "enunciado": "La tasa general de alcohol en aire espirado no puede superar:",
+      "opciones": [
+        "0,50 miligramos por litro",
+        "0,25 miligramos por litro",
+        "0,15 miligramos por litro",
+        "1 miligramo por litro"
+      ],
+      "correcta": 1,
+      "explicacion": "En aire espirado la tasa general es 0,25 miligramos por litro. La norma dice: «o de alcohol en aire espirado superior a 0,25 miligramos por litro».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-011",
+      "ley": "rd-1428-2003",
+      "articulo": "20",
+      "enunciado": "Para transporte de mercancías de más de 3.500 kg, viajeros de más de nueve plazas, escolar, peligrosas o urgencia, la tasa de sangre no puede superar:",
+      "opciones": [
+        "0,5 gramos por litro",
+        "0,8 gramos por litro",
+        "0,3 gramos por litro",
+        "0 gramos, siempre"
+      ],
+      "correcta": 2,
+      "explicacion": "Esos conductores tienen una tasa más baja. La norma dice: «los conductores no podrán hacerlo con una tasa de alcohol en sangre superior a 0,3 gramos por litro».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-012",
+      "ley": "rd-1428-2003",
+      "articulo": "20",
+      "enunciado": "Para esos mismos conductores, la tasa de aire espirado no puede superar:",
+      "opciones": [
+        "0,25 miligramos por litro",
+        "0,40 miligramos por litro",
+        "0,50 miligramos por litro",
+        "0,15 miligramos por litro"
+      ],
+      "correcta": 3,
+      "explicacion": "En aire espirado, esos conductores tienen 0,15 miligramos por litro. La norma dice: «o de alcohol en aire espirado superior a 0,15 miligramos por litro».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-013",
+      "ley": "rd-1428-2003",
+      "articulo": "21",
+      "enunciado": "Quedan obligados a las pruebas de alcohol:",
+      "opciones": [
+        "Todos los conductores de vehículos y de bicicletas",
+        "Solo los conductores profesionales",
+        "Únicamente los peatones",
+        "Exclusivamente los titulares del vehículo"
+      ],
+      "correcta": 0,
+      "explicacion": "La obligación alcanza a conductores de vehículos y bicicletas. La norma dice: «Todos los conductores de vehículos y de bicicletas quedan obligados a someterse a las pruebas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-014",
+      "ley": "rd-1428-2003",
+      "articulo": "21.a",
+      "enunciado": "Los agentes pueden someter a esas pruebas a:",
+      "opciones": [
+        "Solo a quien lo solicite, aunque no siempre",
+        "Cualquier usuario o conductor implicado como posible responsable en un accidente",
+        "Únicamente a peatones no implicados cuando lo pida la norma",
+        "Exclusivamente a titulares no conductores"
+      ],
+      "correcta": 1,
+      "explicacion": "La implicación en accidente habilita la prueba. La norma dice: «A cualquier usuario de la vía o conductor de vehículo implicado directamente como posible responsable en un accidente de circulación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-015",
+      "ley": "rd-1428-2003",
+      "articulo": "22.1",
+      "enunciado": "Las pruebas de alcohol las practican:",
+      "opciones": [
+        "Solo el médico de familia",
+        "Únicamente la aseguradora",
+        "Los agentes encargados de la vigilancia del tráfico",
+        "Exclusivamente el taller si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "Los agentes de tráfico practican esas pruebas. La norma dice: «Las pruebas para detectar la posible intoxicación por alcohol se practicarán por los agentes encargados de la vigilancia de tráfico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-016",
+      "ley": "rd-1428-2003",
+      "articulo": "22.1",
+      "enunciado": "Las pruebas de alcohol consisten normalmente en:",
+      "opciones": [
+        "Un análisis de cabello, aunque no siempre",
+        "Una prueba de saliva exclusiva en algunos supuestos",
+        "Una declaración del acompañante",
+        "La verificación del aire espirado mediante etilómetros oficialmente autorizados"
+      ],
+      "correcta": 3,
+      "explicacion": "El etilómetro autorizado es el medio habitual. La norma dice: «consistirán, normalmente, en la verificación del aire espirado mediante etilómetros que, oficialmente autorizados».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-017",
+      "ley": "rd-1428-2003",
+      "articulo": "23.1",
+      "enunciado": "Si la primera prueba supera la tasa o hay síntomas evidentes, el agente somete al interesado a:",
+      "opciones": [
+        "Una segunda prueba de aire espirado, informándole previamente",
+        "La retirada inmediata del permiso, sin más",
+        "Un juicio inmediato",
+        "Una multa automática sin prueba"
+      ],
+      "correcta": 0,
+      "explicacion": "La segunda prueba da mayor garantía y contraste. La norma dice: «el agente someterá al interesado, para una mayor garantía y a efecto de contraste, a la práctica de una segunda prueba de detección alcohólica por el aire espirado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-018",
+      "ley": "rd-1428-2003",
+      "articulo": "23.2",
+      "enunciado": "Entre la primera y la segunda prueba debe mediar un tiempo mínimo de:",
+      "opciones": [
+        "Un minuto",
+        "Diez minutos",
+        "Una hora",
+        "Veinticuatro horas"
+      ],
+      "correcta": 1,
+      "explicacion": "El intervalo mínimo es de diez minutos. La norma dice: «entre la realización de la primera y de la segunda prueba medie un tiempo mínimo de 10 minutos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-019",
+      "ley": "rd-1428-2003",
+      "articulo": "25.1",
+      "enunciado": "Si el resultado es positivo, el agente puede:",
+      "opciones": [
+        "Retirar siempre el vehículo sin excepción",
+        "Anular el permiso en el acto en algunos supuestos",
+        "Inmovilizar el vehículo, salvo que otra persona habilitada pueda conducirlo",
+        "Obligar a circular hasta el depósito"
+      ],
+      "correcta": 2,
+      "explicacion": "La inmovilización es posible si no hay otro conductor habilitado. La norma dice: «el agente podrá proceder, además, a la inmediata inmovilización del vehículo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-020",
+      "ley": "rd-1428-2003",
+      "articulo": "27.1",
+      "enunciado": "No pueden circular los conductores que hayan ingerido:",
+      "opciones": [
+        "Solo agua, aunque no siempre y con límites en ese supuesto",
+        "Únicamente alimentos en algunos supuestos en ese supuesto en ese supuesto",
+        "Exclusivamente medicamentos inocuos cuando lo pida la norma",
+        "Psicotrópicos, estimulantes u otras sustancias análogas que alteren el estado para circular sin peligro"
+      ],
+      "correcta": 3,
+      "explicacion": "Esas sustancias impiden circular si alteran el estado del conductor. La norma dice: «No podrán circular por las vías objeto de la legislación sobre tráfico, circulación de vehículos a motor y seguridad vial los conductores de vehículos o bicicletas que hayan ingerido o incorporado a su organismo psicotrópicos, estimulantes u otras sustancias análogas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-021",
+      "ley": "rd-1428-2003",
+      "articulo": "27.1",
+      "enunciado": "Entre esas sustancias se incluyen, en cualquier caso:",
+      "opciones": [
+        "Los medicamentos u otras sustancias que alteren el estado físico o mental apropiado para circular",
+        "Solo las bebidas isotónicas en algunos supuestos y con límites",
+        "Únicamente el agua mineral cuando lo pida la norma",
+        "Exclusivamente los caramelos si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Un medicamento que altere el estado para circular queda incluido. La norma dice: «entre las que se incluirán, en cualquier caso, los medicamentos u otras sustancias bajo cuyo efecto se altere el estado físico o mental apropiado para circular sin peligro».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-022",
+      "ley": "rd-1428-2003",
+      "articulo": "28.1.a",
+      "enunciado": "Las pruebas de drogas consisten normalmente en:",
+      "opciones": [
+        "Solo un test de alcoholemia",
+        "El reconocimiento médico y los análisis clínicos que se estimen más adecuados",
+        "Únicamente una entrevista cuando lo pida la norma",
+        "Exclusivamente una prueba de velocidad"
+      ],
+      "correcta": 1,
+      "explicacion": "El reglamento prevé reconocimiento médico y análisis clínicos. La norma dice: «Las pruebas consistirán normalmente en el reconocimiento médico de la persona obligada y en los análisis clínicos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-023",
+      "ley": "rd-1428-2003",
+      "articulo": "28.1.b",
+      "enunciado": "Quien se niegue a las pruebas de drogas puede ver:",
+      "opciones": [
+        "Anulado el seguro de forma automática",
+        "Retirado el DNI",
+        "Inmovilizado el vehículo",
+        "Cerrado el domicilio"
+      ],
+      "correcta": 2,
+      "explicacion": "La negativa permite inmovilizar el vehículo. La norma dice: «En los casos de negativa a efectuar dichas pruebas, el agente podrá proceder a la inmediata inmovilización del vehículo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-024",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.5",
+      "enunciado": "Cuando la prueba de contraste arroje resultado positivo:",
+      "opciones": [
+        "La paga siempre la Administración",
+        "Es gratuita en todo caso",
+        "La abona el ayuntamiento",
+        "Será abonada por el interesado"
+      ],
+      "correcta": 3,
+      "explicacion": "El contraste positivo lo paga el interesado. La norma dice: «Cuando la prueba de contraste arroje un resultado positivo será abonada por el interesado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-025",
+      "ley": "rd-1428-2003",
+      "articulo": "23.3",
+      "enunciado": "El interesado tiene derecho a contrastar los resultados mediante:",
+      "opciones": [
+        "Análisis de sangre, orina u otros análogos",
+        "Solo una nueva declaración",
+        "Únicamente un test de visión",
+        "Exclusivamente una prueba de esfuerzo"
+      ],
+      "correcta": 0,
+      "explicacion": "El contraste puede hacerse con análisis clínicos. La norma dice: «y a contrastar los resultados obtenidos mediante análisis de sangre, orina u otros análogos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-026",
+      "ley": "rdleg-6-2015",
+      "articulo": "4.e",
+      "enunciado": "Corresponde a la Administración General del Estado:",
+      "opciones": [
+        "Solo fijar el precio de los etilómetros",
+        "Determinar las drogas que pueden afectar a la conducción y las pruebas para detectarlas",
+        "Únicamente homologar talleres cuando lo pida la norma",
+        "Exclusivamente expedir el permiso B si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "El Estado determina drogas, pruebas y niveles. La norma dice: «La determinación de las drogas que puedan afectar a la conducción, así como de las pruebas para su detección y, en su caso, sus niveles máximos».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-027",
+      "ley": "rd-1428-2003",
+      "articulo": "26.2",
+      "enunciado": "Las infracciones sobre alcohol o negativa a las pruebas tienen la consideración de:",
+      "opciones": [
+        "Leves",
+        "Graves, siempre",
+        "Muy graves",
+        "Sin calificación"
+      ],
+      "correcta": 2,
+      "explicacion": "Esas infracciones son muy graves. La norma dice: «tendrán la consideración de infracciones muy graves».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    },
+    {
+      "id": "pla-t41-028",
+      "ley": "rdleg-6-2015",
+      "articulo": "14.3",
+      "enunciado": "Si no pueden realizarse las pruebas de aire o saliva, se puede ordenar:",
+      "opciones": [
+        "La retirada inmediata del vehículo, sin más",
+        "Un juicio inmediato",
+        "La anulación del seguro",
+        "El reconocimiento médico o los análisis clínicos más adecuados"
+      ],
+      "correcta": 3,
+      "explicacion": "Si fallan las pruebas ordinarias, cabe el reconocimiento médico. La norma dice: «se podrá ordenar el reconocimiento médico del sujeto o la realización de los análisis clínicos que los facultativos del centro sanitario al que sea trasladado estimen más adecuados».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 41
+      }
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 10. Fuentes del Derecho administrativo.",
+  "preguntas": [
+    {
+      "id": "pla-t10-001",
+      "ley": "constitucion",
+      "articulo": "9.3",
+      "enunciado": "La Constitución garantiza, entre otros, el principio de:",
+      "opciones": [
+        "Jerarquía normativa",
+        "Oportunidad política",
+        "Costumbre contra ley",
+        "Discrecionalidad absoluta"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 9.3 consagra la jerarquía normativa. La norma dice: «La Constitución garantiza el principio de legalidad, la jerarquía normativa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-002",
+      "ley": "constitucion",
+      "articulo": "81.1",
+      "enunciado": "Son leyes orgánicas, entre otras, las relativas:",
+      "opciones": [
+        "A cualquier materia de tráfico urbano, aunque no siempre",
+        "Al desarrollo de los derechos fundamentales y de las libertades públicas",
+        "Solo a la organización de un ministerio",
+        "Exclusivamente a las ordenanzas fiscales"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 81 reserva a ley orgánica, entre otras, el desarrollo de derechos fundamentales. La norma dice: «Son leyes orgánicas las relativas al desarrollo de los derechos fundamentales y de las libertades públicas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-003",
+      "ley": "constitucion",
+      "articulo": "81.2",
+      "enunciado": "La aprobación de una ley orgánica exige en el Congreso:",
+      "opciones": [
+        "Mayoría simple en primera lectura, aunque no siempre",
+        "Unanimidad de todos los diputados",
+        "Mayoría absoluta en una votación final sobre el conjunto del proyecto",
+        "Solo el voto del presidente de la Cámara"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley orgánica requiere mayoría absoluta del Congreso en votación final. La norma dice: «exigirá mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-004",
+      "ley": "constitucion",
+      "articulo": "82.1",
+      "enunciado": "Las Cortes pueden delegar en el Gobierno la potestad de dictar normas con rango de ley:",
+      "opciones": [
+        "Sobre cualquier materia, incluidas las de ley orgánica",
+        "Solo sobre ordenanzas municipales",
+        "Únicamente en estado de sitio",
+        "Sobre materias determinadas no incluidas en el artículo 81"
+      ],
+      "correcta": 3,
+      "explicacion": "La delegación legislativa no puede recaer sobre materias de ley orgánica. La norma dice: «Las Cortes Generales podrán delegar en el Gobierno la potestad de dictar normas con rango de ley sobre materias determinadas no incluidas en el artículo anterior».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-005",
+      "ley": "constitucion",
+      "articulo": "85",
+      "enunciado": "Las disposiciones del Gobierno que contienen legislación delegada se llaman:",
+      "opciones": [
+        "Decretos legislativos",
+        "Decretos-leyes",
+        "Órdenes ministeriales",
+        "Bandos"
+      ],
+      "correcta": 0,
+      "explicacion": "La legislación delegada adopta la forma de decreto legislativo. La norma dice: «recibirán el título de Decretos Legislativos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-006",
+      "ley": "constitucion",
+      "articulo": "86.1",
+      "enunciado": "En caso de extraordinaria y urgente necesidad, el Gobierno puede dictar:",
+      "opciones": [
+        "Leyes orgánicas",
+        "Decretos-leyes",
+        "Estatutos de autonomía",
+        "Sentencias"
+      ],
+      "correcta": 1,
+      "explicacion": "El decreto-ley es la norma provisional de urgencia del Gobierno. La norma dice: «el Gobierno podrá dictar disposiciones legislativas provisionales que tomarán la forma de Decretos-leyes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-007",
+      "ley": "constitucion",
+      "articulo": "86.1",
+      "enunciado": "El decreto-ley no puede afectar, entre otras materias:",
+      "opciones": [
+        "A ninguna materia económica",
+        "Solo a los bandos municipales",
+        "Al régimen de las Comunidades Autónomas ni al Derecho electoral general",
+        "Únicamente a los tratados internacionales ya ratificados"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay materias vedadas al decreto-ley, entre ellas el régimen autonómico y el electoral general. La norma dice: «al régimen de las Comunidades Autónomas ni al Derecho electoral general».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-008",
+      "ley": "constitucion",
+      "articulo": "86.2",
+      "enunciado": "El Congreso debe pronunciarse sobre la convalidación del decreto-ley en el plazo de:",
+      "opciones": [
+        "Veinticuatro horas",
+        "Diez días en algunos supuestos",
+        "Seis meses",
+        "Treinta días desde su promulgación"
+      ],
+      "correcta": 3,
+      "explicacion": "La convalidación o derogación debe producirse en treinta días. La norma dice: «en el plazo de los treinta días siguientes a su promulgación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-009",
+      "ley": "ley-39-2015",
+      "articulo": "128.2",
+      "enunciado": "Los reglamentos no pueden:",
+      "opciones": [
+        "Tipificar delitos, faltas o infracciones, ni establecer penas, sanciones o tributos",
+        "Desarrollar una ley en aspectos técnicos",
+        "Organizar un servicio administrativo cuando lo pida la norma",
+        "Fijar modelos de solicitud si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La reserva de ley impide que el reglamento cree por sí solo infracciones, sanciones o tributos. La norma dice: «no podrán tipificar delitos, faltas o infracciones administrativas, establecer penas o sanciones, así como tributos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-010",
+      "ley": "ley-39-2015",
+      "articulo": "128.3",
+      "enunciado": "Ninguna disposición administrativa puede:",
+      "opciones": [
+        "Desarrollar una ley",
+        "Vulnerar los preceptos de otra de rango superior",
+        "Ser publicada en un diario oficial",
+        "Regular un procedimiento interno"
+      ],
+      "correcta": 1,
+      "explicacion": "La jerarquía impide que una norma administrativa contradiga otra superior. La norma dice: «Ninguna disposición administrativa podrá vulnerar los preceptos de otra de rango superior».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-011",
+      "ley": "ley-39-2015",
+      "articulo": "129.1",
+      "enunciado": "En la potestad reglamentaria, las administraciones actúan según los principios de:",
+      "opciones": [
+        "Oportunidad, reserva y secreto, aunque no siempre",
+        "Jerarquía militar y disciplina en algunos supuestos",
+        "Necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia",
+        "Libre apreciación sin motivación si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "Esos son los principios de buena regulación. La norma dice: «necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia, y eficiencia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-012",
+      "ley": "ley-50-1997",
+      "articulo": "24.2",
+      "enunciado": "En la Administración del Estado, los reglamentos se ordenan primero por:",
+      "opciones": [
+        "Las órdenes ministeriales, aunque no siempre",
+        "Los bandos de alcaldía en algunos supuestos y con límites",
+        "Las instrucciones de servicio cuando lo pida la norma",
+        "Las disposiciones aprobadas por Real Decreto del Presidente o del Consejo de Ministros"
+      ],
+      "correcta": 3,
+      "explicacion": "El real decreto ocupa el primer escalón de la jerarquía reglamentaria estatal. La norma dice: «Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en el Consejo de Ministros».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-04-03",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-013",
+      "ley": "ley-50-1997",
+      "articulo": "24.1.a",
+      "enunciado": "Los reales decretos-leyes son:",
+      "opciones": [
+        "Las decisiones que aprueban las normas previstas en el artículo 86 de la Constitución",
+        "Las ordenanzas fiscales municipales",
+        "Los reglamentos de un ayuntamiento cuando lo pida la norma",
+        "Las sentencias del Tribunal Supremo"
+      ],
+      "correcta": 0,
+      "explicacion": "El real decreto-ley es la forma de las normas del artículo 86. La norma dice: «Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-04-03",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-014",
+      "ley": "constitucion",
+      "articulo": "9.3",
+      "enunciado": "También garantiza la Constitución:",
+      "opciones": [
+        "El secreto de todas las normas",
+        "La publicidad de las normas y la seguridad jurídica",
+        "La irretroactividad de cualquier norma favorable",
+        "La arbitrariedad de los poderes públicos"
+      ],
+      "correcta": 1,
+      "explicacion": "Publicidad, irretroactividad desfavorable y seguridad jurídica forman parte del artículo 9.3. La norma dice: «la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-015",
+      "ley": "ley-39-2015",
+      "articulo": "128.1",
+      "enunciado": "La potestad reglamentaria corresponde, entre otros:",
+      "opciones": [
+        "Solo a los jueces, aunque no siempre",
+        "Exclusivamente a los sindicatos en algunos supuestos",
+        "Al Gobierno de la Nación y a los órganos de Gobierno de las comunidades autónomas",
+        "Únicamente al Tribunal Constitucional"
+      ],
+      "correcta": 2,
+      "explicacion": "Gobierno estatal y gobiernos autonómicos ejercen potestad reglamentaria. La norma dice: «El ejercicio de la potestad reglamentaria corresponde al Gobierno de la Nación, a los órganos de Gobierno de las Comunidades Autónomas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-016",
+      "ley": "constitucion",
+      "articulo": "82.3",
+      "enunciado": "La delegación legislativa debe otorgarse:",
+      "opciones": [
+        "De modo implícito y por tiempo indefinido",
+        "Por costumbre parlamentaria",
+        "Mediante bando municipal",
+        "De forma expresa, para materia concreta y con plazo"
+      ],
+      "correcta": 3,
+      "explicacion": "La delegación es expresa, concreta y temporal. La norma dice: «La delegación legislativa habrá de otorgarse al Gobierno de forma expresa para materia concreta y con fijación del plazo para su ejercicio».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-017",
+      "ley": "constitucion",
+      "articulo": "83.a",
+      "enunciado": "Las leyes de bases no pueden:",
+      "opciones": [
+        "Autorizar la modificación de la propia ley de bases",
+        "Fijar el plazo de la delegación",
+        "Delimitar el objeto de la delegación",
+        "Establecer principios para su ejercicio"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley de bases no puede autorizar su propia modificación por el Gobierno. La norma dice: «Autorizar la modificación de la propia ley de bases».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-018",
+      "ley": "ley-39-2015",
+      "articulo": "129.2",
+      "enunciado": "La iniciativa normativa debe estar justificada por:",
+      "opciones": [
+        "La conveniencia particular de un operador",
+        "Una razón de interés general",
+        "Una instrucción verbal",
+        "El silencio de los destinatarios"
+      ],
+      "correcta": 1,
+      "explicacion": "Necesidad y eficacia exigen una razón de interés general. La norma dice: «la iniciativa normativa debe estar justificada por una razón de interés general».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-019",
+      "ley": "ley-50-1997",
+      "articulo": "24.2",
+      "enunciado": "Por debajo del real decreto, en la jerarquía reglamentaria estatal, están:",
+      "opciones": [
+        "Las leyes orgánicas, aunque no siempre",
+        "Los estatutos de autonomía",
+        "Las disposiciones aprobadas por orden ministerial",
+        "Las sentencias firmes"
+      ],
+      "correcta": 2,
+      "explicacion": "La orden ministerial ocupa el segundo escalón reglamentario estatal. La norma dice: «Disposiciones aprobadas por Orden Ministerial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-04-03",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-020",
+      "ley": "constitucion",
+      "articulo": "86.2",
+      "enunciado": "Los decretos-leyes deben someterse inmediatamente a debate y votación de totalidad:",
+      "opciones": [
+        "Al Senado, en exclusiva",
+        "Al Tribunal Constitucional, sin las Cortes",
+        "A cada parlamento autonómico",
+        "Al Congreso de los Diputados"
+      ],
+      "correcta": 3,
+      "explicacion": "El control de convalidación corresponde al Congreso. La norma dice: «Los Decretos-leyes deberán ser inmediatamente sometidos a debate y votación de totalidad al Congreso de los Diputados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-021",
+      "ley": "ley-39-2015",
+      "articulo": "128.2",
+      "enunciado": "Los reglamentos no pueden regular materias que la Constitución reserva:",
+      "opciones": [
+        "A las Cortes Generales o a las asambleas legislativas de las comunidades autónomas",
+        "A cualquier funcionario en algunos supuestos",
+        "A las juntas de personal cuando lo pida la norma",
+        "A los colegios profesionales, en todo caso si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La reserva de ley limita el contenido posible del reglamento. La norma dice: «ni regular aquellas materias que la Constitución o los Estatutos de Autonomía reconocen de la competencia de las Cortes Generales o de las Asambleas Legislativas de las Comunidades Autónomas».",
+      "dificultad": 3,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-022",
+      "ley": "constitucion",
+      "articulo": "9.1",
+      "enunciado": "Están sujetos a la Constitución y al resto del ordenamiento:",
+      "opciones": [
+        "Solo los particulares",
+        "Los ciudadanos y los poderes públicos",
+        "Únicamente los jueces",
+        "Exclusivamente la Administración local"
+      ],
+      "correcta": 1,
+      "explicacion": "La sujeción al ordenamiento alcanza a ciudadanos y poderes públicos. La norma dice: «Los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    },
+    {
+      "id": "pla-t10-023",
+      "ley": "ley-39-2015",
+      "articulo": "129.1",
+      "enunciado": "La adecuación a los principios de buena regulación debe justificarse:",
+      "opciones": [
+        "Solo en un informe verbal posterior",
+        "En un bando de la alcaldía",
+        "En la exposición de motivos o en el preámbulo",
+        "En la sentencia que aplique la norma"
+      ],
+      "correcta": 2,
+      "explicacion": "La justificación de la buena regulación figura en la exposición de motivos o en el preámbulo. La norma dice: «En la exposición de motivos o en el preámbulo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 10
+      }
+    }
+  ]
+}

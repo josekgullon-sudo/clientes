@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 18. Consumo y comercio.",
+  "preguntas": [
+    {
+      "id": "pla-t18-001",
+      "ley": "ley-13-2003",
+      "articulo": "1",
+      "enunciado": "La Ley 13/2003 tiene por objeto:",
+      "opciones": [
+        "La defensa y protección de las personas consumidoras en Andalucía",
+        "La regulación del tráfico interurbano",
+        "El régimen de la Policía Nacional",
+        "La ordenación del juego estatal si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley autonómica protege a consumidores y usuarios. La norma dice: «Constituye el objeto de esta Ley la defensa y protección de los consumidores y usuarios en la Comunidad Autónoma de Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-002",
+      "ley": "ley-13-2003",
+      "articulo": "2.1",
+      "enunciado": "Las administraciones andaluzas deben:",
+      "opciones": [
+        "Delegar esa defensa solo en empresas privadas",
+        "Garantizar con medidas eficaces la defensa de consumidores y usuarios",
+        "Limitarse a informar sin actuar",
+        "Dejar la materia a cada establecimiento"
+      ],
+      "correcta": 1,
+      "explicacion": "La garantía pública de la defensa del consumidor es un mandato legal. La norma dice: «las Administraciones Públicas de Andalucía garantizarán con medidas eficaces la defensa y protección de los consumidores y usuarios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-003",
+      "ley": "ley-13-2003",
+      "articulo": "4",
+      "enunciado": "La ley reconoce derechos de:",
+      "opciones": [
+        "Solo de los comerciantes mayoristas",
+        "Únicamente de las administraciones",
+        "Los consumidores y usuarios",
+        "Exclusivamente de los fabricantes extranjeros"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4 enumera derechos de consumidores y usuarios. La norma dice: «Artículo 4. Derechos de los consumidores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-004",
+      "ley": "dl-1-2012",
+      "articulo": "1",
+      "enunciado": "El texto refundido de comercio interior andaluz regula:",
+      "opciones": [
+        "El comercio exterior de la Unión",
+        "El tráfico aéreo",
+        "La seguridad ciudadana estatal",
+        "El comercio interior en Andalucía"
+      ],
+      "correcta": 3,
+      "explicacion": "La norma ordena el comercio interior autonómico. La norma dice: «la regulación administrativa del comercio interior en el ámbito de la Comunidad Autónoma de Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-23",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-005",
+      "ley": "dl-1-2012",
+      "articulo": "2.1",
+      "enunciado": "El texto refundido se aplica a las actividades comerciales:",
+      "opciones": [
+        "Realizadas en el ámbito territorial de Andalucía",
+        "Solo si se realizan fuera de España",
+        "Únicamente si las hace una administración",
+        "Exclusivamente si hay venta ambulante"
+      ],
+      "correcta": 0,
+      "explicacion": "El ámbito territorial de aplicación es Andalucía. La norma dice: «actividades comerciales realizadas en el ámbito territorial de Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-23",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-006",
+      "ley": "ley-13-2003",
+      "articulo": "2.3",
+      "enunciado": "Para defender a consumidores, las administraciones fomentan:",
+      "opciones": [
+        "La publicidad engañosa",
+        "El asociacionismo de consumo",
+        "La venta sin información",
+        "El cierre de las hojas de quejas"
+      ],
+      "correcta": 1,
+      "explicacion": "El asociacionismo de consumo es un instrumento básico de protección. La norma dice: «fomentarán el asociacionismo de consumo como un instrumento básico de protección al consumidor y usuario».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-007",
+      "ley": "ley-7-1985",
+      "articulo": "25.2",
+      "enunciado": "El municipio puede ejercer, en los términos legales:",
+      "opciones": [
+        "La fijación de aranceles aduaneros, aunque no siempre",
+        "La emisión de moneda en algunos supuestos",
+        "La inspección y sanción de establecimientos y actividades comerciales",
+        "La regulación del comercio exterior"
+      ],
+      "correcta": 2,
+      "explicacion": "La LRBRL atribuye al municipio esa inspección y sanción comercial. La norma dice: «Inspección y sanción de establecimientos y actividades comerciales.».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-008",
+      "ley": "ley-13-2003",
+      "articulo": "1",
+      "enunciado": "La competencia autonómica de consumo se apoya en:",
+      "opciones": [
+        "Solo en un bando municipal",
+        "Únicamente en un tratado local",
+        "Exclusivamente en una ordenanza de tráfico",
+        "El artículo 51 de la Constitución y el Estatuto de Autonomía"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley invoca el mandato constitucional de defensa de los consumidores. La norma dice: «en cumplimiento del mandato establecido en el artículo 51.1 y 2 de la Constitución Española».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-009",
+      "ley": "dl-1-2012",
+      "articulo": "2.2",
+      "enunciado": "Quedan fuera del texto refundido, en los aspectos previstos:",
+      "opciones": [
+        "Las actividades reguladas por legislación especial",
+        "Todo el comercio minorista",
+        "Cualquier venta en establecimiento",
+        "Todas las actividades de hostelería"
+      ],
+      "correcta": 0,
+      "explicacion": "La legislación especial desplaza al texto refundido en esos aspectos. La norma dice: «Quedan excluidas del ámbito del presente Texto Refundido aquellas actividades comerciales que, en razón de su objeto, se encuentren reguladas por una legislación especial».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-03-23",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-010",
+      "ley": "ley-13-2003",
+      "articulo": "3.a",
+      "enunciado": "Son consumidores y usuarios:",
+      "opciones": [
+        "Solo las empresas mayoristas, aunque no siempre",
+        "Quienes tengan esa condición según el texto refundido estatal de 2007",
+        "Únicamente las administraciones",
+        "Exclusivamente los fabricantes"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley andaluza remite al concepto estatal de consumidor. La norma dice: «las personas físicas, jurídicas y entidades sin personalidad jurídica que gocen de esa condición de acuerdo con el artículo 3 del Real Decreto Legislativo 1/2007».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-011",
+      "ley": "ley-13-2003",
+      "articulo": "2.2",
+      "enunciado": "Hay especial deber de protección del consumidor:",
+      "opciones": [
+        "Solo en periodo de rebajas, aunque no siempre",
+        "Únicamente en festivos locales en algunos supuestos",
+        "En situaciones catastróficas, de emergencia o de grave perturbación del abastecimiento",
+        "Exclusivamente en ventas a distancia si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley refuerza la protección en emergencias y desabastecimiento. La norma dice: «en situaciones catastróficas o de emergencia, o de perturbación grave en el abastecimiento o suministro de bienes de primera necesidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-012",
+      "ley": "dl-1-2012",
+      "articulo": "1",
+      "enunciado": "La finalidad del texto refundido es:",
+      "opciones": [
+        "Suprimir el comercio minorista",
+        "Sustituir a la Policía Local",
+        "Regular el Código Penal",
+        "Ordenar y modernizar la distribución comercial"
+      ],
+      "correcta": 3,
+      "explicacion": "La norma busca ordenar y modernizar la distribución comercial. La norma dice: «con la finalidad de ordenar y modernizar el sector de la distribución comercial».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-23",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-013",
+      "ley": "ley-13-2003",
+      "articulo": "3.d",
+      "enunciado": "Son bienes de primera necesidad y servicios esenciales:",
+      "opciones": [
+        "Los básicos o de uso o consumo común, ordinario y generalizado",
+        "Solo los de lujo",
+        "Únicamente los importados",
+        "Exclusivamente los servicios financieros"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley define así los bienes de primera necesidad y servicios esenciales. La norma dice: «Aquellos que por sus singulares características resulten básicos para los consumidores, o sean de uso o consumo común ordinario y generalizado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-014",
+      "ley": "ley-7-1985",
+      "articulo": "84.1",
+      "enunciado": "La Policía Local, como policía administrativa, vigila:",
+      "opciones": [
+        "Solo el Código Penal militar",
+        "El cumplimiento de ordenanzas, bandos y demás disposiciones municipales",
+        "Únicamente el tráfico aéreo cuando lo pida la norma",
+        "Exclusivamente el régimen aduanero"
+      ],
+      "correcta": 1,
+      "explicacion": "La policía administrativa local se proyecta sobre ordenanzas y bandos. La norma dice: «Ordenanzas y bandos.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-015",
+      "ley": "ley-13-2003",
+      "articulo": "4",
+      "enunciado": "Entre los derechos de las personas consumidoras está la protección frente a:",
+      "opciones": [
+        "Cualquier decisión de compra libre",
+        "La obligación de pagar el precio pactado",
+        "Los riesgos para la salud y la seguridad, en los términos de la ley",
+        "El deber de identificarse ante un requerimiento legal"
+      ],
+      "correcta": 2,
+      "explicacion": "El catálogo legal de derechos incluye la protección de salud y seguridad. La norma dice: «Artículo 4. Derechos de los consumidores».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-016",
+      "ley": "dl-1-2012",
+      "articulo": "2.1",
+      "enunciado": "El ámbito territorial de aplicación es:",
+      "opciones": [
+        "Solo Sevilla",
+        "Únicamente el territorio estatal completo",
+        "Exclusivamente Ceuta y Melilla",
+        "Andalucía"
+      ],
+      "correcta": 3,
+      "explicacion": "El texto refundido se aplica a quienes operan en Andalucía. La norma dice: «en Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-23",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-017",
+      "ley": "ley-13-2003",
+      "articulo": "2.1",
+      "enunciado": "La defensa del consumidor se ejerce:",
+      "opciones": [
+        "Dentro del ámbito de competencia de cada administración andaluza",
+        "Sin límite competencial alguno en algunos supuestos",
+        "Solo por el Estado, nunca por Andalucía",
+        "Únicamente por los tribunales penales"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada administración actúa en su ámbito competencial. La norma dice: «dentro del ámbito de su competencia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-018",
+      "ley": "ley-13-2003",
+      "articulo": "3.e",
+      "enunciado": "Los órganos de defensa del consumidor son:",
+      "opciones": [
+        "Los tribunales penales, en exclusiva",
+        "Los órganos administrativos que ejercen esas competencias",
+        "Las empresas denunciadas",
+        "Los sindicatos policiales"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley define así los órganos de defensa del consumidor. La norma dice: «Los órganos administrativos que, en las Administraciones Públicas que tienen atribuidas competencias en materia de defensa y protección de los consumidores, ejercen dichas competencias».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-019",
+      "ley": "dl-1-2012",
+      "articulo": "1",
+      "enunciado": "El comercio interior andaluz se regula:",
+      "opciones": [
+        "Solo por normas penales",
+        "Únicamente por tratados internacionales",
+        "Administrativamente, en el ámbito de la Comunidad Autónoma",
+        "Exclusivamente por bandos de un día"
+      ],
+      "correcta": 2,
+      "explicacion": "Se trata de una regulación administrativa autonómica. La norma dice: «regulación administrativa del comercio interior».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-03-23",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-020",
+      "ley": "ley-13-2003",
+      "articulo": "1",
+      "enunciado": "La protección se dirige a:",
+      "opciones": [
+        "Solo a turistas extranjeros",
+        "Únicamente a funcionarios",
+        "Exclusivamente a mayoristas",
+        "Consumidores y usuarios en Andalucía"
+      ],
+      "correcta": 3,
+      "explicacion": "El ámbito personal y territorial es el de consumidores en Andalucía. La norma dice: «los consumidores y usuarios en la Comunidad Autónoma de Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-021",
+      "ley": "ley-7-1985",
+      "articulo": "25.2",
+      "enunciado": "La policía administrativa local incluye también:",
+      "opciones": [
+        "La comunicación, autorización, inspección y sanción de espectáculos públicos",
+        "La declaración de estados de alarma en algunos supuestos",
+        "La firma de tratados cuando lo pida la norma",
+        "La reforma constitucional si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Los espectáculos públicos forman parte de las competencias municipales. La norma dice: «Comunicación, autorización, inspección y sanción de los espectáculos públicos.».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-022",
+      "ley": "ley-13-2003",
+      "articulo": "2.3",
+      "enunciado": "El asociacionismo de consumo se fomenta porque es:",
+      "opciones": [
+        "Un obstáculo para la inspección",
+        "Un instrumento básico de protección",
+        "Una actividad prohibida",
+        "Un órgano judicial"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley lo considera instrumento básico de protección. La norma dice: «como un instrumento básico de protección al consumidor y usuario».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-023",
+      "ley": "dl-1-2012",
+      "articulo": "2.2",
+      "enunciado": "Si una actividad comercial tiene legislación especial:",
+      "opciones": [
+        "Queda sin regulación alguna, aunque no siempre",
+        "Solo se aplica el Código Penal",
+        "Se rige por esa legislación en los aspectos que esta prevea",
+        "Decide libremente el comerciante"
+      ],
+      "correcta": 2,
+      "explicacion": "La norma especial prevalece en los aspectos que regula. La norma dice: «se encuentren reguladas por una legislación especial, en los aspectos previstos por éste».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-03-23",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-024",
+      "ley": "ley-13-2003",
+      "articulo": "3.b",
+      "enunciado": "Los destinatarios finales incluyen a:",
+      "opciones": [
+        "Solo a las administraciones públicas",
+        "Únicamente a los fabricantes en algunos supuestos",
+        "Exclusivamente a los transportistas cuando lo pida la norma",
+        "Las personas físicas que adquieren bienes o servicios para uso personal, familiar o doméstico"
+      ],
+      "correcta": 3,
+      "explicacion": "El destinatario final típico es quien usa el bien o servicio en el ámbito personal o doméstico. La norma dice: «Las personas físicas que adquieran, utilicen o disfruten bienes o servicios cuya exclusiva finalidad sea el uso o disfrute personal, familiar o doméstico».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-025",
+      "ley": "ley-13-2003",
+      "articulo": "2.1",
+      "enunciado": "La garantía de defensa del consumidor corresponde a:",
+      "opciones": [
+        "Las administraciones públicas de Andalucía",
+        "Solo a las empresas",
+        "Únicamente a los consumidores, sin apoyo público",
+        "Exclusivamente a la Unión Europea"
+      ],
+      "correcta": 0,
+      "explicacion": "La garantía es un deber de las administraciones andaluzas. La norma dice: «las Administraciones Públicas de Andalucía garantizarán con medidas eficaces».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-026",
+      "ley": "ley-7-1985",
+      "articulo": "21.1.e",
+      "enunciado": "Los bandos, instrumento de policía administrativa, los dicta:",
+      "opciones": [
+        "El Pleno, en todo caso",
+        "El alcalde",
+        "La diputación",
+        "El Gobierno de la nación"
+      ],
+      "correcta": 1,
+      "explicacion": "Dictar bandos es atribución del alcalde. La norma dice: «Dictar bandos.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-027",
+      "ley": "ley-13-2003",
+      "articulo": "4",
+      "enunciado": "Los derechos de consumo se ejercen:",
+      "opciones": [
+        "Sin ningún límite legal, aunque no siempre",
+        "Solo si lo autoriza el comerciante",
+        "En los términos de la Ley 13/2003 y de la normativa aplicable",
+        "Únicamente en juicio penal"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 4 concreta los derechos de las personas consumidoras. La norma dice: «Artículo 4. Derechos de los consumidores».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    },
+    {
+      "id": "pla-t18-028",
+      "ley": "dl-1-2012",
+      "articulo": "1",
+      "enunciado": "El texto refundido se aprueba para Andalucía con el fin de:",
+      "opciones": [
+        "Eliminar la inspección municipal",
+        "Sustituir las hojas de quejas",
+        "Derogar la defensa del consumidor",
+        "Ordenar y modernizar la distribución comercial"
+      ],
+      "correcta": 3,
+      "explicacion": "Esa es la finalidad declarada de la norma comercial autonómica. La norma dice: «ordenar y modernizar el sector de la distribución comercial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-03-23",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 18
+      }
+    }
+  ]
+}

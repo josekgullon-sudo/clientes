@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 38. Permiso y licencia de conducción.",
+  "preguntas": [
+    {
+      "id": "pla-t38-001",
+      "ley": "rd-818-2009",
+      "articulo": "1.1",
+      "enunciado": "La conducción de vehículos de motor y ciclomotores exige:",
+      "opciones": [
+        "Haber obtenido previamente el permiso o la licencia de conducción",
+        "Solo el DNI en vigor en algunos supuestos",
+        "Únicamente el seguro del vehículo",
+        "Exclusivamente el permiso de circulación"
+      ],
+      "correcta": 0,
+      "explicacion": "Sin permiso o licencia no se puede conducir esos vehículos. La norma dice: «exigirá haber obtenido previamente el permiso o la licencia de conducción».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-002",
+      "ley": "rd-818-2009",
+      "articulo": "1.2",
+      "enunciado": "Los permisos y licencias de conducción son:",
+      "opciones": [
+        "De libre concesión municipal",
+        "De otorgamiento y contenido reglados",
+        "Discrecionales de cada autoescuela",
+        "Meramente honoríficos"
+      ],
+      "correcta": 1,
+      "explicacion": "Su concesión está reglada y depende de aptitudes y conocimientos. La norma dice: «Los permisos y licencias de conducción son de otorgamiento y contenido reglados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-003",
+      "ley": "rd-818-2009",
+      "articulo": "2",
+      "enunciado": "Los permisos y licencias de conducción los expiden:",
+      "opciones": [
+        "Cada ayuntamiento, siempre, aunque no siempre",
+        "La Policía Local, en exclusiva",
+        "Las Jefaturas Provinciales de Tráfico, con las excepciones reglamentarias",
+        "Las diputaciones provinciales si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La expedición corresponde a las Jefaturas Provinciales de Tráfico. La norma dice: «serán expedidos por las Jefaturas Provinciales de Tráfico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-004",
+      "ley": "rd-818-2009",
+      "articulo": "4.1",
+      "enunciado": "Todas las clases de permiso de una persona deben constar:",
+      "opciones": [
+        "En un documento por cada clase",
+        "Solo en el DNI",
+        "Únicamente en el seguro",
+        "En un único documento"
+      ],
+      "correcta": 3,
+      "explicacion": "El permiso reúne todas las clases en un solo documento. La norma dice: «Todas las clases de permiso de conducción de las que sea titular una persona deberán constar en un único documento».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-005",
+      "ley": "rd-818-2009",
+      "articulo": "4.2",
+      "enunciado": "La edad mínima para obtener el permiso AM es:",
+      "opciones": [
+        "Quince años cumplidos",
+        "Catorce años",
+        "Dieciséis años",
+        "Dieciocho años"
+      ],
+      "correcta": 0,
+      "explicacion": "El permiso AM se obtiene con quince años cumplidos. La norma dice: «Ciclomotores de dos o tres ruedas y cuatriciclos ligeros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-006",
+      "ley": "rd-818-2009",
+      "articulo": "4.2",
+      "enunciado": "El permiso A1 puede obtenerse a partir de:",
+      "opciones": [
+        "Catorce años",
+        "Dieciséis años cumplidos",
+        "Quince años cuando lo pida la norma",
+        "Dieciocho años"
+      ],
+      "correcta": 1,
+      "explicacion": "El A1 exige dieciséis años cumplidos. La norma dice: «Motocicletas con una cilindrada máxima de 125 cm3, una potencia máxima de 11 kW y una relación potencia/peso máxima de 0,1 kW/kg».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-007",
+      "ley": "rd-818-2009",
+      "articulo": "4.2",
+      "enunciado": "El permiso B exige, como regla general:",
+      "opciones": [
+        "Dieciséis años",
+        "Quince años en algunos supuestos",
+        "Dieciocho años cumplidos",
+        "Veintiún años"
+      ],
+      "correcta": 2,
+      "explicacion": "El permiso B se obtiene con dieciocho años cumplidos. La norma dice: «Automóviles cuya masa máxima autorizada no exceda de 3.500 kg que estén diseñados y construidos para el transporte de no más de ocho pasajeros además del conductor».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-008",
+      "ley": "rd-818-2009",
+      "articulo": "5.1.a",
+      "enunciado": "El permiso de la clase A solo puede expedirse a quien ya sea titular de:",
+      "opciones": [
+        "Un permiso AM, sin más requisitos",
+        "Una licencia agrícola en algunos supuestos",
+        "Un permiso B de un mes",
+        "Un permiso A2 en vigor con, al menos, dos años de antigüedad"
+      ],
+      "correcta": 3,
+      "explicacion": "El acceso al A exige experiencia previa con el A2. La norma dice: «El permiso de la clase A sólo podrá expedirse a conductores que ya sean titulares de un permiso en vigor de la clase A2 con, al menos, dos años de antigüedad».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-009",
+      "ley": "rd-818-2009",
+      "articulo": "5.1.b",
+      "enunciado": "Los permisos C1, C, D1 y D solo pueden expedirse a quien ya sea titular de:",
+      "opciones": [
+        "Un permiso B en vigor",
+        "Un permiso AM",
+        "Una licencia de ciclomotor",
+        "Un permiso internacional caducado"
+      ],
+      "correcta": 0,
+      "explicacion": "Esos permisos profesionales parten del B. La norma dice: «El permiso de las clases C1, C, D1 y D sólo podrá expedirse a conductores que ya sean titulares de un permiso en vigor de la clase B».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-010",
+      "ley": "rd-818-2009",
+      "articulo": "6.1.a",
+      "enunciado": "La licencia para vehículos de personas de movilidad reducida exige:",
+      "opciones": [
+        "Doce años",
+        "Catorce años cumplidos",
+        "Dieciséis años",
+        "Dieciocho años"
+      ],
+      "correcta": 1,
+      "explicacion": "Esa licencia se obtiene con catorce años. La norma dice: «La edad mínima para obtenerla será de catorce años cumplidos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-011",
+      "ley": "rd-818-2009",
+      "articulo": "6.1.a",
+      "enunciado": "Hasta los dieciséis años, la licencia de movilidad reducida:",
+      "opciones": [
+        "Autoriza a llevar cualquier número de pasajeros",
+        "Sustituye al permiso B",
+        "No autoriza a transportar pasajeros",
+        "Permite conducir camiones"
+      ],
+      "correcta": 2,
+      "explicacion": "Hasta los dieciséis años no se pueden llevar pasajeros. La norma dice: «hasta los dieciséis años cumplidos no autorizará a transportar pasajeros en el vehículo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-012",
+      "ley": "rd-818-2009",
+      "articulo": "6.1.b",
+      "enunciado": "La licencia para vehículos especiales agrícolas exige:",
+      "opciones": [
+        "Catorce años",
+        "Quince años en algunos supuestos",
+        "Dieciocho años",
+        "Dieciséis años cumplidos"
+      ],
+      "correcta": 3,
+      "explicacion": "Esa licencia agrícola se obtiene con dieciséis años. La norma dice: «La edad mínima para obtenerla será de dieciséis años cumplidos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-013",
+      "ley": "rd-818-2009",
+      "articulo": "7.1.b",
+      "enunciado": "Para obtener un permiso o licencia se requiere:",
+      "opciones": [
+        "No estar privado por resolución judicial del derecho a conducir",
+        "Tener un vehículo propio en algunos supuestos",
+        "Residir en una capital de provincia",
+        "Pertenecer a una autoescuela concreta"
+      ],
+      "correcta": 0,
+      "explicacion": "La privación judicial del derecho a conducir impide obtenerlo. La norma dice: «No estar privado por resolución judicial del derecho a conducir vehículos de motor y ciclomotores».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-014",
+      "ley": "rd-818-2009",
+      "articulo": "12.1",
+      "enunciado": "El permiso C, mientras el titular no cumpla sesenta y cinco años, tiene una vigencia de:",
+      "opciones": [
+        "Diez años",
+        "Cinco años",
+        "Dos años",
+        "Un año"
+      ],
+      "correcta": 1,
+      "explicacion": "Los permisos profesionales caducan antes que el B. La norma dice: «tendrá un período de vigencia de cinco años mientras su titular no cumpla los sesenta y cinco años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-015",
+      "ley": "rd-818-2009",
+      "articulo": "12.2",
+      "enunciado": "El permiso B, mientras el titular no cumpla sesenta y cinco años, tiene una vigencia de:",
+      "opciones": [
+        "Cinco años",
+        "Tres años",
+        "Diez años",
+        "Quince años"
+      ],
+      "correcta": 2,
+      "explicacion": "El B y las licencias duran diez años hasta esa edad. La norma dice: «tendrán un período de vigencia de diez años mientras su titular no cumpla los sesenta y cinco años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-016",
+      "ley": "rd-818-2009",
+      "articulo": "12.2",
+      "enunciado": "A partir de los sesenta y cinco años, el permiso B y la licencia tienen una vigencia de:",
+      "opciones": [
+        "Diez años",
+        "Un año",
+        "Quince años",
+        "Cinco años"
+      ],
+      "correcta": 3,
+      "explicacion": "Desde los sesenta y cinco años la vigencia se reduce a cinco años. La norma dice: «y de cinco años a partir de esa edad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-017",
+      "ley": "rd-818-2009",
+      "articulo": "12.1",
+      "enunciado": "A partir de los sesenta y cinco años, el permiso C tiene una vigencia de:",
+      "opciones": [
+        "Tres años",
+        "Diez años",
+        "Cinco años",
+        "Un año"
+      ],
+      "correcta": 0,
+      "explicacion": "Los permisos profesionales pasan a tres años desde esa edad. La norma dice: «y de tres años a partir de esa edad».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-018",
+      "ley": "rd-818-2009",
+      "articulo": "15.1",
+      "enunciado": "Los permisos de la Unión Europea o del Espacio Económico Europeo:",
+      "opciones": [
+        "Carecen de validez en España, aunque no siempre en ese supuesto",
+        "Mantienen su validez en España en las condiciones de origen, con la edad exigida al permiso español equivalente",
+        "Solo valen un mes cuando lo pida la norma y con límites en ese supuesto",
+        "Deben canjearse el mismo día de entrada si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "Esos permisos son válidos en España con el matiz de la edad. La norma dice: «mantendrán su validez en España, en las condiciones en que hubieran sido expedidos en su lugar de origen».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-019",
+      "ley": "rd-818-2009",
+      "articulo": "15.2",
+      "enunciado": "No son válidos para conducir en España los permisos de esos Estados que estén:",
+      "opciones": [
+        "Expedidos en otro idioma, aunque no siempre",
+        "Acompañados de traducción en algunos supuestos",
+        "Restringidos, suspendidos o retirados en cualquiera de ellos o en España",
+        "Vigentes y sin restricciones"
+      ],
+      "correcta": 2,
+      "explicacion": "La restricción, suspensión o retirada impide conducir en España. La norma dice: «no serán válidos para conducir en España los permisos de conducción expedidos por alguno de dichos Estados que estén restringidos, suspendidos o retirados».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-020",
+      "ley": "rd-818-2009",
+      "articulo": "21.1.a",
+      "enunciado": "Son válidos en España los permisos nacionales de otros países expedidos conforme a:",
+      "opciones": [
+        "Solo un certificado de empadronamiento",
+        "Únicamente el seguro del país de origen",
+        "Exclusivamente un visado turístico cuando lo pida la norma",
+        "El anexo 9 del Convenio de Ginebra de 1949 o el anexo 6 del Convenio de Viena de 1968"
+      ],
+      "correcta": 3,
+      "explicacion": "Esos convenios sirven de modelo para la validez. La norma dice: «Los nacionales de otros países que estén expedidos de conformidad con el anexo 9 del Convenio Internacional de Ginebra, de 19 de septiembre de 1949».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-021",
+      "ley": "rd-818-2009",
+      "articulo": "21.1.b",
+      "enunciado": "También son válidos los permisos de otros países que estén:",
+      "opciones": [
+        "Redactados en castellano o acompañados de una traducción oficial",
+        "Escritos solo a mano en algunos supuestos",
+        "Sin fotografía cuando lo pida la norma",
+        "Caducados hace más de un año"
+      ],
+      "correcta": 0,
+      "explicacion": "El castellano o la traducción oficial permiten su uso. La norma dice: «Los nacionales de otros países que estén redactados en castellano o vayan acompañados de una traducción oficial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-022",
+      "ley": "rd-818-2009",
+      "articulo": "35.1",
+      "enunciado": "Se declara la pérdida de vigencia de la autorización cuando el titular:",
+      "opciones": [
+        "Cambia de domicilio dentro del municipio, aunque no siempre",
+        "No posee los requisitos para su otorgamiento o ha perdido totalmente los puntos",
+        "Renueva el seguro cuando lo pida la norma",
+        "Pasa la ITV si media autorización y con límites"
+      ],
+      "correcta": 1,
+      "explicacion": "La pérdida de requisitos o de todos los puntos extingue la vigencia. La norma dice: «Se declarará la pérdida de vigencia de las autorizaciones administrativas cuyo titular no posea los requisitos para su otorgamiento o haya perdido totalmente su asignación de puntos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-023",
+      "ley": "rd-818-2009",
+      "articulo": "35.2",
+      "enunciado": "La competencia para declarar la pérdida de vigencia corresponde:",
+      "opciones": [
+        "Al alcalde, siempre",
+        "A la Policía Local, en exclusiva",
+        "Al Jefe Provincial de Tráfico",
+        "Al titular del vehículo"
+      ],
+      "correcta": 2,
+      "explicacion": "Esa declaración es competencia del Jefe Provincial de Tráfico. La norma dice: «La competencia para declarar la pérdida de vigencia corresponde al Jefe Provincial de Tráfico».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-024",
+      "ley": "rd-818-2009",
+      "articulo": "1.4",
+      "enunciado": "Ninguna persona puede ser titular de:",
+      "opciones": [
+        "Un permiso y un DNI a la vez, aunque no siempre",
+        "Un seguro y un permiso en algunos supuestos y con límites",
+        "Un permiso B y una ITV cuando lo pida la norma",
+        "Más de un permiso o de una licencia expedido por un Estado de la UE o del EEE"
+      ],
+      "correcta": 3,
+      "explicacion": "No se puede acumular más de un permiso de esos Estados. La norma dice: «Ninguna persona podrá ser titular de más de un permiso o de una licencia de conducción expedido por un Estado miembro de la Unión Europea».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-025",
+      "ley": "rd-818-2009",
+      "articulo": "4.2",
+      "enunciado": "El permiso A2 puede obtenerse a partir de:",
+      "opciones": [
+        "Dieciocho años cumplidos",
+        "Dieciséis años",
+        "Quince años cuando lo pida la norma",
+        "Veintiún años"
+      ],
+      "correcta": 0,
+      "explicacion": "El A2 exige dieciocho años cumplidos. La norma dice: «Motocicletas con una potencia máxima de 35 kW y una relación potencia/peso máxima de 0,2 kW/kg y no derivadas de un vehículo con más del doble de su potencia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-026",
+      "ley": "rd-818-2009",
+      "articulo": "4.2",
+      "enunciado": "El permiso A, como regla de edad, se obtiene a partir de:",
+      "opciones": [
+        "Dieciséis años",
+        "Veinte años cumplidos",
+        "Dieciocho años",
+        "Veinticinco años"
+      ],
+      "correcta": 1,
+      "explicacion": "El permiso A exige veinte años cumplidos. La norma dice: «Motocicletas y triciclos de motor».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-027",
+      "ley": "rd-818-2009",
+      "articulo": "7.1.a",
+      "enunciado": "En el caso de extranjeros, para obtener el permiso se exige acreditar residencia o estancia por estudios de:",
+      "opciones": [
+        "Un mes",
+        "Un año completo",
+        "Al menos seis meses",
+        "Diez años"
+      ],
+      "correcta": 2,
+      "explicacion": "Se exige esa residencia o estancia mínima. La norma dice: «acreditar la situación de residencia normal o estancia por estudios en España de, al menos, seis meses».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    },
+    {
+      "id": "pla-t38-028",
+      "ley": "rd-818-2009",
+      "articulo": "35.1",
+      "enunciado": "La resolución que declare la pérdida de vigencia debe notificarse en el plazo máximo de:",
+      "opciones": [
+        "Quince días",
+        "Un año",
+        "Diez días",
+        "Seis meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El plazo máximo de notificación es de seis meses. La norma dice: «La resolución que declare la pérdida de vigencia deberá ser notificada en el plazo máximo de seis meses».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-19",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 38
+      }
+    }
+  ]
+}

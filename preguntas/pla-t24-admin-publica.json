@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 24. Delitos contra la Administración pública.",
+  "preguntas": [
+    {
+      "id": "pla-t24-001",
+      "ley": "lo-10-1995",
+      "articulo": "404",
+      "enunciado": "La prevaricación administrativa la comete la autoridad o funcionario que:",
+      "opciones": [
+        "Dicta a sabiendas una resolución arbitraria en un asunto administrativo",
+        "Dicta una resolución ajustada a derecho",
+        "Informa verbalmente de un expediente",
+        "Archiva un escrito por falta de competencia, motivándolo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 404 castiga la resolución arbitraria dictada a sabiendas de su injusticia. La norma dice: «dictare una resolución arbitraria en un asunto administrativo».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-002",
+      "ley": "lo-10-1995",
+      "articulo": "404",
+      "enunciado": "La pena principal de la prevaricación del artículo 404 es:",
+      "opciones": [
+        "Prisión de diez a quince años para el particular",
+        "Inhabilitación especial de nueve a quince años",
+        "Multa de un mes sin inhabilitación",
+        "Arresto de fin de semana en el domicilio"
+      ],
+      "correcta": 1,
+      "explicacion": "La prevaricación administrativa se castiga con inhabilitación especial. La norma dice: «inhabilitación especial para empleo o cargo público y para el ejercicio del derecho de sufragio pasivo por tiempo de nueve a quince años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-003",
+      "ley": "lo-10-1995",
+      "articulo": "405",
+      "enunciado": "También es delito que la autoridad o funcionario, a sabiendas de su ilegalidad:",
+      "opciones": [
+        "Publique una convocatoria ajustada a las bases",
+        "Cese a un interino al terminar el nombramiento",
+        "Proponga, nombre o dé posesión de un cargo público a quien no reúne los requisitos",
+        "Solicite un informe jurídico preceptivo si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 405 castiga el nombramiento ilegal hecho a sabiendas. La norma dice: «propusiere, nombrare o diere posesión para el ejercicio de un determinado cargo público a cualquier persona sin que concurran los requisitos legalmente establecidos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-004",
+      "ley": "lo-10-1995",
+      "articulo": "407.1",
+      "enunciado": "El abandono de destino para no impedir o perseguir ciertos delitos se castiga con:",
+      "opciones": [
+        "Solo una amonestación disciplinaria",
+        "Multa de diez días en algunos supuestos",
+        "Inhabilitación de un mes cuando lo pida la norma",
+        "Prisión de uno a cuatro años e inhabilitación absoluta de seis a diez años"
+      ],
+      "correcta": 3,
+      "explicacion": "El abandono de destino con esa finalidad tiene pena de prisión e inhabilitación absoluta. La norma dice: «abandonare su destino con el propósito de no impedir o no perseguir cualquiera de los delitos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-005",
+      "ley": "lo-10-1995",
+      "articulo": "408",
+      "enunciado": "Dejar intencionadamente de promover la persecución de delitos de los que se tenga noticia:",
+      "opciones": [
+        "Es delito de omisión del deber de perseguir delitos",
+        "Es solo una falta administrativa leve",
+        "No tiene relevancia si no hay denuncia",
+        "Solo afecta a jueces, no a funcionarios"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 408 castiga la omisión intencionada de promover la persecución. La norma dice: «dejare intencionadamente de promover la persecución de los delitos de que tenga noticia o de sus responsables».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-006",
+      "ley": "lo-10-1995",
+      "articulo": "410.1",
+      "enunciado": "La desobediencia del artículo 410 consiste en:",
+      "opciones": [
+        "Pedir aclaración de una orden dudosa",
+        "Negarse abiertamente a cumplir resoluciones judiciales u órdenes superiores legales",
+        "Cumplir una orden manifiestamente ilegal",
+        "Informar de un retraso justificado si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La negativa abierta a cumplir órdenes o resoluciones legales integra el tipo. La norma dice: «se negaren abiertamente a dar el debido cumplimiento a resoluciones judiciales, decisiones u órdenes de la autoridad superior».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-007",
+      "ley": "lo-10-1995",
+      "articulo": "410.2",
+      "enunciado": "No hay responsabilidad criminal por no cumplir un mandato que:",
+      "opciones": [
+        "Resulte incómodo para el funcionario, aunque no siempre",
+        "No haya sido publicado en un periódico",
+        "Constituya una infracción manifiesta, clara y terminante de un precepto legal",
+        "Proceda de un superior de otro turno"
+      ],
+      "correcta": 2,
+      "explicacion": "La obediencia no cubre el mandato manifiestamente ilegal. La norma dice: «no dar cumplimiento a un mandato que constituya una infracción manifiesta, clara y terminante de un precepto de Ley».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-008",
+      "ley": "lo-10-1995",
+      "articulo": "412.1",
+      "enunciado": "El funcionario que, requerido por autoridad competente, no presta el auxilio debido:",
+      "opciones": [
+        "Actúa correctamente si no está de servicio",
+        "Solo responde si media lucro en algunos supuestos",
+        "Queda exento si el requerimiento es escrito",
+        "Incumple el artículo 412 y puede ser castigado con multa y suspensión"
+      ],
+      "correcta": 3,
+      "explicacion": "La denegación de auxilio debido es delito del artículo 412. La norma dice: «no prestare el auxilio debido para la Administración de Justicia u otro servicio público».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-009",
+      "ley": "lo-10-1995",
+      "articulo": "413",
+      "enunciado": "Sustraer, destruir, inutilizar u ocultar documentos cuya custodia se tiene por razón del cargo:",
+      "opciones": [
+        "Es infidelidad en la custodia de documentos",
+        "Es un mero extravío sin relevancia penal",
+        "Solo se sanciona si hay lucro",
+        "Queda fuera del Código Penal"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 413 protege la custodia de documentos públicos. La norma dice: «sustrajere, destruyere, inutilizare u ocultare, total o parcialmente, documentos cuya custodia le esté encomendada por razón de su cargo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-010",
+      "ley": "lo-10-1995",
+      "articulo": "417.1",
+      "enunciado": "Revelar secretos o informaciones conocidos por razón del cargo y que no deban divulgarse:",
+      "opciones": [
+        "Es un derecho de libertad de expresión sin límites",
+        "Es violación de secretos del artículo 417",
+        "Solo se castiga si hay precio",
+        "Queda reservado a particulares"
+      ],
+      "correcta": 1,
+      "explicacion": "El funcionario no puede revelar secretos conocidos por razón del cargo. La norma dice: «revelare secretos o informaciones de los que tenga conocimiento por razón de su oficio o cargo y que no deban ser divulgados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-011",
+      "ley": "lo-10-1995",
+      "articulo": "419",
+      "enunciado": "El cohecho del artículo 419 castiga a quien, en provecho propio o de un tercero:",
+      "opciones": [
+        "Acepta un café de cortesía sin contraprestación, aunque no siempre",
+        "Cobra la nómina mensual en algunos supuestos y con límites",
+        "Recibe o solicita dádiva para realizar un acto contrario a los deberes del cargo, u omitirlo o retrasarlo",
+        "Solicita un informe a otro servicio si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El cohecho más grave se vincula a un acto contrario a los deberes del cargo. La norma dice: «para realizar en el ejercicio de su cargo un acto contrario a los deberes inherentes al mismo o para no realizar o retrasar injustificadamente el que debiera practicar».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-012",
+      "ley": "lo-10-1995",
+      "articulo": "420",
+      "enunciado": "Si la dádiva se pide para realizar un acto propio del cargo, la prisión prevista es de:",
+      "opciones": [
+        "Diez a quince años",
+        "Un mes",
+        "Seis a diez años",
+        "Dos a cuatro años"
+      ],
+      "correcta": 3,
+      "explicacion": "El cohecho por acto propio del cargo tiene prisión de dos a cuatro años. La norma dice: «para realizar un acto propio de su cargo, incurrirá en la pena de prisión de dos a cuatro años».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-013",
+      "ley": "lo-10-1995",
+      "articulo": "422",
+      "enunciado": "Admitir dádiva o regalo ofrecidos en consideración al cargo o función:",
+      "opciones": [
+        "También es cohecho, aunque no se pida un acto concreto",
+        "Es siempre lícito si el regalo es de poco valor simbólico no previsto",
+        "Solo afecta a jueces",
+        "Queda fuera del Código Penal"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 422 castiga el regalo recibido en consideración al cargo. La norma dice: «admitiera, por sí o por persona interpuesta, dádiva o regalo que le fueren ofrecidos en consideración a su cargo o función».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-014",
+      "ley": "lo-10-1995",
+      "articulo": "424.1",
+      "enunciado": "El particular que ofrece o entrega dádiva a una autoridad o funcionario para corromperle:",
+      "opciones": [
+        "Ejerce un derecho de petición",
+        "Comete cohecho activo",
+        "Realiza una donación administrativa",
+        "Queda impune si el funcionario no acepta"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 424 castiga al particular que ofrece o entrega la dádiva. La norma dice: «El particular que ofreciere o entregare dádiva o retribución de cualquier otra clase a una autoridad, funcionario público».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-015",
+      "ley": "lo-10-1995",
+      "articulo": "428",
+      "enunciado": "El tráfico de influencias del funcionario exige:",
+      "opciones": [
+        "Emitir un informe técnico motivado y notificado",
+        "Cumplir una orden legal del superior competente",
+        "Influir en otro funcionario prevaliéndose del cargo",
+        "Publicar una resolución en el boletín oficial"
+      ],
+      "correcta": 2,
+      "explicacion": "El tipo exige prevalimiento e influencia para obtener una resolución beneficiosa. La norma dice: «influyere en otro funcionario público o autoridad prevaliéndose del ejercicio de las facultades de su cargo o de cualquier otra situación derivada de su relación personal o jerárquica».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-016",
+      "ley": "lo-10-1995",
+      "articulo": "429",
+      "enunciado": "El particular que influye en un funcionario prevaliéndose de una relación personal para obtener una resolución beneficiosa:",
+      "opciones": [
+        "Solo responde civilmente",
+        "Queda impune si no es funcionario",
+        "Comete siempre prevaricación",
+        "También puede cometer tráfico de influencias"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 429 extiende el tráfico de influencias al particular. La norma dice: «El particular que influyere en un funcionario público o autoridad prevaliéndose de cualquier situación derivada de su relación personal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-017",
+      "ley": "lo-10-1995",
+      "articulo": "432.1",
+      "enunciado": "La malversación del artículo 432.1 castiga a quien, con ánimo de lucro:",
+      "opciones": [
+        "Se apropia o consiente que un tercero se apropie del patrimonio público a su cargo",
+        "Retrasa un pago por falta de crédito, sin apropiación",
+        "Custodia fondos en la caja oficial",
+        "Rinde cuentas al final del ejercicio"
+      ],
+      "correcta": 0,
+      "explicacion": "La malversación exige ánimo de lucro y apropiación del patrimonio público. La norma dice: «se apropiare o consintiere que un tercero, con igual ánimo, se apropie del patrimonio público que tenga a su cargo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-018",
+      "ley": "lo-10-1995",
+      "articulo": "432.2.b",
+      "enunciado": "La malversación se agrava, entre otros casos, si el perjuicio excede de:",
+      "opciones": [
+        "300 euros",
+        "50.000 euros",
+        "1.000 euros",
+        "10.000 euros"
+      ],
+      "correcta": 1,
+      "explicacion": "Uno de los tipos agravados opera cuando el perjuicio supera 50.000 euros. La norma dice: «el valor del perjuicio causado o del patrimonio público apropiado excediere de 50.000 euros».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-019",
+      "ley": "lo-10-1995",
+      "articulo": "433",
+      "enunciado": "Dar al patrimonio público una aplicación pública distinta de la debida:",
+      "opciones": [
+        "Es siempre lícito si el fin es público",
+        "Solo lo comete un particular en algunos supuestos",
+        "También está tipificado, aunque no haya apropiación con ánimo de lucro",
+        "Queda fuera del Código Penal"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 433 castiga el desvío a una aplicación pública distinta. La norma dice: «diere al patrimonio público que administrare una aplicación pública diferente de aquélla a la que estuviere destinado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-020",
+      "ley": "lo-10-1995",
+      "articulo": "436",
+      "enunciado": "Concertarse con interesados para defraudar a un ente público en un contrato o liquidación:",
+      "opciones": [
+        "Es una práctica de negociación lícita",
+        "Solo genera responsabilidad contable",
+        "Queda reservado a contratos privados",
+        "Es un fraude del artículo 436"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 436 tipifica el fraude en contratos y liquidaciones públicas. La norma dice: «Artículo 436».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-021",
+      "ley": "lo-10-1995",
+      "articulo": "437",
+      "enunciado": "Exigir derechos, tarifas o minutas que no se deban o en cuantía mayor a la legal:",
+      "opciones": [
+        "Es exacción ilegal",
+        "Es una tasa municipal ordinaria",
+        "Solo lo puede cometer un particular",
+        "Queda fuera del Código Penal"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 437 castiga la exacción ilegal de derechos o tarifas. La norma dice: «Artículo 437».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-022",
+      "ley": "lo-10-1995",
+      "articulo": "439",
+      "enunciado": "La autoridad o funcionario que debe informar o intervenir en un contrato y se aprovecha de esa condición:",
+      "opciones": [
+        "Ejerce siempre una competencia reglada lícita",
+        "Puede cometer negociaciones prohibidas",
+        "Solo responde si hay violencia",
+        "Queda fuera del Código Penal"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 439 castiga determinadas negociaciones prohibidas a funcionarios. La norma dice: «Artículo 439».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-023",
+      "ley": "lo-10-1995",
+      "articulo": "441",
+      "enunciado": "La autoridad o funcionario que, fuera de los casos admitidos, realiza una actividad profesional asesorando a particulares en asuntos en que debe intervenir:",
+      "opciones": [
+        "Ejerce la libertad de empresa sin límites",
+        "Solo incumple una norma de cortesía",
+        "Puede cometer una actividad prohibida del artículo 441",
+        "Queda exento si no cobra"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 441 tipifica ciertas actividades de asesoramiento incompatibles. La norma dice: «Artículo 441».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-024",
+      "ley": "lo-10-1995",
+      "articulo": "442",
+      "enunciado": "Usar un secreto o información privilegiada del cargo para obtener un beneficio económico:",
+      "opciones": [
+        "Es un uso lícito de la información pública",
+        "Solo se sanciona disciplinariamente, nunca penalmente",
+        "Queda reservado a particulares",
+        "Es delito del artículo 442"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 442 castiga el uso de información privilegiada del cargo. La norma dice: «Artículo 442».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-025",
+      "ley": "lo-10-1995",
+      "articulo": "443.1",
+      "enunciado": "Solicitar sexualmente a una persona que tiene una pretensión pendiente de resolución:",
+      "opciones": [
+        "Es un abuso del artículo 443",
+        "Es una conducta irrelevante si no hay violencia",
+        "Solo lo puede cometer un particular",
+        "Queda fuera del Código Penal"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 443 castiga la solicitud sexual prevaliéndose del cargo. La norma dice: «Artículo 443».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-026",
+      "ley": "lo-10-1995",
+      "articulo": "404",
+      "enunciado": "Sujeto activo de la prevaricación administrativa es:",
+      "opciones": [
+        "Cualquier particular sin cargo",
+        "La autoridad o el funcionario público",
+        "Solo el juez, nunca un funcionario",
+        "Únicamente el alcalde"
+      ],
+      "correcta": 1,
+      "explicacion": "El tipo exige la condición de autoridad o funcionario público. La norma dice: «A la autoridad o funcionario público que, a sabiendas de su injusticia».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-027",
+      "ley": "lo-10-1995",
+      "articulo": "419",
+      "enunciado": "En el cohecho, la dádiva puede recibirse:",
+      "opciones": [
+        "Solo en mano y ante notario",
+        "Únicamente mediante transferencia internacional",
+        "Por sí o por persona interpuesta",
+        "Exclusivamente si hay violencia"
+      ],
+      "correcta": 2,
+      "explicacion": "El tipo admite la intervención de persona interpuesta. La norma dice: «recibiere o solicitare, por sí o por persona interpuesta, dádiva, favor o retribución de cualquier clase».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    },
+    {
+      "id": "pla-t24-028",
+      "ley": "lo-10-1995",
+      "articulo": "432.1",
+      "enunciado": "El ánimo de lucro en la malversación:",
+      "opciones": [
+        "Es irrelevante en todo caso, aunque no siempre",
+        "Solo se exige al particular",
+        "Se presume siempre, sin prueba",
+        "Es un elemento del tipo básico del artículo 432.1"
+      ],
+      "correcta": 3,
+      "explicacion": "El tipo básico de malversación exige ánimo de lucro. La norma dice: «con ánimo de lucro».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 24
+      }
+    }
+  ]
+}

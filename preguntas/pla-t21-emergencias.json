@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 21. Emergencias y protección civil.",
+  "preguntas": [
+    {
+      "id": "pla-t21-001",
+      "ley": "ley-2-2002",
+      "articulo": "1.1",
+      "enunciado": "La Ley 2/2002 regula:",
+      "opciones": [
+        "La gestión de emergencias en Andalucía",
+        "Solo el tráfico urbano",
+        "Únicamente el comercio interior",
+        "Exclusivamente la función pública"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley andaluza ordena la gestión de emergencias. La norma dice: «Constituye el objeto de la presente Ley la regulación de la gestión de emergencias en Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-002",
+      "ley": "ley-2-2002",
+      "articulo": "1.1",
+      "enunciado": "La gestión de emergencias comprende acciones dirigidas a:",
+      "opciones": [
+        "Solo recaudar tributos, aunque no siempre y con límites",
+        "Proteger la vida, la integridad de las personas y los bienes en grave riesgo, catástrofe o calamidad",
+        "Únicamente ordenar el padrón cuando lo pida la norma",
+        "Exclusivamente regular horarios comerciales si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "El objeto protector es la vida, la integridad y los bienes. La norma dice: «dirigidas a la protección de la vida e integridad de las personas y los bienes, en situaciones de grave riesgo colectivo, catástrofes y calamidades públicas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-003",
+      "ley": "ley-2-2002",
+      "articulo": "1.2",
+      "enunciado": "Las administraciones deben establecer:",
+      "opciones": [
+        "Un servicio aislado sin coordinación",
+        "Solo un registro de voluntarios",
+        "Un sistema integrado de coordinación, dirección y control",
+        "Únicamente un plan estatal"
+      ],
+      "correcta": 2,
+      "explicacion": "El sistema integrado articula coordinación, dirección y control. La norma dice: «las Administraciones Públicas establecerán un sistema integrado que dé respuesta a una efectiva coordinación, dirección y control».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-004",
+      "ley": "ley-2-2002",
+      "articulo": "2",
+      "enunciado": "La ley se aplica:",
+      "opciones": [
+        "Solo en Sevilla",
+        "Únicamente fuera de Andalucía",
+        "Exclusivamente en municipios de más de 100.000 habitantes",
+        "En todo el territorio de Andalucía, sin perjuicio de las emergencias de interés nacional"
+      ],
+      "correcta": 3,
+      "explicacion": "El ámbito es todo el territorio andaluz. La norma dice: «Esta Ley será de aplicación en todo el territorio de la Comunidad Autónoma de Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-005",
+      "ley": "ley-17-2015",
+      "articulo": "1",
+      "enunciado": "La Ley 17/2015 regula:",
+      "opciones": [
+        "El Sistema Nacional de Protección Civil",
+        "Solo las policías locales",
+        "Únicamente el tráfico urbano",
+        "Exclusivamente el comercio minorista"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley estatal ordena el Sistema Nacional de Protección Civil. La norma dice: «Artículo 1».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-006",
+      "ley": "ley-17-2015",
+      "articulo": "1",
+      "enunciado": "La protección civil es:",
+      "opciones": [
+        "Un cuerpo policial autonómico, aunque no siempre",
+        "Un servicio público de protección de personas y bienes ante emergencias y catástrofes",
+        "Una empresa de seguridad privada cuando lo pida la norma",
+        "Un tribunal de justicia si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley define la protección civil como servicio público. La norma dice: «Artículo 1».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-007",
+      "ley": "ley-2-2002",
+      "articulo": "1.1",
+      "enunciado": "También entran en la ley las situaciones no catastróficas que:",
+      "opciones": [
+        "Son meros conflictos privados, aunque no siempre",
+        "No afectan a nadie en algunos supuestos",
+        "Requieren actuación multisectorial y coordinación especial de servicios operativos",
+        "Solo tienen interés estadístico si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley cubre también emergencias no catastróficas con esa exigencia de coordinación. La norma dice: «así como en aquellas otras situaciones no catastróficas, que requieran actuaciones de carácter multisectorial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-008",
+      "ley": "ley-17-2015",
+      "articulo": "2",
+      "enunciado": "El Sistema Nacional de Protección Civil integra:",
+      "opciones": [
+        "Solo a las empresas privadas, aunque no siempre",
+        "Únicamente a los voluntarios",
+        "Exclusivamente a los particulares",
+        "La actividad de las administraciones públicas en esta materia"
+      ],
+      "correcta": 3,
+      "explicacion": "El sistema nacional integra la actuación pública de protección civil. La norma dice: «Artículo 2».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-009",
+      "ley": "ley-2-2002",
+      "articulo": "1.2",
+      "enunciado": "El sistema se basa en:",
+      "opciones": [
+        "La colaboración entre administraciones y, en su caso, entidades privadas y ciudadanía",
+        "La actuación aislada de cada servicio",
+        "La exclusión de los municipios cuando lo pida la norma",
+        "La dirección exclusiva de particulares"
+      ],
+      "correcta": 0,
+      "explicacion": "La colaboración es el principio organizativo del sistema. La norma dice: «basado en la colaboración entre las mismas y, en su caso, con entidades de carácter privado y la ciudadanía en general».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-010",
+      "ley": "ley-17-2015",
+      "articulo": "3",
+      "enunciado": "Los poderes públicos deben:",
+      "opciones": [
+        "Delegar siempre en particulares",
+        "Promover la protección civil y garantizar una respuesta adecuada",
+        "Limitarse a informar después del daño",
+        "Actuar solo si hay seguro si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley impone deberes públicos de promoción y respuesta. La norma dice: «Artículo 3».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-011",
+      "ley": "ley-2-2002",
+      "articulo": "2",
+      "enunciado": "Quedan a salvo las situaciones:",
+      "opciones": [
+        "De cualquier fiesta local",
+        "De tráfico ordinario en algunos supuestos",
+        "Declaradas de interés nacional según la normativa estatal",
+        "De comercio ambulante"
+      ],
+      "correcta": 2,
+      "explicacion": "Las emergencias de interés nacional se rigen por la normativa estatal. La norma dice: «sin perjuicio de lo dispuesto en la normativa de ámbito estatal para la regulación de aquellas situaciones de emergencia que sean expresamente declaradas de interés nacional».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-012",
+      "ley": "ley-17-2015",
+      "articulo": "7",
+      "enunciado": "Los ciudadanos tienen derecho a:",
+      "opciones": [
+        "Dirigir por sí mismos cualquier emergencia",
+        "Ignorar las órdenes de evacuación en algunos supuestos",
+        "Impedir el acceso de los servicios",
+        "Ser informados y, en su caso, formados sobre riesgos y medidas de autoprotección"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley reconoce derechos de información y formación. La norma dice: «Artículo 7».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-013",
+      "ley": "ley-17-2015",
+      "articulo": "7",
+      "enunciado": "También existe un deber ciudadano de:",
+      "opciones": [
+        "Colaborar y cumplir las medidas de protección civil",
+        "No atender ninguna instrucción",
+        "Sustituir a los servicios de emergencia",
+        "Ocultar los riesgos conocidos"
+      ],
+      "correcta": 0,
+      "explicacion": "Junto a los derechos, la ley establece deberes de colaboración. La norma dice: «Artículo 7».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-014",
+      "ley": "ley-2-2002",
+      "articulo": "1.1",
+      "enunciado": "La gestión de emergencias incluye acciones de:",
+      "opciones": [
+        "Solo de la Administración del Estado",
+        "Personas físicas o jurídicas, públicas o privadas",
+        "Únicamente de empresas de seguridad",
+        "Exclusivamente de voluntarios"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley incluye a sujetos públicos y privados. La norma dice: «conjunto de acciones de las personas físicas o jurídicas, públicas o privadas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-015",
+      "ley": "ley-17-2015",
+      "articulo": "1",
+      "enunciado": "La protección civil comprende:",
+      "opciones": [
+        "Solo la sanción de infracciones de tráfico",
+        "Únicamente la recaudación tributaria",
+        "El estudio, la prevención y la respuesta ante emergencias",
+        "Exclusivamente la inspección de comercio"
+      ],
+      "correcta": 2,
+      "explicacion": "El servicio público abarca prevención y respuesta. La norma dice: «Artículo 1».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-016",
+      "ley": "ley-2-2002",
+      "articulo": "1.2",
+      "enunciado": "La dirección y el control de las actuaciones corresponden a:",
+      "opciones": [
+        "Cualquier particular presente",
+        "Solo a las empresas aseguradoras",
+        "Únicamente a los medios de comunicación",
+        "Las administraciones públicas, en el sistema integrado"
+      ],
+      "correcta": 3,
+      "explicacion": "La dirección y el control son funciones públicas del sistema. La norma dice: «coordinación, dirección y control de las actuaciones necesarias».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-017",
+      "ley": "ley-17-2015",
+      "articulo": "8",
+      "enunciado": "Los planes de protección civil son:",
+      "opciones": [
+        "Instrumentos de previsión del marco orgánico y funcional ante emergencias",
+        "Ordenanzas fiscales en algunos supuestos y con límites",
+        "Bandos de tráfico cuando lo pida la norma",
+        "Contratos privados si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Los planes organizan la respuesta ante emergencias. La norma dice: «Artículo 8».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-018",
+      "ley": "ley-17-2015",
+      "articulo": "14",
+      "enunciado": "Los municipios elaboran:",
+      "opciones": [
+        "Solo planes estatales, aunque no siempre",
+        "Planes territoriales de protección civil, en los términos legales",
+        "Únicamente planes europeos cuando lo pida la norma",
+        "Exclusivamente planes de empresa"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley prevé la planificación municipal de protección civil. La norma dice: «Artículo 14».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-019",
+      "ley": "ley-2-2002",
+      "articulo": "1.1",
+      "enunciado": "La protección alcanza a:",
+      "opciones": [
+        "Solo los bienes públicos",
+        "Únicamente el patrimonio histórico",
+        "La vida, la integridad de las personas y los bienes",
+        "Exclusivamente el tráfico"
+      ],
+      "correcta": 2,
+      "explicacion": "El bien jurídico protegido incluye personas y bienes. La norma dice: «protección de la vida e integridad de las personas y los bienes».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-020",
+      "ley": "ley-17-2015",
+      "articulo": "1",
+      "enunciado": "El Sistema Nacional se orienta a:",
+      "opciones": [
+        "Regular el comercio interior",
+        "Ordenar el padrón en algunos supuestos",
+        "Gestionar el juego cuando lo pida la norma",
+        "Proteger a las personas y los bienes en emergencias y catástrofes"
+      ],
+      "correcta": 3,
+      "explicacion": "La finalidad es la protección ante emergencias y catástrofes. La norma dice: «Artículo 1».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-021",
+      "ley": "ley-2-2002",
+      "articulo": "2",
+      "enunciado": "La aplicación territorial andaluza:",
+      "opciones": [
+        "No desplaza la normativa estatal sobre emergencias de interés nacional",
+        "Deroga la Ley 17/2015 en algunos supuestos",
+        "Impide cualquier intervención estatal",
+        "Solo vale en municipios pequeños si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley autonómica respeta el régimen estatal de interés nacional. La norma dice: «sin perjuicio de lo dispuesto en la normativa de ámbito estatal».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-022",
+      "ley": "ley-17-2015",
+      "articulo": "15",
+      "enunciado": "Los planes especiales se elaboran:",
+      "opciones": [
+        "Para cualquier actividad comercial",
+        "Para riesgos concretos, según la norma básica",
+        "Solo para fiestas locales",
+        "Únicamente para el tráfico ordinario"
+      ],
+      "correcta": 1,
+      "explicacion": "Los planes especiales atienden riesgos determinados. La norma dice: «Artículo 15».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-023",
+      "ley": "ley-2-2002",
+      "articulo": "1.2",
+      "enunciado": "La colaboración puede incluir:",
+      "opciones": [
+        "Solo a las Fuerzas Armadas",
+        "Únicamente a los tribunales",
+        "Entidades privadas y ciudadanía",
+        "Exclusivamente a los notarios"
+      ],
+      "correcta": 2,
+      "explicacion": "El sistema puede contar con privados y ciudadanía. La norma dice: «con entidades de carácter privado y la ciudadanía en general».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-024",
+      "ley": "ley-17-2015",
+      "articulo": "7.3",
+      "enunciado": "En una emergencia, los ciudadanos deben:",
+      "opciones": [
+        "Actuar al margen de cualquier instrucción",
+        "Impedir la evacuación",
+        "Ocultar información relevante",
+        "Seguir las instrucciones de las autoridades y colaborar"
+      ],
+      "correcta": 3,
+      "explicacion": "El deber de colaboración incluye seguir las instrucciones de la autoridad. La norma dice: «Artículo 7».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-025",
+      "ley": "ley-17-2015",
+      "articulo": "9",
+      "enunciado": "La Norma Básica de Protección Civil:",
+      "opciones": [
+        "Establece las directrices esenciales del sistema",
+        "Sustituye a todos los planes municipales",
+        "Regula solo el tráfico urbano",
+        "Ordena el comercio ambulante"
+      ],
+      "correcta": 0,
+      "explicacion": "La Norma Básica fija las directrices del sistema. La norma dice: «Artículo 9».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-026",
+      "ley": "ley-2-2002",
+      "articulo": "1.1",
+      "enunciado": "Las catástrofes y calamidades públicas:",
+      "opciones": [
+        "Quedan fuera de toda regulación",
+        "Forman parte del objeto de la ley andaluza de emergencias",
+        "Solo las gestiona un particular",
+        "Se resuelven únicamente con un bando"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley cubre expresamente catástrofes y calamidades. La norma dice: «catástrofes y calamidades públicas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-027",
+      "ley": "ley-17-2015",
+      "articulo": "3",
+      "enunciado": "La protección civil es un servicio público:",
+      "opciones": [
+        "De carácter privado y voluntario",
+        "Reservado a empresas",
+        "Esencial para la seguridad de las personas y los bienes",
+        "Sin deberes para los poderes públicos"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley configura deberes públicos en este servicio. La norma dice: «Artículo 3».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-13",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    },
+    {
+      "id": "pla-t21-028",
+      "ley": "ley-2-2002",
+      "articulo": "1.2",
+      "enunciado": "El sistema integrado debe dar respuesta a:",
+      "opciones": [
+        "La actuación descoordinada de cada servicio",
+        "La ausencia de mando",
+        "La improvisación sin plan",
+        "Una efectiva coordinación, dirección y control"
+      ],
+      "correcta": 3,
+      "explicacion": "Coordinación, dirección y control son el núcleo del sistema. La norma dice: «que dé respuesta a una efectiva coordinación, dirección y control de las actuaciones necesarias».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 21
+      }
+    }
+  ]
+}

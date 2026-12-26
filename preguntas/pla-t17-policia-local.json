@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 17. Ley 6/2023.",
+  "preguntas": [
+    {
+      "id": "pla-t17-001",
+      "ley": "ley-6-2023",
+      "articulo": "1.1",
+      "enunciado": "El objeto de la Ley 6/2023 es:",
+      "opciones": [
+        "La coordinación de las policías locales andaluzas",
+        "La creación de un cuerpo autonómico único",
+        "La disolución de las policías locales",
+        "La regulación exclusiva del tráfico interurbano"
+      ],
+      "correcta": 0,
+      "explicacion": "La ley coordina las policías locales, sin perjuicio de su dependencia municipal. La norma dice: «El objeto de esta ley es la coordinación de las policías locales andaluzas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-002",
+      "ley": "ley-6-2023",
+      "articulo": "9",
+      "enunciado": "Los cuerpos de Policía Local son:",
+      "opciones": [
+        "Unidades militares dependientes del Ministerio de Defensa",
+        "Institutos armados de naturaleza civil, jerarquizados, bajo la autoridad de la alcaldía",
+        "Empresas de seguridad privada",
+        "Órganos judiciales"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley define su naturaleza civil, armada y jerarquizada. La norma dice: «los cuerpos de la Policía Local son institutos armados, de naturaleza civil, con estructura y organización jerarquizada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-003",
+      "ley": "ley-6-2023",
+      "articulo": "10.1",
+      "enunciado": "En municipios de 5.000 habitantes o más debe existir:",
+      "opciones": [
+        "Solo un vigilante municipal",
+        "Una empresa de seguridad privada",
+        "Un cuerpo de Policía Local de, como mínimo, cinco funcionarios",
+        "Ningún servicio policial si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El umbral legal es de cinco mil habitantes y cinco funcionarios. La norma dice: «existirá un cuerpo de la Policía Local, que como mínimo será de cinco personas funcionarias».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-004",
+      "ley": "ley-6-2023",
+      "articulo": "11",
+      "enunciado": "La denominación genérica de estos cuerpos es:",
+      "opciones": [
+        "Guardia Municipal del Estado",
+        "Policía Autonómica Andaluza",
+        "Cuerpo Nacional de Policía",
+        "Cuerpo de la Policía Local"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley fija esa denominación genérica. La norma dice: «Los cuerpos de la Policía Local tendrán la denominación genérica de «Cuerpo de la Policía Local»».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-005",
+      "ley": "ley-6-2023",
+      "articulo": "13",
+      "enunciado": "Como regla, la Policía Local actúa:",
+      "opciones": [
+        "En el término de su municipio",
+        "En todo el territorio nacional sin límite",
+        "Solo fuera de Andalucía",
+        "Únicamente en la capital de provincia"
+      ],
+      "correcta": 0,
+      "explicacion": "El ámbito ordinario es el término municipal. La norma dice: «Los cuerpos de la Policía Local actuarán en el ámbito territorial de sus respectivos municipios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-006",
+      "ley": "ley-6-2023",
+      "articulo": "18.1",
+      "enunciado": "En el ejercicio de sus funciones, los miembros de la Policía Local tienen:",
+      "opciones": [
+        "La condición de personal laboral temporal",
+        "El carácter de agentes de la autoridad",
+        "La naturaleza de autoridad judicial",
+        "El estatuto de militares de carrera"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley les reconoce el carácter de agentes de la autoridad. La norma dice: «tendrán, a todos los efectos legales, el carácter de agentes de la autoridad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-007",
+      "ley": "ley-6-2023",
+      "articulo": "18.2",
+      "enunciado": "Deben respetar:",
+      "opciones": [
+        "Solo las órdenes verbales del jefe de turno",
+        "Únicamente los bandos de fiestas",
+        "Los principios básicos de actuación de la LO 2/1986",
+        "Exclusivamente el reglamento interno de un sindicato"
+      ],
+      "correcta": 2,
+      "explicacion": "Los principios básicos de la ley orgánica son de aplicación. La norma dice: «deberán respetar los principios básicos de actuación previstos por la Ley Orgánica 2/1986».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-008",
+      "ley": "ley-6-2023",
+      "articulo": "20.1",
+      "enunciado": "Por pertenecer a un instituto armado, portan:",
+      "opciones": [
+        "Cualquier arma particular sin control",
+        "Solo defensa extensible, nunca arma de fuego",
+        "Armas de guerra",
+        "El armamento reglamentario asignado"
+      ],
+      "correcta": 3,
+      "explicacion": "El porte del armamento reglamentario es la regla en el servicio. La norma dice: «portarán en el ejercicio de sus funciones el armamento reglamentario que se les asigne».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-009",
+      "ley": "ley-6-2023",
+      "articulo": "20.2",
+      "enunciado": "Los servicios en la vía pública y los de seguridad y custodia:",
+      "opciones": [
+        "Se prestan siempre con armas de fuego",
+        "Se prestan siempre sin armas",
+        "Dependen del criterio del ciudadano",
+        "Solo se hacen de noche"
+      ],
+      "correcta": 0,
+      "explicacion": "Esos servicios se prestan siempre con armas de fuego. La norma dice: «los servicios en la vía pública y los de seguridad y custodia se prestarán siempre con armas de fuego».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-010",
+      "ley": "ley-6-2023",
+      "articulo": "21.1",
+      "enunciado": "El uniforme de la Policía Local de Andalucía:",
+      "opciones": [
+        "Lo elige libremente cada agente, aunque no siempre",
+        "Es común e incorpora el escudo de la Junta, el del municipio y el número del agente",
+        "No lleva identificación cuando lo pida la norma y con límites",
+        "Solo puede usarse de paisano si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La uniformidad es común en toda Andalucía. La norma dice: «La uniformidad de las personas integrantes de los cuerpos de la Policía Local de Andalucía será común para todas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-011",
+      "ley": "ley-6-2023",
+      "articulo": "23.1.c",
+      "enunciado": "La escala básica comprende las categorías de:",
+      "opciones": [
+        "Intendente e inspector",
+        "Comisario y subinspector",
+        "Oficial y policía",
+        "Solo policía, sin oficial"
+      ],
+      "correcta": 2,
+      "explicacion": "La escala básica, subgrupo C1, incluye oficial y policía. La norma dice: «Grupo C, subgrupo C1, escala básica. Comprende, por orden jerárquico, las siguientes categorías».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-012",
+      "ley": "ley-6-2023",
+      "articulo": "26.1",
+      "enunciado": "La jefatura inmediata del cuerpo se provee por:",
+      "opciones": [
+        "Sorteo entre los vecinos, aunque no siempre",
+        "Antigüedad exclusiva sin convocatoria en algunos supuestos",
+        "Designación del Gobierno de la nación",
+        "Libre designación, con mérito, capacidad, objetividad, igualdad y publicidad"
+      ],
+      "correcta": 3,
+      "explicacion": "La jefatura inmediata se provee por libre designación con esos principios. La norma dice: «El procedimiento para la provisión del puesto será el de libre designación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-013",
+      "ley": "ley-6-2023",
+      "articulo": "27.1",
+      "enunciado": "Los cuerpos de Policía Local están integrados:",
+      "opciones": [
+        "Solo por personal funcionario de carrera",
+        "Por personal laboral temporal",
+        "Por voluntarios sin nombramiento",
+        "Por empresas contratistas"
+      ],
+      "correcta": 0,
+      "explicacion": "Queda prohibida otra relación de prestación de servicios. La norma dice: «Los cuerpos de la Policía Local estarán integrados solamente por personal funcionario de carrera».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-014",
+      "ley": "ley-6-2023",
+      "articulo": "30",
+      "enunciado": "Respecto del derecho de huelga, la ley establece:",
+      "opciones": [
+        "Su ejercicio libre sin límites",
+        "Su interdicción para este personal",
+        "Su reserva a los mandos",
+        "Su sustitución por un referéndum"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 30 recoge la interdicción de la huelga. La norma dice: «Artículo 30. Interdicción del derecho de huelga».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-015",
+      "ley": "ley-6-2023",
+      "articulo": "43.1",
+      "enunciado": "En la selección se respetan los principios de:",
+      "opciones": [
+        "Libre designación política sin convocatoria",
+        "Antigüedad sindical",
+        "Mérito, capacidad, igualdad y publicidad",
+        "Residencia exclusiva en la capital"
+      ],
+      "correcta": 2,
+      "explicacion": "La selección se rige por esos principios constitucionales. La norma dice: «se respetarán los principios constitucionales de mérito, capacidad, igualdad y publicidad».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-016",
+      "ley": "ley-6-2023",
+      "articulo": "44.2",
+      "enunciado": "A la categoría de policía se accede:",
+      "opciones": [
+        "Solo por concurso de méritos internos",
+        "Por designación del alcalde sin pruebas",
+        "Por herencia del puesto",
+        "Por turno libre, con la reserva de movilidad prevista"
+      ],
+      "correcta": 3,
+      "explicacion": "El acceso a policía es por turno libre, con la reserva legal. La norma dice: «A la categoría de policía se accederá por turno libre».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-017",
+      "ley": "ley-6-2023",
+      "articulo": "45.2",
+      "enunciado": "Para acceder a la categoría de policía se emplea:",
+      "opciones": [
+        "La oposición",
+        "Solo el concurso",
+        "La libre designación",
+        "El sorteo"
+      ],
+      "correcta": 0,
+      "explicacion": "El ingreso como policía se hace por oposición. La norma dice: «El procedimiento selectivo de oposición se empleará para el acceso a la categoría de policía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-018",
+      "ley": "ley-6-2023",
+      "articulo": "45.3",
+      "enunciado": "Para las categorías superiores a policía se utiliza:",
+      "opciones": [
+        "Solo la oposición libre",
+        "El concurso-oposición",
+        "La designación directa",
+        "El sorteo público"
+      ],
+      "correcta": 1,
+      "explicacion": "La promoción a categorías superiores usa el concurso-oposición. La norma dice: «El procedimiento de concurso-oposición se utilizará para el acceso a las categorías superiores a la de policía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-019",
+      "ley": "ley-6-2023",
+      "articulo": "43.5",
+      "enunciado": "Hay un periodo mínimo de permanencia en el municipio de la plaza de:",
+      "opciones": [
+        "Seis meses",
+        "Un año",
+        "Cinco años",
+        "Diez años"
+      ],
+      "correcta": 2,
+      "explicacion": "La permanencia mínima es de cinco años. La norma dice: «Se establece un período mínimo de permanencia obligatoria de cinco años en el municipio donde se haya obtenido plaza».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-020",
+      "ley": "ley-6-2023",
+      "articulo": "47.1",
+      "enunciado": "Los tribunales calificadores se nombran por:",
+      "opciones": [
+        "El Congreso de los Diputados",
+        "El Tribunal Constitucional",
+        "Cada aspirante",
+        "La persona titular de la alcaldía"
+      ],
+      "correcta": 3,
+      "explicacion": "El nombramiento corresponde a la alcaldía. La norma dice: «los tribunales calificadores u órganos de selección serán nombrados por la persona titular de la alcaldía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-021",
+      "ley": "ley-6-2023",
+      "articulo": "47.2",
+      "enunciado": "No pueden formar parte de los tribunales:",
+      "opciones": [
+        "El personal de elección o designación política, el interino y el eventual",
+        "Los funcionarios de carrera cualificados",
+        "Los especialistas en la materia cuando lo pida la norma",
+        "Los miembros designados por la alcaldía"
+      ],
+      "correcta": 0,
+      "explicacion": "Esas categorías quedan excluidas de los tribunales. La norma dice: «El personal de elección o de designación política, el personal funcionario interino y el personal eventual no podrá formar parte de los tribunales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-022",
+      "ley": "ley-6-2023",
+      "articulo": "57.1",
+      "enunciado": "El Instituto de Emergencias y Seguridad Pública de Andalucía se ocupa, entre otras funciones, de:",
+      "opciones": [
+        "La dirección operativa diaria de cada plantilla",
+        "La formación y el perfeccionamiento de las policías locales",
+        "El nombramiento de los alcaldes",
+        "La instrucción de causas penales"
+      ],
+      "correcta": 1,
+      "explicacion": "El Instituto forma y perfecciona a las policías locales. La norma dice: «llevará a cabo, además de otras competencias que puedan serle atribuidas, la formación y el perfeccionamiento de las personas integrantes de los cuerpos de la Policía Local de Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-023",
+      "ley": "ley-6-2023",
+      "articulo": "57.2",
+      "enunciado": "El diseño de los cursos preceptivos de ingreso y capacitación corresponde:",
+      "opciones": [
+        "A cada agente, de forma individual",
+        "Al Ministerio de Defensa en algunos supuestos",
+        "Al Instituto de Emergencias y Seguridad Pública de Andalucía",
+        "A las empresas de seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "El Instituto diseña esos cursos preceptivos. La norma dice: «correspondiéndole el diseño del contenido de los cursos preceptivos de ingreso y capacitación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-024",
+      "ley": "ley-6-2023",
+      "articulo": "3",
+      "enunciado": "Son órganos de coordinación de las policías locales:",
+      "opciones": [
+        "Solo los alcaldes, sin la Junta, aunque no siempre",
+        "Únicamente el Congreso en algunos supuestos",
+        "Exclusivamente la Guardia Civil",
+        "El Consejo de Gobierno, la Consejería competente y la Comisión de Coordinación"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley enumera los órganos competentes en la coordinación. La norma dice: «Son órganos competentes sobre las policías locales de Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-025",
+      "ley": "ley-6-2023",
+      "articulo": "19.1",
+      "enunciado": "El documento de acreditación profesional lo expide:",
+      "opciones": [
+        "La persona titular de la alcaldía, según modelo oficial",
+        "Cada agente, por su cuenta",
+        "El Ministerio del Interior, en exclusiva",
+        "La diputación, sin intervención municipal"
+      ],
+      "correcta": 0,
+      "explicacion": "La alcaldía expide la acreditación conforme al modelo oficial. La norma dice: «expedido por la persona titular de la alcaldía, según modelo oficial establecido por la Consejería».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-026",
+      "ley": "ley-6-2023",
+      "articulo": "14",
+      "enunciado": "La Policía Local puede actuar fuera del término municipal:",
+      "opciones": [
+        "Cuando lo decida cualquier agente, sin más trámite",
+        "Si hay requerimiento y emergencia reglamentaria",
+        "Solo para actos protocolarios municipales",
+        "Nunca, ni siquiera en una emergencia"
+      ],
+      "correcta": 1,
+      "explicacion": "La actuación extraterritorial por emergencia exige requerimiento y autorización. La norma dice: «cuando sean requeridos para ello por la autoridad competente, en las situaciones de emergencia que reglamentariamente se establezcan».",
+      "dificultad": 3,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-027",
+      "ley": "ley-6-2023",
+      "articulo": "2.a",
+      "enunciado": "La ley se aplica:",
+      "opciones": [
+        "Solo a la Policía Nacional, aunque no siempre",
+        "Únicamente a la Guardia Civil en algunos supuestos",
+        "A los cuerpos de Policía Local de los municipios andaluces y a su personal",
+        "Exclusivamente a la seguridad privada"
+      ],
+      "correcta": 2,
+      "explicacion": "El ámbito principal son los cuerpos municipales y su personal. La norma dice: «A los cuerpos de la Policía Local de los municipios de la Comunidad Autónoma de Andalucía y a su personal».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    },
+    {
+      "id": "pla-t17-028",
+      "ley": "ley-6-2023",
+      "articulo": "25.c",
+      "enunciado": "A la escala básica corresponde:",
+      "opciones": [
+        "Dirigir el Consejo de Gobierno, aunque no siempre",
+        "Aprobar las ordenanzas en algunos supuestos",
+        "Nombrar al presidente de la Junta",
+        "Cumplir las funciones del servicio planificadas por las escalas superiores"
+      ],
+      "correcta": 3,
+      "explicacion": "La escala básica ejecuta el servicio planificado. La norma dice: «Escala básica: el cumplimiento de las funciones propias del servicio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 17
+      }
+    }
+  ]
+}

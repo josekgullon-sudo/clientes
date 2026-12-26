@@ -1036,7 +1036,7 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       },
       {
         titulo: "Seguridad y policía local",
-        texto: "Fuerzas y Cuerpos, seguridad ciudadana, armas y la Ley 6/2023. Los temas autonómicos sin preguntas validadas aparecen como Próximamente.",
+        texto: "Fuerzas y Cuerpos, seguridad ciudadana, armas y la Ley 6/2023. Los temas autonómicos ya tienen preguntas validadas.",
         temas: "Temas 14 a 21",
       },
       {

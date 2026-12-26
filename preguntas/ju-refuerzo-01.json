@@ -523,7 +523,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "auxilio-judicial": 15
+        "auxilio-judicial": 15,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -544,7 +545,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "auxilio-judicial": 15
+        "auxilio-judicial": 15,
+        "policia-local-andalucia": 2
       }
     },
     {
@@ -565,7 +567,8 @@
       "estado": "validada",
       "temas": {
         "tramitacion-procesal": 15,
-        "auxilio-judicial": 15
+        "auxilio-judicial": 15,
+        "policia-local-andalucia": 2
       }
     },
     {

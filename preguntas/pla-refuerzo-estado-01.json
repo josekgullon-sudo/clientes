@@ -1,0 +1,405 @@
+{
+  "descripcion": "Policía Local de Andalucía: refuerzo de los temas 2 (derechos) y 16 (armas).",
+  "preguntas": [
+    {
+      "id": "pla-t02-001",
+      "ley": "constitucion",
+      "articulo": "16.1",
+      "enunciado": "La libertad ideológica, religiosa y de culto solo puede limitarse, en sus manifestaciones, por:",
+      "opciones": [
+        "Cualquier decisión de la autoridad gubernativa",
+        "La mayoría parlamentaria de cada legislatura",
+        "El mantenimiento del orden público protegido por la ley",
+        "Un reglamento municipal de convivencia"
+      ],
+      "correcta": 2,
+      "explicacion": "La Constitución limita esas libertades solo por el orden público protegido por la ley. La norma dice: «sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-002",
+      "ley": "constitucion",
+      "articulo": "18.1",
+      "enunciado": "El artículo 18.1 de la Constitución garantiza el derecho:",
+      "opciones": [
+        "A la libertad de cátedra y a la creación artística",
+        "A la tutela judicial efectiva y a un proceso sin dilaciones",
+        "A sindicarse y a la huelga",
+        "Al honor, a la intimidad personal y familiar y a la propia imagen"
+      ],
+      "correcta": 3,
+      "explicacion": "El honor, la intimidad y la propia imagen forman un mismo derecho fundamental. La norma dice: «Se garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-003",
+      "ley": "constitucion",
+      "articulo": "19",
+      "enunciado": "El derecho de los españoles a entrar y salir libremente de España:",
+      "opciones": [
+        "No puede limitarse por motivos políticos o ideológicos",
+        "Puede limitarse por decisión del alcalde del municipio de residencia",
+        "Solo existe para mayores de edad con pasaporte biométrico",
+        "Queda suspendido de forma automática durante el estado de alarma"
+      ],
+      "correcta": 0,
+      "explicacion": "La libertad de circulación incluye entrar y salir de España, sin límites políticos o ideológicos. La norma dice: «Este derecho no podrá ser limitado por motivos políticos o ideológicos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-004",
+      "ley": "constitucion",
+      "articulo": "24.1",
+      "enunciado": "La tutela judicial efectiva implica que, en ningún caso:",
+      "opciones": [
+        "Puede intervenir el Ministerio Fiscal",
+        "Puede producirse indefensión",
+        "Puede haber asistencia letrada de oficio",
+        "Puede recurrirse una sentencia firme"
+      ],
+      "correcta": 1,
+      "explicacion": "La tutela efectiva protege derechos e intereses legítimos y prohíbe la indefensión. La norma dice: «sin que, en ningún caso, pueda producirse indefensión».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-005",
+      "ley": "constitucion",
+      "articulo": "25.1",
+      "enunciado": "Nadie puede ser condenado o sancionado por acciones u omisiones que, en el momento de producirse:",
+      "opciones": [
+        "No estuvieran previstas en un bando de la alcaldía, aunque no siempre",
+        "No hubieran sido denunciadas en el plazo de un mes",
+        "No constituyan delito, falta o infracción administrativa según la legislación vigente",
+        "No figuraran en una ordenanza todavía en tramitación"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 25.1 consagra la legalidad penal y sancionadora y la irretroactividad desfavorable. La norma dice: «Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-006",
+      "ley": "constitucion",
+      "articulo": "29.1",
+      "enunciado": "El derecho de petición de todos los españoles puede ejercerse:",
+      "opciones": [
+        "Solo de forma individual y de palabra ante el alcalde",
+        "Únicamente por los sindicatos más representativos",
+        "Solo ante el Defensor del Pueblo, sin forma escrita",
+        "De forma individual y colectiva, por escrito"
+      ],
+      "correcta": 3,
+      "explicacion": "La petición puede ser individual o colectiva y debe hacerse por escrito. La norma dice: «Todos los españoles tendrán el derecho de petición individual y colectiva, por escrito».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t16-001",
+      "ley": "rd-137-1993",
+      "articulo": "1",
+      "enunciado": "El Reglamento de Armas tiene por objeto regular:",
+      "opciones": [
+        "Solo la exportación de armas de guerra fuera de la Unión Europea",
+        "Exclusivamente el régimen disciplinario de las Fuerzas Armadas",
+        "Únicamente la homologación de chalecos antibalas civiles",
+        "Los requisitos y condiciones de la fabricación y reparaciones de armas"
+      ],
+      "correcta": 3,
+      "explicacion": "El Reglamento ordena fabricación, circulación, tenencia y uso, con las exclusiones que él mismo fija. La norma dice: «requisitos y condiciones de la fabricación y reparaciones de armas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 16
+      }
+    },
+    {
+      "id": "pla-t16-002",
+      "ley": "rd-137-1993",
+      "articulo": "5.1",
+      "enunciado": "Salvo funcionarios especialmente habilitados, el Reglamento prohíbe, respecto de las armas del artículo 5:",
+      "opciones": [
+        "Su publicidad, compraventa, tenencia y uso",
+        "Únicamente su exportación fuera de la Unión Europea",
+        "Solo su exhibición en museos públicos",
+        "Exclusivamente su fabricación fuera de horario comercial"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5 prohíbe, con excepciones tasadas, la publicidad, compraventa, tenencia y uso de las armas que enumera. La norma dice: «Queda prohibida la publicidad, compraventa, tenencia y uso, salvo por funcionarios especialmente habilitados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 16
+      }
+    },
+    {
+      "id": "pla-t16-003",
+      "ley": "rd-137-1993",
+      "articulo": "6",
+      "enunciado": "Las armas de guerra, para los particulares:",
+      "opciones": [
+        "Pueden adquirirse con licencia municipal de la Policía Local",
+        "Tienen prohibidos su adquisición, tenencia y uso",
+        "Se venden libremente si el calibre es inferior a 20 milímetros",
+        "Solo requieren un seguro de responsabilidad civil"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 6 prohíbe a los particulares adquirir, tener y usar armas de guerra. La norma dice: «Se consideran armas de guerra, quedando en consecuencia prohibidos su adquisición, tenencia y uso por particulares».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 16
+      }
+    },
+    {
+      "id": "pla-t16-004",
+      "ley": "rd-137-1993",
+      "articulo": "96",
+      "enunciado": "Nadie puede llevar ni poseer armas de fuego en territorio español sin:",
+      "opciones": [
+        "Un permiso de conducir de la clase B en vigor",
+        "La inscripción previa en el padrón del municipio de residencia",
+        "La correspondiente autorización expedida por el órgano competente",
+        "Una autorización verbal del jefe de la Policía Local"
+      ],
+      "correcta": 2,
+      "explicacion": "La tenencia y el uso de armas de fuego exigen la autorización reglamentaria. La norma dice: «Nadie podrá llevar ni poseer armas de fuego en territorio español sin disponer de la correspondiente autorización».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 16
+      }
+    },
+    {
+      "id": "pla-t02-007",
+      "ley": "constitucion",
+      "articulo": "16.2",
+      "enunciado": "Sobre ideología, religión o creencias, la Constitución establece que nadie:",
+      "opciones": [
+        "Podrá ser obligado a declarar sobre ellas",
+        "Podrá asociarse para practicarlas en comunidad",
+        "Podrá cambiarlas después de la mayoría de edad",
+        "Podrá enseñarlas en centros docentes privados"
+      ],
+      "correcta": 0,
+      "explicacion": "La libertad ideológica y religiosa incluye no ser obligado a declarar sobre esas convicciones. La norma dice: «Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-008",
+      "ley": "constitucion",
+      "articulo": "18.3",
+      "enunciado": "El secreto de las comunicaciones postales, telegráficas y telefónicas solo cede, como regla:",
+      "opciones": [
+        "Ante una orden verbal del superior jerárquico policial",
+        "Ante resolución judicial",
+        "Ante cualquier denuncia anónima registrada",
+        "Ante un bando de la alcaldía en fiestas locales"
+      ],
+      "correcta": 1,
+      "explicacion": "La intervención de las comunicaciones exige, como regla, resolución judicial. La norma dice: «Se garantiza el secreto de las comunicaciones y, en especial, de las postales, telegráficas y telefónicas, salvo resolución judicial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-009",
+      "ley": "constitucion",
+      "articulo": "21.1",
+      "enunciado": "El ejercicio del derecho de reunión pacífica y sin armas:",
+      "opciones": [
+        "Requiere siempre licencia municipal previa",
+        "Solo puede ejercerse en locales cerrados",
+        "No necesita autorización previa",
+        "Queda reservado a partidos con representación parlamentaria"
+      ],
+      "correcta": 2,
+      "explicacion": "La reunión pacífica y sin armas no está sujeta a autorización previa. La norma dice: «El ejercicio de este derecho no necesitará autorización previa».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-010",
+      "ley": "constitucion",
+      "articulo": "24.2",
+      "enunciado": "Entre los derechos del artículo 24.2 figura el derecho:",
+      "opciones": [
+        "A elegir libremente el juez que conocerá de la causa",
+        "A exigir que el juicio se celebre siempre a puerta cerrada",
+        "A no declarar contra sí mismo y a no confesarse culpable",
+        "A negarse a cualquier prueba pericial acordada por el juez"
+      ],
+      "correcta": 2,
+      "explicacion": "El proceso con garantías incluye no declarar contra uno mismo y la presunción de inocencia. La norma dice: «a no declarar contra sí mismos, a no confesarse culpables y a la presunción de inocencia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t16-005",
+      "ley": "rd-137-1993",
+      "articulo": "3",
+      "enunciado": "Las armas de fuego cortas, como pistolas y revólveres, se clasifican en la:",
+      "opciones": [
+        "3.ª categoría, junto a las escopetas de caza",
+        "6.ª categoría, junto a las armas antiguas",
+        "7.ª categoría, junto a las armas de concurso",
+        "1.ª categoría"
+      ],
+      "correcta": 3,
+      "explicacion": "Pistolas y revólveres son armas de fuego cortas de 1.ª categoría. La norma dice: «1.ª categoría».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 16
+      }
+    },
+    {
+      "id": "pla-t16-006",
+      "ley": "rd-137-1993",
+      "articulo": "4",
+      "enunciado": "Las armas prohibidas se enumeran, con carácter general, en el artículo:",
+      "opciones": [
+        "5 del Reglamento de Armas",
+        "1, dedicado solo a definiciones",
+        "96, dedicado a la guía de circulación",
+        "149, dedicado a las revistas de armas"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 5 recoge el régimen de armas prohibidas. La norma dice: «Queda prohibida la publicidad, compraventa, tenencia y uso».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 16
+      }
+    },
+    {
+      "id": "pla-t16-007",
+      "ley": "rd-137-1993",
+      "articulo": "97",
+      "enunciado": "La solicitud de licencia de armas se presenta, como regla, en:",
+      "opciones": [
+        "La Jefatura de la Policía Local del municipio de nacimiento",
+        "La Intervención de Armas de la Guardia Civil del domicilio del interesado",
+        "El registro general de la Delegación del Gobierno, sin más trámite",
+        "La oficina del padrón municipal, junto con el alta de residencia"
+      ],
+      "correcta": 1,
+      "explicacion": "La licencia se solicita ante la Intervención de Armas de la Guardia Civil del domicilio. La norma dice: «La solicitud de expedición de las licencias de armas habrá de presentarse en la Intervención de Armas de la Guardia Civil correspondiente al domicilio del interesado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 16
+      }
+    },
+    {
+      "id": "pla-t16-008",
+      "ley": "rd-137-1993",
+      "articulo": "96.1",
+      "enunciado": "La autorización para llevar o poseer armas de fuego la expiden:",
+      "opciones": [
+        "Cualquier agente de la Policía Local en servicio de calle",
+        "El pleno del ayuntamiento, mediante ordenanza anual",
+        "Los órganos administrativos a quienes el Reglamento atribuye esa competencia",
+        "El fabricante, al entregar el arma en el establecimiento"
+      ],
+      "correcta": 2,
+      "explicacion": "La autorización la expiden los órganos a los que el Reglamento atribuye esa competencia. La norma dice: «sin disponer de la correspondiente autorización expedida por los órganos administrativos a quienes este Reglamento atribuye tal competencia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 16
+      }
+    },
+    {
+      "id": "pla-t02-011",
+      "ley": "constitucion",
+      "articulo": "20.4",
+      "enunciado": "Las libertades de expresión e información tienen su límite, especialmente, en:",
+      "opciones": [
+        "La opinión mayoritaria expresada en una consulta municipal",
+        "El criterio del director del medio de comunicación",
+        "La autorización previa del Gobierno de la nación cuando lo pida la norma",
+        "El derecho al honor, a la intimidad, a la propia imagen y a la protección de la juventud y de la infancia"
+      ],
+      "correcta": 3,
+      "explicacion": "Esos derechos marcan el límite principal de las libertades del artículo 20. La norma dice: «especialmente, en el derecho al honor, a la intimidad, a la propia imagen y a la protección de la juventud y de la infancia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    },
+    {
+      "id": "pla-t02-012",
+      "ley": "constitucion",
+      "articulo": "28.2",
+      "enunciado": "La ley que regule el derecho de huelga debe establecer garantías para:",
+      "opciones": [
+        "Asegurar el mantenimiento de los servicios esenciales de la comunidad",
+        "Prohibir la huelga en cualquier servicio de titularidad municipal",
+        "Reservar la huelga a los funcionarios de la Administración civil",
+        "Sustituir la huelga por un arbitraje obligatorio del alcalde"
+      ],
+      "correcta": 0,
+      "explicacion": "La regulación de la huelga debe preservar los servicios esenciales. La norma dice: «establecerá las garantías precisas para asegurar el mantenimiento de los servicios esenciales de la comunidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 2
+      }
+    }
+  ]
+}

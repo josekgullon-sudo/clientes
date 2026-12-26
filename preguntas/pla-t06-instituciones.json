@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 6. Instituciones de autogobierno.",
+  "preguntas": [
+    {
+      "id": "pla-t06-001",
+      "ley": "lo-2-2007",
+      "articulo": "99.1",
+      "enunciado": "La Junta de Andalucía está integrada por:",
+      "opciones": [
+        "Solo el Consejo de Gobierno y las diputaciones",
+        "El Tribunal Superior de Justicia y la Cámara de Cuentas",
+        "El Parlamento, la Presidencia de la Junta y el Consejo de Gobierno",
+        "Los ayuntamientos y las mancomunidades"
+      ],
+      "correcta": 2,
+      "explicacion": "Las tres instituciones básicas de la Junta son Parlamento, Presidencia y Consejo de Gobierno. La norma dice: «La Junta de Andalucía está integrada por el Parlamento de Andalucía, la Presidencia de la Junta y el Consejo de Gobierno».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-002",
+      "ley": "lo-2-2007",
+      "articulo": "100.1",
+      "enunciado": "El Parlamento de Andalucía:",
+      "opciones": [
+        "Representa solo a las diputaciones provinciales",
+        "Es un órgano consultivo del Consejo de Gobierno",
+        "Sustituye al Tribunal Superior de Justicia",
+        "Representa al pueblo andaluz"
+      ],
+      "correcta": 3,
+      "explicacion": "El Parlamento es la asamblea representativa del pueblo andaluz. La norma dice: «El Parlamento de Andalucía representa al pueblo andaluz».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-003",
+      "ley": "lo-2-2007",
+      "articulo": "100.2",
+      "enunciado": "El Parlamento de Andalucía es:",
+      "opciones": [
+        "Inviolable",
+        "Disoluble por el alcalde de Sevilla",
+        "Un órgano administrativo sin autonomía",
+        "Dependiente jerárquico del Consejo de Gobierno"
+      ],
+      "correcta": 0,
+      "explicacion": "El Estatuto declara la inviolabilidad del Parlamento. La norma dice: «El Parlamento de Andalucía es inviolable».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-004",
+      "ley": "lo-2-2007",
+      "articulo": "101.1",
+      "enunciado": "El Parlamento estará compuesto por:",
+      "opciones": [
+        "Exactamente 50 senadores autonómicos",
+        "Un mínimo de 109 diputados y diputadas",
+        "Un máximo de 80 procuradores",
+        "Un diputado por cada municipio"
+      ],
+      "correcta": 1,
+      "explicacion": "El Estatuto fija un mínimo de 109 miembros del Parlamento. La norma dice: «El Parlamento estará compuesto por un mínimo de 109 Diputados y Diputadas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-005",
+      "ley": "lo-2-2007",
+      "articulo": "101.2",
+      "enunciado": "El Parlamento es elegido por:",
+      "opciones": [
+        "Dos años",
+        "Cinco años",
+        "Cuatro años",
+        "Seis años"
+      ],
+      "correcta": 2,
+      "explicacion": "La legislatura ordinaria dura cuatro años. La norma dice: «El Parlamento es elegido por cuatro años».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-006",
+      "ley": "lo-2-2007",
+      "articulo": "104.1",
+      "enunciado": "La circunscripción electoral al Parlamento de Andalucía es:",
+      "opciones": [
+        "El municipio",
+        "La comarca",
+        "La Comunidad Autónoma como circunscripción única",
+        "La provincia"
+      ],
+      "correcta": 3,
+      "explicacion": "Cada provincia es circunscripción electoral. La norma dice: «La circunscripción electoral es la provincia».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-007",
+      "ley": "lo-2-2007",
+      "articulo": "104.1",
+      "enunciado": "Ninguna provincia tendrá más del doble de diputados que:",
+      "opciones": [
+        "Otra provincia",
+        "La media de las capitales",
+        "El municipio más poblado",
+        "La circunscripción de Sevilla únicamente"
+      ],
+      "correcta": 0,
+      "explicacion": "El Estatuto limita la desproporción entre provincias. La norma dice: «Ninguna provincia tendrá más del doble de Diputados que otra».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-008",
+      "ley": "lo-2-2007",
+      "articulo": "104.2",
+      "enunciado": "La elección al Parlamento se verifica atendiendo a criterios de:",
+      "opciones": [
+        "Mayoría absoluta uninominal",
+        "Representación proporcional",
+        "Sorteo entre candidaturas",
+        "Designación por los alcaldes"
+      ],
+      "correcta": 1,
+      "explicacion": "El sistema electoral autonómico es proporcional. La norma dice: «La elección se verificará atendiendo a criterios de representación proporcional».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-009",
+      "ley": "lo-2-2007",
+      "articulo": "106.1",
+      "enunciado": "Corresponde al Parlamento de Andalucía:",
+      "opciones": [
+        "El nombramiento de los jueces del Tribunal Supremo",
+        "La dirección ordinaria de la Administración autonómica",
+        "El ejercicio de la potestad legislativa propia de la Comunidad",
+        "La jefatura de todas las policías locales"
+      ],
+      "correcta": 2,
+      "explicacion": "La potestad legislativa autonómica corresponde al Parlamento. La norma dice: «El ejercicio de la potestad legislativa propia de la Comunidad Autónoma».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-010",
+      "ley": "lo-2-2007",
+      "articulo": "106.6",
+      "enunciado": "También corresponde al Parlamento:",
+      "opciones": [
+        "El nombramiento del Fiscal General del Estado",
+        "La designación de los magistrados del Tribunal Constitucional",
+        "La elección del Presidente de la Junta",
+        "La jefatura del Estado en Andalucía"
+      ],
+      "correcta": 2,
+      "explicacion": "El Parlamento elige al Presidente de la Junta. La norma dice: «La elección del Presidente de la Junta».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-011",
+      "ley": "lo-2-2007",
+      "articulo": "117.1",
+      "enunciado": "El Presidente de la Junta:",
+      "opciones": [
+        "Preside el Tribunal Superior de Justicia",
+        "Es elegido directamente por sufragio universal uninominal",
+        "Nombra a los diputados del Parlamento",
+        "Dirige el Consejo de Gobierno y ostenta la suprema representación de la Comunidad"
+      ],
+      "correcta": 3,
+      "explicacion": "El Presidente dirige el Ejecutivo autonómico y representa a la Comunidad. La norma dice: «dirige y coordina la actividad del Consejo de Gobierno, coordina la Administración de la Comunidad Autónoma, designa y separa a los Consejeros y ostenta la suprema representación de la Comunidad Autónoma».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-012",
+      "ley": "lo-2-2007",
+      "articulo": "117.3",
+      "enunciado": "El Presidente de la Junta es responsable políticamente:",
+      "opciones": [
+        "Ante el Parlamento",
+        "Ante el Tribunal Superior de Justicia",
+        "Ante las diputaciones provinciales",
+        "Ante el Defensor del Pueblo Andaluz"
+      ],
+      "correcta": 0,
+      "explicacion": "La responsabilidad política del Presidente se exige ante el Parlamento. La norma dice: «El Presidente es responsable políticamente ante el Parlamento».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-013",
+      "ley": "lo-2-2007",
+      "articulo": "118.1",
+      "enunciado": "El Presidente de la Junta es elegido:",
+      "opciones": [
+        "Por sufragio universal directo de todos los andaluces",
+        "De entre los miembros del Parlamento, por el propio Parlamento",
+        "Por el Consejo de Gobierno saliente",
+        "Por el Rey, sin intervención parlamentaria"
+      ],
+      "correcta": 1,
+      "explicacion": "La elección es parlamentaria y el candidato debe ser diputado. La norma dice: «El Presidente de la Junta será elegido de entre sus miembros por el Parlamento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-014",
+      "ley": "lo-2-2007",
+      "articulo": "118.3",
+      "enunciado": "Para ser elegido Presidente, en primera votación hace falta:",
+      "opciones": [
+        "Mayoría simple",
+        "Unanimidad",
+        "Mayoría absoluta",
+        "Mayoría de tres quintos"
+      ],
+      "correcta": 2,
+      "explicacion": "La investidura exige mayoría absoluta en primera votación. La norma dice: «Para ser elegido, el candidato deberá, en primera votación, obtener mayoría absoluta».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-015",
+      "ley": "lo-2-2007",
+      "articulo": "118.3",
+      "enunciado": "Si en primera votación no hay mayoría absoluta, la siguiente se celebra:",
+      "opciones": [
+        "A los treinta días, y sigue haciendo falta mayoría absoluta",
+        "De inmediato, y se exige unanimidad",
+        "Tras disolver el Parlamento",
+        "Cuarenta y ocho horas después, y basta la mayoría simple"
+      ],
+      "correcta": 3,
+      "explicacion": "La segunda votación, a las 48 horas, se decide por mayoría simple. La norma dice: «se procederá a una nueva votación cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviera mayoría simple».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-016",
+      "ley": "lo-2-2007",
+      "articulo": "119.1",
+      "enunciado": "El Consejo de Gobierno está integrado por:",
+      "opciones": [
+        "El Presidente, los Vicepresidentes en su caso, y los Consejeros",
+        "Solo los consejeros, sin el Presidente",
+        "Los diputados de la Diputación Permanente",
+        "Los presidentes de las diputaciones"
+      ],
+      "correcta": 0,
+      "explicacion": "El Ejecutivo colegiado lo forman Presidente, vicepresidentes y consejeros. La norma dice: «El Consejo de Gobierno está integrado por el Presidente, los Vicepresidentes en su caso, y los Consejeros».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-017",
+      "ley": "lo-2-2007",
+      "articulo": "119.2",
+      "enunciado": "El Consejo de Gobierno:",
+      "opciones": [
+        "Aprueba las leyes y el presupuesto sin el Parlamento",
+        "Ejerce la dirección política, dirige la Administración y desarrolla las funciones ejecutivas",
+        "Juzga los recursos contencioso-administrativos",
+        "Elige al Defensor del Pueblo Andaluz si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "El Consejo de Gobierno es el órgano de dirección política y ejecutiva. La norma dice: «ejerce la dirección política de la Comunidad Autónoma, dirige la Administración y desarrolla las funciones ejecutivas y administrativas de la Junta de Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-018",
+      "ley": "lo-2-2007",
+      "articulo": "119.3",
+      "enunciado": "La potestad reglamentaria autonómica corresponde:",
+      "opciones": [
+        "Solo al Parlamento, mediante ley, aunque no siempre",
+        "A las diputaciones, en todo el territorio",
+        "Al Consejo de Gobierno y a cada uno de sus miembros, en el ámbito de sus competencias",
+        "Al Tribunal Superior de Justicia si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El Estatuto atribuye la potestad reglamentaria al Consejo y a sus miembros. La norma dice: «corresponde al Consejo de Gobierno y a cada uno de sus miembros el ejercicio de la potestad reglamentaria».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-019",
+      "ley": "lo-2-2007",
+      "articulo": "128.1",
+      "enunciado": "El Defensor del Pueblo Andaluz es:",
+      "opciones": [
+        "Un consejero del Gobierno con rango de vicepresidente",
+        "El presidente del Tribunal Superior de Justicia",
+        "Un delegado del Gobierno en la Comunidad",
+        "El comisionado del Parlamento para la defensa de derechos y libertades"
+      ],
+      "correcta": 3,
+      "explicacion": "El Defensor es comisionado parlamentario y supervisa las administraciones andaluzas. La norma dice: «El Defensor del Pueblo Andaluz es el comisionado del Parlamento, designado por éste para la defensa de los derechos y libertades».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-020",
+      "ley": "lo-2-2007",
+      "articulo": "128.2",
+      "enunciado": "El Defensor del Pueblo Andaluz es elegido por el Parlamento:",
+      "opciones": [
+        "Por mayoría simple en primera votación",
+        "Por sorteo entre los diputados",
+        "Por designación del Presidente de la Junta",
+        "Por mayoría cualificada"
+      ],
+      "correcta": 3,
+      "explicacion": "Su elección parlamentaria exige mayoría cualificada. La norma dice: «El Defensor del Pueblo Andaluz será elegido por el Parlamento por mayoría cualificada».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-021",
+      "ley": "lo-2-2007",
+      "articulo": "129.1",
+      "enunciado": "El Consejo Consultivo de Andalucía es:",
+      "opciones": [
+        "El superior órgano consultivo del Consejo de Gobierno y de la Administración de la Junta",
+        "Un tribunal de justicia con sede en Granada en algunos supuestos",
+        "La cámara de representación de los municipios",
+        "El órgano de control externo de las cuentas"
+      ],
+      "correcta": 0,
+      "explicacion": "El Consejo Consultivo asesora al Gobierno y a la Administración autonómica. La norma dice: «El Consejo Consultivo de Andalucía es el superior órgano consultivo del Consejo de Gobierno y de la Administración de la Junta de Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-022",
+      "ley": "lo-2-2007",
+      "articulo": "130.1",
+      "enunciado": "La Cámara de Cuentas es:",
+      "opciones": [
+        "El órgano que aprueba los presupuestos de la Junta",
+        "El órgano de control externo de la actividad económica y presupuestaria del sector público andaluz",
+        "Un tribunal penal para delitos de corrupción cuando lo pida la norma",
+        "La tesorería única de los ayuntamientos si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La Cámara de Cuentas fiscaliza las cuentas del sector público andaluz. La norma dice: «La Cámara de Cuentas es el órgano de control externo de la actividad económica y presupuestaria de la Junta de Andalucía, de los entes locales y del resto del sector público de Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-023",
+      "ley": "lo-2-2007",
+      "articulo": "130.2",
+      "enunciado": "La Cámara de Cuentas depende orgánicamente:",
+      "opciones": [
+        "Del Consejo de Gobierno",
+        "Del Tribunal de Cuentas, sin relación con el Parlamento",
+        "Del Parlamento de Andalucía",
+        "De la Consejería de Hacienda"
+      ],
+      "correcta": 2,
+      "explicacion": "La dependencia orgánica es parlamentaria. La norma dice: «La Cámara de Cuentas depende orgánicamente del Parlamento de Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-024",
+      "ley": "lo-2-2007",
+      "articulo": "140.1",
+      "enunciado": "El Tribunal Superior de Justicia de Andalucía:",
+      "opciones": [
+        "Sustituye al Tribunal Supremo en todo el Estado",
+        "Es un órgano político elegido por el Parlamento",
+        "Solo conoce de asuntos de la capital",
+        "Es el órgano en que culmina la organización judicial en Andalucía"
+      ],
+      "correcta": 3,
+      "explicacion": "El TSJA culmina la organización judicial en el territorio andaluz. La norma dice: «El Tribunal Superior de Justicia de Andalucía es el órgano jurisdiccional en que culmina la organización judicial en Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-025",
+      "ley": "lo-2-2007",
+      "articulo": "103.3",
+      "enunciado": "Los períodos ordinarios de sesiones del Parlamento:",
+      "opciones": [
+        "Son dos por año y duran un total de ocho meses como mínimo",
+        "Son cuatro, de un mes cada uno",
+        "Coinciden con el año natural, sin interrupción",
+        "Los fija cada año el Consejo de Gobierno"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay dos períodos ordinarios, con un mínimo conjunto de ocho meses. La norma dice: «Los períodos ordinarios serán dos por año y durarán un total de ocho meses como mínimo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-026",
+      "ley": "lo-2-2007",
+      "articulo": "101.1",
+      "enunciado": "Los miembros del Parlamento representan:",
+      "opciones": [
+        "Solo a la provincia por la que fueron elegidos, con mandato imperativo",
+        "A toda Andalucía y no están sujetos a mandato imperativo",
+        "Al partido, que puede revocarlos en cualquier momento",
+        "Al ayuntamiento de su residencia"
+      ],
+      "correcta": 1,
+      "explicacion": "La representación es autonómica y libre de mandato imperativo. La norma dice: «Los miembros del Parlamento representan a toda Andalucía y no están sujetos a mandato imperativo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-027",
+      "ley": "lo-2-2007",
+      "articulo": "118.5",
+      "enunciado": "La responsabilidad penal del Presidente de la Junta se exige:",
+      "opciones": [
+        "Ante cualquier juzgado de instrucción de Sevilla",
+        "Ante el Parlamento, en sesión secreta",
+        "Ante la Sala de lo Penal del Tribunal Supremo",
+        "Ante el Defensor del Pueblo Andaluz"
+      ],
+      "correcta": 2,
+      "explicacion": "El aforamiento penal del Presidente corresponde al Tribunal Supremo. La norma dice: «La responsabilidad penal del Presidente de la Junta será exigible ante la Sala de lo Penal del Tribunal Supremo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    },
+    {
+      "id": "pla-t06-028",
+      "ley": "lo-2-2007",
+      "articulo": "120",
+      "enunciado": "El Consejo de Gobierno cesa, entre otros casos:",
+      "opciones": [
+        "Cada seis meses, por renovación automática, aunque no siempre",
+        "Cuando lo decida una diputación provincial",
+        "Solo por disolución de las Cortes Generales",
+        "Tras las elecciones al Parlamento y en los supuestos de cese del Presidente"
+      ],
+      "correcta": 3,
+      "explicacion": "El cese se produce tras las elecciones y en los demás supuestos estatutarios. La norma dice: «El Consejo de Gobierno cesa tras la celebración de elecciones al Parlamento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 6
+      }
+    }
+  ]
+}

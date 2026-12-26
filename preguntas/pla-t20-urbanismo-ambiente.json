@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 20. Urbanismo, ambiente, animales y patrimonio.",
+  "preguntas": [
+    {
+      "id": "pla-t20-001",
+      "ley": "lista-7-2021",
+      "articulo": "1.1",
+      "enunciado": "La LISTA regula:",
+      "opciones": [
+        "La ordenación del territorio y el urbanismo en Andalucía",
+        "Solo el tráfico urbano en algunos supuestos",
+        "Únicamente el comercio interior",
+        "Exclusivamente la función pública"
+      ],
+      "correcta": 0,
+      "explicacion": "La Ley 7/2021 es la norma urbanística y territorial andaluza vigente. La norma dice: «La presente Ley tiene por objeto la regulación de la ordenación del territorio y el urbanismo en la Comunidad Autónoma de Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-002",
+      "ley": "lista-7-2021",
+      "articulo": "12",
+      "enunciado": "El suelo se clasifica en:",
+      "opciones": [
+        "Solo suelo urbanizable",
+        "Suelo urbano y suelo rústico",
+        "Únicamente suelo no urbanizable",
+        "Exclusivamente suelo industrial"
+      ],
+      "correcta": 1,
+      "explicacion": "La LISTA reduce la clasificación a urbano y rústico. La norma dice: «el suelo se clasifica en suelo urbano y suelo rústico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-003",
+      "ley": "lista-7-2021",
+      "articulo": "13.1",
+      "enunciado": "Forman el suelo urbano los terrenos integrados en la malla urbana que:",
+      "opciones": [
+        "Estén a más de diez kilómetros del núcleo",
+        "Sean de titularidad privada, sin más en algunos supuestos",
+        "Cumplan alguna de las condiciones legales de urbanización, transformación u ocupación",
+        "Carezcan de acceso rodado si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El suelo urbano exige integración en la malla y alguna condición legal. La norma dice: «cumplan alguna de las siguientes condiciones».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-004",
+      "ley": "lista-7-2021",
+      "articulo": "13.3",
+      "enunciado": "Tienen condición de solar las parcelas de suelo urbano:",
+      "opciones": [
+        "Sin acceso ni servicios, aunque no siempre",
+        "Situadas en suelo rústico",
+        "Pendientes de cualquier urbanización",
+        "Dotadas de las infraestructuras y servicios que exige la ordenación"
+      ],
+      "correcta": 3,
+      "explicacion": "El solar es la parcela urbana con los servicios exigidos. La norma dice: «tendrán la condición de solar las parcelas de suelo urbano dotadas de las infraestructuras y servicios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-005",
+      "ley": "ley-2-2026",
+      "articulo": "1",
+      "enunciado": "La Ley 2/2026 establece:",
+      "opciones": [
+        "El régimen de prevención y protección ambiental en Andalucía",
+        "El régimen de la Policía Local",
+        "La ordenación del tráfico cuando lo pida la norma",
+        "El estatuto de los consumidores"
+      ],
+      "correcta": 0,
+      "explicacion": "Desde junio de 2026, la gestión ambiental andaluza se rige por la Ley 2/2026. La norma dice: «establecer el régimen jurídico aplicable en materia de prevención y protección ambiental en el ámbito territorial de la Comunidad Autónoma de Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-07-28",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-006",
+      "ley": "ley-11-2003",
+      "articulo": "17.1",
+      "enunciado": "Los perros y gatos deben identificarse:",
+      "opciones": [
+        "Solo con una chapa sin registro",
+        "Con identificación electrónica implantada por veterinario, en el plazo legal",
+        "Únicamente si son peligrosos",
+        "Exclusivamente al venderlos si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La identificación electrónica por veterinario es obligatoria. La norma dice: «deberán ser identificados individualmente mediante sistema de identificación electrónica normalizado, implantado por veterinario».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-007",
+      "ley": "ley-11-2003",
+      "articulo": "18",
+      "enunciado": "Los propietarios de perros y gatos deben inscribirlos:",
+      "opciones": [
+        "Solo en el registro mercantil",
+        "Únicamente en Tráfico",
+        "En el Registro Municipal de Animales de Compañía",
+        "Exclusivamente en el padrón de habitantes"
+      ],
+      "correcta": 2,
+      "explicacion": "La inscripción municipal es obligatoria. La norma dice: «deberán inscribirlos en el Registro Municipal de Animales de Compañía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-008",
+      "ley": "ley-50-1999",
+      "articulo": "1.1",
+      "enunciado": "La Ley 50/1999 regula:",
+      "opciones": [
+        "Solo la caza mayor",
+        "Únicamente el transporte escolar",
+        "Exclusivamente el comercio ambulante",
+        "La tenencia de animales potencialmente peligrosos"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley estatal ordena la tenencia de estos animales. La norma dice: «establecer la normativa aplicable a la tenencia de animales potencialmente peligrosos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-009",
+      "ley": "ley-50-1999",
+      "articulo": "3.1",
+      "enunciado": "La tenencia de un animal potencialmente peligroso requiere:",
+      "opciones": [
+        "Licencia administrativa del ayuntamiento",
+        "Solo un seguro verbal",
+        "Únicamente el empadronamiento",
+        "Exclusivamente una autorización verbal"
+      ],
+      "correcta": 0,
+      "explicacion": "La licencia municipal es requisito previo de tenencia. La norma dice: «requerirá la previa obtención de una licencia administrativa, que será otorgada por el Ayuntamiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-010",
+      "ley": "ley-50-1999",
+      "articulo": "3.1.d",
+      "enunciado": "Entre los requisitos de la licencia está:",
+      "opciones": [
+        "Tener permiso de conducir de camión",
+        "Acreditar un seguro de responsabilidad civil",
+        "Estar inscrito en un partido",
+        "Residir en la capital"
+      ],
+      "correcta": 1,
+      "explicacion": "El seguro de responsabilidad civil es requisito de la licencia. La norma dice: «Acreditación de haber formalizado un seguro de responsabilidad civil por daños a terceros».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-011",
+      "ley": "ley-14-2007",
+      "articulo": "1",
+      "enunciado": "La Ley 14/2007 protege:",
+      "opciones": [
+        "Solo el tráfico urbano",
+        "Únicamente el comercio interior",
+        "El patrimonio histórico de Andalucía",
+        "Exclusivamente la función pública local"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley andaluza de patrimonio histórico sigue vigente hasta su relevo previsto. La norma dice: «Artículo 1».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-012",
+      "ley": "ley-14-2007",
+      "articulo": "6.1",
+      "enunciado": "El Catálogo General del Patrimonio Histórico Andaluz sirve para:",
+      "opciones": [
+        "Matricular vehículos",
+        "Expedir el DNI en algunos supuestos",
+        "Regular el padrón",
+        "Salvaguardar, consultar y divulgar los bienes inscritos"
+      ],
+      "correcta": 3,
+      "explicacion": "El Catálogo es el instrumento de salvaguarda de esos bienes. La norma dice: «Se constituye el Catálogo General del Patrimonio Histórico Andaluz como instrumento para la salvaguarda de los bienes en él inscritos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-013",
+      "ley": "lista-7-2021",
+      "articulo": "14.1",
+      "enunciado": "Integran el suelo rústico los terrenos:",
+      "opciones": [
+        "Que deban incluirse en alguna de las categorías legales de esa clase",
+        "Que ya sean solares urbanos en algunos supuestos",
+        "Que tengan todos los servicios urbanos",
+        "Que estén edificados en más de dos tercios"
+      ],
+      "correcta": 0,
+      "explicacion": "El suelo rústico se define por las categorías legales. La norma dice: «Integran el suelo rústico los terrenos que se deban incluir en alguna o algunas de las siguientes categorías».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-014",
+      "ley": "ley-2-2026",
+      "articulo": "1",
+      "enunciado": "La ley ambiental andaluza busca:",
+      "opciones": [
+        "Eliminar toda actividad económica",
+        "Un elevado nivel de protección, conservación y mejora del medio ambiente y la salud",
+        "Sustituir a los ayuntamientos cuando lo pida la norma",
+        "Regular solo el ruido del tráfico"
+      ],
+      "correcta": 1,
+      "explicacion": "Ese es el objetivo declarado de la Ley 2/2026. La norma dice: «para alcanzar un elevado nivel de protección, conservación y mejora del medio ambiente y la salud de las personas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-07-28",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-015",
+      "ley": "ley-11-2003",
+      "articulo": "1",
+      "enunciado": "La Ley 11/2003 regula:",
+      "opciones": [
+        "Solo la fauna salvaje protegida, aunque no siempre y con límites",
+        "Únicamente el ganado de renta en algunos supuestos",
+        "La protección y el bienestar de los animales bajo posesión humana, en especial los de compañía",
+        "Exclusivamente los animales de las Fuerzas Armadas"
+      ],
+      "correcta": 2,
+      "explicacion": "La ley andaluza protege a los animales de compañía y a los poseídos por personas. La norma dice: «la regulación de las condiciones de protección y bienestar de los animales que viven bajo la posesión de los seres humanos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-016",
+      "ley": "ley-50-1999",
+      "articulo": "2.1",
+      "enunciado": "Son potencialmente peligrosos, con carácter genérico:",
+      "opciones": [
+        "Todos los perros, sin distinción, aunque no siempre",
+        "Solo los gatos en algunos supuestos y con límites en ese supuesto",
+        "Únicamente los animales de granja cuando lo pida la norma",
+        "Los de fauna salvaje usados como domésticos o de compañía con capacidad de causar muerte o lesiones"
+      ],
+      "correcta": 3,
+      "explicacion": "La definición genérica parte de la fauna salvaje usada como doméstica o de compañía. La norma dice: «se consideran animales potencialmente peligrosos todos los que, perteneciendo a la fauna salvaje, siendo utilizados como animales domésticos, o de compañía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-017",
+      "ley": "ley-50-1999",
+      "articulo": "1.2",
+      "enunciado": "La Ley 50/1999 no se aplica a:",
+      "opciones": [
+        "Los perros y animales de las Fuerzas Armadas, Fuerzas de Seguridad y Policía Local",
+        "Ningún animal de compañía en algunos supuestos",
+        "Solo a los gatos cuando lo pida la norma",
+        "Únicamente a los animales de circo si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "Quedan fuera los animales de esos cuerpos, incluida la Policía Local. La norma dice: «La presente Ley no será de aplicación a los perros y animales pertenecientes a las Fuerzas Armadas, Fuerzas y Cuerpos de Seguridad del Estado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-018",
+      "ley": "lista-7-2021",
+      "articulo": "13.4",
+      "enunciado": "La condición de solar se extingue:",
+      "opciones": [
+        "Por el simple paso de un año, aunque no siempre en ese supuesto",
+        "Por inadecuación sobrevenida de la urbanización o por integración en una actuación de transformación",
+        "Cuando cambia el titular cuando lo pida la norma",
+        "Si se pinta la fachada si media autorización y con límites"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley prevé causas tasadas de extinción de la condición de solar. La norma dice: «La condición de solar se extingue».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-019",
+      "ley": "ley-14-2007",
+      "articulo": "13.1",
+      "enunciado": "El Inventario de Bienes Reconocidos sirve para:",
+      "opciones": [
+        "Matricular ciclomotores, aunque no siempre",
+        "Inscribir asociaciones en algunos supuestos",
+        "Identificar bienes del patrimonio histórico que no llegan al Catálogo",
+        "Registrar multas de tráfico si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El Inventario identifica bienes reconocidos que no están en el Catálogo. La norma dice: «Se constituye el Inventario de Bienes Reconocidos del Patrimonio Histórico Andaluz, al objeto de facilitar su identificación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-020",
+      "ley": "ley-2-2026",
+      "articulo": "1",
+      "enunciado": "El ámbito territorial de la Ley 2/2026 es:",
+      "opciones": [
+        "Solo Sevilla",
+        "Todo el territorio nacional",
+        "Únicamente los espacios naturales estatales",
+        "La Comunidad Autónoma de Andalucía"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley se aplica en el territorio andaluz. La norma dice: «en el ámbito territorial de la Comunidad Autónoma de Andalucía».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-07-28",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-021",
+      "ley": "ley-11-2003",
+      "articulo": "17.1",
+      "enunciado": "El plazo máximo de identificación desde el nacimiento es de:",
+      "opciones": [
+        "Tres meses",
+        "Un año",
+        "Quince días",
+        "Cinco años"
+      ],
+      "correcta": 0,
+      "explicacion": "La identificación debe hacerse en tres meses desde el nacimiento. La norma dice: «dentro del plazo máximo de tres meses desde su nacimiento».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-022",
+      "ley": "ley-50-1999",
+      "articulo": "3.1.a",
+      "enunciado": "Para obtener la licencia hay que:",
+      "opciones": [
+        "Ser menor de edad, aunque no siempre",
+        "Ser mayor de edad y no estar incapacitado para cuidar al animal",
+        "Tener solo un seguro de hogar",
+        "Residir fuera de España si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La mayoría de edad y la aptitud de cuidado son requisitos. La norma dice: «Ser mayor de edad y no estar incapacitado para proporcionar los cuidados necesarios al animal».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-023",
+      "ley": "lista-7-2021",
+      "articulo": "1.2",
+      "enunciado": "La ordenación territorial y urbanística se ajusta:",
+      "opciones": [
+        "Solo a un bando municipal, aunque no siempre",
+        "Únicamente a la costumbre local en algunos supuestos",
+        "A la LISTA, a sus normas de desarrollo y a la normativa estatal y europea aplicable",
+        "Exclusivamente a un plan provincial no aprobado"
+      ],
+      "correcta": 2,
+      "explicacion": "La LISTA es el marco, junto con el desarrollo normativo y el derecho estatal y europeo. La norma dice: «La ordenación territorial y urbanística se ajustará al marco de esta Ley».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-024",
+      "ley": "ley-14-2007",
+      "articulo": "13.3",
+      "enunciado": "Al elaborar catálogos urbanísticos, los municipios deben incluir:",
+      "opciones": [
+        "Solo los edificios de más de cien años sin protección",
+        "Únicamente los solares vacíos",
+        "Exclusivamente las vías pecuarias",
+        "Los bienes del Inventario situados en su término"
+      ],
+      "correcta": 3,
+      "explicacion": "Los catálogos urbanísticos deben recoger esos bienes inventariados. La norma dice: «incluirán necesariamente en los mismos aquellos bienes inmuebles y espacios del Inventario».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-025",
+      "ley": "ley-50-1999",
+      "articulo": "3.1.c",
+      "enunciado": "Otro requisito de la licencia es:",
+      "opciones": [
+        "El certificado de aptitud psicológica",
+        "El título de bachiller",
+        "El permiso de armas de guerra",
+        "La inscripción en el censo de comerciantes"
+      ],
+      "correcta": 0,
+      "explicacion": "La aptitud psicológica forma parte de los requisitos. La norma dice: «Certificado de aptitud psicológica».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-026",
+      "ley": "ley-11-2003",
+      "articulo": "18",
+      "enunciado": "La inscripción municipal debe pedirse, desde el nacimiento, en el plazo máximo de:",
+      "opciones": [
+        "Un día",
+        "Tres meses",
+        "Diez años",
+        "Un mes en todo caso, aunque no haya adquisición"
+      ],
+      "correcta": 1,
+      "explicacion": "Los plazos de inscripción son tres meses desde el nacimiento o un mes desde la adquisición. La norma dice: «en el plazo máximo de tres meses desde la fecha de su nacimiento o en el de un mes desde su adquisición».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-18",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-027",
+      "ley": "lista-7-2021",
+      "articulo": "12",
+      "enunciado": "La clasificación del suelo en la LISTA:",
+      "opciones": [
+        "Mantiene tres clases, incluido el urbanizable como clase propia",
+        "Solo reconoce suelo urbano",
+        "Distingue suelo urbano y suelo rústico",
+        "Elimina toda clasificación"
+      ],
+      "correcta": 2,
+      "explicacion": "La clasificación legal vigente es dual. La norma dice: «A efectos de la presente Ley, el suelo se clasifica en suelo urbano y suelo rústico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-06",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    },
+    {
+      "id": "pla-t20-028",
+      "ley": "ley-2-2026",
+      "articulo": "1",
+      "enunciado": "La ley ambiental andaluza se aplica sin perjuicio de:",
+      "opciones": [
+        "Cualquier norma municipal, que siempre prevalece",
+        "Los bandos de un solo día en algunos supuestos y con límites",
+        "La voluntad del promotor cuando lo pida la norma",
+        "Las competencias de la Administración General del Estado según la legislación básica"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley autonómica respeta las competencias estatales básicas. La norma dice: «sin perjuicio de las competencias que correspondan a la Administración General del Estado conforme a lo establecido en la legislación básica estatal».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-07-28",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 20
+      }
+    }
+  ]
+}

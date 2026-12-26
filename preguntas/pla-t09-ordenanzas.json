@@ -1,0 +1,545 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 9. Ordenanzas, bandos y licencias.",
+  "preguntas": [
+    {
+      "id": "pla-t09-001",
+      "ley": "ley-7-1985",
+      "articulo": "49.a",
+      "enunciado": "La aprobación de las ordenanzas locales comienza por:",
+      "opciones": [
+        "La aprobación inicial por el Pleno",
+        "Un bando de la alcaldía",
+        "Un decreto del Consejo de Gobierno",
+        "Una resolución de la Policía Local"
+      ],
+      "correcta": 0,
+      "explicacion": "El procedimiento de ordenanzas se inicia con la aprobación inicial del Pleno. La norma dice: «Aprobación inicial por el Pleno.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-002",
+      "ley": "ley-7-1985",
+      "articulo": "49.b",
+      "enunciado": "Tras la aprobación inicial, la información pública y audiencia dura, como mínimo:",
+      "opciones": [
+        "Diez días",
+        "Treinta días",
+        "Quince días hábiles",
+        "Tres meses"
+      ],
+      "correcta": 1,
+      "explicacion": "El plazo mínimo de información pública y audiencia es de treinta días. La norma dice: «Información pública y audiencia a los interesados por el plazo mínimo de treinta días».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-003",
+      "ley": "ley-7-1985",
+      "articulo": "49.c",
+      "enunciado": "Si no se presentan reclamaciones ni sugerencias, el acuerdo provisional de la ordenanza:",
+      "opciones": [
+        "Queda sin efecto y debe repetirse",
+        "Pasa al Consejo de Gobierno para su aprobación",
+        "Se entiende definitivamente adoptado",
+        "Debe publicarse de nuevo durante un año"
+      ],
+      "correcta": 2,
+      "explicacion": "Sin reclamaciones, el acuerdo provisional se entiende definitivo. La norma dice: «se entenderá definitivamente adoptado el acuerdo hasta entonces provisional».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-004",
+      "ley": "ley-7-1985",
+      "articulo": "21.1.e",
+      "enunciado": "Dictar bandos corresponde:",
+      "opciones": [
+        "Al Pleno, por mayoría absoluta",
+        "A la Junta de Gobierno, en todo caso",
+        "Al jefe de la Policía Local",
+        "Al alcalde"
+      ],
+      "correcta": 3,
+      "explicacion": "Entre las atribuciones del alcalde está dictar bandos. La norma dice: «Dictar bandos.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-005",
+      "ley": "ley-7-1985",
+      "articulo": "84.1.a",
+      "enunciado": "Las entidades locales pueden intervenir la actividad de los ciudadanos mediante:",
+      "opciones": [
+        "Ordenanzas y bandos",
+        "Solo leyes orgánicas",
+        "Únicamente decretos legislativos",
+        "Exclusivamente instrucciones de la Policía Local"
+      ],
+      "correcta": 0,
+      "explicacion": "Ordenanzas y bandos son un medio típico de intervención local. La norma dice: «Ordenanzas y bandos.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-006",
+      "ley": "ley-7-1985",
+      "articulo": "84.1.b",
+      "enunciado": "Otro medio de intervención local es:",
+      "opciones": [
+        "La creación de tributos estatales, aunque no siempre",
+        "El sometimiento a previa licencia y otros actos de control preventivo",
+        "La reforma del Estatuto de Autonomía",
+        "La convocatoria de elecciones generales"
+      ],
+      "correcta": 1,
+      "explicacion": "La licencia previa sigue siendo un medio de control, con las excepciones legales. La norma dice: «Sometimiento a previa licencia y otros actos de control preventivo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-007",
+      "ley": "ley-7-1985",
+      "articulo": "84.1.c",
+      "enunciado": "También puede exigirse:",
+      "opciones": [
+        "Un referéndum municipal previo a cada actividad",
+        "La autorización del Tribunal Constitucional",
+        "Comunicación previa o declaración responsable",
+        "Un informe vinculante del Defensor del Pueblo"
+      ],
+      "correcta": 2,
+      "explicacion": "La comunicación previa y la declaración responsable son medios de intervención. La norma dice: «Sometimiento a comunicación previa o a declaración responsable».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-008",
+      "ley": "ley-7-1985",
+      "articulo": "84.2",
+      "enunciado": "La intervención de las entidades locales se ajusta a los principios de:",
+      "opciones": [
+        "Oportunidad política y discrecionalidad libre",
+        "Jerarquía militar y obediencia debida",
+        "Publicidad comercial y libre competencia sin límites",
+        "Igualdad de trato, necesidad y proporcionalidad"
+      ],
+      "correcta": 3,
+      "explicacion": "Toda intervención local debe respetar igualdad, necesidad y proporcionalidad. La norma dice: «principios de igualdad de trato, necesidad y proporcionalidad».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-009",
+      "ley": "ley-7-1985",
+      "articulo": "84.3",
+      "enunciado": "Las licencias de otras administraciones:",
+      "opciones": [
+        "No eximen de obtener las licencias de las entidades locales, respetando las leyes sectoriales",
+        "Sustituyen siempre a la licencia municipal en algunos supuestos",
+        "Solo valen si las firma el alcalde cuando lo pida la norma",
+        "Caducan al mes si no hay bando si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La licencia de otra administración no sustituye, como regla, la licencia local. La norma dice: «Las licencias o autorizaciones otorgadas por otras Administraciones Públicas no eximen a sus titulares de obtener las correspondientes licencias de las Entidades locales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-010",
+      "ley": "ley-7-1985",
+      "articulo": "84 bis.1",
+      "enunciado": "Con carácter general, el ejercicio de actividades:",
+      "opciones": [
+        "Exige siempre licencia previa del Pleno",
+        "No se somete a licencia u otro control preventivo",
+        "Queda prohibido sin bando anual",
+        "Requiere autorización del Gobierno de la nación"
+      ],
+      "correcta": 1,
+      "explicacion": "La regla general es no exigir licencia, salvo los supuestos legales. La norma dice: «con carácter general, el ejercicio de actividades no se someterá a la obtención de licencia u otro medio de control preventivo».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-011",
+      "ley": "ley-7-1985",
+      "articulo": "84 bis.1.a",
+      "enunciado": "Puede exigirse licencia cuando esté justificado por razones de:",
+      "opciones": [
+        "Conveniencia electoral del equipo de gobierno",
+        "Preferencia de los vecinos empadronados",
+        "Orden público, seguridad pública, salud pública o protección del medio ambiente",
+        "Antigüedad del establecimiento si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "Esas razones permiten, si no bastan otros medios, exigir licencia. La norma dice: «Cuando esté justificado por razones de orden público, seguridad pública, salud pública o protección del medio ambiente».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-012",
+      "ley": "ley-7-1985",
+      "articulo": "84 ter",
+      "enunciado": "Si la actividad no precisa autorización previa, las entidades locales deben:",
+      "opciones": [
+        "Prohibir la actividad hasta que exista ordenanza nueva",
+        "Delegar la decisión en la Policía Local sin más trámite",
+        "Exigir un aval bancario por cada cliente",
+        "Establecer procedimientos de comunicación y de verificación posterior"
+      ],
+      "correcta": 3,
+      "explicacion": "Sin autorización previa, el control se articula por comunicación y comprobación posterior. La norma dice: «las Entidades locales deberán establecer y planificar los procedimientos de comunicación necesarios, así como los de verificación posterior».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-013",
+      "ley": "ley-7-1985",
+      "articulo": "21.1.i",
+      "enunciado": "La jefatura de la Policía Municipal corresponde:",
+      "opciones": [
+        "Al alcalde",
+        "Al Pleno",
+        "A la Junta de Gobierno, en todo caso",
+        "Al subdelegado del Gobierno"
+      ],
+      "correcta": 0,
+      "explicacion": "El alcalde ejerce la jefatura de la Policía Municipal. La norma dice: «Ejercer la jefatura de la Policía Municipal.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-014",
+      "ley": "ley-7-1985",
+      "articulo": "25.2",
+      "enunciado": "Entre las competencias propias del municipio figura, en materia comercial:",
+      "opciones": [
+        "La fijación de los aranceles aduaneros",
+        "La inspección y sanción de establecimientos y actividades comerciales, en los términos legales",
+        "La regulación del comercio exterior cuando lo pida la norma",
+        "La homologación de vehículos a motor"
+      ],
+      "correcta": 1,
+      "explicacion": "La LRBRL atribuye al municipio la inspección y sanción comercial en los términos de la legislación. La norma dice: «Inspección y sanción de establecimientos y actividades comerciales.».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-015",
+      "ley": "ley-7-1985",
+      "articulo": "25.2",
+      "enunciado": "También es competencia propia municipal:",
+      "opciones": [
+        "La declaración de guerra, aunque no siempre",
+        "La expedición del DNI en algunos supuestos",
+        "La comunicación, autorización, inspección y sanción de los espectáculos públicos",
+        "La gestión del régimen electoral general si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "Los espectáculos públicos entran en el ámbito competencial municipal previsto en la ley. La norma dice: «Comunicación, autorización, inspección y sanción de los espectáculos públicos.».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-016",
+      "ley": "ley-39-2015",
+      "articulo": "128.1",
+      "enunciado": "La potestad reglamentaria local corresponde:",
+      "opciones": [
+        "Solo al Gobierno de la nación, aunque no siempre",
+        "Exclusivamente a la Policía Local en algunos supuestos",
+        "A cualquier funcionario con habilitación nacional",
+        "A los órganos de gobierno locales, según la Constitución, los Estatutos y la LRBRL"
+      ],
+      "correcta": 3,
+      "explicacion": "La Ley 39/2015 reconoce la potestad reglamentaria de los órganos de gobierno locales. La norma dice: «y a los órganos de gobierno locales, de acuerdo con lo previsto en la Constitución, los Estatutos de Autonomía y la Ley 7/1985».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-017",
+      "ley": "ley-7-1985",
+      "articulo": "49",
+      "enunciado": "La aprobación definitiva de las ordenanzas corresponde:",
+      "opciones": [
+        "Al Pleno",
+        "Al alcalde, mediante bando",
+        "A la comisión de gobierno, sin Pleno",
+        "Al secretario, por delegación tácita"
+      ],
+      "correcta": 0,
+      "explicacion": "El Pleno resuelve las reclamaciones y aprueba definitivamente la ordenanza. La norma dice: «Resolución de todas las reclamaciones y sugerencias presentadas dentro del plazo y aprobación definitiva por el Pleno.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-018",
+      "ley": "ley-7-1985",
+      "articulo": "84.1.d",
+      "enunciado": "Tras el inicio de la actividad, la entidad local puede:",
+      "opciones": [
+        "Cerrarla sin motivación durante un año",
+        "Someterla a control posterior para verificar el cumplimiento de la normativa",
+        "Exigir una nueva licencia cada semana",
+        "Delegar la sanción en el denunciante si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "El control posterior comprueba que la actividad cumple la normativa. La norma dice: «Sometimiento a control posterior al inicio de la actividad, a efectos de verificar el cumplimiento de la normativa reguladora de la misma.».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-019",
+      "ley": "ley-7-1985",
+      "articulo": "84.1.e",
+      "enunciado": "También son medio de intervención:",
+      "opciones": [
+        "Las sentencias del Tribunal Constitucional",
+        "Los reales decretos-leyes",
+        "Las órdenes individuales de mandato o de prohibición",
+        "Las instrucciones internas sin destinatario"
+      ],
+      "correcta": 2,
+      "explicacion": "Las órdenes individuales permiten imponer o prohibir una conducta concreta. La norma dice: «Órdenes individuales constitutivas de mandato para la ejecución de un acto o la prohibición del mismo.».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-020",
+      "ley": "ley-7-1985",
+      "articulo": "84 bis.2",
+      "enunciado": "Las instalaciones para actividades económicas solo se someten a autorización cuando:",
+      "opciones": [
+        "Lo decida verbalmente el agente de servicio",
+        "El local tenga más de diez años en algunos supuestos",
+        "Lo pida un vecino sin más requisitos cuando lo pida la norma",
+        "Lo establezca una ley y puedan generar daños proporcionados a bienes jurídicos relevantes"
+      ],
+      "correcta": 3,
+      "explicacion": "La autorización de instalaciones exige cobertura legal y proporcionalidad. La norma dice: «solo se someterán a un régimen de autorización cuando lo establezca una Ley».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-021",
+      "ley": "ley-7-1985",
+      "articulo": "106.2",
+      "enunciado": "La potestad reglamentaria de las entidades locales se ejerce mediante:",
+      "opciones": [
+        "Ordenanzas y reglamentos",
+        "Solo bandos de urgencia",
+        "Decretos-leyes municipales",
+        "Instrucciones verbales de la alcaldía"
+      ],
+      "correcta": 0,
+      "explicacion": "La LRBRL vincula la potestad reglamentaria local a ordenanzas; en materia tributaria, a ordenanzas fiscales. La norma dice: «La potestad reglamentaria de las entidades locales en materia tributaria se ejercerá a través de Ordenanzas fiscales».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-022",
+      "ley": "ley-39-2015",
+      "articulo": "131",
+      "enunciado": "Para que reglamentos y normas con rango de ley entren en vigor hace falta, como regla:",
+      "opciones": [
+        "Un bando verbal en el pleno",
+        "Su publicación en el diario oficial correspondiente",
+        "La firma de todos los vecinos",
+        "Un informe previo de la Policía Local"
+      ],
+      "correcta": 1,
+      "explicacion": "La publicación oficial es requisito de vigencia de leyes y reglamentos. La norma dice: «Las normas con rango de ley, los reglamentos y disposiciones administrativas habrán de publicarse en el diario oficial correspondiente para que entren en vigor».",
+      "dificultad": 2,
+      "fecha_version_boe": "2024-11-07",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-023",
+      "ley": "ley-7-1985",
+      "articulo": "49.b",
+      "enunciado": "Durante la información pública de una ordenanza, los interesados pueden:",
+      "opciones": [
+        "Aprobar definitivamente el texto",
+        "Suspender el Pleno",
+        "Presentar reclamaciones y sugerencias",
+        "Dictar un bando sustitutivo"
+      ],
+      "correcta": 2,
+      "explicacion": "El trámite de audiencia sirve para presentar reclamaciones y sugerencias. La norma dice: «para la presentación de reclamaciones y sugerencias».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-024",
+      "ley": "ley-7-1985",
+      "articulo": "21.1.a",
+      "enunciado": "Dirigir el gobierno y la administración municipal corresponde:",
+      "opciones": [
+        "Al secretario",
+        "Al jefe de la Policía Local",
+        "A la diputación provincial",
+        "Al alcalde"
+      ],
+      "correcta": 3,
+      "explicacion": "El alcalde dirige el gobierno y la administración del municipio. La norma dice: «Dirigir el gobierno y la administración municipal.».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-025",
+      "ley": "ley-7-1985",
+      "articulo": "84.1",
+      "enunciado": "Las entidades locales pueden intervenir la actividad de los ciudadanos a través de:",
+      "opciones": [
+        "Los medios que enumera el artículo 84 de la LRBRL",
+        "Cualquier medida no prevista en norma alguna",
+        "Solo sanciones penales",
+        "Únicamente recomendaciones sin eficacia"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 84 enumera los medios de intervención local. La norma dice: «Las Entidades locales podrán intervenir la actividad de los ciudadanos a través de los siguientes medios».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-026",
+      "ley": "ley-7-1985",
+      "articulo": "84 bis.1",
+      "enunciado": "La licencia u otro control preventivo puede exigirse, entre otros casos, cuando:",
+      "opciones": [
+        "El titular no resida en el municipio",
+        "La declaración responsable o la comunicación no basten para salvaguardar el interés protegido",
+        "La actividad sea nueva en el barrio cuando lo pida la norma",
+        "Lo solicite un competidor si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La licencia es excepcional y procede si los medios menos intensos no bastan. La norma dice: «y estas razones no puedan salvaguardarse mediante la presentación de una declaración responsable o de una comunicación».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    },
+    {
+      "id": "pla-t09-027",
+      "ley": "ley-7-1985",
+      "articulo": "22",
+      "enunciado": "La aprobación de las ordenanzas municipales es, en el régimen común, atribución:",
+      "opciones": [
+        "Del alcalde en exclusiva",
+        "De la Policía Local",
+        "Del Pleno",
+        "De la Junta electoral"
+      ],
+      "correcta": 2,
+      "explicacion": "El procedimiento del artículo 49 atribuye al Pleno la aprobación de las ordenanzas. La norma dice: «Aprobación inicial por el Pleno.».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-10-05",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 9
+      }
+    }
+  ]
+}

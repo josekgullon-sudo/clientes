@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 28. Delitos contra la salud pública.",
+  "preguntas": [
+    {
+      "id": "pla-t28-001",
+      "ley": "lo-10-1995",
+      "articulo": "368",
+      "enunciado": "El tipo básico de tráfico de drogas castiga a quienes:",
+      "opciones": [
+        "Cultivan, elaboran o trafican, o de otro modo favorecen el consumo ilegal, o poseen con esos fines",
+        "Consumen una sustancia en privado sin favorecer a terceros, sin más",
+        "Portan un medicamento prescrito para uso propio terapéutico, sin tráfico",
+        "Cultivan una planta ornamental no psicotrópica"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 368 describe el tipo básico de favorecimiento del consumo ilegal. La norma dice: «promuevan, favorezcan o faciliten el consumo ilegal de drogas tóxicas, estupefacientes o sustancias psicotrópicas, o las posean con aquellos fines».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-002",
+      "ley": "lo-10-1995",
+      "articulo": "368",
+      "enunciado": "Si se trata de sustancias que causan grave daño a la salud, la prisión del tipo básico es de:",
+      "opciones": [
+        "Uno a tres años",
+        "Tres a seis años",
+        "Seis meses a un año",
+        "Diez a quince años"
+      ],
+      "correcta": 1,
+      "explicacion": "Las sustancias que causan grave daño a la salud tienen prisión de tres a seis años. La norma dice: «prisión de tres a seis años y multa del tanto al triplo del valor de la droga objeto del delito si se tratare de sustancias o productos que causen grave daño a la salud».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-003",
+      "ley": "lo-10-1995",
+      "articulo": "368",
+      "enunciado": "En los demás casos, la prisión del tipo básico es de:",
+      "opciones": [
+        "Tres a seis años",
+        "Seis a diez años",
+        "Uno a tres años",
+        "Diez a quince años"
+      ],
+      "correcta": 2,
+      "explicacion": "Si la sustancia no causa grave daño a la salud, la prisión es de uno a tres años. La norma dice: «y de prisión de uno a tres años y multa del tanto al duplo en los demás casos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-004",
+      "ley": "lo-10-1995",
+      "articulo": "368",
+      "enunciado": "Los tribunales pueden imponer la pena inferior en grado atendiendo a:",
+      "opciones": [
+        "La nacionalidad del acusado, aunque no siempre",
+        "La hora de la detención en algunos supuestos",
+        "El lugar de empadronamiento",
+        "La escasa entidad del hecho y las circunstancias personales del culpable"
+      ],
+      "correcta": 3,
+      "explicacion": "El párrafo segundo permite atenuar por escasa entidad y circunstancias personales. La norma dice: «en atención a la escasa entidad del hecho y a las circunstancias personales del culpable».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-005",
+      "ley": "lo-10-1995",
+      "articulo": "369.1",
+      "enunciado": "Hay tipo agravado cuando el culpable es autoridad o funcionario y obra:",
+      "opciones": [
+        "En el ejercicio de su cargo, profesión u oficio",
+        "Fuera de cualquier relación con el cargo, como particular",
+        "Solo en periodo electoral",
+        "Únicamente si media denuncia previa"
+      ],
+      "correcta": 0,
+      "explicacion": "La condición de funcionario actuando en el cargo agrava el delito. La norma dice: «El culpable fuere autoridad, funcionario público, facultativo, trabajador social, docente o educador y obrase en el ejercicio de su cargo, profesión u oficio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-006",
+      "ley": "lo-10-1995",
+      "articulo": "369.1",
+      "enunciado": "También agrava facilitar las sustancias a:",
+      "opciones": [
+        "Solo a mayores de 65 años, aunque no siempre",
+        "Menores de 18 años, disminuidos psíquicos o personas en tratamiento de deshabituación",
+        "Únicamente a funcionarios de prisiones cuando lo pida la norma",
+        "Exclusivamente a turistas si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "La ley agrava la facilitación a menores y a personas especialmente vulnerables. La norma dice: «se faciliten a menores de 18 años, a disminuidos psíquicos o a personas sometidas a tratamiento de deshabituación o rehabilitación».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-007",
+      "ley": "lo-10-1995",
+      "articulo": "369.1",
+      "enunciado": "Otra agravante es que la cantidad sea:",
+      "opciones": [
+        "Inferior a una dosis mínima de consumo",
+        "Igual a cero",
+        "De notoria importancia",
+        "Indeterminada"
+      ],
+      "correcta": 2,
+      "explicacion": "La notoria importancia de la cantidad agrava la pena. La norma dice: «Fuere de notoria importancia la cantidad de las citadas sustancias».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-008",
+      "ley": "lo-10-1995",
+      "articulo": "369.1",
+      "enunciado": "También agrava que los hechos tengan lugar en:",
+      "opciones": [
+        "Solo en domicilios particulares sin trascendencia, aunque no siempre",
+        "Únicamente en vías interurbanas en algunos supuestos",
+        "Exclusivamente en el extranjero cuando lo pida la norma",
+        "Centros docentes, establecimientos penitenciarios o centros de deshabituación, o en sus proximidades"
+      ],
+      "correcta": 3,
+      "explicacion": "El lugar de comisión puede agravar el delito. La norma dice: «tengan lugar en centros docentes, en centros, establecimientos o unidades militares, en establecimientos penitenciarios o en centros de deshabituación o rehabilitación, o en sus proximidades».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-009",
+      "ley": "lo-10-1995",
+      "articulo": "369 bis",
+      "enunciado": "Si los hechos del artículo 368 los realizan miembros de una organización delictiva, la prisión para sustancias de grave daño es de:",
+      "opciones": [
+        "Nueve a doce años",
+        "Uno a tres años",
+        "Tres a seis años",
+        "Seis meses"
+      ],
+      "correcta": 0,
+      "explicacion": "La organización delictiva eleva de forma notable la pena. La norma dice: «se impondrán las penas de prisión de nueve a doce años y multa del tanto al cuádruplo del valor de la droga si se tratara de sustancias y productos que causen grave daño a la salud».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-010",
+      "ley": "lo-10-1995",
+      "articulo": "370",
+      "enunciado": "Se impone pena superior en uno o dos grados si:",
+      "opciones": [
+        "El autor es mayor de edad, aunque no siempre",
+        "Se utiliza a menores de 18 años o a disminuidos psíquicos para cometer estos delitos",
+        "La droga se interviene en un control cuando lo pida la norma",
+        "Hay un solo acusado si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "Usar a menores o a disminuidos psíquicos agrava especialmente el delito. La norma dice: «Se utilice a menores de 18 años o a disminuidos psíquicos para cometer estos delitos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-011",
+      "ley": "lo-10-1995",
+      "articulo": "370",
+      "enunciado": "Se consideran de extrema gravedad, entre otros, los casos en que la cantidad:",
+      "opciones": [
+        "Es inferior a una dosis",
+        "No llega a un gramo en todo caso",
+        "Excede notablemente de la considerada de notoria importancia",
+        "No puede pesarse si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La extrema gravedad incluye cantidades muy superiores a la notoria importancia. La norma dice: «la cantidad de las sustancias a que se refiere el artículo 368 excediere notablemente de la considerada como de notoria importancia».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-012",
+      "ley": "lo-10-1995",
+      "articulo": "371.1",
+      "enunciado": "Fabricar o tener precursores a sabiendas de que se usarán para fabricar drogas:",
+      "opciones": [
+        "Es una actividad libre sin autorización",
+        "Solo se sanciona administrativamente, nunca penalmente",
+        "Queda fuera del Código Penal",
+        "Es delito del artículo 371"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 371 castiga el tráfico de precursores con ese conocimiento. La norma dice: «a sabiendas de que van a utilizarse en el cultivo, la producción o la fabricación ilícitas de drogas tóxicas, estupefacientes o sustancias psicotrópicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-013",
+      "ley": "lo-10-1995",
+      "articulo": "372",
+      "enunciado": "Si el hecho lo realiza un funcionario público en el ejercicio del cargo, se impone además:",
+      "opciones": [
+        "Inhabilitación especial",
+        "Solo una multa simbólica",
+        "La pérdida de la nacionalidad",
+        "El destierro perpetuo"
+      ],
+      "correcta": 0,
+      "explicacion": "El artículo 372 añade inhabilitación especial a ciertos profesionales y funcionarios. La norma dice: «se le impondrá, además de la pena correspondiente, la de inhabilitación especial para empleo o cargo público, profesión u oficio, industria o comercio, de tres a diez años».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-014",
+      "ley": "lo-10-1995",
+      "articulo": "373",
+      "enunciado": "La provocación, la conspiración y la proposición para estos delitos se castigan con:",
+      "opciones": [
+        "La misma pena del delito consumado, siempre",
+        "La pena inferior en uno o dos grados",
+        "Ninguna pena",
+        "Prisión permanente"
+      ],
+      "correcta": 1,
+      "explicacion": "Los actos preparatorios punibles se castigan con pena inferior. La norma dice: «se castigarán con la pena inferior en uno a dos grados».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-015",
+      "ley": "lo-10-1995",
+      "articulo": "374",
+      "enunciado": "Además de las penas, en estos delitos son objeto de decomiso:",
+      "opciones": [
+        "Solo el vehículo particular de un tercero de buena fe, siempre",
+        "Únicamente el documento de identidad",
+        "Las drogas, equipos, materiales y sustancias, y los bienes y ganancias",
+        "Nada, porque el decomiso no está previsto"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 374 prevé el decomiso de drogas y efectos. La norma dice: «serán objeto de decomiso las drogas tóxicas, estupefacientes o sustancias psicotrópicas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-016",
+      "ley": "lo-10-1995",
+      "articulo": "376",
+      "enunciado": "Puede imponerse pena inferior si el sujeto:",
+      "opciones": [
+        "Se niega a declarar, aunque no siempre",
+        "Reincide de inmediato en algunos supuestos",
+        "Oculta a los demás responsables cuando lo pida la norma",
+        "Abandona voluntariamente la actividad delictiva y colabora activamente"
+      ],
+      "correcta": 3,
+      "explicacion": "La colaboración activa y el abandono voluntario permiten atenuar. La norma dice: «siempre que el sujeto haya abandonado voluntariamente sus actividades delictivas y haya colaborado activamente».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-017",
+      "ley": "lo-10-1995",
+      "articulo": "377",
+      "enunciado": "Para fijar la multa, el valor de la droga es:",
+      "opciones": [
+        "El precio final del producto o la ganancia obtenida o que hubiera podido obtenerse",
+        "Siempre un euro simbólico en algunos supuestos",
+        "El precio de coste de laboratorio, sin más cuando lo pida la norma",
+        "Cero si no hay venta si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "La multa se calcula sobre el valor de la droga según el artículo 377. La norma dice: «el valor de la droga objeto del delito o de los géneros o efectos intervenidos será el precio final del producto».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-018",
+      "ley": "lo-10-1995",
+      "articulo": "368",
+      "enunciado": "La posesión de drogas solo integra el artículo 368 cuando:",
+      "opciones": [
+        "Se trata de cualquier tenencia para uso propio, siempre",
+        "Se tiene con fines de cultivo, elaboración, tráfico o favorecimiento del consumo ilegal",
+        "El poseedor es mayor de edad",
+        "La sustancia está en un domicilio"
+      ],
+      "correcta": 1,
+      "explicacion": "La posesión típica es la orientada al tráfico o al favorecimiento del consumo ilegal. La norma dice: «o las posean con aquellos fines».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-019",
+      "ley": "lo-10-1995",
+      "articulo": "369.1",
+      "enunciado": "Adulterar, manipular o mezclar las sustancias incrementando el daño a la salud:",
+      "opciones": [
+        "Es un supuesto atenuado",
+        "Es irrelevante",
+        "Es una circunstancia agravante",
+        "Solo tiene efectos civiles"
+      ],
+      "correcta": 2,
+      "explicacion": "La adulteración que aumenta el daño agrava el delito. La norma dice: «Las referidas sustancias se adulteren, manipulen o mezclen entre sí o con otras, incrementando el posible daño a la salud».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-020",
+      "ley": "lo-10-1995",
+      "articulo": "369.1",
+      "enunciado": "Emplear violencia o armas para cometer el hecho:",
+      "opciones": [
+        "Lo convierte en falta leve",
+        "Lo deja impune",
+        "Solo tiene efectos administrativos",
+        "Agrava el delito del artículo 368"
+      ],
+      "correcta": 3,
+      "explicacion": "La violencia o el uso de armas es agravante. La norma dice: «El culpable empleare violencia o exhibiere o hiciese uso de armas para cometer el hecho».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-021",
+      "ley": "lo-10-1995",
+      "articulo": "369.1",
+      "enunciado": "Realizar los hechos en establecimientos abiertos al público por responsables o empleados:",
+      "opciones": [
+        "Es circunstancia agravante",
+        "Es un supuesto de atipicidad",
+        "Solo afecta al consumidor",
+        "Queda fuera del artículo 369"
+      ],
+      "correcta": 0,
+      "explicacion": "El establecimiento abierto al público puede agravar la pena. La norma dice: «Los hechos fueren realizados en establecimientos abiertos al público por los responsables o empleados de los mismos».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-022",
+      "ley": "lo-10-1995",
+      "articulo": "370",
+      "enunciado": "También hay extrema gravedad si se usan:",
+      "opciones": [
+        "Solo bicicletas, aunque no siempre",
+        "Buques, embarcaciones o aeronaves como medio de transporte específico",
+        "Únicamente el transporte a pie cuando lo pida la norma",
+        "Exclusivamente el correo ordinario"
+      ],
+      "correcta": 1,
+      "explicacion": "Ciertos medios de transporte cualifican la extrema gravedad. La norma dice: «o se hayan utilizado buques, embarcaciones o aeronaves como medio de transporte específico».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-023",
+      "ley": "lo-10-1995",
+      "articulo": "368",
+      "enunciado": "La multa del tipo básico para sustancias de grave daño es:",
+      "opciones": [
+        "De un día-multa fijo",
+        "Del décuplo siempre",
+        "Del tanto al triplo del valor de la droga",
+        "Inexistente si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La multa se mueve entre el tanto y el triplo del valor. La norma dice: «multa del tanto al triplo del valor de la droga objeto del delito».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-024",
+      "ley": "lo-10-1995",
+      "articulo": "369 bis",
+      "enunciado": "A los jefes de la organización se les imponen:",
+      "opciones": [
+        "Las mismas penas que a cualquier miembro, sin distinción",
+        "Solo una multa",
+        "La pena inferior en dos grados",
+        "Las penas superiores en grado"
+      ],
+      "correcta": 3,
+      "explicacion": "La jefatura de la organización agrava la pena. La norma dice: «A los jefes, encargados o administradores de la organización se les impondrán las penas superiores en grado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-025",
+      "ley": "lo-10-1995",
+      "articulo": "372",
+      "enunciado": "Si los hechos los realiza una autoridad o agente en el ejercicio del cargo, la inhabilitación es:",
+      "opciones": [
+        "Absoluta de diez a veinte años",
+        "De un mes",
+        "Inexistente",
+        "Solo especial de un año"
+      ],
+      "correcta": 0,
+      "explicacion": "La autoridad o agente recibe inhabilitación absoluta. La norma dice: «Se impondrá la pena de inhabilitación absoluta de diez a veinte años cuando los referidos hechos fueren realizados por autoridad o agente de la misma, en el ejercicio de su cargo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-026",
+      "ley": "lo-10-1995",
+      "articulo": "375",
+      "enunciado": "Las condenas extranjeras por delitos de la misma naturaleza:",
+      "opciones": [
+        "Nunca se tienen en cuenta, aunque no siempre",
+        "Producen efectos de reincidencia, salvo cancelación conforme al Derecho español",
+        "Solo valen si las dicta un tribunal español",
+        "Cancelan automáticamente el delito español si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 375 regula la reincidencia internacional. La norma dice: «producirán los efectos de reincidencia, salvo que el antecedente penal haya sido cancelado o pueda serlo con arreglo al Derecho español».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-027",
+      "ley": "lo-10-1995",
+      "articulo": "378",
+      "enunciado": "Los pagos del penado se imputan primero:",
+      "opciones": [
+        "A la multa, antes que a la víctima",
+        "Al comiso, en último lugar siempre",
+        "A la reparación del daño y a la indemnización de perjuicios",
+        "A las costas del abogado contrario, en primer lugar"
+      ],
+      "correcta": 2,
+      "explicacion": "El orden de imputación empieza por la reparación e indemnización. La norma dice: «A la reparación del daño causado e indemnización de perjuicios».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    },
+    {
+      "id": "pla-t28-028",
+      "ley": "lo-10-1995",
+      "articulo": "368",
+      "enunciado": "El tipo básico distingue la pena según:",
+      "opciones": [
+        "La provincia donde se interviene",
+        "La hora del día",
+        "El número de agentes actuantes",
+        "Si la sustancia causa o no grave daño a la salud"
+      ],
+      "correcta": 3,
+      "explicacion": "La gravedad del daño a la salud determina el marco penal básico. La norma dice: «si se tratare de sustancias o productos que causen grave daño a la salud».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-21",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 28
+      }
+    }
+  ]
+}

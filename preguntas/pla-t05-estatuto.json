@@ -1,0 +1,565 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 5. Estatuto de Autonomía.",
+  "preguntas": [
+    {
+      "id": "pla-t05-001",
+      "ley": "lo-2-2007",
+      "articulo": "1.1",
+      "enunciado": "Según el Estatuto, Andalucía se constituye en Comunidad Autónoma:",
+      "opciones": [
+        "Como región administrativa sin potestad legislativa",
+        "Como nacionalidad histórica, en el marco de la unidad de la nación española",
+        "Como Estado federado con Constitución propia",
+        "Como provincia única dependiente del Gobierno"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 1 define a Andalucía como nacionalidad histórica constituida en Comunidad Autónoma. La norma dice: «Andalucía, como nacionalidad histórica y en el ejercicio del derecho de autogobierno que reconoce la Constitución, se constituye en Comunidad Autónoma en el marco de la unidad de la nación española».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-002",
+      "ley": "lo-2-2007",
+      "articulo": "2",
+      "enunciado": "El territorio de Andalucía comprende los municipios de las provincias de:",
+      "opciones": [
+        "Solo Sevilla, Málaga, Cádiz y Granada",
+        "Las ocho provincias andaluzas y la ciudad de Ceuta",
+        "Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla",
+        "Almería, Jaén, Córdoba y Huelva, sin las provincias costeras"
+      ],
+      "correcta": 2,
+      "explicacion": "El Estatuto enumera las ocho provincias cuyos municipios forman el territorio andaluz. La norma dice: «El territorio de Andalucía comprende el de los municipios de las provincias de Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-003",
+      "ley": "lo-2-2007",
+      "articulo": "3.1",
+      "enunciado": "La bandera de Andalucía está formada por:",
+      "opciones": [
+        "Dos franjas verticales blanca y verde",
+        "Tres franjas verticales verde, blanca y verde",
+        "Una franja única verde con el escudo en el centro",
+        "Tres franjas horizontales verde, blanca y verde de igual anchura"
+      ],
+      "correcta": 3,
+      "explicacion": "La bandera, aprobada en la Asamblea de Ronda de 1918, tiene tres franjas horizontales. La norma dice: «La bandera de Andalucía es la tradicional formada por tres franjas horizontales -verde, blanca y verde- de igual anchura».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-004",
+      "ley": "lo-2-2007",
+      "articulo": "3.4",
+      "enunciado": "El día de Andalucía es:",
+      "opciones": [
+        "El 28 de febrero",
+        "El 4 de diciembre",
+        "El 19 de marzo",
+        "El 6 de diciembre"
+      ],
+      "correcta": 0,
+      "explicacion": "El Estatuto fija el 28 de febrero como día de Andalucía. La norma dice: «El día de Andalucía es el 28 de febrero».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-005",
+      "ley": "lo-2-2007",
+      "articulo": "4.1",
+      "enunciado": "La capital de Andalucía es:",
+      "opciones": [
+        "Granada, sede también del Parlamento, aunque no siempre",
+        "Sevilla, sede del Parlamento, de la Presidencia de la Junta y del Consejo de Gobierno",
+        "Málaga, sede del Consejo de Gobierno",
+        "Córdoba, sede de la Presidencia de la Junta"
+      ],
+      "correcta": 1,
+      "explicacion": "Sevilla es la capital y sede de las instituciones básicas de autogobierno. La norma dice: «La capital de Andalucía es la ciudad de Sevilla, sede del Parlamento, de la Presidencia de la Junta y del Consejo de Gobierno».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-006",
+      "ley": "lo-2-2007",
+      "articulo": "4.2",
+      "enunciado": "La sede del Tribunal Superior de Justicia de Andalucía es:",
+      "opciones": [
+        "Sevilla",
+        "Málaga",
+        "Granada",
+        "Córdoba"
+      ],
+      "correcta": 2,
+      "explicacion": "El Estatuto sitúa en Granada la sede del Tribunal Superior de Justicia. La norma dice: «La sede del Tribunal Superior de Justicia es la ciudad de Granada».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-007",
+      "ley": "lo-2-2007",
+      "articulo": "5.1",
+      "enunciado": "Gozan de la condición política de andaluces o andaluzas:",
+      "opciones": [
+        "Solo quienes hayan nacido en territorio andaluz",
+        "Cualquier persona empadronada, aunque no tenga nacionalidad española",
+        "Únicamente los mayores de edad inscritos en el censo electoral",
+        "Los ciudadanos españoles con vecindad administrativa en cualquier municipio de Andalucía"
+      ],
+      "correcta": 3,
+      "explicacion": "La condición política se vincula a la nacionalidad española y a la vecindad administrativa en Andalucía. La norma dice: «gozan de la condición política de andaluces o andaluzas los ciudadanos españoles que, de acuerdo con las leyes generales del Estado, tengan vecindad administrativa en cualquiera de los municipios de Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-008",
+      "ley": "lo-2-2007",
+      "articulo": "7",
+      "enunciado": "Las leyes de las instituciones de autogobierno de Andalucía:",
+      "opciones": [
+        "Tienen eficacia en su territorio y, en su caso, extraterritorial si su naturaleza lo permite",
+        "Solo rigen en la capital de la Comunidad",
+        "Se aplican en todo el Estado con preferencia sobre las leyes estatales",
+        "Necesitan ratificación de cada ayuntamiento para entrar en vigor"
+      ],
+      "correcta": 0,
+      "explicacion": "La eficacia ordinaria es territorial, con posible alcance extraterritorial en los términos del Estatuto. La norma dice: «Las leyes y normas emanadas de las instituciones de autogobierno de Andalucía tendrán eficacia en su territorio».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-009",
+      "ley": "lo-2-2007",
+      "articulo": "8",
+      "enunciado": "El derecho propio de Andalucía está constituido por:",
+      "opciones": [
+        "Solo los bandos de las alcaldías de capitales de provincia",
+        "Las leyes y normas reguladoras de las materias sobre las que la Comunidad ostenta competencias",
+        "Exclusivamente el derecho consuetudinario local",
+        "Únicamente los reglamentos de la Administración General del Estado"
+      ],
+      "correcta": 1,
+      "explicacion": "El derecho propio comprende las normas sobre materias de competencia autonómica. La norma dice: «El derecho propio de Andalucía está constituido por las leyes y normas reguladoras de las materias sobre las que la Comunidad Autónoma ostenta competencias».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-010",
+      "ley": "lo-2-2007",
+      "articulo": "42.1",
+      "enunciado": "Las competencias de Andalucía se clasifican en:",
+      "opciones": [
+        "Solo exclusivas y residuales",
+        "Exclusivas, compartidas y ejecutivas",
+        "Únicamente ejecutivas, sin potestad legislativa",
+        "Municipales, provinciales y estatales"
+      ],
+      "correcta": 1,
+      "explicacion": "El Estatuto distingue competencias exclusivas, compartidas y ejecutivas. La norma dice: «Corresponden a la Comunidad Autónoma de Andalucía las competencias exclusivas, compartidas y ejecutivas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-011",
+      "ley": "lo-2-2007",
+      "articulo": "42.2.1",
+      "enunciado": "Las competencias exclusivas de Andalucía comprenden:",
+      "opciones": [
+        "Solo la ejecución de la legislación estatal",
+        "Únicamente la potestad reglamentaria municipal",
+        "La potestad legislativa, la reglamentaria y la función ejecutiva",
+        "La reforma de la Constitución en materias autonómicas"
+      ],
+      "correcta": 2,
+      "explicacion": "En las materias exclusivas la Comunidad ejerce legislación, reglamento y ejecución. La norma dice: «Competencias exclusivas, que comprenden la potestad legislativa, la potestad reglamentaria y la función ejecutiva».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-012",
+      "ley": "lo-2-2007",
+      "articulo": "42.2.1",
+      "enunciado": "En el ámbito de las competencias exclusivas, el derecho estatal tiene carácter:",
+      "opciones": [
+        "Preferente en todo caso sobre el derecho andaluz",
+        "Inaplicable, aunque no exista norma autonómica",
+        "Reglamentario y subordinado a las ordenanzas municipales",
+        "Supletorio, y el derecho andaluz es de aplicación preferente"
+      ],
+      "correcta": 3,
+      "explicacion": "En competencias exclusivas el derecho andaluz se aplica con preferencia y el estatal es supletorio. La norma dice: «el derecho andaluz es de aplicación preferente en su territorio sobre cualquier otro, teniendo en estos casos el derecho estatal carácter supletorio».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-013",
+      "ley": "lo-2-2007",
+      "articulo": "42.2.2",
+      "enunciado": "Las competencias compartidas se ejercen:",
+      "opciones": [
+        "En el marco de las bases que fije el Estado en normas con rango de ley",
+        "Sin sujeción a ninguna norma estatal",
+        "Solo mediante ordenanzas de las diputaciones",
+        "Exclusivamente por delegación anual del Congreso"
+      ],
+      "correcta": 0,
+      "explicacion": "En las materias compartidas la Comunidad legisla y ejecuta dentro de las bases estatales. La norma dice: «Competencias compartidas, que comprenden la potestad legislativa, la potestad reglamentaria y la función ejecutiva, en el marco de las bases que fije el Estado».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-014",
+      "ley": "lo-2-2007",
+      "articulo": "42.2.3",
+      "enunciado": "Las competencias ejecutivas incluyen:",
+      "opciones": [
+        "La potestad de dictar leyes orgánicas, aunque no siempre",
+        "La función ejecutiva y, cuando proceda, reglamentos de ejecución de la normativa del Estado",
+        "La reforma del Estatuto sin referéndum cuando lo pida la norma",
+        "La creación de tribunales de justicia propios"
+      ],
+      "correcta": 1,
+      "explicacion": "La competencia ejecutiva abarca la ejecución y, en su caso, el reglamento de ejecución. La norma dice: «Competencias ejecutivas, que comprenden la función ejecutiva que incluye la potestad de organización de su propia administración».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-015",
+      "ley": "lo-2-2007",
+      "articulo": "preámbulo",
+      "enunciado": "El Parlamento de Andalucía reconoce como Padre de la Patria Andaluza a:",
+      "opciones": [
+        "Fermín Salvochea",
+        "Antonio Machado",
+        "Blas Infante",
+        "José María Pemán"
+      ],
+      "correcta": 2,
+      "explicacion": "El preámbulo recuerda el reconocimiento de Blas Infante como Padre de la Patria Andaluza. La norma dice: «reconoce como Padre de la Patria Andaluza en abril de 1983».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-016",
+      "ley": "lo-2-2007",
+      "articulo": "preámbulo",
+      "enunciado": "La bandera y el escudo andaluces se aprobaron en:",
+      "opciones": [
+        "El referéndum de 28 de febrero de 1980",
+        "Las Cortes de Cádiz de 1812",
+        "El Pacto de Antequera de 1978",
+        "La Asamblea de Ronda de 1918"
+      ],
+      "correcta": 3,
+      "explicacion": "El preámbulo sitúa en la Asamblea de Ronda de 1918 la aprobación de bandera y escudo. La norma dice: «En la Asamblea de Ronda de 1918 fueron aprobados la bandera y el escudo andaluces».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-017",
+      "ley": "lo-2-2007",
+      "articulo": "preámbulo",
+      "enunciado": "La voluntad de autonomía plena se expresó, entre otros hitos, en:",
+      "opciones": [
+        "Las manifestaciones del 4 de diciembre de 1977 y el referéndum de 28 de febrero de 1980",
+        "Solo en las elecciones municipales de 1979 en algunos supuestos",
+        "Únicamente en el referéndum constitucional de 1978",
+        "En la Asamblea de Ronda, sin consulta posterior"
+      ],
+      "correcta": 0,
+      "explicacion": "El preámbulo destaca el 4-D de 1977 y el 28-F de 1980 como expresión de la voluntad autonómica. La norma dice: «Las manifestaciones multitudinarias del 4 de diciembre de 1977 y el referéndum de 28 de febrero de 1980».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-018",
+      "ley": "lo-2-2007",
+      "articulo": "preámbulo",
+      "enunciado": "Andalucía accedió a la autonomía por una vía específica, vinculada al:",
+      "opciones": [
+        "Artículo 143, sin consulta popular",
+        "Artículo 151 de la Constitución, ratificada en referéndum",
+        "Artículo 155, mediante coerción estatal",
+        "Artículo 2, sin Estatuto propio"
+      ],
+      "correcta": 1,
+      "explicacion": "El preámbulo vincula el acceso andaluz a la autonomía plena con el artículo 151. La norma dice: «frente a los que no aceptaban que fuéramos una nacionalidad en el mismo plano que las que se acogían al artículo 151 de la Constitución».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-019",
+      "ley": "lo-2-2007",
+      "articulo": "1.3",
+      "enunciado": "El Estatuto de Autonomía es:",
+      "opciones": [
+        "Un reglamento interno del Parlamento andaluz",
+        "Una ley ordinaria que puede modificar el Consejo de Gobierno",
+        "La norma institucional básica de la Comunidad Autónoma",
+        "Un tratado internacional con la Unión Europea"
+      ],
+      "correcta": 2,
+      "explicacion": "El Estatuto es la norma institucional básica de Andalucía. La norma dice: «que es su norma institucional básica».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-020",
+      "ley": "lo-2-2007",
+      "articulo": "1.2",
+      "enunciado": "El Estatuto propugna como valores superiores:",
+      "opciones": [
+        "La uniformidad, la jerarquía y la disciplina",
+        "Solo la eficacia administrativa",
+        "La libertad, la justicia, la igualdad y el pluralismo político",
+        "La tradición y la costumbre local"
+      ],
+      "correcta": 2,
+      "explicacion": "Los valores superiores coinciden con los del Estado social y democrático. La norma dice: «El Estatuto de Autonomía propugna como valores superiores la libertad, la justicia, la igualdad y el pluralismo político».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-021",
+      "ley": "lo-2-2007",
+      "articulo": "248.1.a",
+      "enunciado": "La iniciativa de reforma del Estatuto corresponde:",
+      "opciones": [
+        "Solo al Presidente de la Junta, sin intervención parlamentaria",
+        "A cualquier ayuntamiento, por acuerdo del pleno en algunos supuestos",
+        "Únicamente al Tribunal Constitucional cuando lo pida la norma",
+        "Al Gobierno o al Parlamento de Andalucía, a propuesta de un tercio de sus miembros, o a las Cortes Generales"
+      ],
+      "correcta": 3,
+      "explicacion": "La iniciativa ordinaria de reforma es autonómica o de las Cortes Generales. La norma dice: «La iniciativa de la reforma corresponderá al Gobierno o al Parlamento de Andalucía, a propuesta de una tercera parte de sus miembros, o a las Cortes Generales».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-022",
+      "ley": "lo-2-2007",
+      "articulo": "248.1.b",
+      "enunciado": "La reforma ordinaria del Estatuto requiere, entre otros trámites:",
+      "opciones": [
+        "Mayoría de dos tercios del Parlamento andaluz, ley orgánica y referéndum positivo",
+        "Solo un decreto del Consejo de Gobierno en algunos supuestos",
+        "Mayoría simple del Congreso, sin referéndum",
+        "Aprobación de las diputaciones provinciales"
+      ],
+      "correcta": 0,
+      "explicacion": "El procedimiento ordinario combina mayoría cualificada, ley orgánica y referéndum. La norma dice: «la aprobación del Parlamento de Andalucía por mayoría de dos tercios, la aprobación de las Cortes Generales mediante ley orgánica y, finalmente, el referéndum positivo».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-023",
+      "ley": "lo-2-2007",
+      "articulo": "249",
+      "enunciado": "El procedimiento simplificado de reforma cabe cuando la reforma:",
+      "opciones": [
+        "Afecta solo al himno y a la bandera",
+        "No afecta a las relaciones de la Comunidad Autónoma con el Estado",
+        "Se limita a cambiar la capital",
+        "Es propuesta por un único grupo parlamentario"
+      ],
+      "correcta": 1,
+      "explicacion": "El procedimiento simplificado se reserva a reformas que no alteran las relaciones con el Estado. La norma dice: «cuando la reforma no afectara a las relaciones de la Comunidad Autónoma con el Estado».",
+      "dificultad": 3,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-024",
+      "ley": "lo-2-2007",
+      "articulo": "3.2",
+      "enunciado": "En el escudo de Andalucía figura la leyenda:",
+      "opciones": [
+        "Andalucía libre y soberana",
+        "Por Andalucía y para Andalucía",
+        "Andalucía por sí, para España y la Humanidad",
+        "Unidad, destino y tradición"
+      ],
+      "correcta": 2,
+      "explicacion": "El Estatuto recoge la leyenda histórica del escudo. La norma dice: «en el que figura la leyenda «Andalucía por sí, para España y la Humanidad»».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-025",
+      "ley": "lo-2-2007",
+      "articulo": "3.3",
+      "enunciado": "El himno de Andalucía se aprueba:",
+      "opciones": [
+        "Por decreto del Consejo de Gobierno, sin intervención parlamentaria",
+        "Por acuerdo de las ocho diputaciones",
+        "Por resolución de la Consejería de Cultura, cada legislatura",
+        "Por ley del Parlamento, de acuerdo con lo publicado por la Junta Liberalista en 1933"
+      ],
+      "correcta": 3,
+      "explicacion": "El himno se aprueba por ley parlamentaria conforme al texto de 1933. La norma dice: «Andalucía tiene himno propio, aprobado por ley de su Parlamento, de acuerdo con lo publicado por la Junta Liberalista de Andalucía en 1933».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-026",
+      "ley": "lo-2-2007",
+      "articulo": "46",
+      "enunciado": "Es competencia exclusiva de Andalucía:",
+      "opciones": [
+        "La organización y estructura de sus instituciones de autogobierno",
+        "La legislación penal y procesal en algunos supuestos",
+        "La defensa y las Fuerzas Armadas",
+        "El régimen aduanero y arancelario"
+      ],
+      "correcta": 0,
+      "explicacion": "La organización de las instituciones de autogobierno es competencia exclusiva. La norma dice: «La organización y estructura de sus instituciones de autogobierno».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-027",
+      "ley": "lo-2-2007",
+      "articulo": "43.1",
+      "enunciado": "El ejercicio de las competencias autonómicas, como regla:",
+      "opciones": [
+        "Se extiende a todo el territorio nacional",
+        "Despliega su eficacia en el territorio de Andalucía",
+        "Solo produce efectos en Sevilla",
+        "Queda limitado a las capitales de provincia"
+      ],
+      "correcta": 1,
+      "explicacion": "La eficacia territorial es la regla, con las excepciones que el propio ordenamiento prevea. La norma dice: «El ejercicio de las competencias autonómicas desplegará su eficacia en el territorio de Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    },
+    {
+      "id": "pla-t05-028",
+      "ley": "lo-2-2007",
+      "articulo": "derogatoria",
+      "enunciado": "El Estatuto de 2007 deroga:",
+      "opciones": [
+        "La Constitución Española de 1978",
+        "La Ley 7/1985 de Bases del Régimen Local",
+        "La Ley Orgánica 6/1981, de Estatuto de Autonomía para Andalucía",
+        "El Estatuto de Autonomía de 1981 solo en materia electoral"
+      ],
+      "correcta": 2,
+      "explicacion": "La disposición derogatoria deja sin vigor el Estatuto de 1981. La norma dice: «Queda derogada la Ley Orgánica 6/1981, de 30 de diciembre, de Estatuto de Autonomía para Andalucía».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-15",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 5
+      }
+    }
+  ]
+}

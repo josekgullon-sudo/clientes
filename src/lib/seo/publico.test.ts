@@ -226,16 +226,16 @@ describe("landings y guías SEO", () => {
     expect(detalle.preguntas).toBeGreaterThan(0);
     expect(detalle.temas.length).toBeGreaterThan(0);
     expect(detalle.temas.every((t) => t.total > 0)).toBe(true);
-    expect(detalle.temas.length).toBeLessThan(programa.length);
+    expect(detalle.temas.length).toBe(programa.length);
     const urls = sitemap().map((e) => e.url);
     for (const t of detalle.temas) {
       expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
       expect(t.slug.startsWith("policia-local-andalucia-")).toBe(true);
     }
     const vacios = programa.filter((t) => !detalle.temas.some((x) => x.numero === t.numero)).map((t) => t.numero);
-    expect(vacios).toEqual([5, 6, 17, 18, 19, 20, 21, 24, 28, 29, 35, 38, 39, 40, 41, 43, 44]);
-    for (const n of vacios) {
-      expect(urls.some((u) => u.includes(`/test/policia-local-andalucia-tema-${n}-`) || u.includes(`/test/policia-local-andalucia-${n}-`))).toBe(false);
+    expect(vacios).toEqual([]);
+    for (const n of [5, 6, 17, 18, 19, 20, 21, 24, 28, 29, 35, 38, 39, 40, 41, 43, 44]) {
+      expect(urls.some((u) => u.includes(`/test/policia-local-andalucia-tema-${n}-`))).toBe(true);
     }
     const landing = LANDINGS.find((l) => l.oposicion === "policia-local-andalucia");
     expect(landing?.titulo.length).toBeLessThanOrEqual(MAX_TITULO);

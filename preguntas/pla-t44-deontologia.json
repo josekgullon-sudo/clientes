@@ -1,0 +1,580 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 44. Deontología policial.",
+  "preguntas": [
+    {
+      "id": "pla-t44-001",
+      "ley": "constitucion",
+      "articulo": "10.1",
+      "enunciado": "La dignidad de la persona es:",
+      "opciones": [
+        "Fundamento del orden político y de la paz social",
+        "Un valor solo privado",
+        "Una norma sin eficacia",
+        "Un principio exclusivo de la policía"
+      ],
+      "correcta": 0,
+      "explicacion": "La dignidad fundamenta el orden político. La norma dice: «La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás son fundamento del orden político y de la paz social».",
+      "dificultad": 1,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-002",
+      "ley": "constitucion",
+      "articulo": "10.2",
+      "enunciado": "Las normas sobre derechos fundamentales se interpretan de conformidad con:",
+      "opciones": [
+        "Solo un bando municipal, aunque no siempre",
+        "La Declaración Universal de Derechos Humanos y los tratados ratificados por España",
+        "Únicamente una circular interna cuando lo pida la norma",
+        "Exclusivamente la costumbre local"
+      ],
+      "correcta": 1,
+      "explicacion": "La interpretación se abre a los tratados de derechos humanos. La norma dice: «se interpretarán de conformidad con la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-05-20",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-003",
+      "ley": "lo-2-1986",
+      "articulo": "5.1.a",
+      "enunciado": "Los miembros de las Fuerzas y Cuerpos de Seguridad deben ejercer su función:",
+      "opciones": [
+        "Según el criterio personal de cada agente",
+        "Solo según órdenes verbales en algunos supuestos",
+        "Con absoluto respeto a la Constitución y al resto del ordenamiento jurídico",
+        "Únicamente según la costumbre"
+      ],
+      "correcta": 2,
+      "explicacion": "El respeto a la Constitución es el primer principio. La norma dice: «Ejercer su función con absoluto respeto a la Constitución y al resto del ordenamiento jurídico».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-004",
+      "ley": "lo-2-1986",
+      "articulo": "5.1.b",
+      "enunciado": "En el cumplimiento de sus funciones deben actuar:",
+      "opciones": [
+        "Según afinidades políticas",
+        "Con preferencia por un grupo",
+        "Según la opinión del mando, aunque discrimine",
+        "Con absoluta neutralidad política e imparcialidad, sin discriminación"
+      ],
+      "correcta": 3,
+      "explicacion": "Neutralidad e imparcialidad son deberes deontológicos. La norma dice: «Actuar, en el cumplimiento de sus funciones, con absoluta neutralidad política e imparcialidad y, en consecuencia, sin discriminación alguna por razón de raza, religión u opinión».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-005",
+      "ley": "lo-2-1986",
+      "articulo": "5.1.c",
+      "enunciado": "Deben actuar con integridad y dignidad y, en particular:",
+      "opciones": [
+        "Abstenerse de todo acto de corrupción y oponerse a él resueltamente",
+        "Tolerar la corrupción menor",
+        "Aceptar regalos habituales cuando lo pida la norma",
+        "Ignorar las irregularidades"
+      ],
+      "correcta": 0,
+      "explicacion": "La integridad exige rechazar la corrupción. La norma dice: «Actuar con integridad y dignidad. En particular, deberán abstenerse de todo acto de corrupción y oponerse a él resueltamente».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-006",
+      "ley": "lo-2-1986",
+      "articulo": "5.1.d",
+      "enunciado": "La obediencia debida no puede amparar órdenes que:",
+      "opciones": [
+        "Sean legales y proporcionadas, aunque no siempre y con límites",
+        "Entrañen la ejecución de actos manifiestamente delictivos o contrarios a la Constitución o a las leyes",
+        "Se ajusten al ordenamiento cuando lo pida la norma en ese supuesto",
+        "Respeten los derechos fundamentales si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "Una orden manifiestamente ilegal no se cumple. La norma dice: «En ningún caso, la obediencia debida podrá amparar órdenes que entrañen la ejecución de actos que manifiestamente constituyan delito o sean contrarios a la Constitución o a las Leyes».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-007",
+      "ley": "lo-2-1986",
+      "articulo": "5.2.a",
+      "enunciado": "En su actuación profesional deben impedir:",
+      "opciones": [
+        "Solo las quejas escritas, aunque no siempre y con límites",
+        "Únicamente los retrasos en algunos supuestos en ese supuesto",
+        "Cualquier práctica abusiva, arbitraria o discriminatoria que entrañe violencia física o moral",
+        "Exclusivamente los errores formales si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El trato no puede ser abusivo ni discriminatorio. La norma dice: «Impedir, en el ejercicio de su actuación profesional, cualquier práctica abusiva, arbitraria o discriminatoria que entrañe violencia física o moral».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-008",
+      "ley": "lo-2-1986",
+      "articulo": "5.2.b",
+      "enunciado": "En sus relaciones con los ciudadanos deben observar:",
+      "opciones": [
+        "Un trato distante y seco, siempre",
+        "Solo un trato formal mínimo",
+        "Un trato según simpatía",
+        "Un trato correcto y esmerado"
+      ],
+      "correcta": 3,
+      "explicacion": "El trato correcto es un principio de relación con la comunidad. La norma dice: «Observar en todo momento un trato correcto y esmerado en sus relaciones con los ciudadanos».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-009",
+      "ley": "lo-2-1986",
+      "articulo": "5.2.c",
+      "enunciado": "En el uso de los medios deben regirse por los principios de:",
+      "opciones": [
+        "Congruencia, oportunidad y proporcionalidad",
+        "Oportunidad política en algunos supuestos",
+        "Discrecionalidad absoluta",
+        "Secreto y rapidez, sin más"
+      ],
+      "correcta": 0,
+      "explicacion": "Los medios se usan con congruencia, oportunidad y proporción. La norma dice: «rigiéndose al hacerlo por los principios de congruencia, oportunidad y proporcionalidad en la utilización de los medios a su alcance».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-010",
+      "ley": "lo-2-1986",
+      "articulo": "5.2.d",
+      "enunciado": "Solo deben utilizar las armas cuando exista:",
+      "opciones": [
+        "Cualquier molestia leve, aunque no siempre y con límites en ese supuesto",
+        "Un riesgo racionalmente grave para su vida, su integridad o las de terceras personas, o un grave riesgo para la seguridad ciudadana",
+        "Una simple desobediencia verbal cuando lo pida la norma en ese supuesto",
+        "Una infracción de tráfico menor si media autorización en ese supuesto en ese supuesto"
+      ],
+      "correcta": 1,
+      "explicacion": "El uso de armas es excepcional y grave. La norma dice: «Solamente deberán utilizar las armas en las situaciones en que exista un riesgo racionalmente grave para su vida, su integridad física o las de terceras personas».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-011",
+      "ley": "lo-2-1986",
+      "articulo": "5.3.b",
+      "enunciado": "Respecto de las personas detenidas o bajo custodia, deben:",
+      "opciones": [
+        "Limitar la información siempre",
+        "Omitir la asistencia médica en algunos supuestos",
+        "Velar por su vida e integridad física y respetar su honor y dignidad",
+        "Delegar la custodia en particulares"
+      ],
+      "correcta": 2,
+      "explicacion": "La custodia exige proteger vida, integridad y dignidad. La norma dice: «Velarán por la vida e integridad física de las personas a quienes detuvieren o que se encuentren bajo su custodia y respetarán el honor y la dignidad de las personas».",
+      "dificultad": 1,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-012",
+      "ley": "lo-2-1986",
+      "articulo": "5.5",
+      "enunciado": "Deben guardar secreto respecto de:",
+      "opciones": [
+        "Solo los datos de tráfico, aunque no siempre",
+        "Únicamente las sanciones leves",
+        "Exclusivamente los horarios cuando lo pida la norma",
+        "Todas las informaciones que conozcan por razón o con ocasión de sus funciones"
+      ],
+      "correcta": 3,
+      "explicacion": "El secreto profesional es un principio básico. La norma dice: «Deberán guardar riguroso secreto respecto a todas las informaciones que conozcan por razón o con ocasión del desempeño de sus funciones».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    },
+    {
+      "id": "pla-t44-013",
+      "ley": null,
+      "articulo": "Artículo 1",
+      "enunciado": "Según el Código de conducta de la ONU, los funcionarios encargados de hacer cumplir la ley cumplirán:",
+      "opciones": [
+        "En todo momento los deberes que les impone la ley, sirviendo a su comunidad",
+        "Solo las órdenes verbales en algunos supuestos",
+        "Únicamente las instrucciones internas",
+        "Exclusivamente el criterio personal si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El Código exige legalidad y servicio a la comunidad. La norma dice: «sirviendo a su comunidad y protegiendo a todas las personas contra actos ilegales».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://digitallibrary.un.org/record/10639/files/A_RES_34_169-ES.pdf"
+    },
+    {
+      "id": "pla-t44-014",
+      "ley": null,
+      "articulo": "Artículo 2",
+      "enunciado": "En el desempeño de sus tareas, esos funcionarios:",
+      "opciones": [
+        "Pueden limitar la dignidad según el caso, aunque no siempre",
+        "Respetarán y protegerán la dignidad humana y los derechos humanos de todas las personas",
+        "Solo protegen a nacionales cuando lo pida la norma",
+        "Actúan al margen de los derechos humanos"
+      ],
+      "correcta": 1,
+      "explicacion": "Dignidad y derechos humanos son el núcleo del artículo 2. La norma dice: «respetarán y protegerán la dignidad humana y mantendrán y defenderán los derechos humanos de todas las personas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://digitallibrary.un.org/record/10639/files/A_RES_34_169-ES.pdf"
+    },
+    {
+      "id": "pla-t44-015",
+      "ley": null,
+      "articulo": "Artículo 3",
+      "enunciado": "Podrán usar la fuerza:",
+      "opciones": [
+        "Siempre que lo estimen conveniente, aunque no siempre",
+        "Ante cualquier desobediencia en algunos supuestos y con límites",
+        "Solo cuando sea estrictamente necesario y en la medida que lo requiera el desempeño de sus tareas",
+        "Sin límite de proporcionalidad si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La fuerza es excepcional y limitada. La norma dice: «usar la fuerza sólo cuando sea estrictamente necesario y en la medida que lo requiera el desempeño de sus tareas».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://digitallibrary.un.org/record/10639/files/A_RES_34_169-ES.pdf"
+    },
+    {
+      "id": "pla-t44-016",
+      "ley": null,
+      "articulo": "Artículo 4",
+      "enunciado": "Las cuestiones confidenciales que conozcan:",
+      "opciones": [
+        "Pueden divulgarse libremente, aunque no siempre",
+        "Se publican siempre en algunos supuestos",
+        "Se entregan a cualquier particular cuando lo pida la norma",
+        "Se mantendrán en secreto, salvo que el deber o la justicia exijan lo contrario"
+      ],
+      "correcta": 3,
+      "explicacion": "La confidencialidad cede solo ante el deber o la justicia. La norma dice: «se mantendrán en secreto, a menos que el cumplimiento del deber o las necesidades de la justicia exijan estrictamente lo contrario».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://digitallibrary.un.org/record/10639/files/A_RES_34_169-ES.pdf"
+    },
+    {
+      "id": "pla-t44-017",
+      "ley": null,
+      "articulo": "Artículo 5",
+      "enunciado": "Ningún funcionario podrá:",
+      "opciones": [
+        "Infligir, instigar o tolerar tortura u otros tratos o penas crueles, inhumanos o degradantes",
+        "Usar la fuerza proporcionada en algunos supuestos",
+        "Identificarse al detener cuando lo pida la norma en ese supuesto",
+        "Informar de derechos si media autorización y con límites"
+      ],
+      "correcta": 0,
+      "explicacion": "La tortura y los tratos degradantes están prohibidos sin excepción. La norma dice: «infligir, instigar o tolerar ningún acto de tortura u otros tratos o penas crueles, inhumanos o degradantes».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://digitallibrary.un.org/record/10639/files/A_RES_34_169-ES.pdf"
+    },
+    {
+      "id": "pla-t44-018",
+      "ley": null,
+      "articulo": "Artículo 5",
+      "enunciado": "No puede invocarse como justificación de la tortura:",
+      "opciones": [
+        "La prohibición legal de la tortura",
+        "La orden de un superior o una emergencia pública",
+        "El respeto a la dignidad",
+        "El deber de denunciar"
+      ],
+      "correcta": 1,
+      "explicacion": "Ni la orden superior ni la emergencia justifican la tortura. La norma dice: «ni invocar la orden de un superior o circunstancias especiales, como estado de guerra o amenaza de guerra, amenaza a la seguridad nacional».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://digitallibrary.un.org/record/10639/files/A_RES_34_169-ES.pdf"
+    },
+    {
+      "id": "pla-t44-019",
+      "ley": null,
+      "articulo": "Artículo 6",
+      "enunciado": "Deben asegurar la plena protección de la salud de las personas bajo custodia y, en particular:",
+      "opciones": [
+        "Retrasar siempre la asistencia, aunque no siempre",
+        "Delegarla en un particular en algunos supuestos",
+        "Tomar medidas inmediatas para proporcionar atención médica cuando se precise",
+        "Omitirla si hay urgencia si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "La salud de la persona custodiada debe protegerse. La norma dice: «plena protección de la salud de las personas bajo su custodia y, en particular, tomarán medidas inmediatas para proporcionar atención médica cuando se precise».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://digitallibrary.un.org/record/10639/files/A_RES_34_169-ES.pdf"
+    },
+    {
+      "id": "pla-t44-020",
+      "ley": null,
+      "articulo": "Artículo 7",
+      "enunciado": "Los funcionarios encargados de hacer cumplir la ley:",
+      "opciones": [
+        "Pueden aceptar ventajas menores, aunque no siempre",
+        "Deben tolerar la corrupción ajena",
+        "Solo denuncian si hay denuncia previa",
+        "No cometerán ningún acto de corrupción y se opondrán a todos los de esa índole"
+      ],
+      "correcta": 3,
+      "explicacion": "La corrupción está prohibida y debe combatirse. La norma dice: «cometerán ningún acto de corrupción. También se opondrán rigurosamente a todos los actos de esa índole y los combatirán».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://digitallibrary.un.org/record/10639/files/A_RES_34_169-ES.pdf"
+    },
+    {
+      "id": "pla-t44-021",
+      "ley": null,
+      "articulo": "Punto 1",
+      "enunciado": "Según el Código Europeo de Ética de la Policía, uno de los fines principales de la policía es:",
+      "opciones": [
+        "Proteger y respetar los derechos y libertades fundamentales de la persona",
+        "Sustituir a los jueces en algunos supuestos",
+        "Dirigir el Gobierno cuando lo pida la norma",
+        "Legislar en materia penal si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El Código europeo sitúa los derechos fundamentales entre los fines policiales. La norma dice: «to protect and respect the individual’s fundamental rights and freedoms as enshrined, in particular, in the European Convention on Human Rights».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://rm.coe.int/cm-rec-2001-10-european-code-of-police-ethics/1680afda43"
+    },
+    {
+      "id": "pla-t44-022",
+      "ley": null,
+      "articulo": "Punto 2",
+      "enunciado": "Según el Código Europeo de Ética, la policía es:",
+      "opciones": [
+        "Una empresa privada",
+        "Un cuerpo público que debe establecerse por ley",
+        "Un órgano judicial cuando lo pida la norma",
+        "Una asociación voluntaria"
+      ],
+      "correcta": 1,
+      "explicacion": "La policía es un cuerpo público creado por ley. La norma dice: «The police are a public body which shall be established by law».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://rm.coe.int/cm-rec-2001-10-european-code-of-police-ethics/1680afda43"
+    },
+    {
+      "id": "pla-t44-023",
+      "ley": null,
+      "articulo": "Punto 35",
+      "enunciado": "La policía y todas sus operaciones deben respetar:",
+      "opciones": [
+        "Solo la vida de los nacionales",
+        "Únicamente la de los agentes",
+        "El derecho a la vida de toda persona",
+        "Exclusivamente la de las víctimas"
+      ],
+      "correcta": 2,
+      "explicacion": "El derecho a la vida vincula toda operación policial. La norma dice: «The police, and all police operations, must respect everyone’s right to life».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://rm.coe.int/cm-rec-2001-10-european-code-of-police-ethics/1680afda43"
+    },
+    {
+      "id": "pla-t44-024",
+      "ley": null,
+      "articulo": "Punto 36",
+      "enunciado": "La policía no infligirá, instigará ni tolerará:",
+      "opciones": [
+        "Solo la tortura grave, aunque no siempre",
+        "Únicamente los malos tratos públicos",
+        "Exclusivamente las penas judiciales cuando lo pida la norma",
+        "Ningún acto de tortura o trato o pena inhumano o degradante, en ninguna circunstancia"
+      ],
+      "correcta": 3,
+      "explicacion": "La prohibición es absoluta. La norma dice: «The police shall not inflict, instigate or tolerate any act of torture or inhuman or degrading treatment or punishment under any circumstances».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://rm.coe.int/cm-rec-2001-10-european-code-of-police-ethics/1680afda43"
+    },
+    {
+      "id": "pla-t44-025",
+      "ley": null,
+      "articulo": "Punto 37",
+      "enunciado": "La policía puede usar la fuerza:",
+      "opciones": [
+        "Solo cuando sea estrictamente necesario y en la medida exigida por un objetivo legítimo",
+        "Siempre que haya una infracción en algunos supuestos",
+        "Sin límite de proporcionalidad cuando lo pida la norma",
+        "Ante cualquier protesta si media autorización y con límites"
+      ],
+      "correcta": 0,
+      "explicacion": "La fuerza se limita a lo estrictamente necesario. La norma dice: «The police may use force only when strictly necessary and only to the extent required to obtain a legitimate objective».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://rm.coe.int/cm-rec-2001-10-european-code-of-police-ethics/1680afda43"
+    },
+    {
+      "id": "pla-t44-026",
+      "ley": null,
+      "articulo": "Punto 39",
+      "enunciado": "El personal policial debe cumplir las órdenes de sus superiores, pero tiene el deber de:",
+      "opciones": [
+        "Cumplir cualquier orden, aunque sea ilegal",
+        "Abstenerse de cumplir órdenes claramente ilegales y comunicarlas, sin temor a sanción",
+        "Ignorar todas las órdenes cuando lo pida la norma",
+        "Consultar siempre a un particular si media autorización"
+      ],
+      "correcta": 1,
+      "explicacion": "Una orden claramente ilegal no se ejecuta. La norma dice: «they shall have a duty to refrain from carrying out orders which are clearly illegal and to report such orders, without fear of sanction».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://rm.coe.int/cm-rec-2001-10-european-code-of-police-ethics/1680afda43"
+    },
+    {
+      "id": "pla-t44-027",
+      "ley": null,
+      "articulo": "Punto 40",
+      "enunciado": "La policía debe desempeñar sus tareas de manera justa, guiada en particular por:",
+      "opciones": [
+        "La afinidad política, aunque no siempre",
+        "La discrecionalidad absoluta",
+        "Los principios de imparcialidad y no discriminación",
+        "El secreto sin control"
+      ],
+      "correcta": 2,
+      "explicacion": "Imparcialidad y no discriminación orientan la actuación. La norma dice: «guided, in particular, by the principles of impartiality and non-discrimination».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      },
+      "fuente": "https://rm.coe.int/cm-rec-2001-10-european-code-of-police-ethics/1680afda43"
+    },
+    {
+      "id": "pla-t44-028",
+      "ley": "lo-2-1986",
+      "articulo": "5.6",
+      "enunciado": "Son responsables personal y directamente por los actos que realicen:",
+      "opciones": [
+        "Solo si media denuncia de un particular",
+        "Únicamente si hay condena penal en algunos supuestos",
+        "Exclusivamente si lo decide el alcalde cuando lo pida la norma",
+        "Infringiendo o vulnerando las normas legales o reglamentarias y los principios de actuación"
+      ],
+      "correcta": 3,
+      "explicacion": "La responsabilidad personal cierra el código deontológico legal. La norma dice: «Son responsables personal y directamente por los actos que en su actuación profesional llevaren a cabo, infringiendo o vulnerando las normas legales».",
+      "dificultad": 2,
+      "fecha_version_boe": "2025-12-17",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 44
+      }
+    }
+  ]
+}

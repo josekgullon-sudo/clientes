@@ -18,7 +18,8 @@
       "fecha_version_boe": "2026-03-05",
       "estado": "validada",
       "temas": {
-        "guardia-civil": 20
+        "guardia-civil": 20,
+        "policia-local-andalucia": 35
       }
     },
     {
@@ -38,7 +39,8 @@
       "fecha_version_boe": "2026-03-05",
       "estado": "validada",
       "temas": {
-        "guardia-civil": 20
+        "guardia-civil": 20,
+        "policia-local-andalucia": 35
       }
     },
     {
@@ -58,7 +60,8 @@
       "fecha_version_boe": "2026-03-05",
       "estado": "validada",
       "temas": {
-        "guardia-civil": 20
+        "guardia-civil": 20,
+        "policia-local-andalucia": 35
       }
     },
     {
@@ -78,7 +81,8 @@
       "fecha_version_boe": "2026-03-05",
       "estado": "validada",
       "temas": {
-        "guardia-civil": 20
+        "guardia-civil": 20,
+        "policia-local-andalucia": 35
       }
     },
     {
@@ -98,7 +102,8 @@
       "fecha_version_boe": "2026-03-05",
       "estado": "validada",
       "temas": {
-        "guardia-civil": 20
+        "guardia-civil": 20,
+        "policia-local-andalucia": 35
       }
     },
     {
@@ -118,7 +123,8 @@
       "fecha_version_boe": "2026-03-05",
       "estado": "validada",
       "temas": {
-        "guardia-civil": 20
+        "guardia-civil": 20,
+        "policia-local-andalucia": 35
       }
     },
     {
@@ -138,7 +144,8 @@
       "fecha_version_boe": "2026-03-05",
       "estado": "validada",
       "temas": {
-        "guardia-civil": 20
+        "guardia-civil": 20,
+        "policia-local-andalucia": 35
       }
     },
     {
@@ -158,7 +165,8 @@
       "fecha_version_boe": "2026-03-05",
       "estado": "validada",
       "temas": {
-        "guardia-civil": 20
+        "guardia-civil": 20,
+        "policia-local-andalucia": 35
       }
     }
   ]

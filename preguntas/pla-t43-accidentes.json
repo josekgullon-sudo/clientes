@@ -1,0 +1,591 @@
+{
+  "descripcion": "Policía Local de Andalucía, tema 43. Accidentes de tráfico.",
+  "preguntas": [
+    {
+      "id": "pla-t43-001",
+      "ley": null,
+      "articulo": "Introducción",
+      "enunciado": "Según la DGT, históricamente los accidentes de circulación se consideraban:",
+      "opciones": [
+        "Resultantes del azar y, por tanto, de consecuencias inevitables",
+        "Siempre evitables sin análisis",
+        "Solo culpa del vehículo",
+        "Exclusivamente un problema meteorológico"
+      ],
+      "correcta": 0,
+      "explicacion": "El enfoque antiguo trataba el accidente como azar inevitable. La norma dice: «Históricamente, estos eventos se consideraban resultantes del azar».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-002",
+      "ley": null,
+      "articulo": "Enfoque de sistemas",
+      "enunciado": "El informe de la OMS de 2004 identifica interacciones entre:",
+      "opciones": [
+        "Solo el conductor, aunque no siempre",
+        "Los usuarios de la vía, el vehículo y el entorno vial",
+        "Únicamente la aseguradora",
+        "Exclusivamente el taller"
+      ],
+      "correcta": 1,
+      "explicacion": "El enfoque de sistemas mira usuario, vehículo y entorno. La norma dice: «identifica las interacciones entre los usuarios de la vía, el vehículo y el entorno vial».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-003",
+      "ley": null,
+      "articulo": "Enfoque de sistemas",
+      "enunciado": "Adoptar un enfoque de sistemas requiere:",
+      "opciones": [
+        "Solo la actuación policial",
+        "Únicamente la industria del motor",
+        "La participación y colaboración de múltiples sectores",
+        "Exclusivamente la sanidad si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "Hacen falta transporte, policía, sanidad y otros sectores. La norma dice: «Adoptar un enfoque de sistemas requiere la participación y la colaboración entre múltiples sectores».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-004",
+      "ley": null,
+      "articulo": "Nuevo paradigma",
+      "enunciado": "Los accidentes de tráfico y las lesiones son, en gran parte:",
+      "opciones": [
+        "Inevitable azar",
+        "Solo culpa del peatón",
+        "Exclusivamente fallos del firme",
+        "Predecibles y prevenibles"
+      ],
+      "correcta": 3,
+      "explicacion": "El paradigma actual los trata como prevenibles. La norma dice: «Los accidentes de tráfico y lesiones son en gran parte predecibles y prevenibles».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-005",
+      "ley": null,
+      "articulo": "Nuevo paradigma",
+      "enunciado": "La política de seguridad vial debe basarse en:",
+      "opciones": [
+        "El análisis e interpretación apropiados de los datos",
+        "Solo el conocimiento anecdótico",
+        "Únicamente la intuición",
+        "Exclusivamente la costumbre local"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos, no la anécdota, orientan la política. La norma dice: «La política de la seguridad vial debe basarse en el análisis y la interpretación apropiados de los datos».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-006",
+      "ley": null,
+      "articulo": "Nuevo paradigma",
+      "enunciado": "La seguridad vial es un tema de:",
+      "opciones": [
+        "Solo de ocio",
+        "Salud pública",
+        "Únicamente de comercio",
+        "Exclusivamente de urbanismo estético"
+      ],
+      "correcta": 1,
+      "explicacion": "La DGT la sitúa como problema de salud pública. La norma dice: «La seguridad vial es un tema de salud pública».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-007",
+      "ley": null,
+      "articulo": "Factores de riesgo",
+      "enunciado": "Los accidentes de tráfico no son el resultado de un factor simple, sino:",
+      "opciones": [
+        "Siempre un único fallo mecánico",
+        "Solo la lluvia",
+        "El producto de una conjunción de muchos factores",
+        "Exclusivamente la edad del conductor"
+      ],
+      "correcta": 2,
+      "explicacion": "El siniestro es multifactorial. La norma dice: «Los accidentes de tráfico no son el resultado de un factor simple sino, más bien, el producto de una conjunción de muchos factores».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-008",
+      "ley": null,
+      "articulo": "Factores de riesgo",
+      "enunciado": "Los factores de riesgo más importantes se asocian, en primer lugar, con:",
+      "opciones": [
+        "Solo el estado del vehículo",
+        "Únicamente la señalización",
+        "Exclusivamente la meteorología",
+        "El factor humano"
+      ],
+      "correcta": 3,
+      "explicacion": "El factor humano encabeza las causas. La norma dice: «los factores de riesgo más importantes parecen asociarse en todas las investigaciones con el llamado factor humano».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-009",
+      "ley": null,
+      "articulo": "Causas",
+      "enunciado": "Las causas inmediatas intervienen en el accidente:",
+      "opciones": [
+        "De forma directa",
+        "Solo de forma lejana",
+        "Nunca de manera directa",
+        "Únicamente a posteriori"
+      ],
+      "correcta": 0,
+      "explicacion": "Las inmediatas actúan de forma directa. La norma dice: «Causas inmediatas: constituyen la causa principal e intervienen en el accidente de forma directa».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-010",
+      "ley": null,
+      "articulo": "Causas",
+      "enunciado": "Son ejemplos de causas inmediatas:",
+      "opciones": [
+        "Solo el color del vehículo, aunque no siempre",
+        "Infracciones, velocidad excesiva, deficiencias en la percepción o consumo de sustancias",
+        "Únicamente la marca de neumáticos cuando lo pida la norma",
+        "Exclusivamente el precio del seguro"
+      ],
+      "correcta": 1,
+      "explicacion": "Percepción, velocidad y sustancias son causas inmediatas. La norma dice: «Ejemplos de estas causas son las infracciones de tráfico, la velocidad excesiva o inadecuada, las deficiencias en la percepción».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-011",
+      "ley": null,
+      "articulo": "Causas",
+      "enunciado": "Las causas mediatas influyen en la producción del accidente:",
+      "opciones": [
+        "Siempre de forma directa y única",
+        "Nunca",
+        "Sin relacionarse con él de un modo directo",
+        "Solo si hay delito"
+      ],
+      "correcta": 2,
+      "explicacion": "Las mediatas influyen de forma indirecta. La norma dice: «Causas mediatas: Son circunstancias que influyen en su producción, pero no se relacionan con el accidente de un modo directo».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-012",
+      "ley": null,
+      "articulo": "Causas",
+      "enunciado": "Son ejemplos de causas mediatas:",
+      "opciones": [
+        "Solo la infracción de un stop, aunque no siempre",
+        "Únicamente el uso del móvil en algunos supuestos",
+        "Exclusivamente la conducción temeraria cuando lo pida la norma",
+        "El frenado, el trazado o el mal estado del firme y los fenómenos atmosféricos"
+      ],
+      "correcta": 3,
+      "explicacion": "Firme, vehículo y clima pueden ser causas mediatas. La norma dice: «Ejemplos de estas causas son el frenado; la suspensión y la dirección del vehículo; el trazado y el mal estado del firme de la vía; los fenómenos atmosféricos».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-013",
+      "ley": null,
+      "articulo": "Factor humano",
+      "enunciado": "Entre los errores que preceden al accidente figuran los de:",
+      "opciones": [
+        "Reconocimiento e identificación, procesamiento y toma de decisiones, y ejecución de la maniobra",
+        "Solo el color de la carrocería en algunos supuestos",
+        "Únicamente el precio del combustible cuando lo pida la norma",
+        "Exclusivamente la marca del casco si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El error humano recorre percepción, decisión y ejecución. La norma dice: «errores de reconocimiento e identificación de vehículos, señales, obstáculos, etc.; los de procesamiento y toma de decisiones; o los errores en la ejecución de la maniobra».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-014",
+      "ley": null,
+      "articulo": "Factor humano",
+      "enunciado": "Las deficiencias en la percepción se citan como:",
+      "opciones": [
+        "Causa irrelevante",
+        "Causa inmediata del accidente",
+        "Solo un factor estético",
+        "Un dato sin relación con el siniestro"
+      ],
+      "correcta": 1,
+      "explicacion": "La percepción deficiente es causa inmediata. La norma dice: «las deficiencias en la percepción, los errores en la evasión, el consumo de sustancias».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-015",
+      "ley": null,
+      "articulo": "Factor humano",
+      "enunciado": "Los errores en la evasión se mencionan entre:",
+      "opciones": [
+        "Las causas solo administrativas",
+        "Los factores ajenos al conductor",
+        "Las causas inmediatas",
+        "Los datos del seguro"
+      ],
+      "correcta": 2,
+      "explicacion": "Fallar al evitar el conflicto es causa inmediata. La norma dice: «las deficiencias en la percepción, los errores en la evasión, el consumo de sustancias».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-016",
+      "ley": null,
+      "articulo": "Factor humano",
+      "enunciado": "Entre los agentes directos del factor humano figuran:",
+      "opciones": [
+        "Solo el color del asiento, aunque no siempre",
+        "Únicamente la marca de la radio en algunos supuestos",
+        "Exclusivamente el precio del peaje",
+        "Fatiga, defectos sensoriales, alcohol, fármacos o drogas y el uso del móvil"
+      ],
+      "correcta": 3,
+      "explicacion": "Fatiga, sentidos y sustancias alteran la conducción. La norma dice: «causas físicas como fatiga, falta de energía, defectos sensoriales, determinadas enfermedades».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-017",
+      "ley": null,
+      "articulo": "Vehículo",
+      "enunciado": "Los elementos del vehículo determinantes en los accidentes son:",
+      "opciones": [
+        "El tipo de vehículo, su antigüedad y su estado",
+        "Solo el color",
+        "Únicamente la marca comercial",
+        "Exclusivamente el precio"
+      ],
+      "correcta": 0,
+      "explicacion": "Tipo, antigüedad y estado del vehículo influyen. La norma dice: «Los elementos del vehículo determinantes en los accidentes son el tipo de vehículo, su antigüedad y su estado».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-018",
+      "ley": null,
+      "articulo": "Vehículo",
+      "enunciado": "Las deficiencias técnicas con mayor implicación en accidentes por fallo mecánico incluyen:",
+      "opciones": [
+        "Solo el tapizado, aunque no siempre",
+        "Mal estado de neumáticos, frenos, iluminación, dirección y sobrecarga",
+        "Únicamente la pintura cuando lo pida la norma",
+        "Exclusivamente el equipo de sonido"
+      ],
+      "correcta": 1,
+      "explicacion": "Neumáticos, frenos y luces son críticos. La norma dice: «Las deficiencias técnicas que mayor implicación tienen en los accidentes por fallo mecánico son el mal estado de los neumáticos, los problemas en los frenos y los fallos de iluminación».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-019",
+      "ley": null,
+      "articulo": "Vía",
+      "enunciado": "Entre las características de riesgo de la calzada figuran:",
+      "opciones": [
+        "Solo el nombre de la calle, aunque no siempre",
+        "Únicamente el mobiliario urbano ornamental en algunos supuestos",
+        "Trazado, pavimentación, anchura, resistencia al deslizamiento y mantenimiento",
+        "Exclusivamente el arbolado si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "El diseño y el estado de la calzada condicionan el riesgo. La norma dice: «incluye aspectos como el planteamiento y construcción, trazado, pavimentación, anchura, resistencia al deslizamiento».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-020",
+      "ley": null,
+      "articulo": "Introducción",
+      "enunciado": "La NTP 1090 recuerda que los accidentes de tráfico son:",
+      "opciones": [
+        "Una causa irrelevante, aunque no siempre",
+        "Solo un problema laboral menor en algunos supuestos",
+        "Exclusivamente un asunto de seguros",
+        "La segunda causa de muerte no natural y la primera entre 15 y 24 años"
+      ],
+      "correcta": 3,
+      "explicacion": "El impacto social de los siniestros viales es alto. La norma dice: «los accidentes de tráfico siguen siendo la segunda causa de muerte no natural en nuestro país y la primera en el tramo de edades comprendida entre los 15 y 24 años».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.090-riesgos-laborales-viarios-marco-conceptual-i-"
+    },
+    {
+      "id": "pla-t43-021",
+      "ley": null,
+      "articulo": "Introducción",
+      "enunciado": "Según la NTP 1090, los factores de riesgo viario dependen:",
+      "opciones": [
+        "Del vehículo, las infraestructuras, el entorno y aspectos humanos y organizacionales",
+        "Solo del conductor en algunos supuestos y con límites",
+        "Únicamente del firme cuando lo pida la norma",
+        "Exclusivamente del clima si media autorización"
+      ],
+      "correcta": 0,
+      "explicacion": "El riesgo vial es multifactorial. La norma dice: «Dependen del propio vehículo, de las infraestructuras viarias, del entorno, y evidentemente, de aspectos humanos y organizacionales».",
+      "dificultad": 2,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.090-riesgos-laborales-viarios-marco-conceptual-i-"
+    },
+    {
+      "id": "pla-t43-022",
+      "ley": null,
+      "articulo": "Glosario",
+      "enunciado": "La NTP 1090 incluye un glosario para:",
+      "opciones": [
+        "Sustituir la Ley de Tráfico",
+        "Propiciar un lenguaje común sobre riesgos laborales viarios",
+        "Anular el Código Penal cuando lo pida la norma",
+        "Regular el permiso de conducir"
+      ],
+      "correcta": 1,
+      "explicacion": "El glosario unifica conceptos. La norma dice: «Se ha incluido un glosario con las definiciones terminológicas asumidas».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/31-serie-ntp-numeros-1066-a-1101-ano-2016/ntp-1.090-riesgos-laborales-viarios-marco-conceptual-i-"
+    },
+    {
+      "id": "pla-t43-023",
+      "ley": "rdleg-6-2015",
+      "articulo": "5.ñ",
+      "enunciado": "La coordinación de la estadística y la investigación de accidentes de tráfico corresponde:",
+      "opciones": [
+        "Solo a cada taller",
+        "Únicamente a las aseguradoras",
+        "Al Ministerio del Interior",
+        "Exclusivamente a los particulares"
+      ],
+      "correcta": 2,
+      "explicacion": "Esa coordinación es competencia del Ministerio del Interior. La norma dice: «La coordinación de la estadística y la investigación de accidentes de tráfico».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      }
+    },
+    {
+      "id": "pla-t43-024",
+      "ley": "rdleg-6-2015",
+      "articulo": "85.1",
+      "enunciado": "Un accidente con lesión o muerte obliga a:",
+      "opciones": [
+        "Tramitar solo una multa leve",
+        "Archivar sin diligencias en algunos supuestos",
+        "Dejarlo a la aseguradora",
+        "Comunicarlo a la autoridad judicial con el atestado"
+      ],
+      "correcta": 3,
+      "explicacion": "Lesión o muerte abren la vía judicial. La norma dice: «cuando se produzca un accidente de tráfico con resultado de lesión o muerte, la autoridad administrativa lo pondrá en conocimiento de la autoridad judicial».",
+      "dificultad": 2,
+      "fecha_version_boe": "2026-12-22",
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      }
+    },
+    {
+      "id": "pla-t43-025",
+      "ley": null,
+      "articulo": "Factor humano",
+      "enunciado": "Un cinturón no abrochado o un sistema de retención infantil mal colocado:",
+      "opciones": [
+        "Carecen de funcionalidad defensiva",
+        "Protegen igual que si estuvieran bien usados",
+        "Sustituyen al casco",
+        "Anulan el riesgo"
+      ],
+      "correcta": 0,
+      "explicacion": "La seguridad pasiva exige un uso correcto. La norma dice: «un cinturón no abrochado o un sistema de retención infantil no colocado correctamente carecen de funcionalidad defensiva».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-026",
+      "ley": null,
+      "articulo": "Vehículo",
+      "enunciado": "Los turismos son el tipo de vehículo que:",
+      "opciones": [
+        "Menos siniestros genera",
+        "Más accidentes y víctimas producen",
+        "Solo interviene en vía urbana",
+        "Nunca aparece en un accidente"
+      ],
+      "correcta": 1,
+      "explicacion": "El turismo concentra la mayor parte de siniestros con víctimas. La norma dice: «Los turismos son el tipo de vehículo que más accidentes y víctimas producen».",
+      "dificultad": 1,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-027",
+      "ley": null,
+      "articulo": "Nuevo paradigma",
+      "enunciado": "Puesto que el error humano no puede eliminarse por completo:",
+      "opciones": [
+        "Hay que aceptar todos los siniestros, aunque no siempre",
+        "Solo cabe endurecer las penas en algunos supuestos",
+        "Las soluciones ambientales deben ayudar a mejorar la seguridad de los sistemas viales",
+        "Basta con campañas puntuales si media autorización"
+      ],
+      "correcta": 2,
+      "explicacion": "Vía y vehículo deben compensar el error humano. La norma dice: «las soluciones ambientales (que comprenden la planificación de las carreteras y el diseño de los vehículos) deben ayudar a mejorar la seguridad de los sistemas viales».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    },
+    {
+      "id": "pla-t43-028",
+      "ley": null,
+      "articulo": "Factor humano",
+      "enunciado": "La búsqueda intencionada del riesgo suele exteriorizarse a través de:",
+      "opciones": [
+        "El uso del cinturón",
+        "El respeto de los stops",
+        "La reducción de velocidad",
+        "La velocidad"
+      ],
+      "correcta": 3,
+      "explicacion": "El riesgo buscado se manifiesta a menudo en la velocidad. La norma dice: «la búsqueda intencionada del riesgo y de las emociones intensas, que generalmente se exterioriza a través de la velocidad».",
+      "dificultad": 3,
+      "fecha_version_boe": null,
+      "estado": "validada",
+      "temas": {
+        "policia-local-andalucia": 43
+      },
+      "fuente": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-a-la-Escala-Superior-de-Tecnicos-de-Trafico.-Acceso-Libre-y-Promocion-Interna-OEP-2021-/novedades_rrhh_32.pdf"
+    }
+  ]
+}
