@@ -20,3 +20,23 @@ export function urlScriptGtag(id: string): string {
 export function snippetInicioGa4(id: string): string {
   return `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${id}');`;
 }
+
+type VentanaGa = {
+  gtag?: (...args: unknown[]) => void;
+};
+
+/**
+ * Envía un evento a GA4. No hace nada en el servidor, en tests o si gtag aún no está.
+ * Nunca lanza: el embudo público no puede romperse por la analítica.
+ */
+export function enviarEventoGa(nombre: string, params?: Record<string, string | number | boolean>): void {
+  try {
+    if (typeof window === "undefined") return;
+    const gtag = (window as Window & VentanaGa).gtag;
+    if (typeof gtag !== "function") return;
+    if (params) gtag("event", nombre, params);
+    else gtag("event", nombre);
+  } catch {
+    /* sin gtag: la página sigue igual */
+  }
+}

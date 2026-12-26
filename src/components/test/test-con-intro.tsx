@@ -16,6 +16,7 @@ export function TestConIntro({
   origen,
   siguiente,
   conversion,
+  analitica,
   children,
 }: {
   preguntas: PreguntaTest[];
@@ -23,6 +24,7 @@ export function TestConIntro({
   origen?: string;
   siguiente?: { href: string; texto: string } | null;
   conversion?: DatosConversion;
+  analitica?: { oposicion: string; tema: string };
   children: ReactNode;
 }) {
   const [empezado, setEmpezado] = useState(false);
@@ -33,7 +35,14 @@ export function TestConIntro({
       : `Empezar test de ${preguntas.length} preguntas`;
   if (empezado) {
     return (
-      <TestPublico preguntas={preguntas} salirA={salirA} origen={origen} siguiente={siguiente} conversion={conversion} />
+      <TestPublico
+        preguntas={preguntas}
+        salirA={salirA}
+        origen={origen}
+        siguiente={siguiente}
+        conversion={conversion}
+        analitica={analitica}
+      />
     );
   }
   return (

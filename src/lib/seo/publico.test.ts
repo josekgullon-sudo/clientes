@@ -54,6 +54,10 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-policia-nacional"));
     expect(urls).toContain(urlAbsoluta("/guias/sueldo-auxiliar-administrativo"));
     expect(urls).toContain(urlAbsoluta("/guias/requisitos-auxiliar-administrativo"));
+    expect(urls).toContain(urlAbsoluta("/guias/policia-nacional-vs-guardia-civil"));
+    expect(urls).toContain(urlAbsoluta("/guias/auxiliar-administrativo-vs-administrativo-estado"));
+    expect(urls).toContain(urlAbsoluta("/guias/tramitacion-procesal-vs-auxilio-judicial"));
+    expect(urls).toContain(urlAbsoluta("/guias/guardia-civil-vs-policia-local"));
     expect(urls).toContain(urlAbsoluta("/calculadora-nota"));
     expect(urls).toContain(urlAbsoluta("/plan-estudio"));
     expect(urls).toContain(urlAbsoluta("/plan-estudio/auxiliar-administrativo"));

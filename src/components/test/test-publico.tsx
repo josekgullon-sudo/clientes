@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { EnlaceBoton, Boton } from "@/components/boton";
 import { ClaraDice } from "@/components/mascota/bocadillo";
 import { sonidos } from "@/lib/ui/sonido";
@@ -15,6 +15,7 @@ import {
 import { calcularResultado, temasAMejorar, type PreguntaTest } from "@/lib/test/tipos";
 import { enlaceRegistro, textoSiguienteTanda } from "@/lib/seo/conversion";
 import { partirEnTandas, semanaISO, textoIndicadorTanda } from "@/lib/seo/seleccion";
+import { enviarEventoGa } from "@/lib/analitica/google-analytics";
 import { ListaCorreccion } from "./lista-correccion";
 import { Resumen } from "./resumen";
 import { SesionTest } from "./sesion-test";
@@ -69,12 +70,14 @@ export function TestPublico({
   origen = "demo",
   siguiente,
   conversion,
+  analitica,
 }: {
   preguntas: PreguntaTest[];
   salirA: string;
   origen?: string;
   siguiente?: { href: string; texto: string } | null;
   conversion?: DatosConversion;
+  analitica?: { oposicion: string; tema: string };
 }) {
   const tandas = useMemo(() => partirEnTandas(preguntas), [preguntas]);
   const totalTandas = Math.max(1, tandas.length);
@@ -87,6 +90,7 @@ export function TestPublico({
   const [ronda, setRonda] = useState(0);
   const [respuestasTanda, setRespuestasTanda] = useState<Map<string, number | null> | null>(null);
   const [acumulado, setAcumulado] = useState<ProgresoTandas | null>(null);
+  const muroMedido = useRef(false);
 
   useEffect(() => {
     if (!progresivo) return;
@@ -104,6 +108,12 @@ export function TestPublico({
     }
     setListo(true);
   }, [origen, progresivo, semana, totalTandas]);
+
+  useEffect(() => {
+    if (fase !== "muro" || muroMedido.current) return;
+    muroMedido.current = true;
+    enviarEventoGa("muro_premium_visto", analitica ? { oposicion: analitica.oposicion, tema: analitica.tema } : undefined);
+  }, [analitica, fase]);
 
   const preguntasTanda = tandas[tanda] ?? preguntas;
   const etiqueta = textoIndicadorTanda(Math.min(tanda + 1, totalTandas), totalTandas);
@@ -130,6 +140,14 @@ export function TestPublico({
         avisoEn={Math.min(5, preguntasTanda.length)}
         aviso="Al acabar ves la nota de esta tanda."
         etiqueta={progresivo || conversion ? etiqueta : undefined}
+        alPrimeraRespuesta={() => {
+          if (!analitica) return;
+          enviarEventoGa("test_gratis_inicio", {
+            oposicion: analitica.oposicion,
+            tema: analitica.tema,
+            ronda: tanda + 1,
+          });
+        }}
         alTerminarLocal={(r) => {
           const resultado = calcularResultado(preguntasTanda, r, PENALIZACION);
           const previas = acumulado?.respuestas ?? [];
@@ -155,6 +173,14 @@ export function TestPublico({
           if (progresivo) guardarProgreso(progreso);
           guardarDemo(origen, hechasPreguntas, mapa);
           evento("demo_end", { fallos: resultado.fallos, aciertos: resultado.aciertos, tanda: tanda + 1 });
+          if (analitica) {
+            enviarEventoGa("test_gratis_fin", {
+              oposicion: analitica.oposicion,
+              tema: analitica.tema,
+              ronda: tanda + 1,
+              aciertos: resultado.aciertos,
+            });
+          }
           sonidos.fin();
           setAcumulado(progreso);
           setRespuestasTanda(r);

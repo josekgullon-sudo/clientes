@@ -123,20 +123,20 @@ export function HubConvocatorias({ fichas }: { fichas: FichaConvocatoria[] }) {
                   </div>
                   <dl className="mt-4 grid gap-2 text-sm">
                     <div>
-                      <dt className="font-bold text-tinta">Sistema</dt>
-                      <dd className="text-tinta">{f.sistema}</dd>
+                      <dt className="font-bold text-tinta">Plazas</dt>
+                      <dd className="text-tinta">{f.plazasCorto}</dd>
                     </div>
                     <div>
-                      <dt className="font-bold text-tinta">Organismo</dt>
-                      <dd className="text-tinta">{f.organismo}</dd>
+                      <dt className="font-bold text-tinta">BOE o norma vigente</dt>
+                      <dd className="text-tinta">{f.boeCorto}</dd>
+                    </div>
+                    <div>
+                      <dt className="font-bold text-tinta">Ventana habitual</dt>
+                      <dd className="text-tinta">{f.ventanaHabitual}</dd>
                     </div>
                     <div>
                       <dt className="font-bold text-tinta">Cómo funciona el corte</dt>
                       <dd className="text-tinta">{f.comoCorteCorto}</dd>
-                    </div>
-                    <div>
-                      <dt className="font-bold text-tinta">Estado</dt>
-                      <dd className="text-tinta">{f.estadoCorto}</dd>
                     </div>
                   </dl>
                   <div className="mt-4 flex flex-col gap-2">
@@ -165,11 +165,10 @@ export function HubConvocatorias({ fichas }: { fichas: FichaConvocatoria[] }) {
                 <thead className="bg-papel-hundido text-tinta">
                   <tr>
                     <th className="px-4 py-3 font-bold">Oposición</th>
-                    <th className="px-4 py-3 font-bold">Grupo</th>
-                    <th className="px-4 py-3 font-bold">Sistema</th>
-                    <th className="px-4 py-3 font-bold">Organismo</th>
+                    <th className="px-4 py-3 font-bold">Plazas</th>
+                    <th className="px-4 py-3 font-bold">BOE vigente</th>
+                    <th className="px-4 py-3 font-bold">Ventana habitual</th>
                     <th className="px-4 py-3 font-bold">Corte</th>
-                    <th className="px-4 py-3 font-bold">Estado</th>
                     <th className="px-4 py-3 font-bold">Enlaces</th>
                   </tr>
                 </thead>
@@ -177,11 +176,10 @@ export function HubConvocatorias({ fichas }: { fichas: FichaConvocatoria[] }) {
                   {visibles.map((f) => (
                     <tr key={f.ruta} className="border-t border-filete align-top">
                       <td className="px-4 py-3 font-semibold text-tinta">{f.nombreCorto}</td>
-                      <td className="px-4 py-3 text-tinta">{f.grupo}</td>
-                      <td className="px-4 py-3 text-tinta">{f.sistema}</td>
-                      <td className="px-4 py-3 text-tinta">{f.organismo}</td>
+                      <td className="px-4 py-3 text-tinta">{f.plazasCorto}</td>
+                      <td className="px-4 py-3 text-tinta">{f.boeCorto}</td>
+                      <td className="px-4 py-3 text-tinta">{f.ventanaHabitual}</td>
                       <td className="px-4 py-3 text-tinta">{f.comoCorteCorto}</td>
-                      <td className="px-4 py-3 text-tinta">{f.estadoCorto}</td>
                       <td className="px-4 py-3">
                         <div className="flex flex-col gap-1">
                           <Link href={f.ruta} className="font-bold text-pino hover:underline">

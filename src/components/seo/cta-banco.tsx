@@ -1,4 +1,4 @@
-import { EnlaceBoton } from "@/components/boton";
+import { EnlaceCtaGa } from "@/components/enlace-cta-ga";
 import { enlaceRegistro, preguntasRestantes, textoPremium } from "@/lib/seo/conversion";
 
 /** CTA estático bajo el test: recuento real bloqueado, registro y Premium. */
@@ -28,10 +28,12 @@ export function CtaBanco({
         )}
       </p>
       <div className="mt-5 flex flex-col gap-3">
-        <EnlaceBoton href={enlaceRegistro(oposicion)}>Crear cuenta gratis</EnlaceBoton>
-        <EnlaceBoton href="/suscripcion" variante="premium">
+        <EnlaceCtaGa href={enlaceRegistro(oposicion)} evento="cta_registro_click">
+          Crear cuenta gratis
+        </EnlaceCtaGa>
+        <EnlaceCtaGa href="/suscripcion" variante="premium" evento="cta_premium_click">
           {textoPremium()}
-        </EnlaceBoton>
+        </EnlaceCtaGa>
       </div>
     </section>
   );

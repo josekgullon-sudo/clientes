@@ -299,6 +299,10 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
       origen={pagina.slug}
       siguiente={pagina.siguiente}
       conversion={{ totalBanco: pagina.totalBanco, muestra: pagina.preguntas.length, oposicion: encuadre.oposicionCta }}
+      analitica={{
+        oposicion: encuadre.oposicionCta ?? pagina.oposicion?.slug ?? "aux-age",
+        tema: pagina.tema ? String(pagina.tema.numero) : pagina.slug,
+      }}
     >
       {intro}
     </TestConIntro>

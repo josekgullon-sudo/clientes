@@ -107,6 +107,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar Administrativo" },
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/plan-estudio/auxiliar-administrativo", texto: "Plan de estudio de Auxiliar Administrativo" },
+      { href: "/guias/auxiliar-administrativo-vs-administrativo-estado", texto: "Auxiliar o Administrativo del Estado" },
     ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
@@ -167,6 +168,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/requisitos-administrativo-estado", texto: "Requisitos de Administrativo del Estado" },
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/plan-estudio/administrativo-estado", texto: "Plan de estudio de Administrativo del Estado" },
+      { href: "/guias/auxiliar-administrativo-vs-administrativo-estado", texto: "Auxiliar o Administrativo del Estado" },
     ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
@@ -288,6 +290,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/plan-estudio/tramitacion-procesal", texto: "Plan de estudio de Tramitación Procesal" },
       { href: "/auxilio-judicial", texto: "También preparamos Auxilio Judicial" },
+      { href: "/guias/tramitacion-procesal-vs-auxilio-judicial", texto: "Tramitación o Auxilio Judicial" },
     ],
     aviso:
       "Web independiente. No pertenece al Ministerio de Justicia. La convocatoria oficial se publica en el BOE y en la web del Ministerio de Justicia.",
@@ -349,6 +352,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/plan-estudio/auxilio-judicial", texto: "Plan de estudio de Auxilio Judicial" },
       { href: "/tramitacion-procesal", texto: "También preparamos Tramitación Procesal" },
+      { href: "/guias/tramitacion-procesal-vs-auxilio-judicial", texto: "Tramitación o Auxilio Judicial" },
     ],
     aviso:
       "Web independiente. No pertenece al Ministerio de Justicia. La convocatoria oficial se publica en el BOE y en la web del Ministerio de Justicia.",
@@ -412,6 +416,8 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/plan-estudio/guardia-civil", texto: "Plan de estudio de Guardia Civil" },
       { href: "/policia", texto: "También preparamos Policía Nacional" },
       { href: "/policia-local-andalucia", texto: "También preparamos Policía Local de Andalucía" },
+      { href: "/guias/policia-nacional-vs-guardia-civil", texto: "Policía Nacional o Guardia Civil" },
+      { href: "/guias/guardia-civil-vs-policia-local", texto: "Guardia Civil o Policía Local" },
     ],
     aviso:
       "Web independiente. No pertenece a la Guardia Civil ni al Ministerio del Interior o de Defensa. La convocatoria oficial se publica en el BOE y en la web de la Guardia Civil.",
@@ -476,6 +482,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/plan-estudio/policia-local-andalucia", texto: "Plan de estudio de Policía Local de Andalucía" },
       { href: "/policia", texto: "También preparamos Policía Nacional" },
       { href: "/guardia-civil", texto: "También preparamos Guardia Civil" },
+      { href: "/guias/guardia-civil-vs-policia-local", texto: "Guardia Civil o Policía Local" },
     ],
     aviso:
       "Web independiente. No pertenece a ningún ayuntamiento andaluz ni a la Junta de Andalucía. La convocatoria oficial se publica en el BOP, el BOJA y el BOE.",

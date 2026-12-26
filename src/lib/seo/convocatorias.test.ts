@@ -42,6 +42,11 @@ describe("bloque SEO de convocatorias", () => {
       expect(ficha!.landing).toBe(LANDING_OPOSICION[ficha!.oposicion]);
       expect(ficha!.fechaExamen.length).toBeGreaterThan(20);
       expect(ficha!.comoCorte.length).toBeGreaterThan(40);
+      expect(ficha!.plazasCorto.length).toBeGreaterThan(5);
+      expect(ficha!.boeCorto.length).toBeGreaterThan(8);
+      expect(ficha!.ventanaHabitual.length).toBeGreaterThan(10);
+      expect(ficha!.estadoCorto.toLowerCase()).not.toMatch(/pendiente/);
+      expect(ficha!.entradilla.toLowerCase()).not.toMatch(/pendiente de publicación/);
     }
   });
 

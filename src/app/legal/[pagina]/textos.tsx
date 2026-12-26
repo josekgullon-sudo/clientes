@@ -164,6 +164,10 @@ export const TEXTOS: Record<string, TextoLegal> = {
           </li>
         </ul>
         <p>
+          También usamos Google Analytics 4 (GA4) para medir visitas y acciones de estudio, como empezar un test o
+          calcular una nota. GA4 se carga en toda la web. Google Ads solo se activa si aceptas.
+        </p>
+        <p>
           Para contar visitas usamos Vercel Web Analytics, que no usa cookies ni identifica a la persona. Si en el
           servidor está configurada también Plausible, funciona igual, sin cookies.
         </p>
@@ -227,6 +231,37 @@ export const TEXTOS: Record<string, TextoLegal> = {
             </tr>
           </tbody>
         </table>
+
+        <h2>Google Analytics 4 (GA4)</h2>
+        <p>
+          GA4 usa cookies de Google para distinguir visitas y medir eventos de la web, como un test gratis o la
+          calculadora de nota. No las usamos para anuncios. Google Ads sigue pidiendo tu consentimiento.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Para qué</th>
+              <th>Duración</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>_ga</td>
+              <td>Distinguir visitas en Google Analytics 4</td>
+              <td>Hasta 2 años</td>
+            </tr>
+            <tr>
+              <td>_ga_HKDESYFHEB</td>
+              <td>Mantener el estado de la sesión de medición G-HKDESYFHEB</td>
+              <td>Hasta 2 años</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          Estas cookies las gestiona Google (Google Ireland Limited). Más información en la política de privacidad de
+          Google (policies.google.com/privacy).
+        </p>
 
         <h2>Cookies de publicidad (solo si aceptas)</h2>
         <table>

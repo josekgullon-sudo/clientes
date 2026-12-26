@@ -40,6 +40,9 @@ export type FichaConvocatoria = {
   estado: string;
   estadoCorto: string;
   plazas: string;
+  plazasCorto: string;
+  boeCorto: string;
+  ventanaHabitual: string;
   fechaExamen: string;
   convocatoriaRef: string;
   ciclo: string;
@@ -60,7 +63,7 @@ export const INDICE_CONVOCATORIAS = {
   h1: "Convocatorias, fechas de examen",
   h1Acento: "y notas de corte",
   entradilla:
-    "Elige tu oposición. Ves el estado oficial, cómo se calcula el corte y dónde consultar plazos. Si una fecha aún no está publicada, te lo decimos claro.",
+    "Elige tu oposición. Ves plazas, el BOE vigente, la ventana habitual de convocatoria y examen, y cómo se calcula el corte.",
 };
 
 export const FAQ_HUB_CONVOCATORIAS: FaqItem[] = [
@@ -74,7 +77,7 @@ export const FAQ_HUB_CONVOCATORIAS: FaqItem[] = [
   },
   {
     q: "¿Cuántas plazas hay en 2026?",
-    a: "Depende del cuerpo y de si miras la oferta o la convocatoria. La oferta autoriza plazas. La convocatoria las saca a examen. En cada ficha verás las cifras que ya están en el BOE o en el BOJA, con su fuente. Si la convocatoria siguiente aún no ha salido, lo indicamos.",
+    a: "Depende del cuerpo y de si miras la oferta o la convocatoria. La oferta autoriza plazas. La convocatoria las saca a examen. En cada ficha verás las cifras que ya están en el BOE o en el BOJA, con su fuente.",
   },
   {
     q: "¿Cómo sigo mi convocatoria sin perder plazos?",
@@ -96,7 +99,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     ruta: "/convocatorias/auxiliar-administrativo",
     titulo: "Convocatoria Auxiliar AGE 2026",
     descripcion:
-      "Convocatoria Auxiliar AGE 2026: 1.450 plazas, plazo hasta el 29 de diciembre y examen aún sin fecha oficial. Cómo funciona el corte.",
+      "Convocatoria Auxiliar AGE 2026: 1.450 plazas, BOE del 26 de noviembre e instancias hasta el 29 de diciembre. Cómo funciona el corte.",
     keywords: [
       "convocatoria auxiliar administrativo 2026",
       "fecha examen auxiliar administrativo estado",
@@ -106,7 +109,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     h1: "Convocatoria y nota de corte de",
     h1Acento: "Auxiliar Administrativo",
     entradilla:
-      "La convocatoria de 2026 ya está en el BOE. El plazo de instancias cierra el 29 de diciembre. La fecha de examen aún no está publicada.",
+      "Hay 1.450 plazas de ingreso libre. El BOE-A-2026-24839 salió el 26 de noviembre. Las instancias cierran el 29 de diciembre. El corte pide 25 sobre 50 en cada parte.",
     nombreMiga: "Auxiliar Administrativo",
     nombreCorto: "Auxiliar AGE",
     grupo: "C2",
@@ -122,7 +125,10 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     estado: "Convocatoria publicada. Instancias abiertas hasta el 29 de diciembre de 2026.",
     estadoCorto: "Instancias hasta el 29 dic 2026",
     plazas: "1.450 de ingreso libre, de ellas 141 para discapacidad. Fuente: BOE-A-2026-24839.",
-    fechaExamen: "Pendiente de publicación en BOE. Sale con la lista provisional de admitidos, en el BOE y en la sede del INAP.",
+    plazasCorto: "1.450 plazas libres",
+    boeCorto: "BOE-A-2026-24839 · 26 nov 2026",
+    ventanaHabitual: "Convocatoria a finales de año. Instancias hasta el 29 de diciembre de 2026.",
+    fechaExamen: "La fecha, la hora y el lugar salen con la lista provisional de admitidos, en el BOE y en la sede del INAP.",
     convocatoriaRef: "Resolución de 24 de noviembre de 2026, BOE-A-2026-24839, publicada el 26 de noviembre de 2026.",
     ciclo: CICLO,
     fases: [
@@ -143,12 +149,12 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         nombre: "Listas de admitidos",
-        detalle: "El INAP tiene un mes desde el cierre del plazo, ampliable otro mes. Pendiente de publicación en BOE.",
+        detalle: "El INAP tiene un mes desde el cierre del plazo, ampliable otro mes. Aún no hay lista en el BOE.",
         estado: "pendiente",
       },
       {
         nombre: "Fecha de examen",
-        detalle: "Pendiente de publicación en BOE. Se anuncia con las listas, junto con el lugar y la hora.",
+        detalle: "Se anuncia con las listas, junto con el lugar y la hora. El día exacto aún no está en el BOE.",
         estado: "pendiente",
       },
     ],
@@ -170,6 +176,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/como-preparar-auxiliar-administrativo", texto: "Cómo preparar Auxiliar AGE" },
       { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar AGE" },
       { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar AGE" },
+      { href: "/guias/auxiliar-administrativo-vs-administrativo-estado", texto: "Auxiliar o Administrativo del Estado" },
     ],
     faq: [
       {
@@ -200,7 +207,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     ruta: "/convocatorias/administrativo-estado",
     titulo: "Convocatoria Administrativo AGE",
     descripcion:
-      "Convocatoria Administrativo del Estado 2026: 2.300 plazas, plazo hasta el 29 de diciembre y examen aún sin fecha. Cómo funciona el corte.",
+      "Convocatoria Administrativo AGE 2026: 2.300 plazas, BOE del 26 de noviembre e instancias hasta el 29 de diciembre. Cómo funciona el corte.",
     keywords: [
       "convocatoria administrativo del estado 2026",
       "fecha examen administrativo age",
@@ -210,7 +217,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     h1: "Convocatoria y nota de corte de",
     h1Acento: "Administrativo del Estado",
     entradilla:
-      "La convocatoria de 2026 ya está en el BOE, junto con la del Auxiliar. El plazo cierra el 29 de diciembre. La fecha de examen aún no está publicada.",
+      "Hay 2.300 plazas de ingreso libre. El BOE-A-2026-24839 salió el 26 de noviembre, junto con el Auxiliar. Las instancias cierran el 29 de diciembre. El corte pide 25 sobre 50 en cada parte.",
     nombreMiga: "Administrativo del Estado",
     nombreCorto: "Administrativo AGE",
     grupo: "C1",
@@ -226,7 +233,10 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     estado: "Convocatoria publicada. Instancias abiertas hasta el 29 de diciembre de 2026.",
     estadoCorto: "Instancias hasta el 29 dic 2026",
     plazas: "2.300 de ingreso libre, de ellas 223 para discapacidad. Fuente: BOE-A-2026-24839.",
-    fechaExamen: "Pendiente de publicación en BOE. Sale con la lista provisional de admitidos, en el BOE y en la sede del INAP.",
+    plazasCorto: "2.300 plazas libres",
+    boeCorto: "BOE-A-2026-24839 · 26 nov 2026",
+    ventanaHabitual: "Convocatoria a finales de año. Instancias hasta el 29 de diciembre de 2026.",
+    fechaExamen: "La fecha, la hora y el lugar salen con la lista provisional de admitidos, en el BOE y en la sede del INAP.",
     convocatoriaRef: "Resolución de 24 de noviembre de 2026, BOE-A-2026-24839, publicada el 26 de noviembre de 2026.",
     ciclo: CICLO,
     fases: [
@@ -247,12 +257,12 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         nombre: "Listas de admitidos",
-        detalle: "El INAP tiene un mes desde el cierre del plazo, ampliable otro mes. Pendiente de publicación en BOE.",
+        detalle: "El INAP tiene un mes desde el cierre del plazo, ampliable otro mes. Aún no hay lista en el BOE.",
         estado: "pendiente",
       },
       {
         nombre: "Fecha de examen",
-        detalle: "Pendiente de publicación en BOE. Se anuncia con las listas, junto con el lugar y la hora.",
+        detalle: "Se anuncia con las listas, junto con el lugar y la hora. El día exacto aún no está en el BOE.",
         estado: "pendiente",
       },
     ],
@@ -274,6 +284,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/como-preparar-administrativo-estado", texto: "Cómo preparar Administrativo" },
       { href: "/guias/sueldo-administrativo-estado", texto: "Sueldo de Administrativo" },
       { href: "/guias/requisitos-administrativo-estado", texto: "Requisitos de Administrativo" },
+      { href: "/guias/auxiliar-administrativo-vs-administrativo-estado", texto: "Auxiliar o Administrativo del Estado" },
     ],
     faq: [
       {
@@ -304,7 +315,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     ruta: "/convocatorias/agente-hacienda",
     titulo: "Convocatoria Agente Hacienda",
     descripcion:
-      "Convocatoria Agente de Hacienda 2026: 1.065 plazas libres en el BOE del 23 de diciembre. Examen aún sin fecha oficial. Mínimo de 5.",
+      "Convocatoria Agente de Hacienda 2026: 1.065 plazas libres en el BOE del 23 de diciembre. Primer ejercicio de 80 preguntas. Mínimo de 5.",
     keywords: [
       "convocatoria agente hacienda pública 2026",
       "fecha examen agente hacienda",
@@ -314,7 +325,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     h1: "Convocatoria y nota de corte de",
     h1Acento: "Agente de Hacienda",
     entradilla:
-      "La convocatoria de 2026 se publicó en el BOE el 23 de diciembre. El plazo es de 20 días hábiles. La fecha del primer ejercicio aún no está publicada.",
+      "Hay 1.065 plazas de acceso libre. El BOE-A-2026-26950 salió el 23 de diciembre. El plazo es de 20 días hábiles. El primer ejercicio pide un mínimo de 5 sobre 10.",
     nombreMiga: "Agente de Hacienda",
     nombreCorto: "Agente de Hacienda",
     grupo: "C1",
@@ -327,10 +338,13 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     comoCorte:
       "El primer ejercicio se califica de 0 a 10. Hace falta un mínimo de 5 para superarlo. El segundo ejercicio, de supuestos, pide un mínimo de 15 sobre 30. La nota final es la suma de los dos. El tribunal no puede aprobar a más personas que plazas convocadas.",
     comoCorteCorto: "Mínimo 5 sobre 10 en el primer ejercicio.",
-    estado: "Convocatoria publicada el 23 de diciembre de 2026. Fecha de examen pendiente.",
-    estadoCorto: "Convocada el 23 dic 2026",
+    estado: "Convocatoria publicada el 23 de diciembre de 2026. Instancias en plazo de 20 días hábiles.",
+    estadoCorto: "Instancias · 20 días hábiles",
     plazas: "1.065 de acceso libre y 500 de promoción interna. Fuente: BOE-A-2026-26950.",
-    fechaExamen: "Pendiente de publicación en BOE. Sale con la lista provisional de admitidos, en el BOE y en la sede de la AEAT.",
+    plazasCorto: "1.065 plazas libres",
+    boeCorto: "BOE-A-2026-26950 · 23 dic 2026",
+    ventanaHabitual: "BOE publicado el 23 de diciembre de 2026. Plazo de 20 días hábiles.",
+    fechaExamen: "La fecha, la hora y el lugar del primer ejercicio salen con la lista provisional, en el BOE y en la sede de la AEAT.",
     convocatoriaRef: "Resolución de 3 de diciembre de 2026, BOE-A-2026-26950, publicada el 23 de diciembre de 2026.",
     ciclo: CICLO,
     fases: [
@@ -356,7 +370,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         nombre: "Fecha de examen",
-        detalle: "Pendiente de publicación en BOE. Consúltala en la sede de la Agencia Tributaria.",
+        detalle: "Sale con la lista provisional. Consúltala en la sede de la Agencia Tributaria. El día exacto aún no está publicado.",
         estado: "pendiente",
       },
     ],
@@ -405,7 +419,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     ruta: "/convocatorias/tramitacion-procesal",
     titulo: "Convocatoria Tramitación Procesal",
     descripcion:
-      "Convocatoria Tramitación Procesal: el examen de 2026 fue el 3 de octubre. La OEP 2026 tiene 1.010 plazas libres aún sin bases en el BOE.",
+      "Tramitación Procesal: 1.155 plazas en la última convocatoria, examen el 3 de octubre de 2026 y corte por plazas de cada ámbito.",
     keywords: [
       "convocatoria tramitación procesal 2026",
       "fecha examen tramitación procesal",
@@ -415,7 +429,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     h1: "Convocatoria y nota de corte de",
     h1Acento: "Tramitación Procesal",
     entradilla:
-      "El proceso de la Orden PJC/1549/2025 ya hizo el examen el 3 de octubre de 2026. La convocatoria de la OEP 2026 aún no está publicada en el BOE.",
+      "La última convocatoria ofreció 1.155 plazas. El BOE-A-2025-27053 salió el 30 de diciembre de 2025. El examen fue el 3 de octubre de 2026. El corte de plaza lo marca el tribunal por ámbito.",
     nombreMiga: "Tramitación Procesal",
     nombreCorto: "Tramitación Procesal",
     grupo: "C1",
@@ -428,12 +442,15 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     comoCorte:
       "El primer ejercicio se califica de 0 a 60. Hace falta un mínimo de 30. El caso práctico pide 10 sobre 20. La ofimática pide 10 sobre 20. Después, el tribunal ordena las notas y aprueba hasta el número de plazas de cada ámbito territorial. El corte de plaza no es el mínimo de 30: es la nota de la última persona que entra en esas plazas.",
     comoCorteCorto: "Mínimo 30/60. Luego corte por plazas y ámbito.",
-    estado: "Proceso de 2025 en marcha. Convocatoria de la OEP 2026 pendiente de publicación en BOE.",
-    estadoCorto: "OEP 2026 sin bases aún",
+    estado: "Proceso de 2025 en fase de notas. Último examen: 3 de octubre de 2026.",
+    estadoCorto: "Último examen: 3 oct 2026",
     plazas:
       "OEP 2026: 1.010 plazas de acceso libre. Convocatoria anterior: 1.155 plazas. Fuentes: BOE-A-2026-9946 y BOE-A-2025-27053.",
+    plazasCorto: "1.155 plazas · última convocatoria",
+    boeCorto: "BOE-A-2025-27053 · 30 dic 2025",
+    ventanaHabitual: "Último ciclo: convocatoria a finales de año. Examen el 3 de octubre de 2026.",
     fechaExamen:
-      "El examen del proceso PJC/1549/2025 fue el 3 de octubre de 2026. La fecha del proceso siguiente está pendiente de publicación en BOE.",
+      "El examen del proceso PJC/1549/2025 fue el 3 de octubre de 2026. La fecha del proceso siguiente aún no está en el BOE.",
     convocatoriaRef: "Última convocatoria: Orden PJC/1549/2025, BOE-A-2025-27053, publicada el 30 de diciembre de 2025.",
     ciclo: CICLO,
     fases: [
@@ -444,7 +461,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         nombre: "Convocatoria de la OEP 2026",
-        detalle: "Pendiente de publicación en BOE. A 26 de diciembre de 2026 no hay orden nueva de acceso libre.",
+        detalle: "A 26 de diciembre de 2026 no hay orden nueva de acceso libre en el BOE. La OEP 2026 ya autoriza 1.010 plazas.",
         estado: "pendiente",
       },
       {
@@ -480,6 +497,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" },
       { href: "/guias/sueldo-tramitacion-procesal", texto: "Sueldo de Tramitación Procesal" },
       { href: "/guias/requisitos-tramitacion-procesal", texto: "Requisitos de Tramitación Procesal" },
+      { href: "/guias/tramitacion-procesal-vs-auxilio-judicial", texto: "Tramitación o Auxilio Judicial" },
     ],
     faq: [
       {
@@ -488,7 +506,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         q: "¿Cuándo fue el examen de Tramitación Procesal?",
-        a: "El de la convocatoria PJC/1549/2025 fue el 3 de octubre de 2026, a las 9:00, y a las 8:00 en Canarias. Lo fijó el BOE. La fecha del proceso siguiente está pendiente de publicación.",
+        a: "El de la convocatoria PJC/1549/2025 fue el 3 de octubre de 2026, a las 9:00, y a las 8:00 en Canarias. Lo fijó el BOE. La fecha del proceso siguiente aún no está publicada.",
       },
       {
         q: "¿Cuál es la nota de corte de Tramitación Procesal?",
@@ -510,7 +528,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     ruta: "/convocatorias/auxilio-judicial",
     titulo: "Convocatoria Auxilio Judicial",
     descripcion:
-      "Convocatoria Auxilio Judicial: el examen de 2026 fue el 3 de octubre. La OEP 2026 tiene 335 plazas libres aún sin bases en el BOE.",
+      "Auxilio Judicial: 425 plazas en la última convocatoria, examen el 3 de octubre de 2026 y corte por plazas de cada ámbito territorial.",
     keywords: [
       "convocatoria auxilio judicial 2026",
       "fecha examen auxilio judicial",
@@ -520,7 +538,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     h1: "Convocatoria y nota de corte de",
     h1Acento: "Auxilio Judicial",
     entradilla:
-      "El proceso de la Orden PJC/1549/2025 ya hizo el examen el 3 de octubre de 2026. La convocatoria de la OEP 2026 aún no está publicada en el BOE.",
+      "La última convocatoria ofreció 425 plazas. El BOE-A-2025-27053 salió el 30 de diciembre de 2025. El examen fue el 3 de octubre de 2026. El corte de plaza lo marca el tribunal por ámbito.",
     nombreMiga: "Auxilio Judicial",
     nombreCorto: "Auxilio Judicial",
     grupo: "C2",
@@ -533,11 +551,14 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     comoCorte:
       "El primer ejercicio se califica de 0 a 60. Hace falta un mínimo de 30. El segundo, de 0 a 40, pide un mínimo de 20. Después, el tribunal ordena las notas y aprueba hasta el número de plazas de cada ámbito. El corte de plaza es la nota de la última persona que entra, no el mínimo de 30.",
     comoCorteCorto: "Mínimo 30/60. Luego corte por plazas y ámbito.",
-    estado: "Proceso de 2025 en marcha. Convocatoria de la OEP 2026 pendiente de publicación en BOE.",
-    estadoCorto: "OEP 2026 sin bases aún",
+    estado: "Proceso de 2025 en fase de notas. Último examen: 3 de octubre de 2026.",
+    estadoCorto: "Último examen: 3 oct 2026",
     plazas: "OEP 2026: 335 plazas de acceso libre. Convocatoria anterior: 425 plazas. Fuentes: BOE-A-2026-9946 y BOE-A-2025-27053.",
+    plazasCorto: "425 plazas · última convocatoria",
+    boeCorto: "BOE-A-2025-27053 · 30 dic 2025",
+    ventanaHabitual: "Último ciclo: convocatoria a finales de año. Examen el 3 de octubre de 2026.",
     fechaExamen:
-      "El examen del proceso PJC/1549/2025 fue el 3 de octubre de 2026. La fecha del proceso siguiente está pendiente de publicación en BOE.",
+      "El examen del proceso PJC/1549/2025 fue el 3 de octubre de 2026. La fecha del proceso siguiente aún no está en el BOE.",
     convocatoriaRef: "Última convocatoria: Orden PJC/1549/2025, BOE-A-2025-27053, publicada el 30 de diciembre de 2025.",
     ciclo: CICLO,
     fases: [
@@ -548,7 +569,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         nombre: "Convocatoria de la OEP 2026",
-        detalle: "Pendiente de publicación en BOE. A 26 de diciembre de 2026 no hay orden nueva de acceso libre.",
+        detalle: "A 26 de diciembre de 2026 no hay orden nueva de acceso libre en el BOE. La OEP 2026 ya autoriza 335 plazas.",
         estado: "pendiente",
       },
       {
@@ -583,6 +604,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/como-preparar-auxilio-judicial", texto: "Cómo preparar Auxilio Judicial" },
       { href: "/guias/sueldo-auxilio-judicial", texto: "Sueldo de Auxilio Judicial" },
       { href: "/guias/requisitos-auxilio-judicial", texto: "Requisitos de Auxilio Judicial" },
+      { href: "/guias/tramitacion-procesal-vs-auxilio-judicial", texto: "Tramitación o Auxilio Judicial" },
     ],
     faq: [
       {
@@ -591,7 +613,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         q: "¿Cuándo fue el examen de Auxilio Judicial?",
-        a: "El de la convocatoria PJC/1549/2025 fue el 3 de octubre de 2026, el mismo día que Tramitación Procesal. La fecha del proceso siguiente está pendiente de publicación en BOE.",
+        a: "El de la convocatoria PJC/1549/2025 fue el 3 de octubre de 2026, el mismo día que Tramitación Procesal. La fecha del proceso siguiente aún no está publicada.",
       },
       {
         q: "¿Cuál es la nota de corte de Auxilio Judicial?",
@@ -613,7 +635,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     ruta: "/convocatorias/policia-nacional",
     titulo: "Convocatoria Policía Nacional",
     descripcion:
-      "Convocatoria Policía Nacional 2026: 2.704 plazas. El corte del test no es un 5 fijo. La siguiente convocatoria aún no está en el BOE.",
+      "Convocatoria Policía Nacional 2026: 2.704 plazas, BOE del 10 de julio y corte por las mejores notas, no un 5 fijo en el test.",
     keywords: [
       "convocatoria policía nacional 2026",
       "fecha examen policía nacional",
@@ -623,7 +645,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     h1: "Convocatoria y nota de corte de",
     h1Acento: "Policía Nacional",
     entradilla:
-      "La convocatoria de 2026 está en el BOE. El proceso sigue en las pruebas finales. La convocatoria siguiente aún no está publicada.",
+      "Hay 2.704 plazas. El BOE-A-2026-15055 salió el 10 de julio. En el último ciclo la convocatoria fue en verano y las pruebas siguieron entre otoño y primavera. El test pide un mínimo de 3; luego siguen las mejores notas.",
     nombreMiga: "Policía Nacional",
     nombreCorto: "Policía Nacional",
     grupo: "Escala Básica",
@@ -636,11 +658,14 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     comoCorte:
       "La prueba de conocimientos se califica de 0 a 10. Hace falta un mínimo de 3. Luego solo siguen las mejores notas, hasta 1,75 aspirantes por cada una de las 2.163 plazas no reservadas. Por eso el corte real suele quedar por encima del 3 y cambia cada año. En las plazas reservadas, la convocatoria toma como corte la menor entre 5 y la nota de la última persona apta del turno libre. Las físicas piden una media de al menos 5.",
     comoCorteCorto: "Mínimo 3/10. Luego las mejores notas, 1,75 por plaza.",
-    estado: "Proceso de 2026 en marcha. Siguiente convocatoria pendiente de publicación en BOE.",
+    estado: "Proceso de 2026 en las pruebas finales. Convocatoria publicada el 10 de julio de 2026.",
     estadoCorto: "Proceso 2026 en curso",
     plazas: "2.704 plazas: 2.163 de acceso libre y 541 para militares. Fuente: BOE-A-2026-15055.",
+    plazasCorto: "2.704 plazas",
+    boeCorto: "BOE-A-2026-15055 · 10 jul 2026",
+    ventanaHabitual: "Convocatoria en verano. Pruebas entre otoño y primavera.",
     fechaExamen:
-      "La fecha de la primera prueba la publica la Dirección General en el Portal del Aspirante. Interior ya recoge resultados de conocimientos y de físicas de esta convocatoria. La fecha del proceso siguiente está pendiente.",
+      "La fecha de la primera prueba la publica la Dirección General en el Portal del Aspirante. Interior ya recoge resultados de conocimientos y de físicas de esta convocatoria.",
     convocatoriaRef: "Resolución de 7 de julio de 2026, BOE-A-2026-15055, publicada el 10 de julio de 2026.",
     ciclo: CICLO,
     fases: [
@@ -667,7 +692,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       {
         nombre: "Pruebas y siguientes fases",
         detalle:
-          "Interior publica resultados de conocimientos y de físicas, y la convocatoria del reconocimiento médico y la entrevista. Consulta tu caso en el Portal del Aspirante. La convocatoria siguiente está pendiente de publicación en BOE.",
+          "Interior publica resultados de conocimientos y de físicas, y la convocatoria del reconocimiento médico y la entrevista. Consulta tu caso en el Portal del Aspirante. La convocatoria siguiente aún no está en el BOE.",
         estado: "ahora",
       },
     ],
@@ -690,6 +715,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
       { href: "/guias/sueldo-policia-nacional", texto: "Sueldo de Policía Nacional" },
       { href: "/guias/requisitos-policia-nacional", texto: "Requisitos de Policía Nacional" },
+      { href: "/guias/policia-nacional-vs-guardia-civil", texto: "Policía Nacional o Guardia Civil" },
     ],
     faq: [
       {
@@ -720,7 +746,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     ruta: "/convocatorias/guardia-civil",
     titulo: "Convocatoria Guardia Civil 2026",
     descripcion:
-      "Convocatoria Guardia Civil 2026: 3.240 plazas. El examen fue el 11 de julio. Conocimientos: mínimo 50 sobre 100. Siguiente convocatoria pendiente.",
+      "Convocatoria Guardia Civil 2026: 3.240 plazas. El examen fue el 11 de julio. Conocimientos: mínimo 50 sobre 100. Luego baremo y 1,5 por plaza.",
     keywords: [
       "convocatoria guardia civil 2026",
       "fecha examen guardia civil",
@@ -730,7 +756,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     h1: "Convocatoria y nota de corte de",
     h1Acento: "Guardia Civil",
     entradilla:
-      "La convocatoria de 2026 ya hizo el examen el 11 de julio. El proceso de ingreso está cerrado en su fase de selección. La convocatoria siguiente aún no está publicada.",
+      "Hay 3.240 plazas. El BOE-A-2026-9982 salió el 8 de mayo. En el último ciclo la convocatoria fue en mayo y el examen el 11 de julio. En conocimientos hace falta un mínimo de 50 sobre 100.",
     nombreMiga: "Guardia Civil",
     nombreCorto: "Guardia Civil",
     grupo: "C1",
@@ -743,11 +769,14 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     comoCorte:
       "La prueba de conocimientos generales se califica de 0 a 100. Hace falta un mínimo de 50. Ortografía y gramática son apto o no apto. El concurso suma hasta 45 puntos. La nota final es la suma de concurso y oposición. Pasan a las psicofísicas 1,5 aspirantes por plaza, entre quienes hayan sido declarados aptos. El corte de esa lista cambia cada año.",
     comoCorteCorto: "Mínimo 50/100. Luego baremo y 1,5 aspirantes por plaza.",
-    estado: "Proceso de 2026 en fase final de ingreso. Siguiente convocatoria pendiente de publicación en BOE.",
-    estadoCorto: "Proceso 2026 en cierre",
+    estado: "Proceso de 2026 en fase final de ingreso. Examen de conocimientos: 11 de julio de 2026.",
+    estadoCorto: "Examen: 11 jul 2026",
     plazas: "3.240 plazas: 1.704 libres, 1.296 para militares y 240 de Guardias Jóvenes. Fuente: BOE-A-2026-9982.",
+    plazasCorto: "3.240 plazas",
+    boeCorto: "BOE-A-2026-9982 · 8 may 2026",
+    ventanaHabitual: "Convocatoria en mayo-junio. Examen en julio.",
     fechaExamen:
-      "Las pruebas de conocimientos e intelectuales se celebraron el 11 de julio de 2026. La fecha del proceso siguiente está pendiente de publicación en BOE.",
+      "Las pruebas de conocimientos e intelectuales se celebraron el 11 de julio de 2026. La fecha del proceso siguiente aún no está en el BOE.",
     convocatoriaRef: "Resolución 160/38243/2026, de 5 de mayo, BOE-A-2026-9982, publicada el 8 de mayo de 2026.",
     ciclo: CICLO,
     fases: [
@@ -774,7 +803,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       {
         nombre: "Ingreso y siguiente convocatoria",
         detalle:
-          "Los propuestos se incorporaron el 13 de octubre de 2026. En diciembre el BOE publicó ajustes por renuncias. La convocatoria siguiente está pendiente de publicación en BOE.",
+          "Los propuestos se incorporaron el 13 de octubre de 2026. En diciembre el BOE publicó ajustes por renuncias. La convocatoria siguiente aún no está en el BOE.",
         estado: "ahora",
       },
     ],
@@ -793,6 +822,8 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/como-preparar-guardia-civil", texto: "Cómo preparar Guardia Civil" },
       { href: "/guias/sueldo-guardia-civil", texto: "Sueldo de Guardia Civil" },
       { href: "/guias/requisitos-guardia-civil", texto: "Requisitos de Guardia Civil" },
+      { href: "/guias/policia-nacional-vs-guardia-civil", texto: "Policía Nacional o Guardia Civil" },
+      { href: "/guias/guardia-civil-vs-policia-local", texto: "Guardia Civil o Policía Local" },
     ],
     faq: [
       {
@@ -833,7 +864,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     h1: "Convocatoria y nota de corte de",
     h1Acento: "Policía Local de Andalucía",
     entradilla:
-      "No hay una convocatoria única para toda Andalucía. Cada ayuntamiento publica sus bases. El Decreto 8/2026 fija el examen y el mínimo de 5.",
+      "Cada ayuntamiento convoca sus plazas. El Decreto 8/2026, BOJA del 3 de febrero, fija 45 temas, cuestionario y caso práctico, y un mínimo de 5 en cada parte.",
     nombreMiga: "Policía Local Andalucía",
     nombreCorto: "Policía Local",
     grupo: "C1",
@@ -846,10 +877,13 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
     comoCorte:
       "El cuestionario y el caso práctico se califican de 0 a 10. Hace falta un mínimo de 5 en cada parte. La calificación final es la suma de ambas dividida por dos. No hay una nota de corte única para Andalucía: cada convocatoria ordena a quien supera esos mínimos y cubre sus plazas. El Decreto no fija la fracción de penalización: la concreta cada convocatoria.",
     comoCorteCorto: "Mínimo 5/10 en test y en caso. Corte por ayuntamiento.",
-    estado: "Sin fecha única. Cada ayuntamiento convoca sus plazas. Pendiente de cada BOP, BOJA y BOE.",
+    estado: "Cada ayuntamiento convoca sus plazas. El Decreto 8/2026 fija el examen y el mínimo de 5.",
     estadoCorto: "Convoca cada ayuntamiento",
     plazas: "No hay un número único. Cada oferta municipal o, en su caso, la convocatoria unificada, fija las plazas.",
-    fechaExamen: "Pendiente de publicación en el BOP de cada ayuntamiento, con anuncio en BOE y BOJA. No hay un día común.",
+    plazasCorto: "Plazas de cada ayuntamiento",
+    boeCorto: "Decreto 8/2026 · BOJA 3 feb 2026",
+    ventanaHabitual: "Cada ayuntamiento publica bases y examen. No hay un día común.",
+    fechaExamen: "La fecha sale en el BOP de cada ayuntamiento, con anuncio en BOE y BOJA. No hay un día común.",
     convocatoriaRef: "Decreto 8/2026, de 28 de enero, BOJA núm. 22, de 3 de febrero de 2026. Ley 6/2023.",
     ciclo:
       "El ciclo habitual es este: oferta de empleo del ayuntamiento, bases en el Boletín Oficial de la Provincia, anuncio en BOE y BOJA, plazo de instancias, listas provisionales y definitivas, y fecha de examen. El Decreto 8/2026 también permite la convocatoria unificada de la Junta.",
@@ -861,7 +895,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         nombre: "Oferta y bases municipales",
-        detalle: "Cada ayuntamiento aprueba sus bases y las publica en el BOP. Pendiente de cada convocatoria.",
+        detalle: "Cada ayuntamiento aprueba sus bases y las publica en el BOP. Mira el municipio al que te presentas.",
         estado: "ahora",
       },
       {
@@ -876,7 +910,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       },
       {
         nombre: "Fecha de examen",
-        detalle: "Pendiente de publicación en el BOP de tu ayuntamiento. No uses la fecha de otro municipio.",
+        detalle: "Sale en el BOP de tu ayuntamiento. No uses la fecha de otro municipio.",
         estado: "pendiente",
       },
     ],
@@ -896,6 +930,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/como-preparar-policia-local-andalucia", texto: "Cómo preparar Policía Local" },
       { href: "/guias/sueldo-policia-local-andalucia", texto: "Sueldo de Policía Local" },
       { href: "/guias/requisitos-policia-local-andalucia", texto: "Requisitos de Policía Local" },
+      { href: "/guias/guardia-civil-vs-policia-local", texto: "Guardia Civil o Policía Local" },
     ],
     faq: [
       {

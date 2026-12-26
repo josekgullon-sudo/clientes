@@ -1,6 +1,6 @@
 /**
- * Consentimiento de cookies no técnicas (hoy, solo Google Ads). Se guarda en este navegador.
- * Sin respuesta o con «no», Google Ads no se carga.
+ * Consentimiento de cookies de publicidad (Google Ads). Se guarda en este navegador.
+ * Sin respuesta o con «no», Google Ads no se carga. GA4 sigue midiendo el uso de la web.
  */
 export type Consentimiento = "si" | "no" | null;
 

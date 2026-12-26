@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { alCambiarConsentimiento, guardarConsentimiento, leerConsentimiento } from "@/lib/legal/consentimiento";
 
 /**
- * Banner de consentimiento: las cookies técnicas no lo necesitan, las de Google Ads sí.
+ * Banner de consentimiento: las cookies técnicas y GA4 no lo necesitan, las de Google Ads sí.
  * Aceptar y rechazar pesan lo mismo. No aparece durante un test ni en el área privada (tiene
  * barras de acción fijas abajo); sin respuesta, Google Ads no se carga.
  */
@@ -39,7 +39,8 @@ export function AvisoCookies() {
       className="no-imprimir fixed inset-x-3 bottom-3 z-40 mx-auto max-w-xl rounded-2xl border border-filete bg-superficie p-3 shadow-alta pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:p-4 sm:bottom-5"
     >
       <p className="text-[0.8125rem] leading-snug sm:text-sm">
-        Usamos cookies técnicas. Si aceptas, también las de Google Ads, para saber qué anuncios nos traen visitas.{" "}
+        Usamos cookies técnicas y Google Analytics 4 (GA4) para medir el uso de la web. Si aceptas, también las de
+        Google Ads, para saber qué anuncios nos traen visitas.{" "}
         <Link href="/legal/cookies" className="enlace">
           Más información
         </Link>

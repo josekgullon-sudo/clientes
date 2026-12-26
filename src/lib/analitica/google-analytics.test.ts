@@ -1,6 +1,7 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import {
   GA_MEASUREMENT_ID_POR_DEFECTO,
+  enviarEventoGa,
   idMedicionGa4,
   snippetInicioGa4,
   urlScriptGtag,
@@ -31,5 +32,17 @@ describe("Google Analytics 4", () => {
     expect(snippet).toContain("gtag('js',new Date())");
     expect(snippet).toContain("gtag('config','G-HKDESYFHEB')");
     expect(snippet).toContain("window.dataLayer");
+  });
+
+  it("enviarEventoGa no lanza en SSR ni si falta gtag", () => {
+    expect(() => enviarEventoGa("test_gratis_inicio", { oposicion: "aux-age", tema: "1", ronda: 1 })).not.toThrow();
+  });
+
+  it("enviarEventoGa llama a window.gtag solo si existe", () => {
+    const gtag = vi.fn();
+    vi.stubGlobal("window", { gtag });
+    enviarEventoGa("calculadora_nota_calculada", { oposicion: "aux-age" });
+    expect(gtag).toHaveBeenCalledWith("event", "calculadora_nota_calculada", { oposicion: "aux-age" });
+    vi.unstubAllGlobals();
   });
 });

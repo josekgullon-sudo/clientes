@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Minus, Plus } from "lucide-react";
 import { EnlaceBoton } from "@/components/boton";
@@ -13,6 +13,8 @@ import {
   presetPorId,
   type ClaveCalculadora,
 } from "@/lib/seo/calculadora-nota";
+import { enviarEventoGa } from "@/lib/analitica/google-analytics";
+import { EnlaceCtaGa } from "@/components/enlace-cta-ga";
 
 function limitar(n: number, min: number, max: number) {
   if (!Number.isFinite(n)) return min;
@@ -89,6 +91,7 @@ export function CalculadoraNota({ tests, inicial = "aux-age" }: { tests: Record<
   const [escala, setEscala] = useState(preset.escala);
   const [aciertos, setAciertos] = useState(0);
   const [fallos, setFallos] = useState(0);
+  const calculoMedido = useRef(false);
 
   function aplicarPreset(id: ClaveCalculadora) {
     const p = presetPorId(id);
@@ -105,6 +108,13 @@ export function CalculadoraNota({ tests, inicial = "aux-age" }: { tests: Record<
     () => calcularNota({ preguntas, aciertos, fallos, penalizacion, escala }),
     [preguntas, aciertos, fallos, penalizacion, escala],
   );
+
+  useEffect(() => {
+    if (resultado.aciertos === 0 && resultado.fallos === 0) return;
+    if (calculoMedido.current) return;
+    calculoMedido.current = true;
+    enviarEventoGa("calculadora_nota_calculada", { oposicion: preset.oposicion ?? preset.id });
+  }, [preset.id, preset.oposicion, resultado.aciertos, resultado.fallos]);
 
   const testHref = preset.oposicion ? (tests[preset.oposicion] ?? preset.landing ?? "/test") : "/test";
   const registroHref = preset.oposicion ? enlaceRegistro(preset.oposicion) : "/entrar?registro=1";
@@ -259,9 +269,9 @@ export function CalculadoraNota({ tests, inicial = "aux-age" }: { tests: Record<
         <EnlaceBoton href={testHref}>
           Practicar test gratis <ArrowRight aria-hidden size={18} />
         </EnlaceBoton>
-        <EnlaceBoton href={registroHref} variante="secundario">
+        <EnlaceCtaGa href={registroHref} variante="secundario" evento="cta_registro_click">
           Crear cuenta y seguir
-        </EnlaceBoton>
+        </EnlaceCtaGa>
         {preset.landing && (
           <p className="text-center">
             <Link href={preset.landing} className="enlace">

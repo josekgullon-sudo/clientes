@@ -93,7 +93,7 @@ export default function PaginaConvocatorias() {
             <h2 id="comparativa" className="font-display text-2xl font-extrabold text-tinta">
               Compara las 8 oposiciones
             </h2>
-            <p className="mt-2 text-tinta">Filtra por grupo o por ámbito. Cada ficha enlaza al test, al plan y a la calculadora.</p>
+            <p className="mt-2 text-tinta">Filtra por grupo o por ámbito. Cada ficha muestra plazas, BOE, ventana habitual y corte.</p>
             <div className="mt-6">
               <HubConvocatorias fichas={FICHAS_CONVOCATORIA} />
             </div>
@@ -125,7 +125,7 @@ export default function PaginaConvocatorias() {
                 {
                   i: CalendarDays,
                   t: "4. Espera la fecha de examen en la fuente oficial",
-                  d: "Casi nunca viene en la convocatoria. Suele salir con las listas. Si aquí pone pendiente, es que aún no está publicada.",
+                  d: "Casi nunca viene en la convocatoria. Suele salir con las listas, en el BOE o en la sede oficial.",
                 },
                 {
                   i: Bell,
@@ -145,7 +145,7 @@ export default function PaginaConvocatorias() {
               ))}
             </ol>
             <p className="mt-6 text-tinta">
-              El ciclo habitual es oferta de empleo, bases, instancias, listas y examen. Si una fase aún no ha salido, te lo marcamos como pendiente.
+              El ciclo habitual es oferta de empleo, bases, instancias, listas y examen. En cada ficha ves las plazas, el BOE vigente y la ventana del último ciclo.
             </p>
             <p className="mt-4">
               <Link href="/calculadora-nota" className="enlace">

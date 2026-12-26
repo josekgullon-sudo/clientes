@@ -38,6 +38,14 @@ export type GuiaSeo = {
   tablas?: TablaGuia[];
   relacionadas?: EnlaceGuia[];
   fuentes?: string[];
+  tituloBloques?: string;
+  comparativa?: {
+    nombreA: string;
+    landingA: string;
+    nombreB: string;
+    landingB: string;
+    enlaces: EnlaceGuia[];
+  };
 };
 
 function nota(slug: string) {
@@ -313,16 +321,18 @@ export const GUIAS: GuiaSeo[] = [
 
 import { GUIAS_EXTRA } from "./guias-extra";
 import { GUIAS_CUERPOS } from "./guias-cuerpos";
+import { GUIAS_COMPARATIVAS } from "./guias-comparativas";
 
-export { GUIAS_EXTRA, GUIAS_CUERPOS };
+export { GUIAS_EXTRA, GUIAS_CUERPOS, GUIAS_COMPARATIVAS };
 
-export const TODAS_LAS_GUIAS: GuiaSeo[] = [...GUIAS, ...GUIAS_EXTRA, ...GUIAS_CUERPOS];
+export const TODAS_LAS_GUIAS: GuiaSeo[] = [...GUIAS, ...GUIAS_EXTRA, ...GUIAS_CUERPOS, ...GUIAS_COMPARATIVAS];
 
 export function guiaPorSlug(slug: string): GuiaSeo | undefined {
   return TODAS_LAS_GUIAS.find((g) => g.slug === slug);
 }
 
 export const GRUPOS_GUIAS = [
+  "Comparativas",
   "Policía Nacional",
   "Auxiliar Administrativo",
   "Administrativo del Estado",

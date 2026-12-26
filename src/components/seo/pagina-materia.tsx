@@ -249,6 +249,10 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
       origen={pagina.slug}
       siguiente={pagina.siguiente}
       conversion={{ totalBanco: pagina.totalBanco, muestra: pagina.preguntas.length, oposicion: encuadre.oposicionCta }}
+      analitica={{
+        oposicion: encuadre.oposicionCta ?? pagina.oposicion?.slug ?? "aux-age",
+        tema: pagina.slug,
+      }}
     >
       {cuerpo}
     </TestConIntro>

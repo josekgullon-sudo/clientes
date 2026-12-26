@@ -1,7 +1,6 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  BookOpen,
   Calculator,
   CalendarDays,
   CheckCircle2,
@@ -9,7 +8,7 @@ import {
   Clock3,
   ExternalLink,
   FileText,
-  Scale,
+  Landmark,
   Target,
 } from "lucide-react";
 import { EnlaceBoton } from "@/components/boton";
@@ -24,7 +23,7 @@ import { SITIO, urlAbsoluta } from "@/lib/sitio";
 const ESTADO_FASE = {
   hecho: { texto: "Hecho", icono: CheckCircle2, caja: "bg-pino-suave text-pino" },
   ahora: { texto: "Ahora", icono: Clock3, caja: "bg-oro-suave text-oro-texto" },
-  pendiente: { texto: "Pendiente", icono: CircleDashed, caja: "bg-papel-hundido text-tinta" },
+  pendiente: { texto: "Siguiente", icono: CircleDashed, caja: "bg-papel-hundido text-tinta" },
 } as const;
 
 export function PaginaConvocatoria({
@@ -103,9 +102,9 @@ export function PaginaConvocatoria({
             </h2>
             <ul className="grid gap-3 sm:grid-cols-2">
               {[
-                { i: FileText, t: "Organismo", d: ficha.organismo },
-                { i: Scale, t: "Grupo", d: ficha.grupo },
-                { i: BookOpen, t: "Examen y penalización", d: `${ficha.tipoExamen}. ${ficha.penalizacion}` },
+                { i: FileText, t: "Plazas", d: ficha.plazasCorto },
+                { i: Landmark, t: "BOE o norma vigente", d: ficha.boeCorto },
+                { i: CalendarDays, t: "Ventana habitual", d: ficha.ventanaHabitual },
                 { i: Target, t: "Nota de corte", d: ficha.comoCorteCorto },
               ].map((c) => (
                 <li key={c.t} className="tarjeta p-4">
@@ -118,6 +117,9 @@ export function PaginaConvocatoria({
               ))}
             </ul>
             <p className="mt-4 rounded-2xl bg-papel-hundido px-4 py-3 text-sm font-semibold text-tinta">{ficha.estado}</p>
+            <p className="mt-3 text-sm text-tinta">
+              {ficha.sistema}. {ficha.tipoExamen}. {ficha.penalizacion}
+            </p>
           </div>
         </section>
 

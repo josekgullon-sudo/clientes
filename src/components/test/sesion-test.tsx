@@ -33,6 +33,8 @@ type Props = {
   aviso?: string;
   /** Texto fijo bajo la barra, p. ej. «Test 1 de 3 gratis». */
   etiqueta?: string;
+  /** Se llama una vez, al responder la primera pregunta de la sesión. */
+  alPrimeraRespuesta?: () => void;
 };
 
 export function SesionTest({
@@ -46,6 +48,7 @@ export function SesionTest({
   avisoEn,
   aviso,
   etiqueta,
+  alPrimeraRespuesta,
 }: Props) {
   const router = useRouter();
   const [indice, setIndice] = useState(0);
@@ -60,6 +63,7 @@ export function SesionTest({
   const dialogoTerminar = useRef<HTMLDialogElement>(null);
   const [sonido, setSonido] = useState(true);
   const [aviso3, setAviso3] = useState<number | null>(null);
+  const primeraRespuesta = useRef(false);
 
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- la preferencia vive en localStorage, solo en el cliente
@@ -119,6 +123,12 @@ export function SesionTest({
     setElegidas((m) => new Map(m).set(pregunta.id, i));
   }
 
+  function marcarPrimeraRespuesta() {
+    if (primeraRespuesta.current) return;
+    primeraRespuesta.current = true;
+    alPrimeraRespuesta?.();
+  }
+
   function borrar() {
     setElegidas((m) => new Map(m).set(pregunta.id, null));
   }
@@ -149,6 +159,7 @@ export function SesionTest({
   function accionPrincipal() {
     if (modo === "estudio" && !comprobada) {
       if (elegida === undefined || elegida === null) return;
+      if (indice === 0) marcarPrimeraRespuesta();
       const nuevas = new Set(comprobadas).add(pregunta.id);
       setComprobadas(nuevas);
       if (elegida === pregunta.correcta) {

@@ -368,6 +368,11 @@ export default function Policia() {
                 </Link>
               </li>
               <li>
+                <Link href="/guias/policia-nacional-vs-guardia-civil" className="enlace">
+                  Policía Nacional o Guardia Civil
+                </Link>
+              </li>
+              <li>
                 <Link href="/calculadora-nota" className="enlace">
                   Calculadora de nota de oposición
                 </Link>

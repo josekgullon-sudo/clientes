@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   BookOpen,
@@ -31,6 +31,7 @@ import {
   type TemaPlan,
 } from "@/lib/seo/plan-estudio";
 import { tituloCorto } from "@/lib/tema";
+import { enviarEventoGa } from "@/lib/analitica/google-analytics";
 
 const ICONO_VUELTA = { 1: BookOpen, 2: Repeat, 3: Flag } as const;
 
@@ -93,6 +94,7 @@ export function PlanificadorEstudio({
   const [fechaInicio, setFechaInicio] = useState(fechaHoy);
   const [mesAbierto, setMesAbierto] = useState<string | null>(null);
   const [fasePlantilla, setFasePlantilla] = useState<FaseVuelta>(1);
+  const planInicial = useRef(true);
 
   const plan = useMemo(
     () =>
@@ -104,6 +106,14 @@ export function PlanificadorEstudio({
       }),
     [temas, meses, horasDia, diasSemana, fechaInicio, fechaHoy],
   );
+
+  useEffect(() => {
+    if (planInicial.current) {
+      planInicial.current = false;
+      return;
+    }
+    enviarEventoGa("plan_estudio_generado", { oposicion });
+  }, [diasSemana, fechaInicio, horasDia, meses, oposicion]);
 
   const plantilla = plantillaSemana({ horasDia, diasSemana }, fasePlantilla);
   const mesVisible = mesAbierto && plan.meses.some((m) => m.clave === mesAbierto) ? mesAbierto : plan.meses[0]?.clave;
@@ -234,7 +244,16 @@ export function PlanificadorEstudio({
             </h2>
             <p className="mt-2 text-pizarra">Cada semana trae los temas reales de {nombre} y el test, si está publicado.</p>
           </div>
-          <Boton type="button" variante="secundario" tamano="md" className="no-imprimir" onClick={() => window.print()}>
+          <Boton
+            type="button"
+            variante="secundario"
+            tamano="md"
+            className="no-imprimir"
+            onClick={() => {
+              enviarEventoGa("plan_estudio_generado", { oposicion });
+              window.print();
+            }}
+          >
             <Printer aria-hidden size={18} /> Imprimir o guardar en PDF
           </Boton>
         </div>
@@ -305,11 +324,16 @@ export function PlanificadorEstudio({
         <div className="mt-6 flex flex-col items-center gap-3">
           <Link
             href={registro}
+            onClick={() => enviarEventoGa("cta_registro_click")}
             className="inline-flex min-h-14 items-center justify-center rounded-2xl bg-white px-6 font-extrabold tracking-wide text-[#052e16] uppercase shadow-[0_4px_0_rgb(0_0_0/0.18)] hover:bg-[#f8faf8]"
           >
             Crear cuenta gratis
           </Link>
-          <Link href="/suscripcion" className="font-bold text-white underline decoration-white/50 underline-offset-4">
+          <Link
+            href="/suscripcion"
+            onClick={() => enviarEventoGa("cta_premium_click")}
+            className="font-bold text-white underline decoration-white/50 underline-offset-4"
+          >
             {textoPremium()}
           </Link>
         </div>

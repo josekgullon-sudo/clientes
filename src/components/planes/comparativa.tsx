@@ -1,4 +1,5 @@
 import { EnlaceBoton } from "@/components/boton";
+import { EnlaceCtaGa } from "@/components/enlace-cta-ga";
 import { PRECIOS, eur, precioMesEquivalente } from "@/lib/sitio";
 import { Checks, PUNTOS_GRATIS, PUNTOS_PREMIUM } from "./checks";
 
@@ -24,9 +25,15 @@ export function Comparativa({
         </div>
         {mostrarBotones && (
           <div className="mt-7">
-            <EnlaceBoton href={ctaGratis} variante="secundario" ancho>
-              Empezar gratis
-            </EnlaceBoton>
+            {ctaGratis.includes("registro") || ctaGratis.includes("/entrar") ? (
+              <EnlaceCtaGa href={ctaGratis} variante="secundario" ancho evento="cta_registro_click">
+                Empezar gratis
+              </EnlaceCtaGa>
+            ) : (
+              <EnlaceBoton href={ctaGratis} variante="secundario" ancho>
+                Empezar gratis
+              </EnlaceBoton>
+            )}
           </div>
         )}
       </article>
@@ -48,9 +55,9 @@ export function Comparativa({
         </div>
         {mostrarBotones && (
           <div className="mt-7">
-            <EnlaceBoton href={ctaPremium} variante="premium" ancho>
+            <EnlaceCtaGa href={ctaPremium} variante="premium" ancho evento="cta_premium_click">
               Elegir Premium
-            </EnlaceBoton>
+            </EnlaceCtaGa>
           </div>
         )}
       </article>

@@ -1,4 +1,4 @@
-import { EnlaceBoton } from "@/components/boton";
+import { EnlaceCtaGa } from "@/components/enlace-cta-ga";
 import { ClaraDice } from "@/components/mascota/bocadillo";
 import {
   enlaceRegistro,
@@ -40,21 +40,21 @@ export function TarjetaConversion({
       <div className="mt-5 flex flex-col gap-3">
         {fuerte ? (
           <>
-            <EnlaceBoton href="/suscripcion" variante="premium" ancho>
+            <EnlaceCtaGa href="/suscripcion" variante="premium" ancho evento="cta_premium_click">
               {textoPremiumMuro()}
-            </EnlaceBoton>
-            <EnlaceBoton href={enlaceRegistro(datos.oposicion)} variante="secundario" ancho>
+            </EnlaceCtaGa>
+            <EnlaceCtaGa href={enlaceRegistro(datos.oposicion)} variante="secundario" ancho evento="cta_registro_click">
               Crear cuenta gratis
-            </EnlaceBoton>
+            </EnlaceCtaGa>
           </>
         ) : (
           <>
-            <EnlaceBoton href={enlaceRegistro(datos.oposicion)} ancho>
+            <EnlaceCtaGa href={enlaceRegistro(datos.oposicion)} ancho evento="cta_registro_click">
               Crear cuenta gratis
-            </EnlaceBoton>
-            <EnlaceBoton href="/suscripcion" variante="premium" ancho>
+            </EnlaceCtaGa>
+            <EnlaceCtaGa href="/suscripcion" variante="premium" ancho evento="cta_premium_click">
               {textoPremium()}
-            </EnlaceBoton>
+            </EnlaceCtaGa>
           </>
         )}
       </div>

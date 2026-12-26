@@ -67,7 +67,7 @@ export default function IndiceGuias() {
           </span>
           <span className="min-w-0 flex-1">
             <span className="block font-display text-lg font-black">Convocatorias y notas de corte</span>
-            <span className="mt-1 block text-sm text-pizarra">Estado oficial, plazos y cómo se calcula el corte de cada oposición.</span>
+            <span className="mt-1 block text-sm text-tinta">Plazas, BOE vigente, ventana habitual y cómo se calcula el corte.</span>
           </span>
           <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
         </Link>

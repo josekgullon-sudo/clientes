@@ -58,7 +58,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
 
         <section className="px-4 pt-8 pb-6">
           <div className="mx-auto max-w-3xl">
-            <nav aria-label="Migas" className="flex flex-wrap items-center gap-1.5 text-sm text-pizarra">
+            <nav aria-label="Migas" className="flex flex-wrap items-center gap-1.5 text-sm text-tinta">
               <Link href="/" className="hover:text-pino hover:underline">
                 Inicio
               </Link>
@@ -69,15 +69,28 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
             </nav>
             <p className="antetitulo mt-6">Guía práctica</p>
             <h1 className="mt-2 font-display text-[2rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.75rem]">{guia.h1}</h1>
-            <p className="mt-4 text-lg text-pizarra">{guia.entradilla}</p>
+            <p className="mt-4 text-lg text-tinta">{guia.entradilla}</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <EnlaceBoton href={guia.landing}>
-                Ver test de {guia.nombreLanding} <ArrowRight aria-hidden size={18} />
-              </EnlaceBoton>
-              {tests[0] && (
-                <EnlaceBoton href={tests[0].href} variante="secundario">
-                  Probar un tema gratis
-                </EnlaceBoton>
+              {guia.comparativa ? (
+                <>
+                  <EnlaceBoton href={guia.comparativa.landingA}>
+                    Test de {guia.comparativa.nombreA} <ArrowRight aria-hidden size={18} />
+                  </EnlaceBoton>
+                  <EnlaceBoton href={guia.comparativa.landingB} variante="secundario">
+                    Test de {guia.comparativa.nombreB}
+                  </EnlaceBoton>
+                </>
+              ) : (
+                <>
+                  <EnlaceBoton href={guia.landing}>
+                    Ver test de {guia.nombreLanding} <ArrowRight aria-hidden size={18} />
+                  </EnlaceBoton>
+                  {tests[0] && (
+                    <EnlaceBoton href={tests[0].href} variante="secundario">
+                      Probar un tema gratis
+                    </EnlaceBoton>
+                  )}
+                </>
               )}
               <EnlaceBoton href={enlaceRegistro(guia.oposicion)} variante="texto">
                 Crear cuenta
@@ -91,7 +104,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
             {guia.examen.map((c) => (
               <li key={c.l} className="tarjeta p-4 text-center">
                 <p className="cifras font-display text-3xl font-black">{c.n}</p>
-                <p className="mt-1 text-sm font-semibold text-pizarra">{c.l}</p>
+                <p className="mt-1 text-sm font-semibold text-tinta">{c.l}</p>
               </li>
             ))}
           </ul>
@@ -102,14 +115,14 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
             <div className="mx-auto max-w-3xl px-4">
               <p className="antetitulo">Por bloques</p>
               <h2 id="bloques" className="mt-2 font-display text-3xl font-extrabold">
-                Organiza el estudio así
+                {guia.tituloBloques ?? "Organiza el estudio así"}
               </h2>
               <ul className="mt-6 grid gap-3">
                 {guia.bloques.map((b) => (
                   <li key={b.titulo} className="tarjeta p-5">
                     <p className="text-sm font-bold text-pino">{b.temas}</p>
                     <h3 className="mt-1 font-display text-xl font-black">{b.titulo}</h3>
-                    <p className="mt-2 text-pizarra">{b.texto}</p>
+                    <p className="mt-2 text-tinta">{b.texto}</p>
                   </li>
                 ))}
               </ul>
@@ -122,7 +135,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
             <div className="mx-auto max-w-3xl px-4">
               <p className="antetitulo">Tablas</p>
               <h2 id="tablas" className="mt-2 font-display text-3xl font-extrabold">
-                Datos oficiales, sin rodeos
+                {guia.comparativa ? "Tabla comparativa" : "Datos oficiales, sin rodeos"}
               </h2>
               <div className="mt-6 grid gap-6">
                 {guia.tablas.map((tabla) => (
@@ -133,7 +146,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
                         <li key={fila.join("|")} className="px-4 py-3">
                           <p className="font-bold">{fila[0]}</p>
                           {fila.slice(1).map((celda, i) => (
-                            <p key={tabla.columnas[i + 1] ?? i} className="mt-1 text-sm text-pizarra">
+                            <p key={tabla.columnas[i + 1] ?? i} className="mt-1 text-sm text-tinta">
                               <span className="font-semibold text-tinta">{tabla.columnas[i + 1]}: </span>
                               {celda}
                             </p>
@@ -143,7 +156,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
                     </ul>
                     <div className="hidden overflow-x-auto md:block">
                       <table className="w-full text-left text-sm">
-                        <thead className="bg-papel-hundido text-pizarra">
+                        <thead className="bg-papel-hundido text-tinta">
                           <tr>
                             {tabla.columnas.map((c) => (
                               <th key={c} className="px-4 py-3 font-bold">
@@ -165,7 +178,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
                         </tbody>
                       </table>
                     </div>
-                    {tabla.nota && <p className="border-t border-filete px-4 py-3 text-sm text-pizarra">{tabla.nota}</p>}
+                    {tabla.nota && <p className="border-t border-filete px-4 py-3 text-sm text-tinta">{tabla.nota}</p>}
                   </article>
                 ))}
               </div>
@@ -248,6 +261,26 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
           </section>
         )}
 
+        {guia.comparativa && (
+          <section aria-labelledby="practicar-comparativa" className="px-4 pb-8">
+            <div className="mx-auto max-w-3xl">
+              <h2 id="practicar-comparativa" className="font-display text-2xl font-extrabold">
+                Pasa a practicar
+              </h2>
+              <ul className="mt-4 flex flex-col gap-2">
+                {guia.comparativa.enlaces.map((r) => (
+                  <li key={r.href}>
+                    <Link href={r.href} className="tarjeta flex min-h-14 items-center justify-between gap-3 px-4 py-3 hover:border-pino/50">
+                      <span className="font-semibold text-tinta">{r.texto}</span>
+                      <ArrowRight aria-hidden size={18} className="text-pino" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
         {guia.relacionadas && guia.relacionadas.length > 0 && (
           <section aria-labelledby="relacionadas" className="px-4 pb-8">
             <div className="mx-auto max-w-3xl">
@@ -285,7 +318,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
               <h2 id="fuentes" className="text-lg font-bold">
                 Fuentes oficiales
               </h2>
-              <ul className="mt-3 grid gap-2 text-sm text-pizarra">
+              <ul className="mt-3 grid gap-2 text-sm text-tinta">
                 {guia.fuentes.map((f) => (
                   <li key={f} className="rounded-2xl border border-filete bg-superficie px-4 py-3">
                     {f}
