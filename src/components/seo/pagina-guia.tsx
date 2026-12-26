@@ -9,6 +9,7 @@ import { slugPublicoTema } from "@/lib/seo/banco";
 import { enlaceRegistro } from "@/lib/seo/conversion";
 import type { GuiaSeo } from "@/lib/seo/guias";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
+import { trajeDe } from "@/lib/traje";
 
 function hrefTest(href: string, oposicion: string) {
   const sep = href.includes("?") ? "&" : "?";
@@ -331,7 +332,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
 
         <section className="px-4 pb-16">
           <div className="mx-auto flex max-w-3xl flex-col items-center gap-4 rounded-[2rem] bg-pino-boton px-6 py-10 text-center text-sobre-pino">
-            <Clara pose="senala" className="size-24" />
+            <Clara pose="senala" traje={trajeDe(guia.oposicion)} className="size-24" />
             <h2 className="font-display text-3xl font-black">Pasa de la guía al test</h2>
             <p className="max-w-md text-white/90">Hasta tres test de diez, la explicación y el artículo. Sin registro.</p>
             <div className="flex flex-wrap justify-center gap-3 text-sm font-semibold text-white/90">

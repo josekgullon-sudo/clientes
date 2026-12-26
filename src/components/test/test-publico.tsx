@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { EnlaceBoton, Boton } from "@/components/boton";
 import { ClaraDice } from "@/components/mascota/bocadillo";
+import { TrajeClaraProvider } from "@/components/mascota/clara";
 import { sonidos } from "@/lib/ui/sonido";
 import { evento } from "@/components/evento";
 import {
@@ -15,6 +16,7 @@ import {
 import { calcularResultado, temasAMejorar, type PreguntaTest } from "@/lib/test/tipos";
 import { enlaceRegistro, textoSiguienteTanda } from "@/lib/seo/conversion";
 import { partirEnTandas, semanaISO, textoIndicadorTanda } from "@/lib/seo/seleccion";
+import { trajeDe } from "@/lib/traje";
 import { enviarEventoGa } from "@/lib/analitica/google-analytics";
 import { ListaCorreccion } from "./lista-correccion";
 import { Resumen } from "./resumen";
@@ -63,22 +65,32 @@ function mapaDe(respuestas: ProgresoTandas["respuestas"]): Map<string, number | 
   return new Map(respuestas.map((r) => [r.pregunta_id, r.respuesta]));
 }
 
-/** Test gratuito sin registro. La corrección se hace en el navegador y los fallos se guardan en el dispositivo. */
-export function TestPublico({
-  preguntas,
-  salirA,
-  origen = "demo",
-  siguiente,
-  conversion,
-  analitica,
-}: {
+type PropsTestPublico = {
   preguntas: PreguntaTest[];
   salirA: string;
   origen?: string;
   siguiente?: { href: string; texto: string } | null;
   conversion?: DatosConversion;
   analitica?: { oposicion: string; tema: string };
-}) {
+};
+
+/** Test gratuito sin registro. La corrección se hace en el navegador y los fallos se guardan en el dispositivo. */
+export function TestPublico(props: PropsTestPublico) {
+  return (
+    <TrajeClaraProvider traje={trajeDe(props.analitica?.oposicion)}>
+      <TestPublicoInterno {...props} />
+    </TrajeClaraProvider>
+  );
+}
+
+function TestPublicoInterno({
+  preguntas,
+  salirA,
+  origen = "demo",
+  siguiente,
+  conversion,
+  analitica,
+}: PropsTestPublico) {
   const tandas = useMemo(() => partirEnTandas(preguntas), [preguntas]);
   const totalTandas = Math.max(1, tandas.length);
   const semana = semanaISO();

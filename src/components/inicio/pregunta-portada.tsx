@@ -3,7 +3,7 @@
 import { ArrowRight, BookOpen, Check, RotateCcw, X } from "lucide-react";
 import { useState } from "react";
 import { EnlaceBoton } from "@/components/boton";
-import { Clara } from "@/components/mascota/clara";
+import { Clara, type TrajeClara } from "@/components/mascota/clara";
 import { sonidos } from "@/lib/ui/sonido";
 import { Cita } from "@/components/cita";
 import { evento } from "@/components/evento";
@@ -22,7 +22,7 @@ export function PreguntaPortada({
   preguntas: PreguntaTest[];
   cta?: { href: string; texto: string };
   titulo?: string;
-  claraTraje?: "policia";
+  claraTraje?: TrajeClara;
 }) {
   const [n, setN] = useState(0);
   const [elegida, setElegida] = useState<number | null>(null);

@@ -28,6 +28,7 @@ import type { LandingOposicion as ConfigLanding } from "@/lib/seo/landings";
 import { ENLACES_LANDING } from "@/lib/seo/materias";
 import { tituloCorto } from "@/lib/tema";
 import { SITIO, datosOposicion, urlAbsoluta } from "@/lib/sitio";
+import { trajeDe } from "@/lib/traje";
 
 const MOTIVOS = [
   { i: BookOpenCheck, t: "Cada respuesta, explicada", d: "Sabes por qué es correcta y por qué las otras no. Y el artículo exacto de la ley al lado." },
@@ -60,6 +61,8 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
   const cifras = config.cifras.map((c) => (c.real === "preguntas" ? { ...c, n: miles(preguntas) } : c));
   const heroFondo = config.heroFondo;
   const ctaTexto = config.ctaTexto ?? "#052e16";
+  const traje = trajeDe(config.oposicion);
+  const tituloClara = traje === "correos" ? "Clara, con gorra y bandolera de Correos" : "Clara te da la bienvenida";
   const micronichos = (ENLACES_LANDING[config.oposicion] ?? [])
     .map((e) => {
       const slug = e.href.replace("/test/", "");
@@ -108,7 +111,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                 <p className="inline-flex max-w-[calc(100%-5.5rem)] items-center gap-2 rounded-full border border-white/25 bg-black/25 px-3 py-1 text-sm font-bold text-white md:max-w-none">
                   <Scale aria-hidden size={16} /> {config.antetitulo}
                 </p>
-                <Clara pose="hola" saludoInfinito className="size-20 shrink-0 md:hidden" titulo="Clara te da la bienvenida" />
+                <Clara pose="hola" traje={traje} saludoInfinito className="size-20 shrink-0 md:hidden" titulo={tituloClara} />
               </div>
               <h1 className="mt-5 font-display text-[2.15rem] leading-[1.08] font-black tracking-tight md:text-[3.5rem]">
                 {config.h1} <span className="text-[#facc15]">{config.h1Acento}</span>
@@ -139,7 +142,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
             </div>
             <div className="aparecer relative hidden justify-center md:flex [animation-delay:120ms]">
               <div aria-hidden="true" className="absolute top-1/2 left-1/2 size-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#facc15]/20 blur-3xl" />
-              <Clara pose="hola" saludoInfinito className="relative size-72" titulo="Clara te da la bienvenida" />
+              <Clara pose="hola" traje={traje} saludoInfinito className="relative size-72" titulo={tituloClara} />
             </div>
           </div>
         </section>
@@ -175,6 +178,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
                 preguntas={muestra}
                 titulo={`Del banco de ${op.corto}`}
                 cta={{ href: ctaTest, texto: "Haz un test completo" }}
+                claraTraje={traje}
               />
             </div>
           </section>
@@ -364,7 +368,7 @@ export function LandingOposicion({ config }: { config: ConfigLanding }) {
             className={`mx-auto flex max-w-4xl flex-col items-center gap-4 rounded-[2rem] px-6 py-10 text-center text-white ${heroFondo ? "" : "bg-pino-boton"}`}
             style={heroFondo ? { backgroundColor: heroFondo } : undefined}
           >
-            <Clara pose="celebra" className="size-28" />
+            <Clara pose="celebra" traje={traje} className="size-28" />
             <h2 className="font-display text-3xl font-black md:text-4xl">Tu primer test, en cinco minutos</h2>
             <p className="max-w-md text-white">Sin tarjeta. Si no te gusta, no pierdes nada.</p>
             <Link

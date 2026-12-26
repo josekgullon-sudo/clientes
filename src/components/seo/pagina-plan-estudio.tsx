@@ -9,6 +9,7 @@ import { temasParaPlan } from "@/lib/seo/plan-estudio-datos";
 import type { PlanEstudioSeo } from "@/lib/seo/planes-estudio";
 import { hoyMadrid } from "@/lib/seo/seleccion";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
+import { trajeDe } from "@/lib/traje";
 
 export function PaginaPlanEstudio({ plan }: { plan: PlanEstudioSeo }) {
   const temas = temasParaPlan(plan.oposicion);
@@ -96,7 +97,7 @@ export function PaginaPlanEstudio({ plan }: { plan: PlanEstudioSeo }) {
                   {plan.h1} <span className="subrayado">{plan.h1Acento}</span>
                 </h1>
               </div>
-              <Clara pose="senala" className="size-20 shrink-0" titulo="Clara te señala el plan" />
+              <Clara pose="senala" traje={trajeDe(plan.oposicion)} className="size-20 shrink-0" titulo="Clara te señala el plan" />
             </div>
             <p className="mt-4 text-lg text-pizarra">{plan.entradilla}</p>
             <p className="mt-3 text-sm text-pizarra">

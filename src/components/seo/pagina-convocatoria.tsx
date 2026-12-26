@@ -19,6 +19,7 @@ import { Pie } from "@/components/pie";
 import { enlaceRegistro } from "@/lib/seo/conversion";
 import { REVISION_CONVOCATORIAS, type FichaConvocatoria } from "@/lib/seo/convocatorias";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
+import { trajeDe } from "@/lib/traje";
 
 const ESTADO_FASE = {
   hecho: { texto: "Hecho", icono: CheckCircle2, caja: "bg-pino-suave text-pino" },
@@ -88,7 +89,7 @@ export function PaginaConvocatoria({
               <h1 className="min-w-0 font-display text-[2rem] leading-[1.12] font-extrabold tracking-tight text-tinta md:text-[2.75rem]">
                 {ficha.h1} <span className="subrayado">{ficha.h1Acento}</span>
               </h1>
-              <Clara pose="senala" className="size-20 shrink-0" titulo="Clara señala la convocatoria" />
+              <Clara pose="senala" traje={trajeDe(ficha.oposicion)} className="size-20 shrink-0" titulo="Clara señala la convocatoria" />
             </div>
             <p className="mt-4 text-lg text-tinta">{ficha.entradilla}</p>
             <p className="mt-3 text-sm font-semibold text-tinta">Última revisión: {REVISION_CONVOCATORIAS}.</p>

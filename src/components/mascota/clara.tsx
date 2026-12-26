@@ -8,7 +8,7 @@
 
 import { createContext, useContext, useId } from "react";
 
-export type TrajeClara = "policia";
+export type TrajeClara = "policia" | "correos";
 
 /** Traje por defecto de todas las Claras de un árbol: el área privada se viste según la oposición. */
 const TrajeContexto = createContext<TrajeClara | undefined>(undefined);
@@ -30,6 +30,9 @@ const C = {
   oro: "#F59E0B",
   azul: "#1E3A5F",
   azulOscuro: "#0F2540",
+  correos: "#003A70",
+  correosOscuro: "#00264A",
+  correosAmarillo: "#FFD100",
 };
 
 type Brazo = "abajo" | "arriba" | "saluda" | "senala" | "cintura";
@@ -148,7 +151,7 @@ export function Clara({
   traje,
 }: {
   pose?: PoseClara;
-  /** Vestuario opcional. «policia»: gorra y chaleco azules genéricos, sin escudos ni emblemas oficiales. */
+  /** Vestuario opcional. «policia»: gorra y chaleco azules. «correos»: gorra, polo y bandolera de reparto. Sin escudos ni logotipos oficiales. */
   traje?: TrajeClara;
   className?: string;
   /** Rebote al aparecer, respiración, parpadeo y saludo. Respeta prefers-reduced-motion. */
@@ -161,7 +164,10 @@ export function Clara({
   const [izq, der] = brazos[pose];
   const uid = useId().replace(/:/g, "");
   const delContexto = useContext(TrajeContexto);
-  const policia = (traje ?? delContexto) === "policia";
+  const trajeActivo = traje ?? delContexto;
+  const policia = trajeActivo === "policia";
+  const correos = trajeActivo === "correos";
+  const vestida = policia || correos;
   return (
     <svg
       viewBox="0 0 120 150"
@@ -200,13 +206,23 @@ export function Clara({
       <path d="M78 42 q14 6 14 26 v38 q0 22 -18 25 q12 -10 12 -30 v-34 q0 -18 -8 -25z" fill={C.sombra} opacity="0.55" />
       <rect x="36" y="52" width="7" height="46" rx="3.5" fill="#fff" opacity="0.45" />
 
-      {/* Capuchón (o gorra de policía) */}
+      {/* Capuchón, gorra de policía o gorra de Correos */}
       {policia ? (
         <g>
           <rect x="31" y="16" width="58" height="28" rx="13" fill={C.azul} />
           <rect x="31" y="34" width="58" height="9" fill={C.azulOscuro} />
           <path d="M33 42 q27 13 54 0 q-4 9 -27 9 q-23 0 -27 -9z" fill={C.azulOscuro} />
           <circle cx="60" cy="30" r="4.5" fill={C.oro} stroke="#B45309" strokeWidth="1.4" />
+          <rect x="38" y="21" width="14" height="4" rx="2" fill="#fff" opacity="0.25" />
+        </g>
+      ) : correos ? (
+        <g>
+          <rect x="31" y="16" width="58" height="28" rx="13" fill={C.correos} />
+          <rect x="31" y="32" width="58" height="6" fill={C.correosAmarillo} />
+          <rect x="31" y="38" width="58" height="5" fill={C.correosOscuro} />
+          <path d="M33 42 q27 13 54 0 q-4 9 -27 9 q-23 0 -27 -9z" fill={C.correosOscuro} />
+          <rect x="54" y="22" width="12" height="8" rx="1.4" fill={C.correosAmarillo} stroke="#C9A000" strokeWidth="1.1" />
+          <path d="M54.6 22.6 L60 27.2 L65.4 22.6" fill="none" stroke="#C9A000" strokeWidth="1.1" />
           <rect x="38" y="21" width="14" height="4" rx="2" fill="#fff" opacity="0.25" />
         </g>
       ) : (
@@ -218,7 +234,7 @@ export function Clara({
         </g>
       )}
 
-      {pose === "premium" && !policia && (
+      {pose === "premium" && !vestida && (
         <path d="M38 18 l5 -17 l9 10 l8 -13 l8 13 l9 -10 l5 17 z" fill={C.oro} stroke="#B45309" strokeWidth="1.8" strokeLinejoin="round" />
       )}
 
@@ -234,6 +250,23 @@ export function Clara({
           <path d="M44 98 l16 12 l16 -12 v-4 h-32z" fill="#fff" />
           <path d="M60 110 v24" stroke={C.azulOscuro} strokeWidth="2" />
           <path d="M33 104 h10 v9 q0 4 -5 4 q-5 0 -5 -4z" fill={C.oro} stroke="#B45309" strokeWidth="1.2" />
+        </g>
+      ) : correos ? (
+        <g>
+          <g clipPath={`url(#recorte-${uid})`}>
+            <rect x="26" y="98" width="68" height="36" fill={C.correos} />
+            <path d="M44 98 l16 11 l16 -11 v-4 h-32z" fill={C.correosAmarillo} />
+            <path d="M60 109 v25" stroke={C.correosOscuro} strokeWidth="2" />
+            <rect x="26" y="118" width="68" height="5" fill={C.correosAmarillo} />
+            <rect x="34" y="104" width="11" height="8" rx="1.2" fill={C.correosAmarillo} stroke="#C9A000" strokeWidth="1" />
+            <path d="M34.6 104.6 L39.5 108.6 L44.4 104.6" fill="none" stroke="#C9A000" strokeWidth="1" />
+          </g>
+          {/* Bandolera y paquete: fuera del recorte para que asomen por el costado. */}
+          <path d="M38 100 q18 22 46 18" fill="none" stroke={C.correosOscuro} strokeWidth="4.2" strokeLinecap="round" />
+          <path d="M38 100 q18 22 46 18" fill="none" stroke={C.correosAmarillo} strokeWidth="1.6" strokeLinecap="round" />
+          <rect x="78" y="112" width="18" height="14" rx="2.4" fill={C.correos} stroke={C.correosOscuro} strokeWidth="1.3" />
+          <rect x="78" y="112" width="18" height="4.2" rx="1.4" fill={C.correosAmarillo} />
+          <path d="M84 120 h6" stroke={C.correosAmarillo} strokeWidth="1.4" strokeLinecap="round" />
         </g>
       ) : (
         /* Trazo de subrayador en la barriga */
