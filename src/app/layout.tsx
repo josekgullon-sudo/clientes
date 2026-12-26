@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { Analitica } from "@/components/analitica";
 import { AvisoCookies } from "@/components/aviso-cookies";
 import { CapturaOrigen } from "@/components/captura-origen";
+import { RegistrarSW } from "@/components/instalar/registrar-sw";
 import { GoogleAds } from "@/components/google-ads";
 import { GoogleAnalytics } from "@/components/google-analytics";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
@@ -49,7 +50,10 @@ export const metadata: Metadata = {
     description: SITIO.descripcion,
   },
   twitter: { card: "summary_large_image" },
-  appleWebApp: { capable: true, title: "Op. Claras", statusBarStyle: "default" },
+  appleWebApp: { capable: true, title: "OpoClaras", statusBarStyle: "default" },
+  icons: {
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
 };
 
 export const viewport: Viewport = {
@@ -86,6 +90,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="flex min-h-full flex-col">
         {children}
+        <RegistrarSW />
         <CapturaOrigen />
         <GoogleAnalytics />
         <GoogleAds />

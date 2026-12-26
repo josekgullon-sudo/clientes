@@ -30,6 +30,7 @@ describe("sitemap y robots", () => {
     expect(urls.length).toBeGreaterThan(40);
     expect(urls.some((u) => DOBLE_BARRA.test(u))).toBe(false);
     expect(urls).toContain(urlAbsoluta("/reto"));
+    expect(urls).toContain(urlAbsoluta("/instalar"));
     expect(urls).toContain(urlAbsoluta("/test/psicotecnicos"));
     expect(urls).toContain(urlAbsoluta("/test/windows-11"));
     expect(urls).toContain(urlAbsoluta("/test/ofimatica"));
@@ -102,7 +103,7 @@ describe("sitemap y robots", () => {
 
 describe("páginas indexables", () => {
   it("dan a /reto y a las legales su propio canonical", () => {
-    for (const ruta of ["/reto", "/legal/aviso-legal", "/legal/privacidad", "/legal/cookies", "/legal/condiciones"]) {
+    for (const ruta of ["/reto", "/instalar", "/legal/aviso-legal", "/legal/privacidad", "/legal/cookies", "/legal/condiciones"]) {
       const meta = metadatosPublicos({
         titulo: "Página",
         descripcion:
@@ -147,6 +148,12 @@ describe("landings y guías SEO", () => {
       },
       { titulo: INDICE_PLAN.titulo, descripcion: INDICE_PLAN.descripcion, ruta: INDICE_PLAN.ruta },
       ...PLANES_ESTUDIO.map((p) => ({ titulo: p.titulo, descripcion: p.descripcion, ruta: p.ruta })),
+      {
+        titulo: "Instalar la app gratis",
+        descripcion:
+          "Añade Oposiciones Claras a la pantalla de inicio. En Android pulsas Instalar. En iPhone: Compartir y Añadir a pantalla de inicio.",
+        ruta: "/instalar",
+      },
     ];
     const titulos = new Set<string>();
     for (const p of paginas) {

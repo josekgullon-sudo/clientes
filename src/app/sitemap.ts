@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
     { url: urlAbsoluta("/reto"), changeFrequency: "daily", priority: 0.8 },
+    { url: urlAbsoluta("/instalar"), changeFrequency: "monthly", priority: 0.6 },
     ...paginas.map((p) => ({
       url: urlAbsoluta(`/test/${p.slug}`),
       changeFrequency: "weekly" as const,
