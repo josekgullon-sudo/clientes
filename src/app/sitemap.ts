@@ -3,6 +3,7 @@ import { rutasPublicas } from "@/lib/seo/banco";
 import { TODAS_LAS_GUIAS } from "@/lib/seo/guias";
 import { FICHAS_CONVOCATORIA, INDICE_CONVOCATORIAS } from "@/lib/seo/convocatorias";
 import { INDICE_PLAN, PLANES_ESTUDIO } from "@/lib/seo/planes-estudio";
+import { FICHAS_TEMARIO, INDICE_TEMARIO } from "@/lib/seo/temario";
 import { LANDING_OPOSICION, urlAbsoluta } from "@/lib/sitio";
 
 export const revalidate = 3600;
@@ -13,6 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: urlAbsoluta("/"), changeFrequency: "weekly", priority: 1 },
     { url: urlAbsoluta("/test"), changeFrequency: "weekly", priority: 0.9 },
+    { url: urlAbsoluta(INDICE_TEMARIO.ruta), changeFrequency: "weekly", priority: 0.8 },
+    ...FICHAS_TEMARIO.map((f) => ({
+      url: urlAbsoluta(f.ruta),
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    })),
     ...Object.values(LANDING_OPOSICION).map((ruta) => ({
       url: urlAbsoluta(ruta),
       changeFrequency: "weekly" as const,

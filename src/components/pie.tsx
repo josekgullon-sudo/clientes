@@ -4,6 +4,7 @@ import { Logo } from "./logo";
 
 const legales = [
   { href: "/test", texto: "Test gratis" },
+  { href: "/temario", texto: "Temario oficial" },
   { href: "/guias", texto: "Guías" },
   { href: "/calculadora-nota", texto: "Calculadora de nota" },
   { href: "/plan-estudio", texto: "Plan de estudio" },

@@ -405,6 +405,11 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
                 </Link>
               </p>
             )}
+            <p className="mt-2">
+              <Link href={`/temario/${config.ruta.slice(1)}`} className="enlace">
+                Temario oficial de {op.corto}
+              </Link>
+            </p>
           </div>
         </section>
 

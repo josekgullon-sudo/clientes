@@ -23,12 +23,12 @@ import { EnlaceBoton } from "@/components/boton";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { AbrirAncla } from "@/components/seo/abrir-ancla";
-import { indiceMaterias, indiceOtrasOposiciones, paginaPublica, rutasPublicas } from "@/lib/seo/banco";
+import { detalleOposicion, indiceMaterias, indiceOtrasOposiciones, paginaPublica, rutasPublicas } from "@/lib/seo/banco";
+import { slugTemario } from "@/lib/seo/temario";
 import { LEYES_DESTACADAS } from "@/lib/seo/materias";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
 import { ENLACES_OPOSICIONES, landingDeOposicion, urlAbsoluta } from "@/lib/sitio";
 import { ExploraSitio } from "@/components/seo/explora-sitio";
-import { tituloCorto } from "@/lib/tema";
 
 const ICONOS: Record<string, LucideIcon> = {
   constitucion: Landmark,
@@ -84,6 +84,7 @@ export default function IndiceTest() {
     .map((r) => paginaPublica(r.slug))
     .filter((p) => p && p.totalBanco > 0 && p.ley);
   const destacadas = LEYES_DESTACADAS.map((slug) => paginaPublica(slug)).filter((p) => p && p.totalBanco > 0 && p.ley);
+  const temasAux = detalleOposicion("aux-age").temas;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -112,11 +113,11 @@ export default function IndiceTest() {
           </Link>
         </p>
         <h1 className="mt-3 font-display text-[2rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.75rem]">
-          Test gratis por ley y por tema
+          Test gratis por oposición
         </h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-pizarra">
-          Elige una norma o un tema. Cada página trae hasta tres test de diez preguntas, la respuesta explicada y el artículo del BOE.
-          Sin registro. Las leyes de abajo son las del Auxiliar Administrativo del Estado.
+          Elige tu oposición y luego un tema o una ley. Cada página trae hasta tres test de diez, con la respuesta explicada.
+          Sin registro. Si quieres guardar los fallos, crea una cuenta.
         </p>
 
         <section aria-labelledby="landings-oposicion" className="mt-8">
@@ -226,7 +227,33 @@ export default function IndiceTest() {
           </ul>
         </section>
 
-        <h2 className="mt-12 font-display text-2xl font-extrabold">Leyes del Auxiliar</h2>
+        <section aria-labelledby="temas-aux" className="mt-12">
+          <h2 id="temas-aux" className="font-display text-2xl font-extrabold">
+            Temas del Auxiliar Administrativo
+          </h2>
+          <p className="mt-2">
+            <Link href="/auxiliar-administrativo" className="enlace">
+              Landing de Auxiliar Administrativo
+            </Link>
+            {" · "}
+            <Link href={`/temario/${slugTemario("aux-age")}`} className="enlace">
+              Temario oficial del Auxiliar
+            </Link>
+          </p>
+          <ul className="mt-4 flex flex-col">
+            {temasAux.map((t) => (
+              <li key={t.slug}>
+                <Link href={`/test/${t.slug}`} className="flex min-h-12 items-center gap-3 border-b border-filete py-2 font-semibold hover:text-pino">
+                  <span className="cifras w-7 shrink-0 text-pizarra">{t.numero}</span>
+                  <span>{t.titulo}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <details className="mt-12 rounded-2xl border-2 border-filete bg-superficie px-4 py-3">
+          <summary className="min-h-11 cursor-pointer font-display text-xl font-extrabold">Leyes del Auxiliar</summary>
         <ul className="mt-4 flex flex-col gap-3">
           {leyes.map((p) => {
             const Icono = ICONOS[p!.slug] ?? BookOpen;
@@ -249,6 +276,7 @@ export default function IndiceTest() {
             );
           })}
         </ul>
+        </details>
 
         {otras.leyes.length > 0 && (
           <section aria-labelledby="otras-normas" className="mt-12">
@@ -275,7 +303,7 @@ export default function IndiceTest() {
         {otras.oposiciones.length > 0 && (
           <section aria-labelledby="por-oposicion" className="mt-12">
             <h2 id="por-oposicion" className="font-display text-2xl font-extrabold">
-              Test por tema de otras oposiciones
+              Test por tema, agrupados por oposición
             </h2>
             <div className="mt-4 flex flex-col gap-3">
               {otras.oposiciones.map((o) => (
@@ -293,8 +321,9 @@ export default function IndiceTest() {
                   <ul className="mt-3 flex flex-col">
                     {o.temas.map((t) => (
                       <li key={t.slug}>
-                        <Link href={`/test/${t.slug}`} className="enlace inline-flex min-h-11 items-center">
-                          Tema {t.numero}. {tituloCorto(t.titulo)}
+                        <Link href={`/test/${t.slug}`} className="flex min-h-12 items-center gap-3 border-b border-filete py-2 font-semibold hover:text-pino">
+                          <span className="cifras w-7 shrink-0 text-pizarra">{t.numero}</span>
+                          <span>{t.titulo}</span>
                         </Link>
                       </li>
                     ))}

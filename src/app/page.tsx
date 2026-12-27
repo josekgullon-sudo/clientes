@@ -29,11 +29,14 @@ import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
 import { BloquePruebaSocial } from "@/components/seo/prueba-social";
+import { AvisoPlazo } from "@/components/seo/aviso-plazo";
 import { diasHastaExamenEstimado, examenEstimado } from "@/lib/examen";
-import { paginaPublica, resumenBanco, rutasPublicas } from "@/lib/seo/banco";
+import { detalleOposicion, paginaPublica, resumenBanco } from "@/lib/seo/banco";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
 import { pruebaSocial } from "@/lib/seo/prueba-social";
-import { CUOTA_GRATIS, ENLACES_OPOSICIONES, SITIO } from "@/lib/sitio";
+import { slugTemario } from "@/lib/seo/temario";
+import { miles } from "@/lib/ui/miles";
+import { CUOTA_GRATIS, ENLACES_OPOSICIONES, LANDING_OPOSICION, SITIO, type SlugLanding } from "@/lib/sitio";
 
 export const revalidate = 600;
 
@@ -65,14 +68,18 @@ export default async function Inicio() {
     .sort((a, b) => a.dificultad - b.dificultad)
     .slice(0, 3);
   const dias = diasHastaExamenEstimado();
-  const leyes = rutasPublicas()
-    .filter((r) => r.tipo === "ley" && r.ambito === "aux")
-    .map((r) => paginaPublica(r.slug))
-    .filter((p) => p && p.totalBanco > 0);
-  const temas = rutasPublicas()
-    .filter((r) => r.tipo === "tema" && r.ambito === "aux")
-    .map((r) => paginaPublica(r.slug))
-    .filter((p) => p && p.totalBanco > 0);
+  const gruposTest = (Object.entries(LANDING_OPOSICION) as [SlugLanding, string][]).map(([slug, href]) => {
+    const detalle = detalleOposicion(slug);
+    const enlace = ENLACES_OPOSICIONES.find((e) => e.href === href);
+    return {
+      slug,
+      href,
+      nombre: enlace?.nombre ?? slug,
+      temas: detalle.temas.slice(0, 4),
+      totalTemas: detalle.temas.length,
+      temario: `/temario/${slugTemario(slug)}`,
+    };
+  });
 
   const faq = [
     {
@@ -120,6 +127,7 @@ export default async function Inicio() {
   return (
     <>
       <Cabecera />
+      <AvisoPlazo />
       <main className="flex-1 overflow-x-clip">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
@@ -181,7 +189,7 @@ export default async function Inicio() {
             {cifras.map((c) => (
               <li key={c.l} className="px-2 text-center">
                 <p className="cifras font-display text-3xl font-extrabold md:text-5xl">
-                  {c.n === null ? "—" : c.n.toLocaleString("es-ES")}
+                  {c.n === null ? "—" : miles(c.n)}
                 </p>
                 <p className="mt-1 text-xs font-semibold text-pizarra md:text-sm">{c.l}</p>
               </li>
@@ -406,42 +414,56 @@ export default async function Inicio() {
             <h2 id="practica" className="mt-2 font-display text-[2rem] leading-tight font-extrabold md:text-[2.5rem]">
               Practica por ley o por tema
             </h2>
-            <p className="mt-3">
+            <p className="mt-3 flex flex-col gap-2 sm:flex-row sm:gap-6">
               <Link href="/test" className="enlace">
-                Ver el índice de test por ley
+                Ver el índice de test por oposición
+              </Link>
+              <Link href="/temario" className="enlace">
+                Ver el temario oficial de cada oposición
               </Link>
             </p>
-            <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {leyes.map((l) => (
-                <li key={l!.slug}>
-                  <Link
-                    href={`/test/${l!.slug}`}
-                    className="tarjeta flex min-h-16 items-center justify-between gap-3 px-5 py-4 transition hover:border-pino/50"
-                  >
-                    <span>
-                      <span className="block font-bold">{l!.ley?.nombreCorto ?? l!.titulo}</span>
-                      <span className="cifras text-sm text-pizarra">{l!.totalBanco} preguntas</span>
-                    </span>
-                    <ArrowRight aria-hidden size={18} className="shrink-0 text-pino" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <details className="group mt-6">
-              <summary className="enlace inline-flex min-h-11 cursor-pointer list-none items-center [&::-webkit-details-marker]:hidden">
-                Ver los {temas.length} temas con test
-              </summary>
-              <ul className="mt-3 grid gap-x-6 sm:grid-cols-2">
-                {temas.map((t) => (
-                  <li key={t!.slug} className="border-b border-filete">
-                    <Link href={`/test/${t!.slug}`} className="flex min-h-12 items-center gap-3 py-2 hover:text-pino">
-                      <span className="cifras w-7 shrink-0 font-bold text-pizarra">{t!.tema?.numero}</span>
-                      <span className="line-clamp-1">{t!.tema?.titulo ?? t!.titulo}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </details>
+            <div className="mt-8 grid gap-4 md:grid-cols-2">
+              {gruposTest.map((g) => {
+                const acento = ACENTO_OPOSICION[g.href] ?? { icono: Scale, caja: "bg-pino-suave text-pino" };
+                const Icono = acento.icono;
+                return (
+                  <article key={g.slug} className="tarjeta p-4">
+                    <div className="flex items-center gap-3">
+                      <span className={`grid size-11 shrink-0 place-items-center rounded-2xl ${acento.caja}`}>
+                        <Icono aria-hidden size={20} />
+                      </span>
+                      <div className="min-w-0">
+                        <h3 className="font-bold">{g.nombre}</h3>
+                        <p className="cifras text-sm text-pizarra">{g.totalTemas} temas con test</p>
+                      </div>
+                    </div>
+                    <ul className="mt-3 flex flex-col">
+                      {g.temas.map((t) => (
+                        <li key={t.slug}>
+                          <Link href={`/test/${t.slug}`} className="flex min-h-11 items-center gap-2 text-sm font-semibold hover:text-pino">
+                            <span className="cifras w-6 text-pizarra">{t.numero}</span>
+                            <span className="line-clamp-1">{t.titulo}</span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="mt-2 flex flex-wrap gap-x-4">
+                      <Link href={g.href} className="enlace text-sm">
+                        Landing de {g.nombre}
+                      </Link>
+                      <Link href={g.temario} className="enlace text-sm">
+                        Temario de {g.nombre}
+                      </Link>
+                    </p>
+                  </article>
+                );
+              })}
+            </div>
+            <p className="mt-6">
+              <Link href="/entrar?registro=1" className="enlace">
+                Crear cuenta gratis y guardar tus fallos
+              </Link>
+            </p>
           </div>
         </section>
 

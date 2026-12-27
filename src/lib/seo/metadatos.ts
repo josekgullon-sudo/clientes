@@ -39,6 +39,7 @@ export function descripcionSeo(texto: string): string {
 
 export function tituloLey(nombreCorto: string, auxiliar: boolean): string {
   if (nombreCorto === "TUE") return "Test TUE: Tratado de la Unión Europea";
+  if (nombreCorto === "TFUE") return "Test TFUE: funcionamiento de la UE";
   if (nombreCorto === "Ley 7/1985") return "Test Ley 7/1985 régimen local";
   const nombre = nombreCorto.startsWith("LO ") ? `Ley Orgánica ${nombreCorto.slice(3)}` : nombreCorto;
   const candidato = `Test ${nombre} gratis`;
@@ -64,6 +65,11 @@ export function descripcionLey(input: {
       : input.preguntas > 10
         ? `Hasta ${input.preguntas} preguntas gratis`
         : `${input.preguntas} preguntas gratis`;
+  if (input.nombreCorto === "TFUE") {
+    return descripcionSeo(
+      `${cuantas} del Tratado de Funcionamiento de la Unión Europea (TFUE). Cada respuesta, explicada. Practica el test TFUE gratis, sin registro.`,
+    );
+  }
   if (input.nombreCorto === "TUE") {
     return descripcionSeo(
       `${cuantas} del Tratado de la Unión Europea (TUE). Cada respuesta, explicada con el artículo. Practica el test TUE gratis, sin registro.`,

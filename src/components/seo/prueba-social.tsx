@@ -1,8 +1,5 @@
 import type { PruebaSocial } from "@/lib/seo/prueba-social";
-
-function miles(n: number) {
-  return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-}
+import { miles } from "@/lib/ui/miles";
 
 export function BloquePruebaSocial({ datos }: { datos: PruebaSocial }) {
   const cifras = [

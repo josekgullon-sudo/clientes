@@ -2,7 +2,8 @@ import Link from "next/link";
 import { ENLACES_OPOSICIONES } from "@/lib/sitio";
 
 const SECCIONES = [
-  { href: "/test", texto: "Índice de test por ley y por tema" },
+  { href: "/test", texto: "Índice de test por oposición" },
+  { href: "/temario", texto: "Temario oficial por oposición" },
   { href: "/guias", texto: "Guías para opositar" },
   { href: "/convocatorias", texto: "Convocatorias, fechas y notas de corte" },
   { href: "/plan-estudio", texto: "Plan de estudio por oposición" },

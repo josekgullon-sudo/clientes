@@ -29,6 +29,8 @@ describe("títulos y descripciones SEO", () => {
     const tema = tituloSeo(tituloTema(14, "Policía Nacional", "La Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana"));
     expect(ley).toContain("Ley 39/2015");
     expect(tituloLey("TUE", true)).toBe("Test TUE: Tratado de la Unión Europea");
+    expect(tituloLey("TFUE", true)).toBe("Test TFUE: funcionamiento de la UE");
+    expect(tituloSeo(tituloLey("TFUE", true)).length).toBeLessThanOrEqual(MAX_TITULO);
     expect(tituloLey("Ley 7/1985", true)).toBe("Test Ley 7/1985 régimen local");
     expect(tituloSeo(tituloLey("TUE", true)).length).toBeLessThanOrEqual(MAX_TITULO);
     expect(tituloSeo(tituloLey("Ley 7/1985", true)).length).toBeLessThanOrEqual(MAX_TITULO);
@@ -43,6 +45,7 @@ describe("títulos y descripciones SEO", () => {
       descripcionLey({ nombreCorto: "Constitución", preguntas: 10, auxiliar: true, oposiciones: [] }),
       descripcionLey({ nombreCorto: "TUE", preguntas: 22, auxiliar: true, oposiciones: [] }),
       descripcionLey({ nombreCorto: "Ley 7/1985", preguntas: 30, auxiliar: true, oposiciones: [] }),
+      descripcionLey({ nombreCorto: "TFUE", preguntas: 20, auxiliar: true, oposiciones: [] }),
       descripcionLey({
         nombreCorto: "LGT",
         preguntas: 10,

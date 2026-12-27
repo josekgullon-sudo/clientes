@@ -39,6 +39,10 @@ describe("sitemap y robots", () => {
     expect(urls).toContain(urlAbsoluta("/test/trebep"));
     expect(urls).toContain(urlAbsoluta("/legal/privacidad"));
     expect(urls).toContain(urlAbsoluta("/guias"));
+    expect(urls).toContain(urlAbsoluta("/temario"));
+    expect(urls).toContain(urlAbsoluta("/temario/auxiliar-administrativo"));
+    expect(urls).toContain(urlAbsoluta("/temario/policia"));
+    expect(urls).toContain(urlAbsoluta("/temario/correos"));
     expect(urls).toContain(urlAbsoluta("/guias/como-preparar-agente-hacienda"));
     expect(urls).toContain(urlAbsoluta("/guias/como-preparar-tramitacion-procesal"));
     expect(urls).toContain(urlAbsoluta("/auxilio-judicial"));
