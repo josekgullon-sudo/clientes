@@ -196,7 +196,7 @@ export function RetoRelampago({
 
   if (fase === "intro") {
     return (
-      <main className="mx-auto flex min-h-dvh w-full max-w-lectura flex-col gap-6 px-4 pt-4 pb-10">
+      <main className="mx-auto flex min-h-dvh w-full max-w-lectura flex-col gap-6 px-4 pt-4 pb-10 lg:max-w-3xl">
         <Link href={salir} aria-label="Salir" className="inline-flex size-11 items-center justify-center self-start rounded-xl text-pizarra hover:bg-papel-hundido">
           <X aria-hidden size={24} strokeWidth={2.4} />
         </Link>
@@ -251,7 +251,7 @@ export function RetoRelampago({
     return (
       <div className="flex min-h-dvh flex-col">
         <header className="sticky top-0 z-10 bg-papel/90 backdrop-blur-md">
-          <div className="mx-auto flex h-16 max-w-lectura items-center gap-3 px-4">
+          <div className="mx-auto flex h-16 max-w-lectura items-center gap-3 px-4 lg:max-w-3xl">
             <span role="timer" className={`cifras flex min-w-14 items-center gap-1 font-display text-xl font-black ${apurado ? "latido text-teja" : "text-cielo-texto"}`} aria-label={`Quedan ${segundos} segundos`}>
               <Timer aria-hidden size={20} /> {segundos}
             </span>
@@ -267,7 +267,7 @@ export function RetoRelampago({
             </span>
           </div>
         </header>
-        <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-4 pb-10">
+        <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-4 pb-10 lg:max-w-3xl">
           <p key={pregunta.id} className="aparecer font-display text-[1.375rem] leading-snug font-extrabold [text-wrap:pretty]">
             {pregunta.enunciado}
           </p>
@@ -320,7 +320,7 @@ export function RetoRelampago({
   const titulo = nuevoRecord ? "¡Nuevo récord!" : aciertos >= 10 ? "¡Rapidísimo!" : aciertos >= 5 ? "¡Muy bien!" : "¡Buen calentamiento!";
 
   return (
-    <main className="mx-auto flex w-full max-w-lectura flex-col gap-6 px-4 pt-8 pb-12">
+    <main className="mx-auto flex w-full max-w-lectura flex-col gap-6 px-4 pt-8 pb-12 lg:max-w-3xl">
       <section className="relative flex flex-col items-center text-center" aria-labelledby="titulo-fin">
         {(nuevoRecord || aciertos >= 5) && (
           <div className="confeti" aria-hidden="true">

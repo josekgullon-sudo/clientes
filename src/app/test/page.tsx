@@ -102,7 +102,7 @@ export default function IndiceTest() {
     <>
       <Cabecera />
       <AbrirAncla />
-      <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-8 pb-16">
+      <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-8 pb-16 lg:max-w-6xl">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
         <p id="aux-age" className="antetitulo scroll-mt-20">
           Oposiciones de la Administración
@@ -124,7 +124,7 @@ export default function IndiceTest() {
           <h2 id="landings-oposicion" className="font-display text-xl font-extrabold">
             Entra por tu oposición
           </h2>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+          <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {ENLACES_OPOSICIONES.map((o) => (
               <li key={o.href}>
                 <Link
@@ -147,7 +147,7 @@ export default function IndiceTest() {
             Psicotécnicos
           </h2>
           <p className="mt-2 text-pizarra">Series, cálculo, verbal y lógica, con la solución explicada.</p>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {psico.map((m) => {
               const Icono = ICONO_MATERIA[m.slug] ?? Brain;
               return (
@@ -175,7 +175,7 @@ export default function IndiceTest() {
           <h2 id="leyes-destacadas" className="font-display text-2xl font-extrabold">
             Leyes más preguntadas
           </h2>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {destacadas.map((p) => {
               const Icono = ICONOS[p!.slug] ?? BookOpen;
               return (
@@ -203,7 +203,7 @@ export default function IndiceTest() {
           <h2 id="ofimatica" className="font-display text-2xl font-extrabold">
             Ofimática y ortografía
           </h2>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {ofimatica.map((m) => {
               const Icono = ICONO_MATERIA[m.slug] ?? Monitor;
               return (
@@ -240,7 +240,7 @@ export default function IndiceTest() {
               Temario oficial del Auxiliar
             </Link>
           </p>
-          <ul className="mt-4 flex flex-col">
+          <ul className="mt-4 grid lg:grid-cols-2 lg:gap-x-8">
             {temasAux.map((t) => (
               <li key={t.slug}>
                 <Link href={`/test/${t.slug}`} className="flex min-h-12 items-center gap-3 border-b border-filete py-2 font-semibold hover:text-pino">
@@ -254,7 +254,7 @@ export default function IndiceTest() {
 
         <details className="mt-12 rounded-2xl border-2 border-filete bg-superficie px-4 py-3">
           <summary className="min-h-11 cursor-pointer font-display text-xl font-extrabold">Leyes del Auxiliar</summary>
-        <ul className="mt-4 flex flex-col gap-3">
+        <ul className="mt-4 grid gap-3 lg:grid-cols-2">
           {leyes.map((p) => {
             const Icono = ICONOS[p!.slug] ?? BookOpen;
             return (

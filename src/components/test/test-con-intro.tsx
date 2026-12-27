@@ -55,7 +55,7 @@ export function TestConIntro({
     <>
       {children}
       <div className="fixed inset-x-0 bottom-0 z-30 border-t border-filete bg-superficie/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-md">
-        <div className="mx-auto max-w-lectura px-4 py-3">
+        <div className="mx-auto max-w-lectura px-4 py-3 lg:max-w-md">
           <Boton
             ancho
             onClick={() => {

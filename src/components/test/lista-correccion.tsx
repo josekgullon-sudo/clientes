@@ -29,7 +29,7 @@ export function ListaCorreccion({
     .filter(({ p }) => !soloFallos || respuestas[p.id] !== p.correcta);
 
   return (
-    <section aria-labelledby="titulo-correccion" className="mx-auto w-full max-w-lectura px-4 pt-10 pb-24">
+    <section aria-labelledby="titulo-correccion" className="mx-auto w-full max-w-lectura px-4 pt-10 pb-24 lg:max-w-6xl">
       <h2 id="titulo-correccion" className="font-display text-2xl font-extrabold">
         Corrección
       </h2>
@@ -54,7 +54,7 @@ export function ListaCorreccion({
         <p className="tarjeta mt-4 p-5 text-center font-semibold">Ningún fallo. Todas correctas.</p>
       )}
 
-      <ol className="mt-4 flex flex-col gap-4">
+      <ol className="mt-4 grid gap-4 lg:grid-cols-2">
         {visibles.map(({ p, n }) => {
           const r = respuestas[p.id] ?? null;
           const e = r === null ? estados.blanco : r === p.correcta ? estados.acierto : estados.fallo;

@@ -23,7 +23,7 @@ export default async function Reto() {
   return (
     <>
       <RetoRelampago key={dia} preguntas={preguntasReto(dia)} dia={dia} conSesion={!!user} />
-      <div className="mx-auto w-full max-w-lectura px-4 pb-8">
+      <div className="mx-auto w-full max-w-lectura px-4 pb-8 lg:max-w-3xl">
         <ExploraSitio titulo="Prepara tu oposición" compacto />
       </div>
       <Pie />

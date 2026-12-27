@@ -77,7 +77,7 @@ export function Opcion({
           LETRAS[indice]
         )}
       </span>
-      <span className="flex-1 text-[1.0625rem] leading-snug font-semibold">{texto}</span>
+      <span className="flex-1 text-[1.0625rem] leading-snug font-semibold lg:text-[1.125rem]">{texto}</span>
       {marca && <span className="sr-only">. {marca}</span>}
     </label>
   );

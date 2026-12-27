@@ -13,7 +13,7 @@ export function CtaBanco({
 }) {
   const quedan = preguntasRestantes(totalBanco, muestra);
   return (
-    <section aria-labelledby="seguir" className="mt-12 rounded-[1.75rem] border-2 border-filete bg-superficie px-5 py-6">
+    <section aria-labelledby="seguir" className="mt-12 max-w-3xl rounded-[1.75rem] border-2 border-filete bg-superficie px-5 py-6">
       <h2 id="seguir" className="font-display text-2xl font-extrabold">
         Sigue con el banco completo
       </h2>

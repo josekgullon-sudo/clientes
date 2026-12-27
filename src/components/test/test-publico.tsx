@@ -227,7 +227,7 @@ function TestPublicoInterno({
     const siguienteTanda = (acumulado?.tandasHechas ?? tanda + 1) + 1;
     return (
       <main className="flex-1 bg-papel">
-        <p className="mx-auto max-w-lectura px-4 pt-6 text-center text-sm font-extrabold text-pino">
+        <p className="mx-auto max-w-lectura px-4 pt-6 text-center text-sm font-extrabold text-pino lg:max-w-3xl">
           {textoIndicadorTanda(acumulado?.tandasHechas ?? tanda + 1, totalTandas)}
         </p>
         <Resumen
@@ -275,7 +275,7 @@ function TestPublicoInterno({
   return (
     <main className="flex-1 bg-papel">
       {(progresivo || conversion) && (
-        <p className="mx-auto max-w-lectura px-4 pt-6 text-center text-sm font-extrabold text-pino">
+        <p className="mx-auto max-w-lectura px-4 pt-6 text-center text-sm font-extrabold text-pino lg:max-w-3xl">
           {ultima || fase === "muro" ? `Has terminado los ${totalTandas} tests gratis` : etiqueta}
         </p>
       )}

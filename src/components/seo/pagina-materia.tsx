@@ -74,7 +74,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
   const cuerpo = (
     <>
       <Cabecera />
-      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32">
+      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32 lg:max-w-6xl">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
@@ -93,12 +93,12 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
 
         <BandaOposicion encuadre={encuadre} />
         <p className="antetitulo mt-8">{materia.antetitulo}</p>
-        <h1 className="mt-3 font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
+        <h1 className="mt-3 max-w-3xl font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
           {pagina.h1}
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-pizarra">{materia.resumen}</p>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-pizarra">{materia.resumen}</p>
 
-        <ul className="mt-6 grid grid-cols-3 gap-2">
+        <ul className="mt-6 grid max-w-xl grid-cols-3 gap-2">
           {[
             { icono: ListChecks, texto: `Hasta ${pagina.preguntas.length}` },
             { icono: Icono, texto: `${pagina.totalBanco} en el banco` },
@@ -119,7 +119,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
             <h2 id="tipos" className="font-display text-2xl font-extrabold">
               Elige el tipo de ejercicio
             </h2>
-            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {pagina.variantes.map((v) => (
                 <li key={v.slug}>
                   <Link
@@ -146,7 +146,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
             <h2 id="cae" className="text-lg font-bold">
               Qué vas a practicar
             </h2>
-            <ul className="mt-3 grid gap-2">
+            <ul className="mt-3 grid gap-2 lg:grid-cols-2">
               {pagina.practica.map((t) => (
                 <li key={t} className="flex items-start gap-2 rounded-2xl border-2 border-filete bg-superficie px-4 py-3 font-semibold">
                   <span className="mt-1 size-2 shrink-0 rounded-full bg-pino" aria-hidden />
@@ -163,7 +163,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
               Prueba el primer test gratis
             </h2>
             <p className="mt-2 text-pizarra">Abre cada una para ver la respuesta y la explicación.</p>
-            <ol className="mt-4 flex flex-col gap-3">
+            <ol className="mt-4 grid gap-3 lg:grid-cols-2">
               {pagina.preguntas.slice(0, 10).map((p, i) => (
                 <li key={p.id}>
                   <details className="group rounded-2xl border-2 border-filete bg-superficie open:bg-papel">
@@ -226,7 +226,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
           </section>
         )}
 
-        <section aria-labelledby="faq" className="mt-12">
+        <section aria-labelledby="faq" className="mt-12 max-w-3xl">
           <h2 id="faq" className="text-lg font-bold">
             Preguntas frecuentes
           </h2>

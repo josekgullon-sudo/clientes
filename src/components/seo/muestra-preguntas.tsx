@@ -5,7 +5,7 @@ import { LETRAS, type PreguntaTest } from "@/lib/test/tipos";
 /** Diez preguntas de muestra. La respuesta y el artículo están en el HTML y se abren al pulsar. */
 export function MuestraPreguntas({ preguntas }: { preguntas: PreguntaTest[] }) {
   return (
-    <ol className="mt-4 flex flex-col gap-3">
+    <ol className="mt-4 grid gap-3 lg:grid-cols-2">
       {preguntas.map((p, i) => (
         <li key={p.id}>
           <details className="group rounded-2xl border-2 border-filete bg-superficie open:bg-papel">

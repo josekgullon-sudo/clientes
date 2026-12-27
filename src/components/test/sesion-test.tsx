@@ -237,9 +237,11 @@ export function SesionTest({
     <div className="flex min-h-dvh flex-col">
       <header className="sticky top-0 z-10 bg-papel/90 backdrop-blur-md">
         {etiqueta && (
-          <p className="mx-auto max-w-lectura px-4 pt-2 text-center text-sm font-extrabold text-pino">{etiqueta}</p>
+          <p className="mx-auto max-w-lectura px-4 pt-2 text-center text-sm font-extrabold text-pino lg:max-w-6xl">{etiqueta}</p>
         )}
-        <div className="mx-auto flex h-16 max-w-lectura items-center gap-3 px-3">
+        <div className="mx-auto max-w-lectura px-3 lg:max-w-6xl lg:px-4">
+          <div className="lg:grid lg:grid-cols-[minmax(0,40rem)_18rem] lg:justify-center lg:gap-8">
+        <div className="flex h-16 items-center gap-3">
           <button
             type="button"
             onClick={() => dialogoSalir.current?.showModal()}
@@ -286,9 +288,12 @@ export function SesionTest({
             {sonido ? <Volume2 aria-hidden size={20} /> : <VolumeX aria-hidden size={20} />}
           </button>
         </div>
+          </div>
+        </div>
       </header>
 
-      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-3 pb-44">
+      <div className="mx-auto grid w-full max-w-lectura flex-1 gap-8 px-4 pt-3 pb-44 lg:max-w-6xl lg:grid-cols-[minmax(0,40rem)_18rem] lg:items-start lg:justify-center lg:pb-12">
+      <main className="min-w-0">
         <p className="flex flex-wrap items-center gap-2 text-sm font-semibold text-pizarra">
           {modo === "examen" && <span className="cifras">Pregunta {indice + 1} de {preguntas.length}</span>}
           {pregunta.tema && (
@@ -300,7 +305,7 @@ export function SesionTest({
           ref={titulo}
           tabIndex={-1}
           id={`enunciado-${pregunta.id}`}
-          className="mt-4 text-[1.25rem] leading-[1.5] font-bold [text-wrap:pretty] focus:outline-none focus-visible:shadow-none focus-visible:outline-none"
+          className="mt-4 text-[1.25rem] leading-[1.5] font-bold [text-wrap:pretty] focus:outline-none focus-visible:shadow-none focus-visible:outline-none lg:text-[1.5rem]"
         >
           {pregunta.enunciado}
         </h1>
@@ -357,9 +362,61 @@ export function SesionTest({
             {error}
           </p>
         )}
-      </main>
 
-      <footer className={`fixed inset-x-0 bottom-0 z-10 border-t pb-[env(safe-area-inset-bottom)] transition-colors ${tonoPie}`}>
+        <div className="mt-6 hidden lg:block">
+          {modo === "estudio" && comprobada && (
+            <p className={`mb-3 text-base font-bold ${acierto ? "text-pino" : "text-teja"}`} role="status">
+              {acierto
+                ? `${frasesAcierto[indice % frasesAcierto.length]} Lee el porqué y sigue.`
+                : `${frasesFallo[indice % frasesFallo.length]} La correcta es la ${LETRAS[pregunta.correcta]}.`}
+            </p>
+          )}
+          <div className="flex gap-2">
+            {modo === "examen" && indice > 0 && (
+              <Boton variante="secundario" onClick={() => setIndice((i) => i - 1)} aria-label="Pregunta anterior" className="px-4">
+                <ArrowLeft aria-hidden size={20} />
+              </Boton>
+            )}
+            <Boton
+              ancho
+              onClick={accionPrincipal}
+              disabled={principalDesactivado}
+              variante={modo === "estudio" && comprobada && !acierto ? "error" : "principal"}
+            >
+              {enviando ? "Corrigiendo…" : textoPrincipal}
+              {!enviando && textoPrincipal !== "Comprobar" && <ArrowRight aria-hidden size={20} />}
+            </Boton>
+          </div>
+        </div>
+      </main>
+      <aside className="hidden lg:sticky lg:top-24 lg:block">
+        <div className="tarjeta p-5 text-left">
+          <div className="flex items-start gap-3">
+            <Clara pose={comprobada ? (acierto ? "celebra" : "animo") : "piensa"} className="size-16 shrink-0" />
+            <div>
+              <p className="font-display text-lg font-black text-tinta">
+                {pregunta.tema ? `Tema ${pregunta.tema.numero}` : "Pregunta"}
+              </p>
+              {pregunta.tema?.titulo && <p className="mt-1 text-base leading-snug text-tinta">{pregunta.tema.titulo}</p>}
+              {pregunta.ley && <p className="mt-1 text-base font-semibold text-pino">{pregunta.ley}</p>}
+            </div>
+          </div>
+          <p className="mt-4 text-base text-tinta">
+            Pregunta {indice + 1} de {preguntas.length}. Quedan {preguntas.length - indice - 1}.
+          </p>
+          <p className="mt-2 text-base leading-snug text-pizarra">
+            {modo === "examen"
+              ? "En el examen corriges al final. Puedes dejar la pregunta en blanco."
+              : comprobada
+                ? "La explicación y el artículo están debajo de las respuestas."
+                : "Elige una respuesta. La explicación sale al comprobar."}
+          </p>
+          <p className="mt-3 text-base text-pizarra">Atajos: A–D o 1–4, e Intro para seguir.</p>
+        </div>
+      </aside>
+      </div>
+
+      <footer className={`fixed inset-x-0 bottom-0 z-10 border-t pb-[env(safe-area-inset-bottom)] transition-colors lg:hidden ${tonoPie}`}>
         <div className="mx-auto max-w-lectura px-4 pt-3 pb-4">
           {modo === "estudio" && comprobada && (
             <div className="hoja mb-3 flex items-center gap-3" role="status">

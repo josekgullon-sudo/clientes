@@ -156,7 +156,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
   const intro = (
     <>
       <Cabecera />
-      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-6 pb-32">
+      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-6 pb-32 lg:max-w-6xl">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
@@ -178,8 +178,8 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
         </nav>
         <BandaOposicion encuadre={encuadre} />
         <p className="antetitulo mt-6">{opo ? opo.nombre : "Auxiliar Administrativo del Estado"}</p>
-        <h1 className="mt-2 font-display text-[2.25rem] leading-[1.1] font-extrabold md:text-[2.75rem]">{pagina.h1}</h1>
-        {entradilla && <p className="mt-4 text-lg text-pizarra">{entradilla}</p>}
+        <h1 className="mt-2 max-w-3xl font-display text-[2.25rem] leading-[1.1] font-extrabold md:text-[2.75rem]">{pagina.h1}</h1>
+        {entradilla && <p className="mt-4 max-w-3xl text-lg text-pizarra">{entradilla}</p>}
 
         <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold">
           {[`Hasta ${pagina.preguntas.length} preguntas`, "3 test gratis", "Sin registro"].map((t) => (
@@ -194,9 +194,9 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
             <h2 id="preguntas" className="text-lg font-bold">
               Qué te vas a encontrar
             </h2>
-            <ol className="tarjeta mt-3 divide-y divide-filete">
+            <ol className="mt-3 grid gap-3 lg:grid-cols-2">
               {pagina.preguntas.slice(0, 10).map((p, i) => (
-                <li key={p.id} className="flex gap-3 px-4 py-3.5">
+                <li key={p.id} className="tarjeta flex gap-3 px-4 py-3.5">
                   <span className="cifras w-6 shrink-0 font-bold text-pizarra">{i + 1}</span>
                   <span className="leading-snug">
                     {p.enunciado}
@@ -223,7 +223,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
               Sobre este tema
             </h2>
             {resto.map((p) => (
-              <p key={p.slice(0, 24)} className="mt-4 font-serif text-[1.0625rem] leading-relaxed">
+              <p key={p.slice(0, 24)} className="mt-4 max-w-3xl font-serif text-[1.0625rem] leading-relaxed">
                 {p}
               </p>
             ))}
@@ -235,7 +235,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
             <h2 id="temas" className="text-lg font-bold">
               Temas del examen donde entra
             </h2>
-            <ul className="mt-3 flex flex-col gap-2">
+            <ul className="mt-3 grid gap-2 lg:grid-cols-2">
               {pagina.temasRelacionados.map((t) => (
                 <li key={t.slug}>
                   <Link
@@ -276,7 +276,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
 
         <CtaBanco totalBanco={pagina.totalBanco} muestra={pagina.preguntas.length} oposicion={encuadre.oposicionCta} />
 
-        <section aria-labelledby="faq" className="mt-12">
+        <section aria-labelledby="faq" className="mt-12 max-w-3xl">
           <h2 id="faq" className="text-lg font-bold">
             Preguntas frecuentes
           </h2>

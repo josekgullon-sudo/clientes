@@ -116,7 +116,7 @@ export function PaginaLey({
   const cuerpo = (
     <>
       <Cabecera />
-      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32">
+      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32 lg:max-w-6xl">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
@@ -141,12 +141,12 @@ export function PaginaLey({
 
         <BandaOposicion encuadre={encuadre} />
         <p className="antetitulo mt-8">{otras_opos ? pagina.oposiciones.join(" · ") : "Auxiliar Administrativo del Estado"}</p>
-        <h1 className="mt-3 font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
+        <h1 className="mt-3 max-w-3xl font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
           {pagina.h1}
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-pizarra">{parrafos[0]}</p>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-pizarra">{parrafos[0]}</p>
 
-        <ul className="mt-6 grid grid-cols-3 gap-2">
+        <ul className="mt-6 grid max-w-xl grid-cols-3 gap-2">
           {iconos.map(({ icono: Icono, texto }) => (
             <li
               key={texto}
@@ -158,14 +158,15 @@ export function PaginaLey({
           ))}
         </ul>
 
-        <div className="mt-8 flex flex-col gap-4 text-[1.05rem] leading-relaxed text-pizarra">
+        <div className="mt-8 lg:grid lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-10">
+        <div className="flex max-w-3xl flex-col gap-4 text-[1.05rem] leading-relaxed text-pizarra">
           {parrafos.slice(1).map((p) => (
             <p key={p.slice(0, 32)}>{p}</p>
           ))}
         </div>
 
         {pagina.articulos.length > 0 && (
-          <section aria-labelledby="cae" className="mt-10">
+          <section aria-labelledby="cae" className="mt-10 lg:sticky lg:top-24 lg:mt-0">
             <h2 id="cae" className="text-lg font-bold">
               Qué cae en el examen
             </h2>
@@ -183,6 +184,7 @@ export function PaginaLey({
             </ul>
           </section>
         )}
+        </div>
 
         {pagina.preguntas.length > 0 && (
           <section aria-labelledby="muestra" className="mt-12">
@@ -258,7 +260,7 @@ export function PaginaLey({
           </section>
         )}
 
-        <section aria-labelledby="faq" className="mt-12">
+        <section aria-labelledby="faq" className="mt-12 max-w-3xl">
           <h2 id="faq" className="text-lg font-bold">
             Preguntas frecuentes
           </h2>

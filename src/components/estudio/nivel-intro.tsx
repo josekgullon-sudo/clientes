@@ -17,7 +17,7 @@ export function NivelIntro({
   oposicion?: string;
 }) {
   return (
-    <section className="mx-auto flex w-full max-w-lectura flex-col gap-6 px-4 pt-8">
+    <section className="mx-auto flex w-full max-w-lectura flex-col gap-6 px-4 pt-8 lg:max-w-3xl">
       <div className="flex flex-col items-center text-center">
         <Clara pose="hola" saludoInfinito className="size-28" />
         {oposicion && <p className="antetitulo mt-4">{oposicion}</p>}

@@ -30,7 +30,7 @@ export function Cierre({
 }) {
   const ratio = total ? aciertos / total : 0;
   return (
-    <section aria-labelledby="titulo-cierre" className="mx-auto flex w-full max-w-lectura flex-col gap-6 px-4 pt-8">
+    <section aria-labelledby="titulo-cierre" className="mx-auto flex w-full max-w-lectura flex-col gap-6 px-4 pt-8 lg:max-w-3xl">
       <div className="relative flex flex-col items-center text-center">
         {ratio >= 0.6 && (
           <div className="confeti" aria-hidden="true">
