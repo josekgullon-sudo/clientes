@@ -13,6 +13,8 @@ import { encuadreDePagina } from "@/lib/seo/conversion";
 import { materiaPorSlug } from "@/lib/seo/materias";
 import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
 import { LETRAS } from "@/lib/test/tipos";
+import { CabeceraPrueba } from "@/components/seo/cabecera-prueba";
+import { ANCHO_ESCRITORIO } from "@/lib/ui/ancho-escritorio";
 
 const ICONO = {
   psico: Brain,
@@ -74,7 +76,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
   const cuerpo = (
     <>
       <Cabecera />
-      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32 lg:max-w-6xl">
+      <main className={`mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32 lg:pb-16 ${ANCHO_ESCRITORIO}`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
@@ -92,27 +94,38 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
         </nav>
 
         <BandaOposicion encuadre={encuadre} />
-        <p className="antetitulo mt-8">{materia.antetitulo}</p>
-        <h1 className="mt-3 max-w-3xl font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
-          {pagina.h1}
-        </h1>
-        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-pizarra">{materia.resumen}</p>
-
-        <ul className="mt-6 grid max-w-xl grid-cols-3 gap-2">
-          {[
+        <CabeceraPrueba
+          antetitulo={materia.antetitulo}
+          titulo={pagina.h1}
+          intro={materia.resumen}
+          rasgos={[
             { icono: ListChecks, texto: `Hasta ${pagina.preguntas.length}` },
             { icono: Icono, texto: `${pagina.totalBanco} en el banco` },
             { icono: BookOpen, texto: "Sin registro" },
-          ].map(({ icono: Ico, texto }) => (
-            <li
-              key={texto}
-              className="flex flex-col items-center gap-2 rounded-2xl border-2 border-filete bg-superficie px-2 py-3 text-center text-xs font-bold"
-            >
-              <Ico aria-hidden size={18} className="text-pino" />
-              {texto}
-            </li>
-          ))}
-        </ul>
+          ]}
+          puedeEmpezar={pagina.preguntas.length > 0}
+          claseBloque="mt-8"
+          claseAntetitulo="antetitulo"
+          claseTitulo="mt-3 font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]"
+          claseIntro="mt-4 text-lg leading-relaxed text-pizarra lg:max-w-3xl"
+          movil={
+            <ul className="mt-6 grid grid-cols-3 gap-2">
+              {[
+                { icono: ListChecks, texto: `Hasta ${pagina.preguntas.length}` },
+                { icono: Icono, texto: `${pagina.totalBanco} en el banco` },
+                { icono: BookOpen, texto: "Sin registro" },
+              ].map(({ icono: Ico, texto }) => (
+                <li
+                  key={texto}
+                  className="flex flex-col items-center gap-2 rounded-2xl border-2 border-filete bg-superficie px-2 py-3 text-center text-xs font-bold"
+                >
+                  <Ico aria-hidden size={18} className="text-pino" />
+                  {texto}
+                </li>
+              ))}
+            </ul>
+          }
+        />
 
         {pagina.variantes.length > 0 && (
           <section aria-labelledby="tipos" className="mt-10">

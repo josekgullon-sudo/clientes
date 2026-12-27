@@ -12,6 +12,7 @@ import {
   type PreguntaTest,
   type Respuesta,
 } from "@/lib/test/tipos";
+import { ANCHO_ESCRITORIO } from "@/lib/ui/ancho-escritorio";
 import { Explicacion } from "./explicacion";
 import { LlamaRacha } from "./llama-racha";
 import { Opcion, type EstadoOpcion } from "./opcion";
@@ -237,10 +238,9 @@ export function SesionTest({
     <div className="flex min-h-dvh flex-col">
       <header className="sticky top-0 z-10 bg-papel/90 backdrop-blur-md">
         {etiqueta && (
-          <p className="mx-auto max-w-lectura px-4 pt-2 text-center text-sm font-extrabold text-pino lg:max-w-6xl">{etiqueta}</p>
+          <p className={`mx-auto max-w-lectura px-4 pt-2 text-center text-sm font-extrabold text-pino ${ANCHO_ESCRITORIO}`}>{etiqueta}</p>
         )}
-        <div className="mx-auto max-w-lectura px-3 lg:max-w-6xl lg:px-4">
-          <div className="lg:grid lg:grid-cols-[minmax(0,40rem)_18rem] lg:justify-center lg:gap-8">
+        <div className={`mx-auto max-w-lectura px-3 lg:px-4 ${ANCHO_ESCRITORIO}`}>
         <div className="flex h-16 items-center gap-3">
           <button
             type="button"
@@ -288,11 +288,10 @@ export function SesionTest({
             {sonido ? <Volume2 aria-hidden size={20} /> : <VolumeX aria-hidden size={20} />}
           </button>
         </div>
-          </div>
         </div>
       </header>
 
-      <div className="mx-auto grid w-full max-w-lectura flex-1 gap-8 px-4 pt-3 pb-44 lg:max-w-6xl lg:grid-cols-[minmax(0,40rem)_18rem] lg:items-start lg:justify-center lg:pb-12">
+      <div className={`mx-auto grid w-full max-w-lectura flex-1 gap-8 px-4 pt-3 pb-44 lg:grid-cols-[minmax(0,1fr)_22.5rem] lg:items-start lg:pb-12 ${ANCHO_ESCRITORIO}`}>
       <main className="min-w-0">
         <p className="flex flex-wrap items-center gap-2 text-sm font-semibold text-pizarra">
           {modo === "examen" && <span className="cifras">Pregunta {indice + 1} de {preguntas.length}</span>}
@@ -391,20 +390,15 @@ export function SesionTest({
       </main>
       <aside className="hidden lg:sticky lg:top-24 lg:block">
         <div className="tarjeta p-5 text-left">
-          <div className="flex items-start gap-3">
-            <Clara pose={comprobada ? (acierto ? "celebra" : "animo") : "piensa"} className="size-16 shrink-0" />
-            <div>
-              <p className="font-display text-lg font-black text-tinta">
-                {pregunta.tema ? `Tema ${pregunta.tema.numero}` : "Pregunta"}
-              </p>
-              {pregunta.tema?.titulo && <p className="mt-1 text-base leading-snug text-tinta">{pregunta.tema.titulo}</p>}
-              {pregunta.ley && <p className="mt-1 text-base font-semibold text-pino">{pregunta.ley}</p>}
-            </div>
+          <div className="flex items-center gap-3">
+            <Clara pose={comprobada ? (acierto ? "celebra" : "animo") : "piensa"} className="size-14 shrink-0" />
+            <p className="font-display text-lg font-black text-tinta">
+              {pregunta.tema ? `Tema ${pregunta.tema.numero}` : "Pregunta"}
+            </p>
           </div>
-          <p className="mt-4 text-base text-tinta">
-            Pregunta {indice + 1} de {preguntas.length}. Quedan {preguntas.length - indice - 1}.
-          </p>
-          <p className="mt-2 text-base leading-snug text-pizarra">
+          {pregunta.tema?.titulo && <p className="mt-4 text-base leading-relaxed text-tinta">{pregunta.tema.titulo}</p>}
+          {pregunta.ley && <p className="mt-2 text-base font-semibold text-pino">{pregunta.ley}</p>}
+          <p className="mt-4 text-base leading-relaxed text-pizarra">
             {modo === "examen"
               ? "En el examen corriges al final. Puedes dejar la pregunta en blanco."
               : comprobada

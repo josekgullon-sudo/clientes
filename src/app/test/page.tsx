@@ -102,7 +102,7 @@ export default function IndiceTest() {
     <>
       <Cabecera />
       <AbrirAncla />
-      <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-8 pb-16 lg:max-w-6xl">
+      <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-8 pb-16 lg:max-w-6xl 2xl:max-w-[80rem]">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
         <p id="aux-age" className="antetitulo scroll-mt-20">
           Oposiciones de la Administración

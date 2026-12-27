@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Check, ChevronRight } from "lucide-react";
+import { ArrowRight, BookOpen, Check, ChevronRight, ListChecks } from "lucide-react";
 import { Faq } from "@/components/faq";
 import { notFound } from "next/navigation";
 import { Cabecera } from "@/components/cabecera";
@@ -19,6 +19,8 @@ import { landingDePaginaPublica } from "@/lib/seo/navegacion";
 import { parrafosTema, parrafosTemaOposicion } from "@/lib/seo/textos";
 import { urlAbsoluta } from "@/lib/sitio";
 import { tituloCorto } from "@/lib/tema";
+import { CabeceraPrueba } from "@/components/seo/cabecera-prueba";
+import { ANCHO_ESCRITORIO } from "@/lib/ui/ancho-escritorio";
 
 export const revalidate = 3600;
 
@@ -156,7 +158,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
   const intro = (
     <>
       <Cabecera />
-      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-6 pb-32 lg:max-w-6xl">
+      <main className={`mx-auto w-full max-w-lectura flex-1 px-4 pt-6 pb-32 lg:pb-16 ${ANCHO_ESCRITORIO}`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
@@ -177,17 +179,30 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
           )}
         </nav>
         <BandaOposicion encuadre={encuadre} />
-        <p className="antetitulo mt-6">{opo ? opo.nombre : "Auxiliar Administrativo del Estado"}</p>
-        <h1 className="mt-2 max-w-3xl font-display text-[2.25rem] leading-[1.1] font-extrabold md:text-[2.75rem]">{pagina.h1}</h1>
-        {entradilla && <p className="mt-4 max-w-3xl text-lg text-pizarra">{entradilla}</p>}
-
-        <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold">
-          {[`Hasta ${pagina.preguntas.length} preguntas`, "3 test gratis", "Sin registro"].map((t) => (
-            <li key={t} className="cifras flex items-center gap-1.5 rounded-full border border-filete bg-superficie px-3 py-1.5">
-              <Check aria-hidden size={14} className="text-pino" strokeWidth={3} /> {t}
-            </li>
-          ))}
-        </ul>
+        <CabeceraPrueba
+          antetitulo={opo ? opo.nombre : "Auxiliar Administrativo del Estado"}
+          titulo={pagina.h1}
+          intro={entradilla}
+          rasgos={[
+            { icono: ListChecks, texto: `Hasta ${pagina.preguntas.length} preguntas` },
+            { icono: BookOpen, texto: "3 test gratis" },
+            { icono: Check, texto: "Sin registro" },
+          ]}
+          puedeEmpezar={pagina.preguntas.length > 0}
+          claseBloque="mt-6"
+          claseAntetitulo="antetitulo"
+          claseTitulo="mt-2 font-display text-[2.25rem] leading-[1.1] font-extrabold md:text-[2.75rem]"
+          claseIntro="mt-4 text-lg text-pizarra lg:max-w-3xl"
+          movil={
+            <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold">
+              {[`Hasta ${pagina.preguntas.length} preguntas`, "3 test gratis", "Sin registro"].map((t) => (
+                <li key={t} className="cifras flex items-center gap-1.5 rounded-full border border-filete bg-superficie px-3 py-1.5">
+                  <Check aria-hidden size={14} className="text-pino" strokeWidth={3} /> {t}
+                </li>
+              ))}
+            </ul>
+          }
+        />
 
         {pagina.preguntas.length > 0 && (
           <section aria-labelledby="preguntas" className="mt-10">

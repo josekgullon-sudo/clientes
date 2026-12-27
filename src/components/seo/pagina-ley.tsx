@@ -13,6 +13,8 @@ import { BandaOposicion } from "@/components/seo/banda-oposicion";
 import { CtaBanco } from "@/components/seo/cta-banco";
 import { encuadreDePagina } from "@/lib/seo/conversion";
 import { ExploraSitio } from "@/components/seo/explora-sitio";
+import { CabeceraPrueba } from "@/components/seo/cabecera-prueba";
+import { ANCHO_ESCRITORIO } from "@/lib/ui/ancho-escritorio";
 import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
 
 export function PaginaLey({
@@ -116,7 +118,7 @@ export function PaginaLey({
   const cuerpo = (
     <>
       <Cabecera />
-      <main className="mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32 lg:max-w-6xl">
+      <main className={`mx-auto w-full max-w-lectura flex-1 px-4 pt-8 pb-32 lg:pb-16 ${ANCHO_ESCRITORIO}`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
@@ -140,25 +142,32 @@ export function PaginaLey({
         </nav>
 
         <BandaOposicion encuadre={encuadre} />
-        <p className="antetitulo mt-8">{otras_opos ? pagina.oposiciones.join(" · ") : "Auxiliar Administrativo del Estado"}</p>
-        <h1 className="mt-3 max-w-3xl font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]">
-          {pagina.h1}
-        </h1>
-        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-pizarra">{parrafos[0]}</p>
+        <CabeceraPrueba
+          antetitulo={otras_opos ? pagina.oposiciones.join(" · ") : "Auxiliar Administrativo del Estado"}
+          titulo={pagina.h1}
+          intro={parrafos[0]}
+          rasgos={iconos}
+          puedeEmpezar={pagina.preguntas.length > 0}
+          claseBloque="mt-8"
+          claseAntetitulo="antetitulo"
+          claseTitulo="mt-3 font-display text-[1.85rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.6rem]"
+          claseIntro="mt-4 text-lg leading-relaxed text-pizarra lg:max-w-3xl"
+          movil={
+            <ul className="mt-6 grid grid-cols-3 gap-2">
+              {iconos.map(({ icono: Icono, texto }) => (
+                <li
+                  key={texto}
+                  className="flex flex-col items-center gap-2 rounded-2xl border-2 border-filete bg-superficie px-2 py-3 text-center text-xs font-bold"
+                >
+                  <Icono aria-hidden size={18} className="text-pino" />
+                  {texto}
+                </li>
+              ))}
+            </ul>
+          }
+        />
 
-        <ul className="mt-6 grid max-w-xl grid-cols-3 gap-2">
-          {iconos.map(({ icono: Icono, texto }) => (
-            <li
-              key={texto}
-              className="flex flex-col items-center gap-2 rounded-2xl border-2 border-filete bg-superficie px-2 py-3 text-center text-xs font-bold"
-            >
-              <Icono aria-hidden size={18} className="text-pino" />
-              {texto}
-            </li>
-          ))}
-        </ul>
-
-        <div className="mt-8 lg:grid lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-10">
+        <div className="mt-8 lg:grid lg:grid-cols-[minmax(0,1fr)_22.5rem] lg:items-start lg:gap-10">
         <div className="flex max-w-3xl flex-col gap-4 text-[1.05rem] leading-relaxed text-pizarra">
           {parrafos.slice(1).map((p) => (
             <p key={p.slice(0, 32)}>{p}</p>

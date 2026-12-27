@@ -29,7 +29,7 @@ export function ListaCorreccion({
     .filter(({ p }) => !soloFallos || respuestas[p.id] !== p.correcta);
 
   return (
-    <section aria-labelledby="titulo-correccion" className="mx-auto w-full max-w-lectura px-4 pt-10 pb-24 lg:max-w-6xl">
+    <section aria-labelledby="titulo-correccion" className="mx-auto w-full max-w-lectura px-4 pt-10 pb-24 lg:max-w-6xl 2xl:max-w-[80rem]">
       <h2 id="titulo-correccion" className="font-display text-2xl font-extrabold">
         Corrección
       </h2>
