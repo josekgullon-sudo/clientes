@@ -11,6 +11,7 @@ import { BandaOposicion } from "@/components/seo/banda-oposicion";
 import { CtaBanco } from "@/components/seo/cta-banco";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { NavVecinos } from "@/components/seo/nav-vecinos";
+import { ExploraSitio } from "@/components/seo/explora-sitio";
 import { encuadreDePagina } from "@/lib/seo/conversion";
 import { paginaPublica, rutasPublicas } from "@/lib/seo/banco";
 import { descripcionDePaginaPublica, metadatosPublicos, tituloDePaginaPublica } from "@/lib/seo/metadatos";
@@ -285,6 +286,7 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
         </section>
 
         <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
+        <ExploraSitio />
       </main>
       <Pie />
     </>

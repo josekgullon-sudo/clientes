@@ -105,6 +105,13 @@ function TestPublicoInterno({
   const muroMedido = useRef(false);
 
   useEffect(() => {
+    document.body.dataset.testActivo = "1";
+    return () => {
+      delete document.body.dataset.testActivo;
+    };
+  }, []);
+
+  useEffect(() => {
     if (!progresivo) return;
     const guardado = leerProgreso(origen, semana);
     if (guardado) {

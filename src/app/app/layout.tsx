@@ -1,5 +1,6 @@
 import { TrajeClaraProvider } from "@/components/mascota/clara";
 import { Latido } from "@/components/latido";
+import { MedirConversion } from "@/components/medir-conversion";
 import { tocarAcceso } from "@/lib/crm/eventos";
 import { estadisticasUsuario } from "@/lib/datos/estudio";
 import { trajeDe } from "@/lib/traje";
@@ -11,6 +12,7 @@ export default async function LayoutApp({ children }: LayoutProps<"/app">) {
   return (
     <TrajeClaraProvider traje={trajeDe(estudio?.oposicion)}>
       <Latido />
+      <MedirConversion />
       {children}
     </TrajeClaraProvider>
   );

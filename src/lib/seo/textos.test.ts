@@ -46,6 +46,26 @@ describe("introducción de las páginas por ley", () => {
     expect(deNorma("Real Decreto 208/1996, de 9 de febrero")).toBe("del Real Decreto 208/1996, de 9 de febrero");
   });
 
+  it("nombra el TUE y la Ley 7/1985 en la introducción", () => {
+    const tue = introLey({ ...corto, slug: "tue", fecha: "2016-06-07" });
+    const local = introLey({
+      ...minimo,
+      nombre: "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      nombreCorto: "Ley 7/1985",
+      slug: "ley-7-1985",
+    });
+    expect(tue[0]).toContain("test TUE");
+    expect(tue[0]).toContain("Tratado de la Unión Europea");
+    expect(local[0]).toContain("Ley 7/1985");
+    expect(local[0]).toContain("Régimen Local");
+    for (const parrafos of [tue, local]) {
+      const n = palabras(parrafos);
+      expect(n).toBeGreaterThanOrEqual(150);
+      expect(n).toBeLessThanOrEqual(250);
+    }
+  });
+
+
   it("se queda entre 150 y 250 palabras", () => {
     for (const input of [largo, corto, minimo]) {
       const n = palabras(introLey(input));

@@ -29,7 +29,6 @@ import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
 import { BloquePruebaSocial } from "@/components/seo/prueba-social";
-import { CuentaAnimada } from "@/components/ui/cuenta-animada";
 import { diasHastaExamenEstimado, examenEstimado } from "@/lib/examen";
 import { paginaPublica, resumenBanco, rutasPublicas } from "@/lib/seo/banco";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
@@ -113,8 +112,8 @@ export default async function Inicio() {
   };
 
   const cifras = [
-    { n: banco.preguntas, l: "preguntas revisadas" },
-    { n: banco.temasConPreguntas, l: "temas con test" },
+    { n: banco.preguntasValidadas, l: "preguntas validadas" },
+    { n: banco.temasConTest, l: "temas con test" },
     { n: dias !== null && dias > 0 ? dias : null, l: "días al examen*" },
   ];
 
@@ -182,7 +181,7 @@ export default async function Inicio() {
             {cifras.map((c) => (
               <li key={c.l} className="px-2 text-center">
                 <p className="cifras font-display text-3xl font-extrabold md:text-5xl">
-                  {c.n === null ? "—" : <CuentaAnimada valor={c.n} alVer duracion={1200} />}
+                  {c.n === null ? "—" : c.n.toLocaleString("es-ES")}
                 </p>
                 <p className="mt-1 text-xs font-semibold text-pizarra md:text-sm">{c.l}</p>
               </li>
@@ -273,12 +272,18 @@ export default async function Inicio() {
                 </li>
               ))}
             </ul>
-            <p className="mt-4 flex flex-col gap-2 sm:flex-row sm:gap-6">
+            <p className="mt-4 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-6">
               <Link href="/guias" className="enlace">
                 Ver todas las guías
               </Link>
               <Link href="/convocatorias" className="enlace">
                 Convocatorias, fechas y notas de corte
+              </Link>
+              <Link href="/plan-estudio" className="enlace">
+                Plan de estudio por oposición
+              </Link>
+              <Link href="/calculadora-nota" className="enlace">
+                Calculadora de nota del test
               </Link>
             </p>
           </div>
@@ -456,7 +461,7 @@ export default async function Inicio() {
             <Clara pose="hola" saludoInfinito className="size-28 shrink-0 md:order-last" />
             <div className="md:flex-1">
               <h2 className="font-display text-[2rem] leading-tight font-extrabold">Tu primer test, en cinco minutos.</h2>
-              <p className="mt-2 opacity-90">Sin registro y sin tarjeta. Si te gusta, guardas tus fallos al crear la cuenta.</p>
+              <p className="mt-2">Sin registro y sin tarjeta. Si te gusta, guardas tus fallos al crear la cuenta.</p>
             </div>
             <Link
               href="/demo"

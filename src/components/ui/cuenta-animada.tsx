@@ -61,7 +61,11 @@ export function CuentaAnimada({
   }, [valor, duracion, alVer]);
 
   return (
-    <span ref={ref} className="cifras" aria-label={`${nf.format(valor)}${sufijo}`}>
+    <span ref={ref} className="cifras">
+      <span className="sr-only">
+        {nf.format(valor)}
+        {sufijo}
+      </span>
       <span aria-hidden="true">
         {nf.format(actual)}
         {sufijo}

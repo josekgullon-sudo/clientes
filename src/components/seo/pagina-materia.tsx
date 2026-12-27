@@ -5,6 +5,7 @@ import { Faq } from "@/components/faq";
 import { Pie } from "@/components/pie";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { NavVecinos } from "@/components/seo/nav-vecinos";
+import { ExploraSitio } from "@/components/seo/explora-sitio";
 import type { PaginaPublica } from "@/lib/seo/banco";
 import { BandaOposicion } from "@/components/seo/banda-oposicion";
 import { CtaBanco } from "@/components/seo/cta-banco";
@@ -235,6 +236,7 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
         </section>
 
         <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
+        <ExploraSitio />
       </main>
       <Pie />
     </>

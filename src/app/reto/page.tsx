@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { RetoRelampago } from "@/components/reto/reto-relampago";
+import { Pie } from "@/components/pie";
+import { ExploraSitio } from "@/components/seo/explora-sitio";
 import { preguntasReto } from "@/lib/seo/banco";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
 import { hoyMadrid } from "@/lib/seo/seleccion";
@@ -18,5 +20,13 @@ export default async function Reto() {
   const {
     data: { user },
   } = await supabase.auth.getUser();
-  return <RetoRelampago key={dia} preguntas={preguntasReto(dia)} dia={dia} conSesion={!!user} />;
+  return (
+    <>
+      <RetoRelampago key={dia} preguntas={preguntasReto(dia)} dia={dia} conSesion={!!user} />
+      <div className="mx-auto w-full max-w-lectura px-4 pb-8">
+        <ExploraSitio titulo="Prepara tu oposición" compacto />
+      </div>
+      <Pie />
+    </>
+  );
 }

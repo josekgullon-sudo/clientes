@@ -57,7 +57,7 @@ export async function POST(request: NextRequest) {
       },
     },
     locale: "es",
-    success_url: `${origen}/app?suscripcion=ok`,
+    success_url: `${origen}/app?suscripcion=ok&session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${origen}/suscripcion`,
   });
 

@@ -77,6 +77,13 @@ export function RetoRelampago({
     setRecords(leerRecords(dia));
   }, [dia]);
 
+  useEffect(() => {
+    document.body.dataset.testActivo = fase === "intro" || fase === "fin" ? "0" : "1";
+    return () => {
+      delete document.body.dataset.testActivo;
+    };
+  }, [fase]);
+
   const aciertos = respuestas.filter((r) => r.elegida === r.pregunta.correcta).length;
   const pregunta = preguntas[indice];
 
@@ -245,7 +252,7 @@ export function RetoRelampago({
       <div className="flex min-h-dvh flex-col">
         <header className="sticky top-0 z-10 bg-papel/90 backdrop-blur-md">
           <div className="mx-auto flex h-16 max-w-lectura items-center gap-3 px-4">
-            <span className={`cifras flex min-w-14 items-center gap-1 font-display text-xl font-black ${apurado ? "latido text-teja" : "text-cielo-texto"}`} aria-label={`Quedan ${segundos} segundos`}>
+            <span role="timer" className={`cifras flex min-w-14 items-center gap-1 font-display text-xl font-black ${apurado ? "latido text-teja" : "text-cielo-texto"}`} aria-label={`Quedan ${segundos} segundos`}>
               <Timer aria-hidden size={20} /> {segundos}
             </span>
             <div className="h-4 flex-1 overflow-hidden rounded-full bg-papel-hundido" aria-hidden="true">
@@ -254,7 +261,7 @@ export function RetoRelampago({
                 style={{ width: `${ratio * 100}%`, transition: "width 100ms linear" }}
               />
             </div>
-            <span className="cifras flex min-w-14 items-center justify-end gap-1 font-display text-xl font-black text-oro-texto" aria-label={`${aciertos} aciertos`}>
+            <span role="status" className="cifras flex min-w-14 items-center justify-end gap-1 font-display text-xl font-black text-oro-texto" aria-label={`${aciertos} aciertos`}>
               <Zap aria-hidden size={20} className="fill-subrayador text-subrayador" />
               <span key={aciertos} className="rebote">{aciertos}</span>
             </span>

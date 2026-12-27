@@ -5,8 +5,9 @@ import { InterruptorTema } from "./interruptor-tema";
 import { Logo } from "./logo";
 
 const NAV_PUBLICA = [
-  { href: "/#oposiciones", texto: "Oposiciones" },
+  { href: "/test", texto: "Test" },
   { href: "/guias", texto: "Guías" },
+  { href: "/convocatorias", texto: "Convocatorias" },
 ] as const;
 
 /**
@@ -18,7 +19,7 @@ export function Cabecera({ derecha, inicio = "/" }: { derecha?: ReactNode | null
   return (
     <header className="sticky top-0 z-30 border-b border-filete/70 bg-papel/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-4">
-        <Link href={inicio} className="min-w-0 rounded-xl">
+        <Link href={inicio} className="min-w-0 rounded-xl" aria-label="Oposiciones Claras, inicio">
           <Logo />
         </Link>
         <div className="flex shrink-0 items-center gap-1">
@@ -36,7 +37,7 @@ export function Cabecera({ derecha, inicio = "/" }: { derecha?: ReactNode | null
         </div>
       </div>
       {publica && (
-        <nav aria-label="Secciones" className="grid grid-cols-2 border-t border-filete/70 md:hidden">
+        <nav aria-label="Secciones" className="grid grid-cols-3 border-t border-filete/70 md:hidden">
           {NAV_PUBLICA.map((e) => (
             <Link
               key={e.href}

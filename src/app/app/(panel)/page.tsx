@@ -10,6 +10,8 @@ import { TarjetaTestHoy } from "@/components/estudio/tarjeta-hoy";
 import { Avatar } from "@/components/ui/avatar";
 import { InstalarApp } from "@/components/app/instalar-app";
 import { Evento } from "@/components/evento";
+import { MedirConversion } from "@/components/medir-conversion";
+import { compraDesdeSesion } from "@/lib/analitica/compra";
 import { ClaraDice } from "@/components/mascota/bocadillo";
 import { Clara } from "@/components/mascota/clara";
 import { caminoTemas, cofreHoy, estadisticasUsuario, ligaSemanal } from "@/lib/datos/estudio";
@@ -166,6 +168,8 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
   const opo = datosOposicion(estudio?.oposicion);
   const esPolicia = estudio?.oposicion === "policia-nacional";
   const nuevo = (estudio?.respuestas_total ?? 0) === 0;
+  const sessionId = typeof q.session_id === "string" ? q.session_id : "";
+  const compra = q.suscripcion === "ok" && sessionId ? await compraDesdeSesion(sessionId, user.id) : null;
 
   const mensaje = !puedeLeccion
     ? `Ya has hecho tus ${CUOTA_GRATIS} preguntas gratis de hoy. Hazte Premium y sigue sin límite.`
@@ -186,6 +190,7 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
   return (
     <div className="flex flex-col gap-8">
       {q.suscripcion === "ok" && <Evento nombre="purchase" />}
+      {compra && <MedirConversion compra={compra} />}
       {q.suscripcion === "ok" && (
         <section className="relative overflow-hidden rounded-[1.25rem] border-2 border-[#a78bfa] bg-morado-suave p-5" role="status">
           <div className="confeti" aria-hidden="true">

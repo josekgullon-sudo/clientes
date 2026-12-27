@@ -90,9 +90,9 @@ export const TEXTOS: Record<string, TextoLegal> = {
             del contrato e interés legítimo en operar y mejorar el servicio.
           </li>
           <li>
-            <strong>Publicidad, solo si aceptas:</strong> si aceptas las cookies de Google Ads, Google registra que
-            llegaste desde uno de nuestros anuncios y si después te registras o te suscribes, para medir qué anuncios
-            funcionan. Base legal: tu consentimiento, que puedes retirar cuando quieras en la política de cookies.
+            <strong>Medición y publicidad, solo si aceptas:</strong> si aceptas, Google Analytics 4 mide el uso de la
+            web (incluido un registro o una compra, sin tu correo) y Google Ads registra si llegaste desde un anuncio.
+            Base legal: tu consentimiento, que puedes retirar cuando quieras en la política de cookies.
           </li>
           <li>
             <strong>Pagos y facturas:</strong> nombre, dirección de facturación, NIF si lo indicas y datos de la
@@ -121,7 +121,7 @@ export const TEXTOS: Record<string, TextoLegal> = {
           <li>Supabase (base de datos y acceso).</li>
           <li>Stripe (pagos y facturación).</li>
           <li>Vercel (alojamiento de la web y estadísticas de visitas sin cookies).</li>
-          <li>Google (Google Ireland Limited), solo si aceptas las cookies de Google Ads.</li>
+          <li>Google (Google Ireland Limited), solo si aceptas las cookies de medición (GA4) y de Google Ads.</li>
           <li>Resend (envío del código de acceso y de los avisos de estudio).</li>
         </ul>
         <p>
@@ -130,7 +130,7 @@ export const TEXTOS: Record<string, TextoLegal> = {
         </p>
         <p>
           No vendemos tus datos ni los cedemos para que otros te escriban. Los avisos los mandamos nosotros, y puedes
-          apagarlos. Lo único relacionado con anuncios de terceros son las cookies de Google Ads, y solo si las aceptas.
+          apagarlos. Google Analytics y Google Ads solo se cargan si las aceptas.
         </p>
         <h2>Tus derechos</h2>
         <p>
@@ -158,14 +158,14 @@ export const TEXTOS: Record<string, TextoLegal> = {
             necesitan tu consentimiento (artículo 22.2 de la LSSI), pero te informamos de ellas.
           </li>
           <li>
-            <strong>De publicidad (Google Ads):</strong> sirven para saber si llegaste desde uno de nuestros anuncios y
-            si después te registraste o te suscribiste. Solo se activan si pulsas «Aceptar» en el aviso de cookies. Si
-            rechazas o no eliges, no se cargan.
+            <strong>De medición (Google Analytics 4) y de publicidad (Google Ads):</strong> sirven para medir el uso de
+            la web y, si aceptas, saber si llegaste desde un anuncio. Solo se activan si pulsas «Aceptar». Si rechazas o
+            no eliges, no se cargan.
           </li>
         </ul>
         <p>
-          También usamos Google Analytics 4 (GA4) para medir visitas y acciones de estudio, como empezar un test o
-          calcular una nota. GA4 se carga en toda la web. Google Ads solo se activa si aceptas.
+          Google Analytics 4 mide visitas y acciones, como un registro, una compra, un test o la calculadora de nota.
+          No se carga sin tu consentimiento. Google Ads tampoco.
         </p>
         <p>
           Para contar visitas usamos Vercel Web Analytics, que no usa cookies ni identifica a la persona. Si en el
@@ -218,7 +218,7 @@ export const TEXTOS: Record<string, TextoLegal> = {
             </tr>
             <tr>
               <td>consentimiento-cookies (almacenamiento local)</td>
-              <td>Recordar si aceptaste o rechazaste las cookies de publicidad</td>
+              <td>Recordar si aceptaste o rechazaste las cookies de medición y publicidad</td>
               <td>Hasta que lo borras o cambias tu elección</td>
             </tr>
             <tr>
@@ -234,8 +234,8 @@ export const TEXTOS: Record<string, TextoLegal> = {
 
         <h2>Google Analytics 4 (GA4)</h2>
         <p>
-          GA4 usa cookies de Google para distinguir visitas y medir eventos de la web, como un test gratis o la
-          calculadora de nota. No las usamos para anuncios. Google Ads sigue pidiendo tu consentimiento.
+          GA4 usa cookies de Google para distinguir visitas y medir eventos de la web, como un test gratis, un registro
+          o una compra. Solo se carga si aceptas. No enviamos tu correo ni otros datos personales en esos eventos.
         </p>
         <table>
           <thead>

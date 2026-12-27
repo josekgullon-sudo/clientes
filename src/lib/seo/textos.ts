@@ -40,6 +40,7 @@ export function introLey(input: {
   enPagina: number;
   articulos: { articulo: string }[];
   temas: { numero: number; titulo: string; bloque: string }[];
+  slug?: string;
 }): string[] {
   const cuantas = input.enPagina === 10 ? "diez" : input.enPagina === 30 ? "treinta" : String(input.enPagina);
   const temas = input.temas.slice(0, 2);
@@ -55,11 +56,19 @@ export function introLey(input: {
         ? arts[0]
         : `${arts.slice(0, -1).join(", ")} y ${arts.at(-1)}`;
   const fecha = input.fecha
-    ? `La versión consolidada del BOE que usamos es la del ${fechaLarga(input.fecha)}.`
+    ? input.slug === "tue"
+      ? `La versión consolidada que usamos es la del ${fechaLarga(input.fecha)} (DOUE).`
+      : `La versión consolidada del BOE que usamos es la del ${fechaLarga(input.fecha)}.`
     : "Si el banco no fecha el consolidado, contrasta el artículo en el BOE.";
+  const apertura =
+    input.slug === "tue"
+      ? `Este test TUE reúne ${cuantas} preguntas del Tratado de la Unión Europea. Las haces gratis y sin cuenta. Entra en Auxiliar, Policía, Guardia Civil y otras oposiciones. No son el examen: lo pone la Administración. Cada respuesta se apoya en el texto consolidado, no en un resumen.`
+      : input.slug === "ley-7-1985"
+        ? `Este test de la Ley 7/1985 reúne ${cuantas} preguntas de las Bases del Régimen Local. Las haces gratis y sin cuenta. Sirve para Auxiliar, Policía Local y otras oposiciones donde entra el municipio. No son el examen: lo pone la Administración. Cada respuesta se apoya en el texto consolidado del BOE, no en un resumen.`
+        : `Estas ${cuantas} preguntas son ${deNorma(input.nombre)}. Las haces gratis y sin cuenta, para preparar el Auxiliar Administrativo del Estado. No son el examen: lo pone la Administración. Cada respuesta se apoya en el texto consolidado del BOE, no en un resumen.`;
 
   return [
-    `Estas ${cuantas} preguntas son ${deNorma(input.nombre)}. Las haces gratis y sin cuenta, para preparar el Auxiliar Administrativo del Estado. No son el examen: lo pone la Administración. Cada respuesta se apoya en el texto consolidado del BOE, no en un resumen.`,
+    apertura,
     `En el banco hay ${input.total} preguntas validadas ${deNorma(input.nombreCorto)}. Aquí ves ${input.enPagina}, las mismas durante una semana, en tandas de diez. Hay cuatro opciones y una sola correcta. Un fallo resta un tercio, como en la convocatoria del BOE (BOE-A-2025-26262). Si la dejas en blanco, no resta.`,
     `${fecha} Los artículos que más aparecen ahora son ${artsTxt}. No son los únicos que pueden caer. Sirven para abrir la ley por el precepto justo, en vez de releerla entera.`,
     `Esta norma se estudia sobre todo en ${temasTxt}. Si fallas, mira el artículo antes de seguir. Desde aquí saltas a otra norma o al índice de test.`,

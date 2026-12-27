@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Boton } from "@/components/boton";
 import type { PreguntaTest } from "@/lib/test/tipos";
 import { evento } from "@/components/evento";
@@ -28,6 +28,12 @@ export function TestConIntro({
   children: ReactNode;
 }) {
   const [empezado, setEmpezado] = useState(false);
+  useEffect(() => {
+    document.body.dataset.testActivo = empezado ? "1" : "0";
+    return () => {
+      delete document.body.dataset.testActivo;
+    };
+  }, [empezado]);
   const tandas = partirEnTandas(preguntas);
   const textoEmpezar =
     tandas.length > 1

@@ -1,5 +1,3 @@
-import { SITIO } from "@/lib/sitio";
-
 /** Marca: la cara de Clara, el rotulador fluorescente, asomando bajo su capuchón. Colores fijos de marca. */
 export function MarcaLogo({ className = "size-8" }: { className?: string }) {
   return (
@@ -25,9 +23,9 @@ export function MarcaLogo({ className = "size-8" }: { className?: string }) {
 
 export function Logo() {
   return (
-    <span className="inline-flex items-center gap-2" aria-label={SITIO.nombre}>
+    <span className="inline-flex items-center gap-2">
       <MarcaLogo className="size-9" />
-      <span className="font-display text-[1.1875rem] leading-none font-black tracking-tight whitespace-nowrap sm:text-[1.3125rem]" aria-hidden="true">
+      <span className="font-display text-[1.1875rem] leading-none font-black tracking-tight whitespace-nowrap sm:text-[1.3125rem]">
         <span className="text-pino">Oposiciones</span> <span className="subrayado">Claras</span>
       </span>
     </span>

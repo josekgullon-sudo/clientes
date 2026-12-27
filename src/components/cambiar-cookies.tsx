@@ -13,7 +13,12 @@ export function CambiarCookies() {
     return alCambiarConsentimiento(setValor);
   }, []);
 
-  const texto = valor === "si" ? "Has aceptado las cookies de Google Ads." : valor === "no" ? "Has rechazado las cookies de Google Ads." : "Aún no has elegido: Google Ads no está activo.";
+  const texto =
+    valor === "si"
+      ? "Has aceptado las cookies de medición y de Google Ads."
+      : valor === "no"
+        ? "Has rechazado las cookies de medición y de Google Ads."
+        : "Aún no has elegido: Google Analytics y Google Ads no están activos.";
 
   return (
     <div className="not-prose my-4 flex flex-col gap-3 rounded-2xl border-2 border-filete bg-superficie p-4 sm:flex-row sm:items-center">

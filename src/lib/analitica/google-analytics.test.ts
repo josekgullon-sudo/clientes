@@ -45,4 +45,15 @@ describe("Google Analytics 4", () => {
     expect(gtag).toHaveBeenCalledWith("event", "calculadora_nota_calculada", { oposicion: "aux-age" });
     vi.unstubAllGlobals();
   });
+
+  it("guarda el evento si gtag aún no está y lo envía al vaciar la cola", async () => {
+    const { vaciarColaGa } = await import("./google-analytics");
+    vi.stubGlobal("window", {});
+    enviarEventoGa("sign_up", { method: "email" });
+    const gtag = vi.fn();
+    vi.stubGlobal("window", { gtag });
+    vaciarColaGa();
+    expect(gtag).toHaveBeenCalledWith("event", "sign_up", { method: "email" });
+    vi.unstubAllGlobals();
+  });
 });

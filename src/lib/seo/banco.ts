@@ -394,13 +394,15 @@ export function slugPublicoTema(oposicion: string, numero: number): string | nul
 }
 
 export function resumenBanco() {
-  const { filas, temas, porTema, totalValidadas } = cargar();
+  const { filas, temas, porTema, temasOtras, totalValidadas } = cargar();
   const conPreguntas = temas.filter((t) => (porTema.get(t.numero)?.length ?? 0) > 0);
+  const temasOtrasConTest = [...temasOtras.values()].reduce((n, lista) => n + lista.length, 0);
   return {
     preguntas: filas.length,
     preguntasValidadas: totalValidadas,
     temas: temas.length,
     temasConPreguntas: conPreguntas.length,
+    temasConTest: conPreguntas.length + temasOtrasConTest,
     temasSinPreguntas: temas.filter((t) => !porTema.get(t.numero)?.length),
   };
 }

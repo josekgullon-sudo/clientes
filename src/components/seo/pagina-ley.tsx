@@ -12,6 +12,7 @@ import { deNorma, introLey, introLeyOposiciones } from "@/lib/seo/textos";
 import { BandaOposicion } from "@/components/seo/banda-oposicion";
 import { CtaBanco } from "@/components/seo/cta-banco";
 import { encuadreDePagina } from "@/lib/seo/conversion";
+import { ExploraSitio } from "@/components/seo/explora-sitio";
 import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
 
 export function PaginaLey({
@@ -43,6 +44,7 @@ export function PaginaLey({
         enPagina: pagina.preguntas.length,
         articulos: pagina.articulos,
         temas: pagina.temasRelacionados,
+        slug: pagina.slug,
       });
 
   const faq = [
@@ -266,6 +268,7 @@ export function PaginaLey({
         </section>
 
         <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
+        <ExploraSitio />
       </main>
       <Pie />
     </>

@@ -25,6 +25,26 @@ type VentanaGa = {
   gtag?: (...args: unknown[]) => void;
 };
 
+const cola: { nombre: string; params?: Record<string, string | number | boolean> }[] = [];
+
+function gtagActual() {
+  if (typeof window === "undefined") return null;
+  const gtag = (window as Window & VentanaGa).gtag;
+  return typeof gtag === "function" ? gtag : null;
+}
+
+/** Vacía eventos pendientes cuando gtag ya está cargado. */
+export function vaciarColaGa() {
+  const gtag = gtagActual();
+  if (!gtag) return;
+  while (cola.length > 0) {
+    const ev = cola.shift();
+    if (!ev) break;
+    if (ev.params) gtag("event", ev.nombre, ev.params);
+    else gtag("event", ev.nombre);
+  }
+}
+
 /**
  * Envía un evento a GA4. No hace nada en el servidor, en tests o si gtag aún no está.
  * Nunca lanza: el embudo público no puede romperse por la analítica.
@@ -32,11 +52,32 @@ type VentanaGa = {
 export function enviarEventoGa(nombre: string, params?: Record<string, string | number | boolean>): void {
   try {
     if (typeof window === "undefined") return;
-    const gtag = (window as Window & VentanaGa).gtag;
-    if (typeof gtag !== "function") return;
+    const gtag = gtagActual();
+    if (!gtag) {
+      cola.push({ nombre, params });
+      return;
+    }
+    vaciarColaGa();
     if (params) gtag("event", nombre, params);
     else gtag("event", nombre);
   } catch {
     /* sin gtag: la página sigue igual */
   }
+}
+
+/** Parámetros de purchase admitidos: sin correo, nombre ni otros datos personales. */
+export function paramsPurchase(input: {
+  transaction_id: string;
+  value: number;
+  currency: string;
+  item_id: string;
+  item_name: string;
+}): Record<string, string | number> {
+  return {
+    transaction_id: input.transaction_id,
+    value: input.value,
+    currency: input.currency,
+    item_id: input.item_id,
+    item_name: input.item_name,
+  };
 }

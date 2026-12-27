@@ -38,6 +38,8 @@ export function descripcionSeo(texto: string): string {
 }
 
 export function tituloLey(nombreCorto: string, auxiliar: boolean): string {
+  if (nombreCorto === "TUE") return "Test TUE: Tratado de la Unión Europea";
+  if (nombreCorto === "Ley 7/1985") return "Test Ley 7/1985 régimen local";
   const nombre = nombreCorto.startsWith("LO ") ? `Ley Orgánica ${nombreCorto.slice(3)}` : nombreCorto;
   const candidato = `Test ${nombre} gratis`;
   if (candidato.length <= MAX_TITULO) return candidato;
@@ -62,6 +64,16 @@ export function descripcionLey(input: {
       : input.preguntas > 10
         ? `Hasta ${input.preguntas} preguntas gratis`
         : `${input.preguntas} preguntas gratis`;
+  if (input.nombreCorto === "TUE") {
+    return descripcionSeo(
+      `${cuantas} del Tratado de la Unión Europea (TUE). Cada respuesta, explicada con el artículo. Practica el test TUE gratis, sin registro.`,
+    );
+  }
+  if (input.nombreCorto === "Ley 7/1985") {
+    return descripcionSeo(
+      `${cuantas} de la Ley 7/1985 de Bases del Régimen Local. Cada respuesta, explicada con el artículo del BOE. Test gratis, sin registro.`,
+    );
+  }
   if (input.auxiliar) {
     return descripcionSeo(
       `${cuantas} de ${input.nombreCorto} para preparar el Auxiliar Administrativo del Estado. Cada respuesta, explicada con el artículo del BOE. Sin registro.`,

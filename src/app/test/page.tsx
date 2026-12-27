@@ -27,6 +27,7 @@ import { indiceMaterias, indiceOtrasOposiciones, paginaPublica, rutasPublicas } 
 import { LEYES_DESTACADAS } from "@/lib/seo/materias";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
 import { ENLACES_OPOSICIONES, landingDeOposicion, urlAbsoluta } from "@/lib/sitio";
+import { ExploraSitio } from "@/components/seo/explora-sitio";
 import { tituloCorto } from "@/lib/tema";
 
 const ICONOS: Record<string, LucideIcon> = {
@@ -130,7 +131,7 @@ export default function IndiceTest() {
                   className="flex min-h-12 items-center justify-between rounded-2xl border-2 border-filete bg-superficie px-4 font-semibold hover:border-pino/50"
                 >
                   <span>
-                    {o.nombre}
+                    Test de {o.nombre}
                     <span className="ml-2 text-sm font-semibold text-pizarra">{o.detalle}</span>
                   </span>
                   <ArrowRight aria-hidden size={16} className="text-pino" />
@@ -311,6 +312,7 @@ export default function IndiceTest() {
             <EnlaceBoton href="/entrar?registro=1">Crear cuenta gratis</EnlaceBoton>
           </div>
         </section>
+        <ExploraSitio titulo="Guías, convocatorias y plan" />
       </main>
       <Pie />
     </>

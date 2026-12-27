@@ -4,7 +4,7 @@ vi.mock("server-only", () => ({}));
 
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
-import { detalleOposicion, indiceMaterias, paginaPublica, rutasPublicas, slugPublicoTema, temasDePrograma } from "./banco";
+import { detalleOposicion, indiceMaterias, paginaPublica, resumenBanco, rutasPublicas, slugPublicoTema, temasDePrograma } from "./banco";
 import { temasParaPlan } from "./plan-estudio-datos";
 import { MATERIAS, MINIMO_MATERIA } from "./materias";
 import { INDICE_GUIAS, TODAS_LAS_GUIAS } from "./guias";
@@ -376,6 +376,16 @@ describe("micronichos de psicotécnicos, leyes y ofimática", () => {
     expect(paginaPublica("constitucion")?.dondeSePregunta.length).toBeGreaterThan(1);
   });
 });
+
+describe("cifras reales del banco", () => {
+  it("cuenta las preguntas validadas de toda la web y los temas con test", () => {
+    const banco = resumenBanco();
+    expect(banco.preguntasValidadas).toBeGreaterThan(banco.preguntas);
+    expect(banco.temasConTest).toBeGreaterThan(banco.temasConPreguntas);
+    expect(banco.preguntasValidadas).toBeGreaterThan(5000);
+  });
+});
+
 
 describe("plan de estudio", () => {
   it("usa los temas reales y solo enlaza tests públicos existentes", () => {

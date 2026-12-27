@@ -1,5 +1,6 @@
 import "server-only";
 import { cookies } from "next/headers";
+import { COOKIE_ALTA, metodoAltaValido } from "@/lib/analitica/conversiones";
 import { supabaseAdmin, supabaseServidor } from "@/lib/supabase/servidor";
 import { COOKIE_ORIGEN, COOKIE_ORIGEN_ALTA, limpiarOrigen, type Origen } from "./origen";
 
@@ -102,6 +103,7 @@ export async function alEntrar() {
     if (!perfil) {
       await registrarEvento("registro");
       await guardarOrigenAlta();
+      await marcarAltaGa();
       const { intentarBienvenida } = await import("@/lib/email/enviar");
       await intentarBienvenida();
     }
@@ -127,6 +129,27 @@ export async function fijarOrigenAlta(bruto: FormDataEntryValue | null) {
     });
   } catch {
     /* el alta sigue sin el origen */
+  }
+}
+
+/** Cookie corta para que el cliente envíe sign_up una vez, sin datos personales. */
+async function marcarAltaGa() {
+  try {
+    const supabase = await supabaseServidor();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+    const metodo = metodoAltaValido(user?.app_metadata?.provider);
+    const almacen = await cookies();
+    almacen.set(COOKIE_ALTA, metodo, {
+      httpOnly: false,
+      sameSite: "lax",
+      secure: process.env.NODE_ENV === "production",
+      path: "/",
+      maxAge: 60 * 10,
+    });
+  } catch {
+    /* el alta sigue aunque no se pueda medir */
   }
 }
 
