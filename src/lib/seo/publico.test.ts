@@ -99,7 +99,38 @@ describe("sitemap y robots", () => {
     expect(mapa.sitemap).toBe(urlAbsoluta("/sitemap.xml"));
     expect(String(mapa.sitemap)).not.toMatch(DOBLE_BARRA);
   });
+
+  it("bloquea /admin y /admin/x y deja pasar /administrativo-estado", () => {
+    const mapa = robots();
+    const reglas = Array.isArray(mapa.rules) ? mapa.rules[0] : mapa.rules;
+    const disallow = [reglas.disallow ?? []].flat();
+    const allow = [reglas.allow ?? []].flat();
+    expect(disallow).toContain("/admin/");
+    expect(disallow).toContain("/admin$");
+    expect(disallow).not.toContain("/admin");
+    expect(rutaBloqueadaPorRobots("/admin", allow, disallow)).toBe(true);
+    expect(rutaBloqueadaPorRobots("/admin/x", allow, disallow)).toBe(true);
+    expect(rutaBloqueadaPorRobots("/administrativo-estado", allow, disallow)).toBe(false);
+  });
 });
+
+/** Coincidencia de prefijo de Google: `$` cierra el path; `*` es comodín. Gana la regla más larga; en empate, Allow. */
+function coincidePatronRobots(ruta: string, patron: string): boolean {
+  const cierra = patron.endsWith("$");
+  const cuerpo = cierra ? patron.slice(0, -1) : patron;
+  const escapado = cuerpo.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*");
+  return new RegExp(`^${escapado}${cierra ? "$" : ""}`).test(ruta);
+}
+
+function rutaBloqueadaPorRobots(ruta: string, allow: string[], disallow: string[]): boolean {
+  let mejorAllow = -1;
+  let mejorDisallow = -1;
+  for (const regla of allow) if (coincidePatronRobots(ruta, regla)) mejorAllow = Math.max(mejorAllow, regla.length);
+  for (const regla of disallow) if (coincidePatronRobots(ruta, regla)) mejorDisallow = Math.max(mejorDisallow, regla.length);
+  if (mejorDisallow < 0) return false;
+  if (mejorAllow < 0) return true;
+  return mejorDisallow > mejorAllow;
+}
 
 describe("páginas indexables", () => {
   it("dan a /reto y a las legales su propio canonical", () => {
