@@ -15,6 +15,7 @@ import { encuadreDePagina } from "@/lib/seo/conversion";
 import { ExploraSitio } from "@/components/seo/explora-sitio";
 import { CabeceraPrueba } from "@/components/seo/cabecera-prueba";
 import { ANCHO_ESCRITORIO } from "@/lib/ui/ancho-escritorio";
+import { GUIA_POR_LEY } from "@/lib/seo/guias-normas";
 import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
 
 export function PaginaLey({
@@ -70,6 +71,7 @@ export function PaginaLey({
 
   const landing = landingDePaginaPublica(pagina);
   const encuadre = encuadreDePagina(pagina);
+  const guiaNorma = GUIA_POR_LEY[pagina.slug];
   const jsonLd = [
     pagina.preguntas.length > 0
       ? {
@@ -206,6 +208,15 @@ export function PaginaLey({
         )}
 
         <CtaBanco totalBanco={pagina.totalBanco} muestra={pagina.preguntas.length} oposicion={encuadre.oposicionCta} />
+
+        {guiaNorma && (
+          <p className="mt-8">
+            <Link href={guiaNorma.href} className="tarjeta flex min-h-14 items-center justify-between gap-3 px-4 py-3 hover:border-pino/50">
+              <span className="font-semibold">{guiaNorma.texto}</span>
+              <ArrowRight aria-hidden size={18} className="text-pino" />
+            </Link>
+          </p>
+        )}
 
         {otras.length > 0 && (
           <section aria-labelledby="otras" className="mt-12">

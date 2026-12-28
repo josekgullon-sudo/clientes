@@ -6,6 +6,7 @@ import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { PlanificadorEstudio } from "@/components/seo/planificador-estudio";
 import { temasParaPlan } from "@/lib/seo/plan-estudio-datos";
+import { GUIAS_NORMAS_POR_OPOSICION } from "@/lib/seo/guias-normas";
 import type { PlanEstudioSeo } from "@/lib/seo/planes-estudio";
 import { hoyMadrid } from "@/lib/seo/seleccion";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
@@ -14,6 +15,7 @@ import { trajeDe } from "@/lib/traje";
 export function PaginaPlanEstudio({ plan }: { plan: PlanEstudioSeo }) {
   const temas = temasParaPlan(plan.oposicion);
   const fechaHoy = hoyMadrid();
+  const guiasNorma = GUIAS_NORMAS_POR_OPOSICION[plan.oposicion] ?? [];
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -118,6 +120,26 @@ export function PaginaPlanEstudio({ plan }: { plan: PlanEstudioSeo }) {
             <PlanificadorEstudio oposicion={plan.oposicion} nombre={plan.nombreMiga} temas={temas} fechaHoy={fechaHoy} />
           </div>
         </section>
+
+        {guiasNorma.length > 0 && (
+          <section aria-labelledby="normas-plan" className="px-4 pb-8">
+            <div className="mx-auto max-w-3xl">
+              <h2 id="normas-plan" className="font-display text-2xl font-extrabold">
+                Normas que te conviene tener fichadas
+              </h2>
+              <ul className="mt-4 flex flex-col gap-2">
+                {guiasNorma.map((g) => (
+                  <li key={g.href}>
+                    <Link href={g.href} className="tarjeta flex min-h-14 items-center justify-between gap-3 px-4 py-3 hover:border-pino/50">
+                      <span className="font-semibold">{g.texto}</span>
+                      <ChevronRight aria-hidden size={18} className="text-pino" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
 
         <section aria-labelledby="faq" className="bloque border-t border-filete">
           <div className="mx-auto max-w-3xl px-4">

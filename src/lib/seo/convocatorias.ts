@@ -177,6 +177,9 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar AGE" },
       { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar AGE" },
       { href: "/guias/auxiliar-administrativo-vs-administrativo-estado", texto: "Auxiliar o Administrativo del Estado" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     faq: [
       {
@@ -285,6 +288,9 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/sueldo-administrativo-estado", texto: "Sueldo de Administrativo" },
       { href: "/guias/requisitos-administrativo-estado", texto: "Requisitos de Administrativo" },
       { href: "/guias/auxiliar-administrativo-vs-administrativo-estado", texto: "Auxiliar o Administrativo del Estado" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     faq: [
       {
@@ -389,6 +395,9 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/como-preparar-agente-hacienda", texto: "Cómo preparar Agente de Hacienda" },
       { href: "/guias/sueldo-agente-hacienda", texto: "Sueldo de Agente de Hacienda" },
       { href: "/guias/requisitos-agente-hacienda", texto: "Requisitos de Agente de Hacienda" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     faq: [
       {
@@ -498,6 +507,8 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/sueldo-tramitacion-procesal", texto: "Sueldo de Tramitación Procesal" },
       { href: "/guias/requisitos-tramitacion-procesal", texto: "Requisitos de Tramitación Procesal" },
       { href: "/guias/tramitacion-procesal-vs-auxilio-judicial", texto: "Tramitación o Auxilio Judicial" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     faq: [
       {
@@ -605,6 +616,8 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/sueldo-auxilio-judicial", texto: "Sueldo de Auxilio Judicial" },
       { href: "/guias/requisitos-auxilio-judicial", texto: "Requisitos de Auxilio Judicial" },
       { href: "/guias/tramitacion-procesal-vs-auxilio-judicial", texto: "Tramitación o Auxilio Judicial" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     faq: [
       {
@@ -716,6 +729,7 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/sueldo-policia-nacional", texto: "Sueldo de Policía Nacional" },
       { href: "/guias/requisitos-policia-nacional", texto: "Requisitos de Policía Nacional" },
       { href: "/guias/policia-nacional-vs-guardia-civil", texto: "Policía Nacional o Guardia Civil" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     faq: [
       {
@@ -824,6 +838,8 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/requisitos-guardia-civil", texto: "Requisitos de Guardia Civil" },
       { href: "/guias/policia-nacional-vs-guardia-civil", texto: "Policía Nacional o Guardia Civil" },
       { href: "/guias/guardia-civil-vs-policia-local", texto: "Guardia Civil o Policía Local" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     faq: [
       {
@@ -931,6 +947,9 @@ export const FICHAS_CONVOCATORIA: FichaConvocatoria[] = [
       { href: "/guias/sueldo-policia-local-andalucia", texto: "Sueldo de Policía Local" },
       { href: "/guias/requisitos-policia-local-andalucia", texto: "Requisitos de Policía Local" },
       { href: "/guias/guardia-civil-vs-policia-local", texto: "Guardia Civil o Policía Local" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     faq: [
       {

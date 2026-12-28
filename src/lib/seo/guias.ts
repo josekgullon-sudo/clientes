@@ -39,6 +39,8 @@ export type GuiaSeo = {
   relacionadas?: EnlaceGuia[];
   fuentes?: string[];
   tituloBloques?: string;
+  tituloPlan?: string;
+  textoPlan?: string;
   comparativa?: {
     nombreA: string;
     landingA: string;
@@ -76,6 +78,7 @@ export const GUIAS: GuiaSeo[] = [
       { href: "/guias/sueldo-policia-nacional", texto: "Sueldo de Policía Nacional" },
       { href: "/guias/requisitos-policia-nacional", texto: "Requisitos de Policía Nacional" },
       { href: "/plan-estudio/policia-nacional", texto: "Plan de estudio de Policía Nacional" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     examen: [
       { n: "100", l: "preguntas en la primera prueba" },
@@ -166,6 +169,9 @@ export const GUIAS: GuiaSeo[] = [
       { href: "/guias/sueldo-auxiliar-administrativo", texto: "Sueldo de Auxiliar Administrativo" },
       { href: "/guias/requisitos-auxiliar-administrativo", texto: "Requisitos de Auxiliar Administrativo" },
       { href: "/plan-estudio/auxiliar-administrativo", texto: "Plan de estudio de Auxiliar Administrativo" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     examen: [
       { n: "110", l: "preguntas (60 + 50)" },
@@ -250,6 +256,9 @@ export const GUIAS: GuiaSeo[] = [
       { href: "/guias/sueldo-administrativo-estado", texto: "Sueldo de Administrativo del Estado" },
       { href: "/guias/requisitos-administrativo-estado", texto: "Requisitos de Administrativo del Estado" },
       { href: "/plan-estudio/administrativo-estado", texto: "Plan de estudio de Administrativo del Estado" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     examen: [
       { n: "70", l: "preguntas en el cuestionario" },
@@ -322,10 +331,11 @@ export const GUIAS: GuiaSeo[] = [
 import { GUIAS_EXTRA } from "./guias-extra";
 import { GUIAS_CUERPOS } from "./guias-cuerpos";
 import { GUIAS_COMPARATIVAS } from "./guias-comparativas";
+import { GUIAS_NORMAS } from "./guias-normas";
 
-export { GUIAS_EXTRA, GUIAS_CUERPOS, GUIAS_COMPARATIVAS };
+export { GUIAS_EXTRA, GUIAS_CUERPOS, GUIAS_COMPARATIVAS, GUIAS_NORMAS };
 
-export const TODAS_LAS_GUIAS: GuiaSeo[] = [...GUIAS, ...GUIAS_EXTRA, ...GUIAS_CUERPOS, ...GUIAS_COMPARATIVAS];
+export const TODAS_LAS_GUIAS: GuiaSeo[] = [...GUIAS, ...GUIAS_EXTRA, ...GUIAS_CUERPOS, ...GUIAS_COMPARATIVAS, ...GUIAS_NORMAS];
 
 export function guiaPorSlug(slug: string): GuiaSeo | undefined {
   return TODAS_LAS_GUIAS.find((g) => g.slug === slug);
@@ -333,6 +343,7 @@ export function guiaPorSlug(slug: string): GuiaSeo | undefined {
 
 export const GRUPOS_GUIAS = [
   "Comparativas",
+  "Normas del examen",
   "Policía Nacional",
   "Auxiliar Administrativo",
   "Administrativo del Estado",
@@ -347,6 +358,6 @@ export const GRUPOS_GUIAS = [
 export const INDICE_GUIAS = {
   titulo: "Guías para opositar",
   descripcion:
-    "Guías para preparar Policía, Guardia Civil, Policía Local, Correos, Auxiliar, Administrativo, Hacienda y Justicia: examen y test.",
+    "Guías para opositar: examen, sueldo, requisitos y normas clave como la Ley 39/2015, el TUE y la Ley 7/1985. Test de cada oposición.",
   ruta: "/guias",
 };

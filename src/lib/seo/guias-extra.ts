@@ -91,6 +91,9 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/guias/requisitos-agente-hacienda", texto: "Requisitos de Agente de Hacienda" },
       { href: "/agente-hacienda", texto: "Test de Agente de Hacienda" },
       { href: "/plan-estudio/agente-hacienda", texto: "Plan de estudio de Agente de Hacienda" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
   },
   {
@@ -182,6 +185,8 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/auxilio-judicial", texto: "Test de Auxilio Judicial" },
       { href: "/guias/como-preparar-auxilio-judicial", texto: "Cómo preparar Auxilio Judicial" },
       { href: "/plan-estudio/tramitacion-procesal", texto: "Plan de estudio de Tramitación Procesal" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
   },
   {
@@ -303,6 +308,8 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/tramitacion-procesal", texto: "Test de Tramitación Procesal" },
       { href: "/guias/como-preparar-tramitacion-procesal", texto: "Cómo preparar Tramitación Procesal" },
       { href: "/plan-estudio/auxilio-judicial", texto: "Plan de estudio de Auxilio Judicial" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
   },
   {
@@ -720,6 +727,8 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/policia", texto: "También preparamos Policía Nacional" },
       { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
       { href: "/policia-local-andalucia", texto: "También preparamos Policía Local de Andalucía" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
     ],
     examen: [
       { n: "100", l: "preguntas de conocimientos" },
@@ -1016,6 +1025,9 @@ export const GUIAS_EXTRA: GuiaSeo[] = [
       { href: "/guardia-civil", texto: "También preparamos Guardia Civil" },
       { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
       { href: "/guias/como-preparar-guardia-civil", texto: "Cómo preparar Guardia Civil" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     examen: [
       { n: "100", l: "preguntas del cuestionario" },

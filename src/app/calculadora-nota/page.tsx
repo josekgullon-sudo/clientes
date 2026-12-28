@@ -166,6 +166,21 @@ export default async function PaginaCalculadoraNota({ searchParams }: PageProps<
                 Ver convocatorias, fechas de examen y notas de corte
               </Link>
             </p>
+            <ul className="mt-6 flex flex-col gap-2">
+              {[
+                { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+                { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+                { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
+                { href: "/plan-estudio", texto: "Plan de estudio por oposición" },
+              ].map((g) => (
+                <li key={g.href}>
+                  <Link href={g.href} className="tarjeta flex min-h-14 items-center justify-between gap-3 px-4 py-3 hover:border-pino/50">
+                    <span className="font-semibold">{g.texto}</span>
+                    <ChevronRight aria-hidden size={18} className="text-pino" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

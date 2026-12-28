@@ -117,6 +117,9 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/plan-estudio/auxiliar-administrativo", texto: "Plan de estudio de Auxiliar Administrativo" },
       { href: "/convocatorias/auxiliar-administrativo", texto: "Convocatoria, fecha y nota de corte" },
       { href: "/guias/auxiliar-administrativo-vs-administrativo-estado", texto: "Auxiliar o Administrativo del Estado" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
@@ -202,6 +205,9 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/plan-estudio/administrativo-estado", texto: "Plan de estudio de Administrativo del Estado" },
       { href: "/convocatorias/administrativo-estado", texto: "Convocatoria, fecha y nota de corte" },
       { href: "/guias/auxiliar-administrativo-vs-administrativo-estado", texto: "Auxiliar o Administrativo del Estado" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     aviso:
       "Web independiente. No pertenece al INAP ni a la Administración General del Estado. La convocatoria oficial se publica en el BOE y en el INAP.",
@@ -282,6 +288,9 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/plan-estudio/agente-hacienda", texto: "Plan de estudio de Agente de Hacienda" },
       { href: "/convocatorias/agente-hacienda", texto: "Convocatoria, fecha y nota de corte" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     aviso:
       "Web independiente. No pertenece a la Agencia Tributaria ni al Ministerio de Hacienda. La convocatoria oficial se publica en el BOE y en la web de la AEAT.",
@@ -368,6 +377,8 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/convocatorias/tramitacion-procesal", texto: "Convocatoria, fecha y nota de corte" },
       { href: "/auxilio-judicial", texto: "También preparamos Auxilio Judicial" },
       { href: "/guias/tramitacion-procesal-vs-auxilio-judicial", texto: "Tramitación o Auxilio Judicial" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     aviso:
       "Web independiente. No pertenece al Ministerio de Justicia. La convocatoria oficial se publica en el BOE y en la web del Ministerio de Justicia.",
@@ -450,6 +461,8 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/convocatorias/auxilio-judicial", texto: "Convocatoria, fecha y nota de corte" },
       { href: "/tramitacion-procesal", texto: "También preparamos Tramitación Procesal" },
       { href: "/guias/tramitacion-procesal-vs-auxilio-judicial", texto: "Tramitación o Auxilio Judicial" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     aviso:
       "Web independiente. No pertenece al Ministerio de Justicia. La convocatoria oficial se publica en el BOE y en la web del Ministerio de Justicia.",
@@ -542,6 +555,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guardia-civil", texto: "También preparamos Guardia Civil" },
       { href: "/policia-local-andalucia", texto: "También preparamos Policía Local de Andalucía" },
       { href: "/guias/policia-nacional-vs-guardia-civil", texto: "Policía Nacional o Guardia Civil" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     aviso:
       "Web independiente. No pertenece a la Policía Nacional ni al Ministerio del Interior y no usa sus escudos ni emblemas. La convocatoria oficial se publica en el BOE y en la web de la Policía Nacional.",
@@ -630,6 +644,8 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/policia-local-andalucia", texto: "También preparamos Policía Local de Andalucía" },
       { href: "/guias/policia-nacional-vs-guardia-civil", texto: "Policía Nacional o Guardia Civil" },
       { href: "/guias/guardia-civil-vs-policia-local", texto: "Guardia Civil o Policía Local" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     aviso:
       "Web independiente. No pertenece a la Guardia Civil ni al Ministerio del Interior o de Defensa. La convocatoria oficial se publica en el BOE y en la web de la Guardia Civil.",
@@ -717,6 +733,9 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/policia", texto: "También preparamos Policía Nacional" },
       { href: "/guardia-civil", texto: "También preparamos Guardia Civil" },
       { href: "/guias/guardia-civil-vs-policia-local", texto: "Guardia Civil o Policía Local" },
+      { href: "/guias/ley-7-1985-regimen-local", texto: "Ley 7/1985: lo que cae en el examen" },
+      { href: "/guias/ley-39-2015-procedimiento-administrativo", texto: "Ley 39/2015: lo que cae en el examen" },
+      { href: "/guias/tue-derecho-union-europea", texto: "TUE y Derecho de la UE" },
     ],
     aviso:
       "Web independiente. No pertenece a ningún ayuntamiento andaluz ni a la Junta de Andalucía. La convocatoria oficial se publica en el BOP, el BOJA y el BOE.",

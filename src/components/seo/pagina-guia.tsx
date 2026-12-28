@@ -69,7 +69,10 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
               </Link>
             </nav>
             <p className="antetitulo mt-6">Guía práctica</p>
-            <h1 className="mt-2 font-display text-[2rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.75rem]">{guia.h1}</h1>
+            <div className="mt-2 flex items-start justify-between gap-3">
+              <h1 className="font-display text-[2rem] leading-[1.12] font-extrabold tracking-tight md:text-[2.75rem]">{guia.h1}</h1>
+              <Clara pose="senala" traje={trajeDe(guia.oposicion)} className="size-20 shrink-0" titulo="Clara te señala la guía" />
+            </div>
             <p className="mt-4 text-lg text-tinta">{guia.entradilla}</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               {guia.comparativa ? (
@@ -216,9 +219,9 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
             <div className="mx-auto max-w-3xl px-4">
               <p className="antetitulo">Orientativo</p>
               <h2 id="plan" className="mt-2 font-display text-3xl font-extrabold">
-                Un plan de tres meses
+                {guia.tituloPlan ?? "Un plan de tres meses"}
               </h2>
-              <p className="mt-2 text-pizarra">No es un calendario oficial. Ajústalo a tu fecha y a las horas que tengas.</p>
+              <p className="mt-2 text-pizarra">{guia.textoPlan ?? "No es un calendario oficial. Ajústalo a tu fecha y a las horas que tengas."}</p>
               <ol className="mt-6 grid gap-3">
                 {guia.plan.map((p, i) => (
                   <li key={p.t} className="tarjeta flex gap-4 p-5">
