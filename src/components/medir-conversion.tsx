@@ -10,6 +10,15 @@ import {
   marcarEnviado,
   yaEnviado,
 } from "@/lib/analitica/conversiones";
+import {
+  enviarCompraX,
+  guardarCompraXPendiente,
+  leerCompraXPendiente,
+  claveCompraX,
+  limpiarSessionIdDeUrl,
+  payloadCompraX,
+  vaciarColaX,
+} from "@/lib/analitica/x-ads";
 import { alCambiarConsentimiento, leerConsentimiento } from "@/lib/legal/consentimiento";
 
 type Compra = {
@@ -18,6 +27,9 @@ type Compra = {
   currency: string;
   item_id: string;
   item_name: string;
+  pagado?: boolean;
+  importeCentimos?: number | null;
+  email?: string | null;
 };
 
 const CLAVE_COMPRA_PENDIENTE = "ga4-purchase-pendiente";
@@ -50,10 +62,25 @@ function borrarCompraPendiente() {
   }
 }
 
-/** Envía sign_up o purchase una sola vez, sin correo ni otros datos personales. */
+/** Envía sign_up o purchase una sola vez. GA4 va sin correo; X solo si el pago está cobrado. */
 export function MedirConversion({ compra }: { compra?: Compra | null }) {
   useEffect(() => {
-    if (compra?.transaction_id) guardarCompraPendiente(compra);
+    if (compra?.transaction_id) {
+      guardarCompraPendiente({
+        transaction_id: compra.transaction_id,
+        value: compra.value,
+        currency: compra.currency,
+        item_id: compra.item_id,
+        item_name: compra.item_name,
+      });
+      const compraX = payloadCompraX({
+        sessionId: compra.transaction_id,
+        amountTotal: compra.importeCentimos,
+        paymentStatus: compra.pagado ? "paid" : "unpaid",
+        email: compra.email,
+      });
+      if (compraX) guardarCompraXPendiente(compraX);
+    }
 
     const intentar = () => {
       const consentimiento = leerConsentimiento();
@@ -68,23 +95,43 @@ export function MedirConversion({ compra }: { compra?: Compra | null }) {
       if (metodo) borrarCookieAlta();
 
       const pendiente = compra ?? leerCompraPendiente();
-      if (!pendiente?.transaction_id) return;
-      const clave = clavePurchase(pendiente.transaction_id);
-      if (!yaEnviado(clave)) {
-        enviarEventoGa("purchase", {
-          transaction_id: pendiente.transaction_id,
-          value: pendiente.value,
-          currency: pendiente.currency,
-          item_id: pendiente.item_id,
-          item_name: pendiente.item_name,
-        });
-        marcarEnviado(clave);
+      if (pendiente?.transaction_id) {
+        const clave = clavePurchase(pendiente.transaction_id);
+        if (!yaEnviado(clave)) {
+          enviarEventoGa("purchase", {
+            transaction_id: pendiente.transaction_id,
+            value: pendiente.value,
+            currency: pendiente.currency,
+            item_id: pendiente.item_id,
+            item_name: pendiente.item_name,
+          });
+          marcarEnviado(clave);
+        }
+        borrarCompraPendiente();
       }
-      borrarCompraPendiente();
+
+      const compraX = leerCompraXPendiente();
+      if (!compraX) return;
+      vaciarColaX(consentimiento);
+      const enviada = enviarCompraX(compraX, consentimiento);
+      let yaEstaba = false;
+      try {
+        yaEstaba = localStorage.getItem(claveCompraX(compraX.conversion_id)) === "1";
+      } catch {
+        yaEstaba = false;
+      }
+      if (enviada || yaEstaba) limpiarSessionIdDeUrl();
     };
 
     intentar();
-    return alCambiarConsentimiento(() => intentar());
+    const reintento = window.setInterval(() => intentar(), 250);
+    const parar = window.setTimeout(() => window.clearInterval(reintento), 8000);
+    const off = alCambiarConsentimiento(() => intentar());
+    return () => {
+      window.clearInterval(reintento);
+      window.clearTimeout(parar);
+      off();
+    };
   }, [compra]);
 
   return null;

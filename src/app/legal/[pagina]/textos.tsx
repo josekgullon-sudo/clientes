@@ -92,7 +92,8 @@ export const TEXTOS: Record<string, TextoLegal> = {
           <li>
             <strong>Medición y publicidad, solo si aceptas:</strong> si aceptas, Google Analytics 4 mide el uso de la
             web (incluido un registro o una compra, sin tu correo) y Google Ads registra si llegaste desde un anuncio.
-            Base legal: tu consentimiento, que puedes retirar cuando quieras en la política de cookies.
+            El píxel de X mide la compra para las campañas de X Ads; si ya hay un correo en la sesión de pago o en la
+            cuenta, se lo envía a X. Base legal: tu consentimiento, que puedes retirar cuando quieras en la política de cookies.
           </li>
           <li>
             <strong>Pagos y facturas:</strong> nombre, dirección de facturación, NIF si lo indicas y datos de la
@@ -122,6 +123,7 @@ export const TEXTOS: Record<string, TextoLegal> = {
           <li>Stripe (pagos y facturación).</li>
           <li>Vercel (alojamiento de la web y estadísticas de visitas sin cookies).</li>
           <li>Google (Google Ireland Limited), solo si aceptas las cookies de medición (GA4) y de Google Ads.</li>
+          <li>X (Twitter International Unlimited Company), solo si aceptas las cookies de publicidad y hay que medir una compra.</li>
           <li>Resend (envío del código de acceso y de los avisos de estudio).</li>
         </ul>
         <p>
@@ -130,7 +132,7 @@ export const TEXTOS: Record<string, TextoLegal> = {
         </p>
         <p>
           No vendemos tus datos ni los cedemos para que otros te escriban. Los avisos los mandamos nosotros, y puedes
-          apagarlos. Google Analytics y Google Ads solo se cargan si las aceptas.
+          apagarlos. Google Analytics, Google Ads y el píxel de X solo se cargan si las aceptas.
         </p>
         <h2>Tus derechos</h2>
         <p>
@@ -158,14 +160,14 @@ export const TEXTOS: Record<string, TextoLegal> = {
             necesitan tu consentimiento (artículo 22.2 de la LSSI), pero te informamos de ellas.
           </li>
           <li>
-            <strong>De medición (Google Analytics 4) y de publicidad (Google Ads):</strong> sirven para medir el uso de
+            <strong>De medición (Google Analytics 4) y de publicidad (Google Ads y X Ads):</strong> sirven para medir el uso de
             la web y, si aceptas, saber si llegaste desde un anuncio. Solo se activan si pulsas «Aceptar». Si rechazas o
             no eliges, no se cargan.
           </li>
         </ul>
         <p>
           Google Analytics 4 mide visitas y acciones, como un registro, una compra, un test o la calculadora de nota.
-          No se carga sin tu consentimiento. Google Ads tampoco.
+          No se carga sin tu consentimiento. Google Ads y el píxel de X tampoco.
         </p>
         <p>
           Para contar visitas usamos Vercel Web Analytics, que no usa cookies ni identifica a la persona. Si en el
@@ -291,12 +293,18 @@ export const TEXTOS: Record<string, TextoLegal> = {
               <td>Medir las conversiones de los anuncios de Google</td>
               <td>Hasta 13 meses</td>
             </tr>
+            <tr>
+              <td>Cookies de X (static.ads-twitter.com y dominios de X)</td>
+              <td>Medir una compra atribuida a un anuncio de X. Solo se piden si aceptas</td>
+              <td>Según la política de X</td>
+            </tr>
           </tbody>
         </table>
         <p>
-          Estas cookies las gestiona Google (Google Ireland Limited), que puede tratar datos fuera del Espacio
+          Las cookies de Google las gestiona Google (Google Ireland Limited), que puede tratar datos fuera del Espacio
           Económico Europeo con las garantías del RGPD. Más información en la política de privacidad de Google
-          (policies.google.com/technologies/ads).
+          (policies.google.com/technologies/ads). El píxel de X lo gestiona X; más información en su política de
+          privacidad (x.com/privacy).
         </p>
 
         <h2>Otras cookies</h2>

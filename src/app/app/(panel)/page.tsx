@@ -169,7 +169,7 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
   const esPolicia = estudio?.oposicion === "policia-nacional";
   const nuevo = (estudio?.respuestas_total ?? 0) === 0;
   const sessionId = typeof q.session_id === "string" ? q.session_id : "";
-  const compra = q.suscripcion === "ok" && sessionId ? await compraDesdeSesion(sessionId, user.id) : null;
+  const compra = q.suscripcion === "ok" && sessionId ? await compraDesdeSesion(sessionId, user.id, user.email) : null;
 
   const mensaje = !puedeLeccion
     ? `Ya has hecho tus ${CUOTA_GRATIS} preguntas gratis de hoy. Hazte Premium y sigue sin límite.`

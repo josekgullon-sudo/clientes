@@ -15,10 +15,10 @@ export function CambiarCookies() {
 
   const texto =
     valor === "si"
-      ? "Has aceptado las cookies de medición y de Google Ads."
+      ? "Has aceptado las cookies de medición y de publicidad."
       : valor === "no"
-        ? "Has rechazado las cookies de medición y de Google Ads."
-        : "Aún no has elegido: Google Analytics y Google Ads no están activos.";
+        ? "Has rechazado las cookies de medición y de publicidad."
+        : "Aún no has elegido: Google Analytics, Google Ads y el píxel de X no están activos.";
 
   return (
     <div className="not-prose my-4 flex flex-col gap-3 rounded-2xl border-2 border-filete bg-superficie p-4 sm:flex-row sm:items-center">

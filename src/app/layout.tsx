@@ -7,6 +7,7 @@ import { CapturaOrigen } from "@/components/captura-origen";
 import { RegistrarSW } from "@/components/instalar/registrar-sw";
 import { GoogleAds } from "@/components/google-ads";
 import { GoogleAnalytics } from "@/components/google-analytics";
+import { XAds } from "@/components/x-ads";
 import { SITIO, urlAbsoluta } from "@/lib/sitio";
 import { tituloSeo } from "@/lib/seo/metadatos";
 import "./globals.css";
@@ -101,6 +102,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CapturaOrigen />
         <GoogleAnalytics />
         <GoogleAds />
+        <XAds />
         <Analitica />
         <AvisoCookies />
         <Analytics />
