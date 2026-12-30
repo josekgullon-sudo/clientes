@@ -12,11 +12,19 @@ import {
 } from "@/lib/analitica/conversiones";
 import {
   enviarCompraX,
+  enviarCompraX2,
+  enviarRegistroX,
   guardarCompraXPendiente,
+  guardarCompraX2Pendiente,
+  guardarRegistroXPendiente,
   leerCompraXPendiente,
+  leerCompraX2Pendiente,
+  leerRegistroXPendiente,
   claveCompraX,
+  claveCompraX2,
   limpiarSessionIdDeUrl,
   payloadCompraX,
+  payloadCompraPremiumX,
   vaciarColaX,
 } from "@/lib/analitica/x-ads";
 import { alCambiarConsentimiento, leerConsentimiento } from "@/lib/legal/consentimiento";
@@ -62,8 +70,16 @@ function borrarCompraPendiente() {
   }
 }
 
+function yaMarcado(clave: string): boolean {
+  try {
+    return localStorage.getItem(clave) === "1";
+  } catch {
+    return false;
+  }
+}
+
 /** Envía sign_up o purchase una sola vez. GA4 va sin correo; X solo si el pago está cobrado. */
-export function MedirConversion({ compra }: { compra?: Compra | null }) {
+export function MedirConversion({ compra, usuarioId }: { compra?: Compra | null; usuarioId?: string | null }) {
   useEffect(() => {
     if (compra?.transaction_id) {
       guardarCompraPendiente({
@@ -80,6 +96,12 @@ export function MedirConversion({ compra }: { compra?: Compra | null }) {
         email: compra.email,
       });
       if (compraX) guardarCompraXPendiente(compraX);
+      const compraX2 = payloadCompraPremiumX({
+        sessionId: compra.transaction_id,
+        amountTotal: compra.importeCentimos,
+        paymentStatus: compra.pagado ? "paid" : "unpaid",
+      });
+      if (compraX2) guardarCompraX2Pendiente(compraX2);
     }
 
     const intentar = () => {
@@ -88,11 +110,19 @@ export function MedirConversion({ compra }: { compra?: Compra | null }) {
       if (metodo && consentimiento === "no") borrarCookieAlta();
       if (consentimiento !== "si") return;
 
+      if (metodo && usuarioId) guardarRegistroXPendiente(usuarioId);
+
       if (metodo && !yaEnviado(CLAVE_SIGN_UP)) {
         enviarEventoGa("sign_up", { method: metodo });
         marcarEnviado(CLAVE_SIGN_UP);
       }
-      if (metodo) borrarCookieAlta();
+
+      const registroId = leerRegistroXPendiente();
+      if (registroId) {
+        vaciarColaX(consentimiento);
+        enviarRegistroX(registroId, consentimiento);
+      }
+      if (metodo && usuarioId && yaMarcado(`x-registro-${usuarioId}`)) borrarCookieAlta();
 
       const pendiente = compra ?? leerCompraPendiente();
       if (pendiente?.transaction_id) {
@@ -110,17 +140,14 @@ export function MedirConversion({ compra }: { compra?: Compra | null }) {
         borrarCompraPendiente();
       }
 
-      const compraX = leerCompraXPendiente();
-      if (!compraX) return;
       vaciarColaX(consentimiento);
-      const enviada = enviarCompraX(compraX, consentimiento);
-      let yaEstaba = false;
-      try {
-        yaEstaba = localStorage.getItem(claveCompraX(compraX.conversion_id)) === "1";
-      } catch {
-        yaEstaba = false;
-      }
-      if (enviada || yaEstaba) limpiarSessionIdDeUrl();
+      const compraX = leerCompraXPendiente();
+      const compraX2 = leerCompraX2Pendiente();
+      if (compraX) enviarCompraX(compraX, consentimiento);
+      if (compraX2) enviarCompraX2(compraX2, consentimiento);
+      const idSesion = compra?.transaction_id ?? compraX?.conversion_id ?? compraX2?.conversion_id;
+      if (!idSesion || !compra?.pagado) return;
+      if (yaMarcado(claveCompraX(idSesion)) && yaMarcado(claveCompraX2(idSesion))) limpiarSessionIdDeUrl();
     };
 
     intentar();
@@ -132,7 +159,7 @@ export function MedirConversion({ compra }: { compra?: Compra | null }) {
       window.clearTimeout(parar);
       off();
     };
-  }, [compra]);
+  }, [compra, usuarioId]);
 
   return null;
 }

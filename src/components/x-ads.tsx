@@ -7,7 +7,7 @@ import { esRutaSinMedicion, esTraficoInterno } from "@/lib/analitica/interno";
 import { snippetBaseX, vaciarColaX } from "@/lib/analitica/x-ads";
 import { alCambiarConsentimiento, leerConsentimiento } from "@/lib/legal/consentimiento";
 
-/** Píxel de X Ads. Solo se carga si la persona ha aceptado las cookies de publicidad. */
+/** Píxeles de X Ads (qcyw4 y roue7). Solo se cargan si la persona ha aceptado las cookies de publicidad. */
 export function XAds() {
   const ruta = usePathname();
   const [aceptado, setAceptado] = useState(false);
