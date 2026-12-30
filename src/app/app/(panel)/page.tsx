@@ -190,7 +190,7 @@ export default async function Panel({ searchParams }: PageProps<"/app">) {
   return (
     <div className="flex flex-col gap-8">
       {q.suscripcion === "ok" && <Evento nombre="purchase" />}
-      {compra && <MedirConversion compra={compra} />}
+      {compra && <MedirConversion compra={compra} usuarioId={user.id} />}
       {q.suscripcion === "ok" && (
         <section className="relative overflow-hidden rounded-[1.25rem] border-2 border-[#a78bfa] bg-morado-suave p-5" role="status">
           <div className="confeti" aria-hidden="true">

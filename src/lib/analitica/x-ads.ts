@@ -1,10 +1,15 @@
 /** Píxel de X Ads. El script solo se pide si hay consentimiento de publicidad. */
 
 export const X_PIXEL_ID = "qcyw4";
+export const X_PIXEL_ID_2 = "roue7";
 export const X_EVENTO_COMPRA = "tw-qcyw4-ror7v";
+export const X_EVENTO_REGISTRO_2 = "tw-roue7-rouew";
+export const X_EVENTO_COMPRA_2 = "tw-roue7-rouex";
 export const URL_UWT = "https://static.ads-twitter.com/uwt.js";
 
 const CLAVE_PENDIENTE = "x-purchase-pendiente";
+const CLAVE_PENDIENTE_2 = "x-roue7-purchase-pendiente";
+const CLAVE_REGISTRO_PENDIENTE = "x-registro-pendiente";
 
 export type CompraX = {
   value: number;
@@ -18,14 +23,34 @@ type VentanaX = {
 };
 
 const cola: CompraX[] = [];
+const colaCompra2: CompraPremiumX[] = [];
+const colaRegistro: string[] = [];
 
-/** Código base de X: define twq, pide uwt.js y configura el píxel qcyw4. */
+export type CompraPremiumX = {
+  value: number;
+  currency: "EUR";
+  conversion_id: string;
+};
+
+/** Código base de X: un solo uwt.js y los dos píxeles, qcyw4 y roue7. */
 export function snippetBaseX(): string {
-  return `!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='${URL_UWT}',a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');twq('config','${X_PIXEL_ID}');`;
+  return `!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='${URL_UWT}',a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');twq('config','${X_PIXEL_ID}');twq('config','${X_PIXEL_ID_2}');`;
 }
 
 export function claveCompraX(sessionId: string): string {
   return `x-purchase-${sessionId}`;
+}
+
+export function claveCompraX2(sessionId: string): string {
+  return `x-roue7-purchase-${sessionId}`;
+}
+
+export function claveRegistroX(usuarioId: string): string {
+  return `x-registro-${usuarioId}`;
+}
+
+function usuarioValido(usuarioId: string): boolean {
+  return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(usuarioId);
 }
 
 function emailUtil(valor: string | null | undefined): string | undefined {
@@ -55,6 +80,22 @@ export function payloadCompraX(input: {
   const email = emailUtil(input.email);
   if (email) compra.email_address = email;
   return compra;
+}
+
+/** Compra del píxel roue7: mismo importe y sesión, sin correo. */
+export function payloadCompraPremiumX(input: {
+  sessionId: string;
+  amountTotal: number | null | undefined;
+  paymentStatus: string | null | undefined;
+}): CompraPremiumX | null {
+  if (!/^cs_[A-Za-z0-9_]+$/.test(input.sessionId)) return null;
+  if (input.paymentStatus !== "paid") return null;
+  if (typeof input.amountTotal !== "number" || !Number.isFinite(input.amountTotal)) return null;
+  return {
+    value: input.amountTotal / 100,
+    currency: "EUR",
+    conversion_id: input.sessionId,
+  };
 }
 
 function twqActual() {
@@ -116,6 +157,62 @@ export function borrarCompraXPendiente() {
   }
 }
 
+export function guardarCompraX2Pendiente(compra: CompraPremiumX) {
+  try {
+    sessionStorage.setItem(CLAVE_PENDIENTE_2, JSON.stringify(compra));
+  } catch {
+    /* sin almacenamiento */
+  }
+}
+
+export function leerCompraX2Pendiente(): CompraPremiumX | null {
+  try {
+    const crudo = sessionStorage.getItem(CLAVE_PENDIENTE_2);
+    if (!crudo) return null;
+    const datos = JSON.parse(crudo) as CompraPremiumX;
+    if (!datos?.conversion_id || datos.currency !== "EUR") return null;
+    if (!/^cs_[A-Za-z0-9_]+$/.test(datos.conversion_id)) return null;
+    if (typeof datos.value !== "number" || !Number.isFinite(datos.value)) return null;
+    return { value: datos.value, currency: "EUR", conversion_id: datos.conversion_id };
+  } catch {
+    return null;
+  }
+}
+
+export function borrarCompraX2Pendiente() {
+  try {
+    sessionStorage.removeItem(CLAVE_PENDIENTE_2);
+  } catch {
+    /* sin almacenamiento */
+  }
+}
+
+export function guardarRegistroXPendiente(usuarioId: string) {
+  if (!usuarioValido(usuarioId)) return;
+  try {
+    sessionStorage.setItem(CLAVE_REGISTRO_PENDIENTE, usuarioId);
+  } catch {
+    /* sin almacenamiento */
+  }
+}
+
+export function leerRegistroXPendiente(): string | null {
+  try {
+    const id = sessionStorage.getItem(CLAVE_REGISTRO_PENDIENTE);
+    return id && usuarioValido(id) ? id : null;
+  } catch {
+    return null;
+  }
+}
+
+export function borrarRegistroXPendiente() {
+  try {
+    sessionStorage.removeItem(CLAVE_REGISTRO_PENDIENTE);
+  } catch {
+    /* sin almacenamiento */
+  }
+}
+
 function enviarAhora(compra: CompraX): boolean {
   const twq = twqActual();
   if (!twq) return false;
@@ -148,10 +245,63 @@ export function enviarCompraX(compra: CompraX, consentimiento: string | null): b
   return false;
 }
 
-/** Cuando uwt.js ya definió twq, vacía las compras que esperaban el píxel. */
+function enviarCompra2Ahora(compra: CompraPremiumX): boolean {
+  const twq = twqActual();
+  if (!twq) return false;
+  twq("event", X_EVENTO_COMPRA_2, {
+    value: compra.value,
+    currency: "EUR",
+    conversion_id: compra.conversion_id,
+  });
+  marcarEnviado(claveCompraX2(compra.conversion_id));
+  borrarCompraX2Pendiente();
+  return true;
+}
+
+/** Compra Premium del píxel roue7. La marca de qcyw4 no bloquea este envío. */
+export function enviarCompraX2(compra: CompraPremiumX, consentimiento: string | null): boolean {
+  if (consentimiento !== "si") return false;
+  if (typeof window === "undefined") return false;
+  if (yaEnviado(claveCompraX2(compra.conversion_id))) {
+    borrarCompraX2Pendiente();
+    return false;
+  }
+  if (enviarCompra2Ahora(compra)) return true;
+  if (!colaCompra2.some((c) => c.conversion_id === compra.conversion_id)) colaCompra2.push(compra);
+  guardarCompraX2Pendiente(compra);
+  return false;
+}
+
+function enviarRegistroAhora(usuarioId: string): boolean {
+  const twq = twqActual();
+  if (!twq) return false;
+  twq("event", X_EVENTO_REGISTRO_2, { conversion_id: usuarioId });
+  marcarEnviado(claveRegistroX(usuarioId));
+  borrarRegistroXPendiente();
+  return true;
+}
+
+/** Registro del píxel roue7, una vez por id de usuario. Sin consentimiento no se envía. */
+export function enviarRegistroX(usuarioId: string, consentimiento: string | null): boolean {
+  if (consentimiento !== "si") return false;
+  if (typeof window === "undefined") return false;
+  if (!usuarioValido(usuarioId)) return false;
+  if (yaEnviado(claveRegistroX(usuarioId))) {
+    borrarRegistroXPendiente();
+    return false;
+  }
+  if (enviarRegistroAhora(usuarioId)) return true;
+  if (!colaRegistro.includes(usuarioId)) colaRegistro.push(usuarioId);
+  guardarRegistroXPendiente(usuarioId);
+  return false;
+}
+
+/** Cuando uwt.js ya definió twq, vacía compras y registros que esperaban el píxel. */
 export function vaciarColaX(consentimiento: string | null) {
   if (consentimiento !== "si") {
     cola.length = 0;
+    colaCompra2.length = 0;
+    colaRegistro.length = 0;
     return;
   }
   while (cola.length > 0) {
@@ -160,6 +310,24 @@ export function vaciarColaX(consentimiento: string | null) {
     if (yaEnviado(claveCompraX(compra.conversion_id))) continue;
     if (!enviarAhora(compra)) {
       cola.unshift(compra);
+      break;
+    }
+  }
+  while (colaCompra2.length > 0) {
+    const compra = colaCompra2.shift();
+    if (!compra) break;
+    if (yaEnviado(claveCompraX2(compra.conversion_id))) continue;
+    if (!enviarCompra2Ahora(compra)) {
+      colaCompra2.unshift(compra);
+      break;
+    }
+  }
+  while (colaRegistro.length > 0) {
+    const usuarioId = colaRegistro.shift();
+    if (!usuarioId) break;
+    if (yaEnviado(claveRegistroX(usuarioId))) continue;
+    if (!enviarRegistroAhora(usuarioId)) {
+      colaRegistro.unshift(usuarioId);
       break;
     }
   }
