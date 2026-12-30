@@ -7,6 +7,15 @@ export type CifraLanding = { n: string; l: string; real?: "preguntas" };
 
 export type PasoLanding = { t: string; d: string };
 
+export type FichaFresco = { n: string; l: string };
+
+export type BloqueFresco = {
+  titulo: string;
+  intro: string;
+  fichas: FichaFresco[];
+  enlaces: { href: string; texto: string }[];
+};
+
 export type LandingOposicion = {
   oposicion: SlugLanding;
   ruta: string;
@@ -19,6 +28,7 @@ export type LandingOposicion = {
   entradilla: string;
   nombreMiga: string;
   cifras: CifraLanding[];
+  bloqueFresco?: BloqueFresco;
   faq: FaqItem[];
   guia?: string;
   guias?: { href: string; texto: string }[];
@@ -489,12 +499,14 @@ export const LANDINGS: LandingOposicion[] = [
   {
     oposicion: "policia-nacional",
     ruta: LANDING_OPOSICION["policia-nacional"],
-    titulo: "Test Policía Nacional Básica",
+    titulo: "Test Policía Nacional gratis",
     descripcion:
-      "Test Policía Nacional Escala Básica gratis: 45 temas, psicotécnicos y 100 preguntas en 50 minutos. Cada respuesta cita el BOE.",
+      "Test Policía Nacional gratis de Escala Básica: 45 temas, psicotécnicos y 100 preguntas. Incluye el tema 9. Cada respuesta cita el BOE.",
     keywords: [
       "test policía nacional",
+      "test policía nacional gratis",
       "test policía nacional escala básica",
+      "preguntas tema 9 cnp",
       "oposiciones policía nacional",
       "temario policía nacional",
       "examen policía nacional",
@@ -502,10 +514,10 @@ export const LANDINGS: LandingOposicion[] = [
       "simulacro policía nacional",
     ],
     antetitulo: "Policía Nacional · Escala Básica",
-    h1: "Test de Policía Nacional Escala Básica",
-    h1Acento: "con psicotécnicos y el artículo",
+    h1: "Test Policía Nacional gratis",
+    h1Acento: "Escala Básica, con el artículo",
     entradilla:
-      "La Escala Básica pide 45 temas: jurídicas, sociales y técnico-científicas. Luego psicotécnicos, físicas, entrevista y médico. Aquí entrenas el test y las aptitudes.",
+      "Haz un test Policía Nacional gratis, sin registro. Practicas los 45 temas, el tema 9 de la LO 2/1986 y los psicotécnicos. Cada respuesta cita el BOE.",
     nombreMiga: "Policía Nacional",
     cifras: [
       { n: "100", l: "preguntas de conocimientos" },
@@ -513,10 +525,29 @@ export const LANDINGS: LandingOposicion[] = [
       { n: "45", l: "temas del programa" },
       { n: "2.704", l: "plazas en 2026" },
     ],
+    bloqueFresco: {
+      titulo: "Convocatoria de la Escala Básica, al día",
+      intro:
+        "Estos datos salen del BOE, del Ministerio del Interior y del Portal del Aspirante. Si un dato aún no está publicado, lo dejamos así.",
+      fichas: [
+        { n: "2.704", l: "plazas: 2.163 libres y 541 para militares" },
+        { n: "10 jul", l: "BOE-A-2026-15055, última convocatoria publicada" },
+        { n: "13–31 jul", l: "plazo de solicitudes de 2026, ya cerrado" },
+        { n: "26 sep", l: "test de conocimientos y psicotécnicos de 2026" },
+        { n: "7,05", l: "corte de conocimientos de 2026, sobre 10" },
+        { n: "Pendiente", l: "convocatoria siguiente: pendiente de publicación" },
+      ],
+      enlaces: [
+        { href: "/test/policia-tema-9-la-ley-organica-2-1986-de-13-de-marzo-de-fuerzas-y-cuerp", texto: "Preguntas del tema 9: LO 2/1986" },
+        { href: "/convocatorias/policia-nacional", texto: "Convocatoria, fecha y nota de corte" },
+        { href: "/plan-estudio/policia-nacional", texto: "Plan de estudio de Policía Nacional" },
+        { href: "/calculadora-nota", texto: "Calculadora de nota" },
+      ],
+    },
     faq: [
       {
         q: "¿Cómo es el examen de Policía Nacional?",
-        a: "La primera prueba de la Escala Básica es un test de 100 preguntas sobre los 45 temas, con tres opciones y 50 minutos. La fórmula resta según el número de opciones. Después vienen psicotécnicos, físicas, entrevista y reconocimiento médico. Fuente: BOE-A-2026-15055.",
+        a: "La primera prueba es un test de 100 preguntas sobre los 45 temas, con tres opciones y 50 minutos. En el mismo acto haces los psicotécnicos. Después vienen las físicas. La tercera prueba junta reconocimiento médico, entrevista y, otra vez, psicotécnicos. Fuente: BOE-A-2026-15055.",
       },
       {
         q: "¿Cuántos temas tiene el temario de Policía Nacional?",
@@ -524,7 +555,7 @@ export const LANDINGS: LandingOposicion[] = [
       },
       {
         q: "¿Cuántas plazas hay y cuándo es el examen?",
-        a: `La convocatoria de 2026 ofertó 2.704 plazas. La última convocatoria publicada es ${convocatoria("policia-nacional")}. ${notaExamen("policia-nacional")}`,
+        a: "La última convocatoria publicada es la de 2026: 2.704 plazas, BOE-A-2026-15055 del 10 de julio. El plazo de solicitudes fue del 13 al 31 de julio. El test de conocimientos se hizo el 26 de septiembre. El corte de esa prueba fue 7,05 sobre 10, según el Portal del Aspirante. Interior sitúa ahora el proceso en el reconocimiento médico y la entrevista. La convocatoria siguiente está pendiente de publicación.",
       },
       {
         q: "¿Por qué las preguntas tienen cuatro opciones si el examen tiene tres?",
@@ -549,6 +580,7 @@ export const LANDINGS: LandingOposicion[] = [
       { href: "/guias/como-preparar-policia-nacional", texto: "Cómo preparar Policía Nacional" },
       { href: "/guias/sueldo-policia-nacional", texto: "Sueldo de Policía Nacional" },
       { href: "/guias/requisitos-policia-nacional", texto: "Requisitos de Policía Nacional" },
+      { href: "/test/policia-tema-9-la-ley-organica-2-1986-de-13-de-marzo-de-fuerzas-y-cuerp", texto: "Preguntas del tema 9 de Policía Nacional" },
       { href: "/calculadora-nota", texto: "Calculadora de nota de oposición" },
       { href: "/plan-estudio/policia-nacional", texto: "Plan de estudio de Policía Nacional" },
       { href: "/convocatorias/policia-nacional", texto: "Convocatoria, fecha y nota de corte" },
@@ -560,7 +592,7 @@ export const LANDINGS: LandingOposicion[] = [
     aviso:
       "Web independiente. No pertenece a la Policía Nacional ni al Ministerio del Interior y no usa sus escudos ni emblemas. La convocatoria oficial se publica en el BOE y en la web de la Policía Nacional.",
     psicotecnicosEnApp: true,
-    pruebaTitulo: "Una pregunta de Policía Nacional",
+    pruebaTitulo: "Prueba un test Policía Nacional gratis",
     pruebaTexto: "Responde un ítem de la Escala Básica. Ves la corrección con la LO 2/1986, el Código Penal o la norma que toque.",
     temarioTitulo: "Test por tema de Policía Nacional",
     temarioTexto: "Elige un tema jurídico, social o técnico. También puedes abrir los psicotécnicos de la Escala Básica.",
@@ -570,13 +602,14 @@ export const LANDINGS: LandingOposicion[] = [
       { t: "Entrena psicotécnicos", d: "Series, cálculo y verbal, al ritmo de la prueba de aptitudes." },
       { t: "Simula las 100 preguntas", d: "Tiempo proporcional a los 50 minutos y nota con penalización." },
     ],
-    cierreTitulo: "Tu primer test de Policía, en cinco minutos",
+    cierreTitulo: "Tu primer test Policía Nacional gratis, en cinco minutos",
     examenTitulo: "El examen de la Escala Básica, en claro",
     examenPuntos: [
-      "Conocimientos: 100 preguntas, tres opciones y 50 minutos.",
-      "Hace falta un mínimo de 3 sobre 10. Luego siguen las mejores notas.",
-      "Después: psicotécnicos, físicas, entrevista y reconocimiento médico.",
-      "Normas clave: Constitución, LO 2/1986, Código Penal y seguridad ciudadana.",
+      "Conocimientos: 100 preguntas, tres opciones y 50 minutos. Los psicotécnicos van en el mismo acto.",
+      "Hace falta un mínimo de 3 sobre 10. Luego siguen las mejores notas, 1,75 por plaza libre.",
+      "En 2026 el corte de conocimientos fue 7,05. Ese número cambia cada año.",
+      "Después: físicas, reconocimiento médico y entrevista. El proceso sigue con curso y prácticas.",
+      "Normas clave: Constitución, LO 2/1986 (tema 9), Código Penal y seguridad ciudadana.",
     ],
   },
   {

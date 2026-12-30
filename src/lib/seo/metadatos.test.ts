@@ -31,7 +31,7 @@ describe("títulos y descripciones SEO", () => {
     expect(tituloLey("TUE", true)).toBe("Test TUE: Tratado de la Unión Europea");
     expect(tituloLey("TFUE", true)).toBe("Test TFUE: funcionamiento de la UE");
     expect(tituloSeo(tituloLey("TFUE", true)).length).toBeLessThanOrEqual(MAX_TITULO);
-    expect(tituloLey("Ley 7/1985", true)).toBe("Test Ley 7/1985 régimen local");
+    expect(tituloLey("Ley 7/1985", true)).toBe("Test ley 7/1985 gratis");
     expect(tituloSeo(tituloLey("TUE", true)).length).toBeLessThanOrEqual(MAX_TITULO);
     expect(tituloSeo(tituloLey("Ley 7/1985", true)).length).toBeLessThanOrEqual(MAX_TITULO);
     expect(otra).toContain("LGT");

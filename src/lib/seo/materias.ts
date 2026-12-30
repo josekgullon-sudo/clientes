@@ -272,6 +272,7 @@ export const LEYES_DESTACADAS = [
 export const ENLACES_LANDING: Record<string, { href: string; texto: string }[]> = {
   "policia-nacional": [
     { href: "/test/psicotecnicos-policia-nacional", texto: "Psicotécnicos" },
+    { href: "/test/policia-tema-9-la-ley-organica-2-1986-de-13-de-marzo-de-fuerzas-y-cuerp", texto: "Tema 9 · LO 2/1986" },
     { href: "/test/lo-2-1986", texto: "LO 2/1986" },
     { href: "/test/lo-10-1995", texto: "Código Penal" },
     { href: "/test/ortografia", texto: "Ortografía" },

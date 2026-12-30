@@ -14,6 +14,7 @@ import { CtaBanco } from "@/components/seo/cta-banco";
 import { encuadreDePagina } from "@/lib/seo/conversion";
 import { ExploraSitio } from "@/components/seo/explora-sitio";
 import { CabeceraPrueba } from "@/components/seo/cabecera-prueba";
+import { ClaraDice } from "@/components/mascota/bocadillo";
 import { ANCHO_ESCRITORIO } from "@/lib/ui/ancho-escritorio";
 import { GUIA_POR_LEY } from "@/lib/seo/guias-normas";
 import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
@@ -209,7 +210,54 @@ export function PaginaLey({
 
         <CtaBanco totalBanco={pagina.totalBanco} muestra={pagina.preguntas.length} oposicion={encuadre.oposicionCta} />
 
-        {guiaNorma && (
+        {pagina.slug === "ley-7-1985" && (
+          <section aria-labelledby="aclara-ley" className="mt-12">
+            <h2 id="aclara-ley" className="font-display text-2xl font-extrabold">
+              Qué es la Ley 7/1985 y dónde cae
+            </h2>
+            <div className="mt-4 max-w-3xl">
+              <ClaraDice pose="piensa" tamano="size-20">
+                Este test ley 7/1985 te sirve para abrir la ley por el artículo. Si quieres el mapa del examen, sigue con la guía.
+              </ClaraDice>
+            </div>
+            <ul className="mt-6 grid gap-3 md:grid-cols-3">
+              <li className="tarjeta p-4">
+                <p className="text-sm font-bold text-pino">Qué es</p>
+                <p className="mt-2 leading-snug">
+                  Es la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local. Fija el marco común de municipios, provincias e islas.
+                </p>
+              </li>
+              <li className="tarjeta p-4">
+                <p className="text-sm font-bold text-pino">En qué oposiciones cae</p>
+                <p className="mt-2 leading-snug">
+                  Entra en Auxiliar, Administrativo, Agente de Hacienda, Tramitación Procesal, Auxilio Judicial y Policía Local de Andalucía, según cada temario.
+                </p>
+              </li>
+              <li className="tarjeta p-4">
+                <p className="text-sm font-bold text-pino">Artículos más preguntados</p>
+                <p className="mt-2 leading-snug">
+                  {pagina.articulos.length > 0
+                    ? `En el banco salen ahora sobre todo ${pagina.articulos
+                        .slice(0, 3)
+                        .map((a) => `el ${a.articulo}`)
+                        .join(", ")}. `
+                    : ""}
+                  En el examen también se preguntan el 3, el 25, el 26 y el 121.
+                </p>
+              </li>
+            </ul>
+            {guiaNorma && (
+              <p className="mt-4">
+                <Link href={guiaNorma.href} className="tarjeta flex min-h-14 items-center justify-between gap-3 px-4 py-3 hover:border-pino/50">
+                  <span className="font-semibold">{guiaNorma.texto}</span>
+                  <ArrowRight aria-hidden size={18} className="text-pino" />
+                </Link>
+              </p>
+            )}
+          </section>
+        )}
+
+        {guiaNorma && pagina.slug !== "ley-7-1985" && (
           <p className="mt-8">
             <Link href={guiaNorma.href} className="tarjeta flex min-h-14 items-center justify-between gap-3 px-4 py-3 hover:border-pino/50">
               <span className="font-semibold">{guiaNorma.texto}</span>

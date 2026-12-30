@@ -19,6 +19,7 @@ import { CtaFija } from "@/components/cta-fija";
 import { Faq } from "@/components/faq";
 import { PreguntaPortada } from "@/components/inicio/pregunta-portada";
 import { Clara } from "@/components/mascota/clara";
+import { ClaraDice } from "@/components/mascota/bocadillo";
 import { Pie } from "@/components/pie";
 import { Comparativa } from "@/components/planes/comparativa";
 import { EmblemaOposicion } from "@/components/seo/emblema-oposicion";
@@ -194,6 +195,45 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
         </section>
 
         <BloquePruebaSocial datos={social} />
+
+        {config.bloqueFresco && (
+          <section aria-labelledby="convocatoria-fresca" className="px-4 pt-16">
+            <div className="mx-auto max-w-6xl">
+              <p className="antetitulo" style={{ color: "var(--op-acento-ui)" }}>
+                Datos oficiales
+              </p>
+              <h2 id="convocatoria-fresca" className="mt-2 font-display text-3xl leading-tight font-extrabold md:text-4xl">
+                {config.bloqueFresco.titulo}
+              </h2>
+              <p className="mt-3 max-w-2xl text-lg text-pizarra">{config.bloqueFresco.intro}</p>
+              <div className="mt-6 max-w-3xl">
+                <ClaraDice pose="senala" tamano="size-20">
+                  Empieza por un test Policía Nacional gratis. Si buscas el tema 9, abre las preguntas de la LO 2/1986.
+                </ClaraDice>
+              </div>
+              <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {config.bloqueFresco.fichas.map((f) => (
+                  <li key={f.l} className="tarjeta p-4">
+                    <p className="cifras font-display text-2xl font-black" style={{ color: "var(--op-acento-ui)" }}>
+                      {f.n}
+                    </p>
+                    <p className="mt-1 text-sm font-semibold text-pizarra">{f.l}</p>
+                  </li>
+                ))}
+              </ul>
+              <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                {config.bloqueFresco.enlaces.map((e) => (
+                  <li key={e.href}>
+                    <Link href={e.href} className="tarjeta flex min-h-14 items-center justify-between gap-3 px-4 py-3 hover:border-pino/50">
+                      <span className="font-semibold">{e.texto}</span>
+                      <ArrowRight aria-hidden size={18} style={{ color: "var(--op-acento-ui)" }} />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
 
         <section aria-labelledby="examen" className="px-4 pt-16">
           <div className="mx-auto max-w-6xl">

@@ -40,7 +40,7 @@ export function descripcionSeo(texto: string): string {
 export function tituloLey(nombreCorto: string, auxiliar: boolean): string {
   if (nombreCorto === "TUE") return "Test TUE: Tratado de la Unión Europea";
   if (nombreCorto === "TFUE") return "Test TFUE: funcionamiento de la UE";
-  if (nombreCorto === "Ley 7/1985") return "Test Ley 7/1985 régimen local";
+  if (nombreCorto === "Ley 7/1985") return "Test ley 7/1985 gratis";
   const nombre = nombreCorto.startsWith("LO ") ? `Ley Orgánica ${nombreCorto.slice(3)}` : nombreCorto;
   const candidato = `Test ${nombre} gratis`;
   if (candidato.length <= MAX_TITULO) return candidato;
@@ -77,7 +77,7 @@ export function descripcionLey(input: {
   }
   if (input.nombreCorto === "Ley 7/1985") {
     return descripcionSeo(
-      `${cuantas} de la Ley 7/1985 de Bases del Régimen Local. Cada respuesta, explicada con el artículo del BOE. Test gratis, sin registro.`,
+      `Test ley 7/1985 gratis: ${input.preguntas} preguntas de Bases del Régimen Local. Cada respuesta cita el artículo del BOE. Practica sin registro.`,
     );
   }
   if (input.auxiliar) {
