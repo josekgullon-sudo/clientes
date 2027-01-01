@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, Check, ChevronRight, ListChecks } from "lucide-react";
-import { Faq } from "@/components/faq";
 import { notFound } from "next/navigation";
 import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
@@ -15,6 +14,7 @@ import { ExploraSitio } from "@/components/seo/explora-sitio";
 import { encuadreDePagina } from "@/lib/seo/conversion";
 import { paginaPublica, rutasPublicas } from "@/lib/seo/banco";
 import { descripcionDePaginaPublica, metadatosPublicos, tituloDePaginaPublica } from "@/lib/seo/metadatos";
+import { CANONICAL_A, NOINDEX, PRINCIPAL_DE } from "@/lib/seo/indexacion";
 import { landingDePaginaPublica } from "@/lib/seo/navegacion";
 import { parrafosTema, parrafosTemaOposicion } from "@/lib/seo/textos";
 import { urlAbsoluta } from "@/lib/sitio";
@@ -31,13 +31,16 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/test/[ley]">): Promise<Metadata> {
   const pagina = paginaPublica((await params).ley);
   if (!pagina) return {};
+  const ruta = `/test/${pagina.slug}`;
+  const canonica = CANONICAL_A[ruta] ?? ruta;
+  const sinPreguntas = pagina.enPreparacion || pagina.preguntas.length === 0;
   return {
     ...metadatosPublicos({
       titulo: tituloDePaginaPublica(pagina),
       descripcion: descripcionDePaginaPublica(pagina),
-      ruta: `/test/${pagina.slug}`,
+      ruta: canonica,
     }),
-    robots: pagina.enPreparacion ? { index: true, follow: true } : undefined,
+    robots: NOINDEX.has(ruta) || sinPreguntas ? { index: false, follow: true } : undefined,
   };
 }
 
@@ -81,21 +84,6 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
       })
     : [];
 
-  const faq = [
-    {
-      q: "¿Sirve si cambia la convocatoria?",
-      a: "Las preguntas citan el artículo del BOE. Si una reforma cambia el texto, manda el consolidado oficial. Actualizamos el banco cuando cambia la norma, no cuando cambia el rumor de la convocatoria.",
-    },
-    {
-      q: "¿Estas preguntas son las del examen?",
-      a: "No. Son preguntas de práctica alineadas con el temario. El examen lo pone la Administración. No somos una web oficial.",
-    },
-    {
-      q: "¿Tengo que registrarme?",
-      a: "No para estos test. Puedes hacer hasta tres tandas de diez preguntas. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con treinta preguntas al día.",
-    },
-  ];
-
   const landing = landingDePaginaPublica(pagina);
   const encuadre = encuadreDePagina(pagina);
   const jsonLd = [
@@ -115,15 +103,6 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
           })),
         }
       : null,
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: faq.map((f) => ({
-        "@type": "Question",
-        name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
-      })),
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -179,6 +158,14 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
           )}
         </nav>
         <BandaOposicion encuadre={encuadre} />
+        {PRINCIPAL_DE[`/test/${pagina.slug}`] && (
+          <p className="mt-4 text-sm text-pizarra">
+            Mismo test:{" "}
+            <Link href={PRINCIPAL_DE[`/test/${pagina.slug}`]} className="enlace">
+              ver la página principal
+            </Link>
+          </p>
+        )}
         <CabeceraPrueba
           antetitulo={opo ? opo.nombre : "Auxiliar Administrativo del Estado"}
           titulo={pagina.h1}
@@ -290,15 +277,6 @@ export default async function TestLey({ params }: PageProps<"/test/[ley]">) {
         )}
 
         <CtaBanco totalBanco={pagina.totalBanco} muestra={pagina.preguntas.length} oposicion={encuadre.oposicionCta} />
-
-        <section aria-labelledby="faq" className="mt-12 max-w-3xl">
-          <h2 id="faq" className="text-lg font-bold">
-            Preguntas frecuentes
-          </h2>
-          <div className="mt-3">
-            <Faq items={faq} />
-          </div>
-        </section>
 
         <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
         <ExploraSitio />

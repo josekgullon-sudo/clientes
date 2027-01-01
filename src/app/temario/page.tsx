@@ -42,6 +42,10 @@ export default function IndiceTemario() {
               {INDICE_TEMARIO.h1} <span className="subrayado">{INDICE_TEMARIO.h1Acento}</span>
             </h1>
             <p className="mt-3 text-lg text-pizarra">{INDICE_TEMARIO.entradilla}</p>
+            <p className="mt-3 text-pizarra">
+              Aquí tienes el temario oficial de cada oposición, con el enlace al test de cada tema. Empieza por tu
+              oposición y sigue el orden de los bloques.
+            </p>
           </div>
         </div>
         <ul className="mt-8 grid gap-3">

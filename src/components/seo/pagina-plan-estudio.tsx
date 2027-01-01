@@ -30,40 +30,6 @@ export function PaginaPlanEstudio({ plan }: { plan: PlanEstudioSeo }) {
         publisher: { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/") },
       },
       {
-        "@type": "HowTo",
-        name: `Cómo organizar el estudio de ${plan.nombreMiga} en tres vueltas`,
-        description: plan.entradilla,
-        inLanguage: "es",
-        step: [
-          {
-            "@type": "HowToStep",
-            position: 1,
-            name: "Primera vuelta",
-            text: "Estudia temas nuevos y haz un test al acabar cada tema. Reserva cerca del 55 % del tiempo.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 2,
-            name: "Segunda vuelta",
-            text: "Repasa de forma activa y repite los fallos acumulados. Reserva cerca del 30 % del tiempo.",
-          },
-          {
-            "@type": "HowToStep",
-            position: 3,
-            name: "Tercera vuelta",
-            text: "Haz simulacros cronometrados completos y un repaso fino de artículos y leyes clave. Reserva cerca del 15 % del tiempo.",
-          },
-        ],
-      },
-      {
-        "@type": "FAQPage",
-        mainEntity: plan.faq.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: f.a },
-        })),
-      },
-      {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },

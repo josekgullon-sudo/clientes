@@ -32,6 +32,21 @@ export const TEXTOS: Record<string, TextoLegal> = {
           electrónico (LSSI), te informamos de los datos del titular de esta web:
         </p>
         <Titular />
+        <h2 id="quienes-somos">Quiénes somos y metodología</h2>
+        <p>
+          {SITIO.nombre} es un proyecto de {TITULAR.nombre}. El responsable y autor del contenido es José Carlos Gullón
+          Vides.
+        </p>
+        <h3>Cómo hacemos las preguntas</h3>
+        <p>
+          Escribimos cada pregunta a partir del texto consolidado del BOE y de la normativa oficial que corresponde al
+          temario. Cada respuesta cita el artículo o la norma en la que se apoya.
+        </p>
+        <p>
+          Revisamos las preguntas antes de publicarlas. Si una ley cambia, actualizamos la pregunta. Si ves un error,
+          escríbenos a {TITULAR.email}, indica la pregunta y el artículo, y lo revisamos.
+        </p>
+        <p>No somos una web oficial. El examen lo pone la Administración. Si hay diferencia, manda el texto oficial.</p>
         <h2>No somos una web oficial</h2>
         <p>
           {SITIO.nombre} es una plataforma privada de preparación de oposiciones. {SITIO.avisoNoOficial} La información

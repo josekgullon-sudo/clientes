@@ -45,7 +45,7 @@ export function PaginaConvocatoria({
         dateModified: "2026-12-26",
         inLanguage: "es",
         url: urlAbsoluta(ficha.ruta),
-        author: { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/") },
+        author: { "@type": "Person", name: "José Carlos Gullón Vides", url: urlAbsoluta("/legal/aviso-legal#quienes-somos") },
         publisher: { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/") },
       },
       {
@@ -238,7 +238,14 @@ export function PaginaConvocatoria({
                 </Link>
               </li>
             </ul>
-            <p className="mt-6 text-sm text-tinta">Fuentes: {ficha.fuentes.join(" ")}</p>
+            <p className="mt-6 text-sm text-tinta">
+              Autor: José Carlos Gullón Vides.{" "}
+              <Link href="/legal/aviso-legal#quienes-somos" className="enlace">
+                Quiénes somos y metodología
+              </Link>
+              . ¿Has visto un error? Escríbenos a hola@oposicionesclaras.com.
+            </p>
+            <p className="mt-3 text-sm text-tinta">Fuentes: {ficha.fuentes.join(" ")}</p>
           </div>
         </section>
       </main>

@@ -4,6 +4,8 @@ import { TODAS_LAS_GUIAS } from "@/lib/seo/guias";
 import { FICHAS_CONVOCATORIA, INDICE_CONVOCATORIAS } from "@/lib/seo/convocatorias";
 import { INDICE_PLAN, PLANES_ESTUDIO } from "@/lib/seo/planes-estudio";
 import { FICHAS_TEMARIO, INDICE_TEMARIO } from "@/lib/seo/temario";
+import { fueraDelSitemap } from "@/lib/seo/indexacion";
+import { paginaPublica } from "@/lib/seo/banco";
 import { LANDING_OPOSICION, urlAbsoluta } from "@/lib/sitio";
 
 export const revalidate = 3600;
@@ -45,12 +47,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
     { url: urlAbsoluta("/reto"), changeFrequency: "daily", priority: 0.8 },
-    { url: urlAbsoluta("/instalar"), changeFrequency: "monthly", priority: 0.6 },
-    ...paginas.map((p) => ({
-      url: urlAbsoluta(`/test/${p.slug}`),
-      changeFrequency: "weekly" as const,
-      priority: p.tipo === "ley" || p.tipo === "materia" ? 0.8 : 0.7,
-    })),
+    ...paginas
+      .filter((p) => {
+        const ruta = `/test/${p.slug}`;
+        if (fueraDelSitemap(ruta)) return false;
+        const pagina = paginaPublica(p.slug);
+        return !!pagina && pagina.preguntas.length > 0;
+      })
+      .map((p) => ({
+        url: urlAbsoluta(`/test/${p.slug}`),
+        changeFrequency: "weekly" as const,
+        priority: p.tipo === "ley" || p.tipo === "materia" ? 0.8 : 0.7,
+      })),
     ...["aviso-legal", "privacidad", "cookies", "condiciones"].map((p) => ({
       url: urlAbsoluta(`/legal/${p}`),
       changeFrequency: "yearly" as const,

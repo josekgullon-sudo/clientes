@@ -95,14 +95,14 @@ export function parrafosTema(input: {
       : "Cuando haya preguntas, cada una indicará el artículo o la sección de la documentación oficial.";
   const cuerpo =
     input.total > 0
-      ? `Hay ${input.total} preguntas validadas. Aquí ves ${input.enPagina}, que rotan cada semana, en tandas de diez. La corrección no se queda en «la B»: explica por qué y señala el precepto, para que el repaso vuelva al texto y no a la chuleta.`
+      ? `Hay ${input.total} preguntas validadas. Aquí ves ${input.enPagina}, que rotan cada semana, en tandas de diez.`
       : `Este tema aún no tiene preguntas en el banco. Lo dejamos visible porque forma parte del temario y porque ocultarlo haría parecer que el examen es más corto de lo que es. El bloque II, de atención al público y ofimática, y algunos temas del bloque I siguen en preparación. No vendemos esto como «todo el temario cubierto».`;
 
   return [
     `Tema ${input.numero} del bloque ${input.bloque} del Auxiliar Administrativo del Estado: ${input.titulo}. El enunciado es el del temario de la convocatoria BOE-A-2025-26262. Esta página es un test de práctica, no un desarrollo doctrinal del tema. La fuente, cuando la pregunta es de una ley, es el texto consolidado del BOE; cuando sea de ofimática, será la documentación del programa que fije la convocatoria.`,
     cuerpo,
-    `Las normas que hoy alimentan este tema en el banco son: ${leyes}. ${arts} Si preparas el tema por una academia o por el propio temario, usa el test al final de la lectura, no antes: así el fallo te dice qué párrafo no has fijado.`,
-    `En el examen, el bloque ${input.bloque} no se pregunta aislado. La primera parte tiene 30 preguntas del bloque I y la segunda, 50 del bloque II, con un tercio de penalización por error. Un tema flojo pesa, y un tema que todavía no tiene preguntas no se puede dar por estudiado con este banco. Cuando el tema tenga material, el camino de la cuenta gratuita abre el nivel 1 (preguntas más fáciles) y el plan de pago sigue con los niveles siguientes y el examen del tema.`,
+    `Las normas que hoy alimentan este tema en el banco son: ${leyes}. ${arts}`,
+    `En el examen, el bloque ${input.bloque} no se pregunta aislado. La primera parte tiene 30 preguntas del bloque I y la segunda, 50 del bloque II, con un tercio de penalización por error.`,
     `Si acabas el test, guarda los fallos con una cuenta. Al día siguiente el repaso te los vuelve a poner, que es la parte que de verdad sube la nota. Desde aquí puedes ir al tema siguiente o a la ley concreta si quieres más preguntas del mismo artículo.`,
   ];
 }
@@ -159,13 +159,13 @@ export function parrafosTemaOposicion(input: {
   const conv = input.oposicion.convocatoria ? ` (${input.oposicion.convocatoria})` : "";
   return [
     `Tema ${input.numero} del bloque ${input.bloque} de ${input.oposicion.nombre}. El epígrafe oficial de la última convocatoria${conv} dice: «${input.titulo.replace(/\.$/, "")}». Esta página es un test de práctica, no un desarrollo del tema. Cada pregunta se apoya en el texto consolidado del BOE.`,
-    `Hay ${input.total} preguntas validadas. Aquí ves ${input.enPagina}, que rotan cada semana, en tandas de diez. La corrección no se queda en «la B»: explica por qué y señala el precepto, para que el repaso vuelva al texto y no a la chuleta.`,
-    `Las normas que hoy alimentan este tema en el banco son: ${leyes}. ${arts} Usa el test al final de la lectura, no antes: así el fallo te dice qué párrafo no has fijado.`,
-    (input.oposicion.penalizacion === "nada"
+    `Hay ${input.total} preguntas validadas. Aquí ves ${input.enPagina}, que rotan cada semana, en tandas de diez.`,
+    `Las normas que hoy alimentan este tema en el banco son: ${leyes}. ${arts}`,
+    input.oposicion.penalizacion === "nada"
       ? `En la última convocatoria de Correos el error no restaba. La pregunta en blanco no suma.`
       : /Polic/.test(input.oposicion.nombre)
         ? `En el examen real hay tres opciones y cada error resta la mitad de un acierto; aquí hay cuatro opciones y restamos un tercio, que es la penalización equivalente. La pregunta en blanco no resta.`
-        : `En el examen, cada error resta ${input.oposicion.penalizacion} del acierto y la pregunta en blanco no resta.`) + `  Un tema flojo pesa, así que conviene repasar todos. Con una cuenta gratuita guardamos tus fallos y los repasas al día siguiente.`,
+        : `En el examen, cada error resta ${input.oposicion.penalizacion} del acierto y la pregunta en blanco no resta.`,
   ];
 }
 

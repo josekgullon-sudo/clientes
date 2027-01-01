@@ -92,7 +92,7 @@ export function descripcionLey(input: {
 }
 
 export function descripcionTema(input: { numero: number; oposicion: string; titulo: string }): string {
-  const corto = tituloCorto(input.titulo, 42);
+  const corto = tituloCorto(input.titulo, 42).replace(/\.+$/, "");
   return descripcionSeo(
     `Test del tema ${input.numero} de ${input.oposicion}: ${corto}. Preguntas con explicación y el artículo del BOE. Practica gratis, sin registro.`,
   );

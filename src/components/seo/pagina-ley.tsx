@@ -1,14 +1,13 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, ChevronRight, ListChecks, Scale } from "lucide-react";
 import { Cabecera } from "@/components/cabecera";
-import { Faq } from "@/components/faq";
 import { Pie } from "@/components/pie";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { MuestraPreguntas } from "@/components/seo/muestra-preguntas";
 import { NavVecinos } from "@/components/seo/nav-vecinos";
 import type { PaginaPublica } from "@/lib/seo/banco";
 import { landingDePaginaPublica } from "@/lib/seo/navegacion";
-import { deNorma, introLey, introLeyOposiciones } from "@/lib/seo/textos";
+import { introLey, introLeyOposiciones } from "@/lib/seo/textos";
 import { BandaOposicion } from "@/components/seo/banda-oposicion";
 import { CtaBanco } from "@/components/seo/cta-banco";
 import { encuadreDePagina } from "@/lib/seo/conversion";
@@ -16,6 +15,7 @@ import { ExploraSitio } from "@/components/seo/explora-sitio";
 import { CabeceraPrueba } from "@/components/seo/cabecera-prueba";
 import { ClaraDice } from "@/components/mascota/bocadillo";
 import { ANCHO_ESCRITORIO } from "@/lib/ui/ancho-escritorio";
+import { PRINCIPAL_DE } from "@/lib/seo/indexacion";
 import { GUIA_POR_LEY } from "@/lib/seo/guias-normas";
 import { LANDING_OPOSICION, SLUG_POR_CORTO, urlAbsoluta } from "@/lib/sitio";
 
@@ -51,25 +51,6 @@ export function PaginaLey({
         slug: pagina.slug,
       });
 
-  const faq = [
-    {
-      q: `¿Cuántas preguntas hay ${deNorma(ley.nombreCorto)}?`,
-      a: `En el banco hay ${pagina.totalBanco} validadas. Esta página enseña hasta ${pagina.preguntas.length}, en tandas de diez, y cambian cada semana. Con una cuenta sigues con el resto.`,
-    },
-    {
-      q: "¿Sirve si cambia la convocatoria?",
-      a: "Las preguntas citan el artículo del BOE. Si una reforma cambia el texto, manda el consolidado oficial. Actualizamos el banco cuando cambia la norma.",
-    },
-    {
-      q: "¿Estas preguntas son las del examen?",
-      a: `No. Son de práctica, alineadas con el temario de ${otras_opos ? pagina.oposiciones.join(", ") : "Auxiliar Administrativo"}. El examen lo pone la Administración. No somos una web oficial.`,
-    },
-    {
-      q: "¿Tengo que registrarme?",
-      a: "No para estos test. Puedes hacer hasta tres tandas de diez. Si creas una cuenta gratuita, guardamos los fallos y puedes repasarlos, con treinta preguntas al día.",
-    },
-  ];
-
   const landing = landingDePaginaPublica(pagina);
   const encuadre = encuadreDePagina(pagina);
   const guiaNorma = GUIA_POR_LEY[pagina.slug];
@@ -90,15 +71,6 @@ export function PaginaLey({
           })),
         }
       : null,
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: faq.map((f) => ({
-        "@type": "Question",
-        name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
-      })),
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -145,6 +117,14 @@ export function PaginaLey({
         </nav>
 
         <BandaOposicion encuadre={encuadre} />
+        {PRINCIPAL_DE[`/test/${pagina.slug}`] && (
+          <p className="mt-4 text-sm text-pizarra">
+            Mismo test:{" "}
+            <Link href={PRINCIPAL_DE[`/test/${pagina.slug}`]} className="enlace">
+              ver la página principal
+            </Link>
+          </p>
+        )}
         <CabeceraPrueba
           antetitulo={otras_opos ? pagina.oposiciones.join(" · ") : "Auxiliar Administrativo del Estado"}
           titulo={pagina.h1}
@@ -327,15 +307,6 @@ export function PaginaLey({
             </ul>
           </section>
         )}
-
-        <section aria-labelledby="faq" className="mt-12 max-w-3xl">
-          <h2 id="faq" className="text-lg font-bold">
-            Preguntas frecuentes
-          </h2>
-          <div className="mt-3">
-            <Faq items={faq} />
-          </div>
-        </section>
 
         <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
         <ExploraSitio />

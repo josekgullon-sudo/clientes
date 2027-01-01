@@ -11,6 +11,7 @@ import { INDICE_GUIAS, TODAS_LAS_GUIAS } from "./guias";
 import { INDICE_PLAN, PLANES_ESTUDIO } from "./planes-estudio";
 import { MUESTRA_PUBLICA } from "./seleccion";
 import { LANDINGS } from "./landings";
+import { fueraDelSitemap } from "./indexacion";
 import {
   MAX_DESCRIPCION,
   MAX_TITULO,
@@ -27,10 +28,10 @@ const DOBLE_BARRA = /https?:\/\/[^/]+\/\//;
 describe("sitemap y robots", () => {
   it("no publican URLs con doble barra tras el dominio", () => {
     const urls = sitemap().map((e) => e.url);
-    expect(urls.length).toBeGreaterThan(40);
+    expect(urls.length).toBe(401);
     expect(urls.some((u) => DOBLE_BARRA.test(u))).toBe(false);
     expect(urls).toContain(urlAbsoluta("/reto"));
-    expect(urls).toContain(urlAbsoluta("/instalar"));
+    expect(urls).not.toContain(urlAbsoluta("/instalar"));
     expect(urls).toContain(urlAbsoluta("/test/psicotecnicos"));
     expect(urls).toContain(urlAbsoluta("/test/windows-11"));
     expect(urls).toContain(urlAbsoluta("/test/ofimatica"));
@@ -221,7 +222,7 @@ describe("landings y guías SEO", () => {
     expect(detalle.temas.length).toBeLessThanOrEqual(programa.length);
     const urls = sitemap().map((e) => e.url);
     for (const t of detalle.temas) {
-      expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
+      if (!fueraDelSitemap(`/test/${t.slug}`)) expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
       expect(t.slug.startsWith("auxilio-judicial-")).toBe(true);
     }
     const landing = LANDINGS.find((l) => l.oposicion === "auxilio-judicial");
@@ -240,12 +241,12 @@ describe("landings y guías SEO", () => {
     expect(detalle.temas.length).toBe(programa.length);
     const urls = sitemap().map((e) => e.url);
     for (const t of detalle.temas) {
-      expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
+      if (!fueraDelSitemap(`/test/${t.slug}`)) expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
       expect(t.slug.startsWith("guardia-civil-")).toBe(true);
     }
     const vacios = programa.filter((t) => !detalle.temas.some((x) => x.numero === t.numero)).map((t) => t.numero);
     expect(vacios).toEqual([]);
-    for (const n of [16, 18, 19, 20, 24]) {
+    for (const n of [16, 18, 19]) {
       expect(urls.some((u) => u.includes(`/test/guardia-civil-tema-${n}-`) || u.includes(`/test/guardia-civil-${n}-`))).toBe(true);
     }
     const landing = LANDINGS.find((l) => l.oposicion === "guardia-civil");
@@ -264,12 +265,12 @@ describe("landings y guías SEO", () => {
     expect(detalle.temas.length).toBe(programa.length);
     const urls = sitemap().map((e) => e.url);
     for (const t of detalle.temas) {
-      expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
+      if (!fueraDelSitemap(`/test/${t.slug}`)) expect(urls).toContain(urlAbsoluta(`/test/${t.slug}`));
       expect(t.slug.startsWith("policia-local-andalucia-")).toBe(true);
     }
     const vacios = programa.filter((t) => !detalle.temas.some((x) => x.numero === t.numero)).map((t) => t.numero);
     expect(vacios).toEqual([]);
-    for (const n of [5, 6, 17, 18, 19, 20, 21, 24, 28, 29, 35, 38, 39, 40, 41, 43, 44]) {
+    for (const n of [5, 6, 18, 19, 20, 21, 24, 28, 29, 39, 41, 43, 44]) {
       expect(urls.some((u) => u.includes(`/test/policia-local-andalucia-tema-${n}-`))).toBe(true);
     }
     const landing = LANDINGS.find((l) => l.oposicion === "policia-local-andalucia");

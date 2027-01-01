@@ -32,7 +32,7 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
         headline: guia.h1,
         description: guia.descripcion,
         inLanguage: "es",
-        author: { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/") },
+        author: { "@type": "Person", name: "José Carlos Gullón Vides", url: urlAbsoluta("/legal/aviso-legal#quienes-somos") },
         publisher: { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/") },
         mainEntityOfPage: urlAbsoluta(guia.ruta),
       },
@@ -313,6 +313,18 @@ export function PaginaGuia({ guia }: { guia: GuiaSeo }) {
             <div className="mt-6">
               <Faq items={guia.faq} />
             </div>
+          </div>
+        </section>
+
+        <section className="px-4 pb-8">
+          <div className="mx-auto max-w-3xl">
+            <p className="text-sm text-tinta">
+              Autor: José Carlos Gullón Vides.{" "}
+              <Link href="/legal/aviso-legal#quienes-somos" className="enlace">
+                Quiénes somos y metodología
+              </Link>
+              . ¿Has visto un error? Escríbenos a hola@oposicionesclaras.com.
+            </p>
           </div>
         </section>
 

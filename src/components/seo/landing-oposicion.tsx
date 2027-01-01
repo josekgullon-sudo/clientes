@@ -32,7 +32,7 @@ import { ENLACES_LANDING } from "@/lib/seo/materias";
 import { pruebaSocial } from "@/lib/seo/prueba-social";
 import { temaDeLanding } from "@/lib/seo/tema-landing";
 import { tituloCorto } from "@/lib/tema";
-import { SITIO, datosOposicion, urlAbsoluta } from "@/lib/sitio";
+import { datosOposicion, urlAbsoluta } from "@/lib/sitio";
 import { TITULO_CLARA, trajeDe } from "@/lib/traje";
 
 const MOTIVOS = [
@@ -89,15 +89,6 @@ export async function LandingOposicion({ config }: { config: ConfigLanding }) {
           { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },
           { "@type": "ListItem", position: 2, name: config.nombreMiga, item: urlAbsoluta(config.ruta) },
         ],
-      },
-      {
-        "@type": "Course",
-        name: `Test de oposiciones de ${op.nombre}`,
-        description: config.descripcion,
-        provider: { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/") },
-        inLanguage: "es",
-        educationalLevel: "Preparación de oposiciones",
-        isAccessibleForFree: true,
       },
     ],
   };

@@ -5,13 +5,16 @@ import { Clara } from "@/components/mascota/clara";
 import { Pie } from "@/components/pie";
 import { metadatosPublicos } from "@/lib/seo/metadatos";
 
-export const metadata: Metadata = metadatosPublicos({
-  titulo: "Instalar la app gratis",
-  descripcion:
-    "Añade Oposiciones Claras a la pantalla de inicio. En Android pulsas Instalar. En iPhone: Compartir y Añadir a pantalla de inicio.",
-  ruta: "/instalar",
-  keywords: ["instalar oposiciones claras", "app oposiciones", "añadir a pantalla de inicio"],
-});
+export const metadata: Metadata = {
+  ...metadatosPublicos({
+    titulo: "Instalar la app gratis",
+    descripcion:
+      "Añade Oposiciones Claras a la pantalla de inicio. En Android pulsas Instalar. En iPhone: Compartir y Añadir a pantalla de inicio.",
+    ruta: "/instalar",
+    keywords: ["instalar oposiciones claras", "app oposiciones", "añadir a pantalla de inicio"],
+  }),
+  robots: { index: false, follow: true },
+};
 
 export default function Instalar() {
   return (

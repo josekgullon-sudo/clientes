@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Brain, ChevronRight, ListChecks, Monitor, SpellCheck } from "lucide-react";
 import { Cabecera } from "@/components/cabecera";
-import { Faq } from "@/components/faq";
 import { Pie } from "@/components/pie";
 import { TestConIntro } from "@/components/test/test-con-intro";
 import { NavVecinos } from "@/components/seo/nav-vecinos";
@@ -27,15 +26,6 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
   if (!materia) return null;
   const Icono = ICONO[materia.grupo];
   const encuadre = encuadreDePagina(pagina);
-  const faq = materia.faq.map((f) =>
-    f.q === "¿Cuántas preguntas de psicotécnicos hay?"
-      ? {
-          ...f,
-          a: `En el banco hay ${pagina.totalBanco} preguntas validadas. Esta página enseña hasta ${pagina.preguntas.length}, en tandas de diez, y cambian cada semana. Con una cuenta sigues con el resto.`,
-        }
-      : f,
-  );
-
   const jsonLd = [
     pagina.preguntas.length > 0
       ? {
@@ -53,15 +43,6 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
           })),
         }
       : null,
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: faq.map((f) => ({
-        "@type": "Question",
-        name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
-      })),
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -238,15 +219,6 @@ export function PaginaMateria({ pagina }: { pagina: PaginaPublica }) {
             </ul>
           </section>
         )}
-
-        <section aria-labelledby="faq" className="mt-12 max-w-3xl">
-          <h2 id="faq" className="text-lg font-bold">
-            Preguntas frecuentes
-          </h2>
-          <div className="mt-3">
-            <Faq items={faq} />
-          </div>
-        </section>
 
         <NavVecinos anterior={pagina.anterior} siguiente={pagina.siguiente} />
         <ExploraSitio />

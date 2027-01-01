@@ -64,24 +64,6 @@ export default function PaginaPlanEstudioHub() {
         publisher: { "@type": "Organization", name: SITIO.nombre, url: urlAbsoluta("/") },
       },
       {
-        "@type": "HowTo",
-        name: "Cómo armar un plan de estudio en tres vueltas",
-        inLanguage: "es",
-        step: [
-          { "@type": "HowToStep", position: 1, name: "Elige tu oposición", text: "Entra en la landing de tu cuerpo y abre el plan." },
-          { "@type": "HowToStep", position: 2, name: "Marca plazo y horas", text: "Elige meses, horas al día y días por semana. El calendario se recalcula." },
-          { "@type": "HowToStep", position: 3, name: "Sigue las tres vueltas", text: "Temas nuevos, repaso de fallos y simulacros, con el temario real." },
-        ],
-      },
-      {
-        "@type": "FAQPage",
-        mainEntity: FAQ_HUB_PLAN.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: f.a },
-        })),
-      },
-      {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Inicio", item: urlAbsoluta("/") },
